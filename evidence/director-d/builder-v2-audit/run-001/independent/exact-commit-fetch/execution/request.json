@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/tool/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/fresh-fetch",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/output"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "started_utc": "2026-12-08T22:45:29.451397+00:00",
+  "stream_representation": "original subprocess bytes"
+}

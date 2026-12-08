@@ -1,0 +1,22 @@
+{
+  "actual_exit": 1,
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/escaped-grader-leak/tool/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/escaped-grader-leak/source",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/root-pair-001/escaped-grader-leak/output"
+  ],
+  "case": "escaped-grader-leak",
+  "elapsed_seconds": 0.10465982300047472,
+  "expected_exit": 1,
+  "expected_observation_met": true,
+  "manifest_sha256": "af65acec5d2a46a006d55914a6afd0e33bf4005c8548763918abd354ea2d5ab8",
+  "output_exists": false,
+  "source_builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "started_utc": "2026-12-08T22:51:01.154347+00:00",
+  "stderr_sha256": "f42b47058c8793e40f35882e175c6f415463aecfb94a736c363a5c0e28188138",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

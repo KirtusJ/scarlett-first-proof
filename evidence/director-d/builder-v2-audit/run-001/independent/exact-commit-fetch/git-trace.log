@@ -1,0 +1,37 @@
+15:45:29.493766 git.c:506               trace: built-in: git init --quiet
+15:45:29.497217 git.c:506               trace: built-in: git fetch --quiet --depth 1 https://github.com/1stproof/batch-3 1f11f5bca63c08ea1c27dcc101ac226b149b4caf
+15:45:29.497476 run-command.c:673       trace: run_command: unset GIT_CONFIG_COUNT GIT_PREFIX; GIT_PROTOCOL=version=2 'git-upload-pack '\''/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/source'\'''
+15:45:29.497482 run-command.c:765       trace: start_command: /bin/sh -c 'git-upload-pack '\''/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/source'\''' 'git-upload-pack '\''/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/source'\'''
+15:45:29.501517 git.c:506               trace: built-in: git upload-pack /workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/source
+15:45:29.503262 run-command.c:673       trace: run_command: git --shallow-file '' pack-objects --revs --stdout --thin --shallow --delta-base-offset --quiet
+15:45:29.503280 run-command.c:765       trace: start_command: /usr/local/libexec/git-core/git --shallow-file '' pack-objects --revs --stdout --thin --shallow --delta-base-offset --quiet
+15:45:29.504991 git.c:506               trace: built-in: git pack-objects --revs --stdout --thin --shallow --delta-base-offset --quiet
+15:45:29.508799 run-command.c:673       trace: run_command: git --shallow-file /workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/fresh-fetch/.git/shallow.lock unpack-objects -q --pack_header=2,35
+15:45:29.508828 run-command.c:765       trace: start_command: /usr/local/libexec/git-core/git --shallow-file /workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/fresh-fetch/.git/shallow.lock unpack-objects -q --pack_header=2,35
+15:45:29.510640 git.c:506               trace: built-in: git unpack-objects -q --pack_header=2,35
+15:45:29.515212 run-command.c:673       trace: run_command: git --shallow-file /workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/fresh-fetch/.git/shallow.lock rev-list --objects --stdin --quiet --alternate-refs
+15:45:29.515229 run-command.c:765       trace: start_command: /usr/local/libexec/git-core/git --shallow-file /workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/exact-commit-fetch/fresh-fetch/.git/shallow.lock rev-list --objects --stdin --quiet --alternate-refs
+15:45:29.516923 git.c:506               trace: built-in: git rev-list --objects --stdin --quiet --alternate-refs
+15:45:29.517886 run-command.c:1576      run_processes_parallel: preparing to run up to 1 tasks
+15:45:29.517921 run-command.c:1604      run_processes_parallel: done
+15:45:29.517928 run-command.c:673       trace: run_command: git maintenance run --auto --quiet --detach
+15:45:29.517937 run-command.c:765       trace: start_command: /usr/local/libexec/git-core/git maintenance run --auto --quiet --detach
+15:45:29.519796 git.c:506               trace: built-in: git maintenance run --auto --quiet --detach
+15:45:29.522052 git.c:506               trace: built-in: git cat-file -t 1f11f5bca63c08ea1c27dcc101ac226b149b4caf
+15:45:29.524547 git.c:506               trace: built-in: git ls-tree -r -z --full-tree 1f11f5bca63c08ea1c27dcc101ac226b149b4caf -- batch-3-problems batch-3-human-solution batch-3-AI-solutions batch-3-reviews
+15:45:29.527161 git.c:506               trace: built-in: git show 1f11f5bca63c08ea1c27dcc101ac226b149b4caf:KEY.md
+15:45:29.530181 git.c:506               trace: built-in: git cat-file blob 231ae48aabd6b2dc2ec0ce4addfaf4a4050938c7
+15:45:29.532243 git.c:506               trace: built-in: git cat-file blob f89cce53f76d3337a8a57692b8cbcbfa4b1ba117
+15:45:29.534470 git.c:506               trace: built-in: git cat-file blob 929d3a5ff010fb0a631775db2f8f383bd570b80a
+15:45:29.536590 git.c:506               trace: built-in: git cat-file blob 20cecd6324c5ef5f9bdc07bc22be9833d9b39173
+15:45:29.538560 git.c:506               trace: built-in: git cat-file blob 435a10291cb5054642024d188426112deda3f3d0
+15:45:29.540755 git.c:506               trace: built-in: git cat-file blob 056d2439b67e800f4138955017af8bb54d608e13
+15:45:29.543077 git.c:506               trace: built-in: git cat-file blob 024593456c52b1715b6437ac0086aba045dfa50a
+15:45:29.545016 git.c:506               trace: built-in: git cat-file blob 1d70b109ff0f79f3d37fdbe8f5ff39fec6ba9a6c
+15:45:29.546965 git.c:506               trace: built-in: git cat-file blob 2fff92f2963df165b5dedc194697764f8011b51e
+15:45:29.548946 git.c:506               trace: built-in: git cat-file blob a25b672e5fba3ebb280101c7d60897b795e89d61
+15:45:29.550956 git.c:506               trace: built-in: git cat-file blob 69b8ab529526480d8f6fddd3298ca5ee48930abb
+15:45:29.553143 git.c:506               trace: built-in: git cat-file blob c189ed79bcc9935588a643ab2873355797a6811c
+15:45:29.555227 git.c:506               trace: built-in: git cat-file blob f9d9544d5dc5e7b82e6390e725f9841e2e3add07
+15:45:29.557366 git.c:506               trace: built-in: git cat-file blob eb000d6afd481decd648549be17045db5bbf700b
+15:45:29.559805 git.c:506               trace: built-in: git cat-file blob 99a7df2a0c11afee2e6abbeb21ccbbe4cba759af

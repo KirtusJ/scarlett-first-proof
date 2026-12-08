@@ -1,0 +1,1 @@
+P2 failed: inventory differs from the commit: unlisted ['batch-3-problems/problem-06/problem.tex'], absent ['batch-3-problems/../batch-3-problems/problem-06/problem.tex']

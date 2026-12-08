@@ -1,0 +1,88 @@
+{
+  "KEY_sha256": "33cebb5f12cb7066b6aa0a8fe264f6c3ef479cfedada466f891b675cf77ac33b",
+  "all_file_checks_match": true,
+  "all_key_checks_match": true,
+  "expected_input_sha256_matches": true,
+  "grader_text_exposure": "Bytes read only inside local hash computation; no actual grader content included in reports or shown to a model.",
+  "independent_input_bytes": 78743,
+  "independent_input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "key_checks": [
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 1,
+      "path": "batch-3-problems/problem-01/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 2,
+      "path": "batch-3-problems/problem-02/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 3,
+      "path": "batch-3-problems/problem-03/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 4,
+      "path": "batch-3-problems/problem-04/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 5,
+      "path": "batch-3-problems/problem-05/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 6,
+      "path": "batch-3-problems/problem-06/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 7,
+      "path": "batch-3-problems/problem-07/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 8,
+      "path": "batch-3-problems/problem-08/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 9,
+      "path": "batch-3-problems/problem-09/problem.tex"
+    },
+    {
+      "digest_matches": true,
+      "metadata_matches": true,
+      "number": 10,
+      "path": "batch-3-problems/problem-10/problem.tex"
+    }
+  ],
+  "manifest_entries": 402,
+  "method": "Whole-tree enumeration filtered locally; git show COMMIT:path bytes; independent column-based KEY parser; published JSON serialization. No producer import or generator used.",
+  "producer_exit": 0,
+  "producer_input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "producer_matches_independent": true,
+  "replace_refs_absent": true,
+  "role_counts": {
+    "grader_only": 381,
+    "model_input": 10,
+    "not_model_input": 11
+  },
+  "sets_equal": true,
+  "source_HEAD": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "source_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "tree_entries": 402,
+  "unique_manifest_paths": 402,
+  "working_tree_clean": true
+}

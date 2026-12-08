@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/observe_producer.py",
+    "--tests",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/run-001/source-snapshot/tests/test_rehearsal_input.py",
+    "--evidence",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/run-001/producer/calls",
+    "--temporary",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "started_utc": "2026-12-08T22:45:22.098601+00:00",
+  "stream_representation": "original subprocess bytes"
+}

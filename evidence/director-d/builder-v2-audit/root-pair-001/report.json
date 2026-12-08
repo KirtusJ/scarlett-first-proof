@@ -1,0 +1,61 @@
+{
+  "agent_indexed_artifacts_verified": 429,
+  "agent_report_sha256": "a4c231cf491585bb85003ba22683af09ed593b97dab5d3f0c91488afde445ca2",
+  "authentic_input_contamination_claimed": false,
+  "combined_actual_builder_processes": 29,
+  "new_model_calls": 0,
+  "paired_manifest_only_difference": "/files/11/role",
+  "paired_source_commit_equal": true,
+  "results": [
+    {
+      "actual_exit": 1,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/escaped-grader-leak/tool/rehearsal/batch3/build_input.py",
+        "--source",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/escaped-grader-leak/source",
+        "--out",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/root-pair-001/escaped-grader-leak/output"
+      ],
+      "case": "escaped-grader-leak",
+      "elapsed_seconds": 0.10465982300047472,
+      "expected_exit": 1,
+      "expected_observation_met": true,
+      "manifest_sha256": "af65acec5d2a46a006d55914a6afd0e33bf4005c8548763918abd354ea2d5ab8",
+      "output_exists": false,
+      "source_builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+      "started_utc": "2026-12-08T22:51:01.154347+00:00",
+      "stderr_sha256": "f42b47058c8793e40f35882e175c6f415463aecfb94a736c363a5c0e28188138",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "accepted_input_sha256": "d1e70c99a46fc095cda083d970133f75b291b2e383b8baca7d541939b05726f2",
+      "actual_exit": 0,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/tool/rehearsal/batch3/build_input.py",
+        "--source",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+        "--out",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/root-pair-001/grader-role-launder/output"
+      ],
+      "case": "grader-role-launder",
+      "elapsed_seconds": 0.09082346700051858,
+      "exact_agent_input_bytes_match": true,
+      "expected_exit": 0,
+      "expected_observation_met": true,
+      "manifest_sha256": "2465ac21206957ccd6a6caa7717fe4194c4bfe988100471ceebd4652573033e1",
+      "output_exists": true,
+      "source_builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+      "started_utc": "2026-12-08T22:51:01.260214+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "6837ea2f07832393af6ca953fa13128edf52a5c96c3f7adc0bbccb77aa916100"
+    }
+  ],
+  "role_gap_reproduced": true,
+  "root_additional_actual_builder_processes": 2,
+  "root_observations_match": 2,
+  "schema": "director-d-builder-v2-root-readback/1"
+}

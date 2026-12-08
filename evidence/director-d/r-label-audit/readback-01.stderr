@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/r-label-audit/readback.py", line 157, in <module>
+    main()
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/r-label-audit/readback.py", line 76, in main
+    assert value == item["strict_label"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

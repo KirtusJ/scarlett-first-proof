@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/run-001/source-snapshot/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpm9s1mjxf/out"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "elapsed_seconds": 0.048622995000187075,
+  "exit": 1,
+  "index": 2,
+  "kind": "builder",
+  "output_exists": true,
+  "representation": "Producer requests text=True: decoded process streams re-encoded as UTF-8; not original transport bytes",
+  "script_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "started_utc": "2026-12-08T22:45:22.284284+00:00",
+  "stderr_sha256": "02b4758f6a2ed319276f49062258fa11b3721c28da59b7fa1d8fb4114b4c7735",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "test": "__main__.Authentic.test_existing_output_is_refused"
+}

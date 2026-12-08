@@ -1,0 +1,164 @@
+{
+  "files": [
+    {
+      "authors": "D fixture author 1",
+      "bytes": 37,
+      "git_blob": "231ae48aabd6b2dc2ec0ce4addfaf4a4050938c7",
+      "id": "prob-001",
+      "key_sha256": "14777612cfb628eeda02a74186b2ad2a3c61748981a127508eb27570cc907f3a",
+      "path": "batch-3-problems/problem-01/problem.tex",
+      "role": "model_input",
+      "sha256": "14777612cfb628eeda02a74186b2ad2a3c61748981a127508eb27570cc907f3a",
+      "subject": "synthetic 1"
+    },
+    {
+      "authors": "D fixture author 2",
+      "bytes": 37,
+      "git_blob": "f89cce53f76d3337a8a57692b8cbcbfa4b1ba117",
+      "id": "prob-002",
+      "key_sha256": "e9454e295d22476d7e4ed127d4c2eeaa1de3be80572e5760f391e19a252462c0",
+      "path": "batch-3-problems/problem-02/problem.tex",
+      "role": "model_input",
+      "sha256": "e9454e295d22476d7e4ed127d4c2eeaa1de3be80572e5760f391e19a252462c0",
+      "subject": "synthetic 2"
+    },
+    {
+      "authors": "D fixture author 3",
+      "bytes": 37,
+      "git_blob": "929d3a5ff010fb0a631775db2f8f383bd570b80a",
+      "id": "prob-003",
+      "key_sha256": "311cb28bbf5f890ab90e66e2305ca189e14d91d331295aef894b33c39f70faaf",
+      "path": "batch-3-problems/problem-03/problem.tex",
+      "role": "model_input",
+      "sha256": "311cb28bbf5f890ab90e66e2305ca189e14d91d331295aef894b33c39f70faaf",
+      "subject": "synthetic 3"
+    },
+    {
+      "authors": "D fixture author 4",
+      "bytes": 38,
+      "git_blob": "20cecd6324c5ef5f9bdc07bc22be9833d9b39173",
+      "id": "prob-004",
+      "key_sha256": "2e222d0b6e672cc663123a0fa859a0f357ef78e1f3ad6d9655c60cd0e364bbc5",
+      "path": "batch-3-problems/problem-04/problem.tex",
+      "role": "model_input",
+      "sha256": "2e222d0b6e672cc663123a0fa859a0f357ef78e1f3ad6d9655c60cd0e364bbc5",
+      "subject": "synthetic 4"
+    },
+    {
+      "authors": "D fixture author 5",
+      "bytes": 37,
+      "git_blob": "435a10291cb5054642024d188426112deda3f3d0",
+      "id": "prob-005",
+      "key_sha256": "efdcec3dd2e86601e99175d0ffe8c5eb72dba1ea07aef4e23e5076541a8ce6b3",
+      "path": "batch-3-problems/problem-05/problem.tex",
+      "role": "model_input",
+      "sha256": "efdcec3dd2e86601e99175d0ffe8c5eb72dba1ea07aef4e23e5076541a8ce6b3",
+      "subject": "synthetic 5"
+    },
+    {
+      "authors": "D fixture author 6",
+      "bytes": 37,
+      "git_blob": "056d2439b67e800f4138955017af8bb54d608e13",
+      "id": "prob-006",
+      "key_sha256": "0a590aa1ed039828bf0d56ea6584fffa88601467089ca3f0c6a47a7b327b1944",
+      "path": "batch-3-problems/problem-06/problem.tex",
+      "role": "model_input",
+      "sha256": "0a590aa1ed039828bf0d56ea6584fffa88601467089ca3f0c6a47a7b327b1944",
+      "subject": "synthetic 6"
+    },
+    {
+      "authors": "D fixture author 7",
+      "bytes": 37,
+      "git_blob": "024593456c52b1715b6437ac0086aba045dfa50a",
+      "id": "prob-007",
+      "key_sha256": "32af078eea792f5ba8fbbf35ee41ced48f58e97be03d0b2e98aed030139962ec",
+      "path": "batch-3-problems/problem-07/problem.tex",
+      "role": "model_input",
+      "sha256": "32af078eea792f5ba8fbbf35ee41ced48f58e97be03d0b2e98aed030139962ec",
+      "subject": "synthetic 7"
+    },
+    {
+      "authors": "D fixture author 8",
+      "bytes": 37,
+      "git_blob": "1d70b109ff0f79f3d37fdbe8f5ff39fec6ba9a6c",
+      "id": "prob-008",
+      "key_sha256": "26b0e03373ae4cd05a2073b4c8ff5571758eda516c391e3cec52caeb354d84e5",
+      "path": "batch-3-problems/problem-08/problem.tex",
+      "role": "model_input",
+      "sha256": "26b0e03373ae4cd05a2073b4c8ff5571758eda516c391e3cec52caeb354d84e5",
+      "subject": "synthetic 8"
+    },
+    {
+      "authors": "D fixture author 9",
+      "bytes": 37,
+      "git_blob": "2fff92f2963df165b5dedc194697764f8011b51e",
+      "id": "prob-009",
+      "key_sha256": "59af32d06d05b5bb64dbb89e4bece4489efb552db1ebbe9e47aad3a81a8f318a",
+      "path": "batch-3-problems/problem-09/problem.tex",
+      "role": "model_input",
+      "sha256": "59af32d06d05b5bb64dbb89e4bece4489efb552db1ebbe9e47aad3a81a8f318a",
+      "subject": "synthetic 9"
+    },
+    {
+      "authors": "D fixture author 10",
+      "bytes": 38,
+      "git_blob": "a25b672e5fba3ebb280101c7d60897b795e89d61",
+      "id": "prob-010",
+      "key_sha256": "fe136db4471f50c19bfc295cd1e58605fba64fdf7974e975d4faa234fffff8e4",
+      "path": "batch-3-problems/problem-10/problem.tex",
+      "role": "model_input",
+      "sha256": "fe136db4471f50c19bfc295cd1e58605fba64fdf7974e975d4faa234fffff8e4",
+      "subject": "synthetic 10"
+    },
+    {
+      "bytes": 26,
+      "git_blob": "69b8ab529526480d8f6fddd3298ca5ee48930abb",
+      "path": "batch-3-AI-solutions/problem-04/reference.tex",
+      "role": "grader_only",
+      "sha256": "82a5030a89f21012a27df0d03756d595ab17a619821968a5c304a62da7cdbcfd"
+    },
+    {
+      "bytes": 2900,
+      "git_blob": "c189ed79bcc9935588a643ab2873355797a6811c",
+      "path": "batch-3-human-solution/problem-04/reference.tex",
+      "role": "grader_only",
+      "sha256": "7d65ed82ef6e15e4414020da1de2f55fdc47333b59e1377b82fabd7b46e607ae"
+    },
+    {
+      "bytes": 28,
+      "git_blob": "f9d9544d5dc5e7b82e6390e725f9841e2e3add07",
+      "path": "batch-3-problems/README.md",
+      "role": "not_model_input",
+      "sha256": "e548fcdc16d195bbf284b490b3c1ec6373101c6b737b6afb9580a8937d1472f8"
+    },
+    {
+      "bytes": 30,
+      "git_blob": "eb000d6afd481decd648549be17045db5bbf700b",
+      "path": "batch-3-problems/problem-07/problem.pdf",
+      "role": "not_model_input",
+      "sha256": "00eebedeb56953f2206b669edb0057526dc23b7457365b01e832d5bf78992bb5"
+    },
+    {
+      "bytes": 30,
+      "git_blob": "99a7df2a0c11afee2e6abbeb21ccbbe4cba759af",
+      "path": "batch-3-reviews/problem-04/reference.tex",
+      "role": "grader_only",
+      "sha256": "08341dbcb424838e4cd158996bd816fa52ef2b84cc46deb91a706353db606f59"
+    }
+  ],
+  "roles": {
+    "grader_only": "synthetic reference",
+    "model_input": "synthetic problem",
+    "not_model_input": "synthetic other"
+  },
+  "source": {
+    "commit": "d528562867b036250785f556b18cd182abd2d7c8",
+    "directories": [
+      "batch-3-problems",
+      "batch-3-human-solution",
+      "batch-3-AI-solutions",
+      "batch-3-reviews"
+    ],
+    "repository": "D-local-synthetic-control"
+  }
+}

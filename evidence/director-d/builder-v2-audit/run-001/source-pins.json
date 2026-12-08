@@ -1,0 +1,56 @@
+{
+  "expected_input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "files": [
+    {
+      "bytes": 7002,
+      "identical_at_later_commit": true,
+      "later_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+      "path": "rehearsal/batch3/build_input.py",
+      "sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+      "target_git_blob": "f50644c1f80ce1406da05439c84c73bb6dcd75bd"
+    },
+    {
+      "bytes": 3294,
+      "identical_at_later_commit": true,
+      "later_sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+      "path": "rehearsal/batch3/gitsource.py",
+      "sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+      "target_git_blob": "b139c43c2c962c6d6b0402110dc6ba7ab97767f2"
+    },
+    {
+      "bytes": 3786,
+      "identical_at_later_commit": true,
+      "later_sha256": "48cc8cbd18b7a2a94092b419127eb95148e8f43ff575f35aeda620f6b78a5429",
+      "path": "rehearsal/batch3/make_manifest.py",
+      "sha256": "48cc8cbd18b7a2a94092b419127eb95148e8f43ff575f35aeda620f6b78a5429",
+      "target_git_blob": "08e9ca812dc0bf5cef0326cbff50f040779d9f53"
+    },
+    {
+      "bytes": 106725,
+      "identical_at_later_commit": true,
+      "later_sha256": "37ac9e0fa8dace41f892307809b02f56fafd5a278757cf0b009a76b85367fd5b",
+      "path": "rehearsal/batch3/manifest.json",
+      "sha256": "37ac9e0fa8dace41f892307809b02f56fafd5a278757cf0b009a76b85367fd5b",
+      "target_git_blob": "58a1ddbd77199937b2123a8b795ed1a271dbed05"
+    },
+    {
+      "bytes": 8230,
+      "identical_at_later_commit": true,
+      "later_sha256": "58c94e2eb25eb1ae7060111541b31819505435d4a2c604776ae9cd8ac984c965",
+      "path": "rehearsal/batch3/README.md",
+      "sha256": "58c94e2eb25eb1ae7060111541b31819505435d4a2c604776ae9cd8ac984c965",
+      "target_git_blob": "3691f87751d2fa4fde1c844434a09fc161a21c4b"
+    },
+    {
+      "bytes": 11200,
+      "identical_at_later_commit": true,
+      "later_sha256": "95baee87edacba2af8ba7fec192df7486cc3f529e3b5b81cbe02c2ffc9993155",
+      "path": "tests/test_rehearsal_input.py",
+      "sha256": "95baee87edacba2af8ba7fec192df7486cc3f529e3b5b81cbe02c2ffc9993155",
+      "target_git_blob": "7a52fb32c56a733ad9b653835f998420b0f52251"
+    }
+  ],
+  "later_commit": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+  "target_commit": "73bfee2028a81692047e97030655e11ada7a3d58",
+  "upstream_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f"
+}

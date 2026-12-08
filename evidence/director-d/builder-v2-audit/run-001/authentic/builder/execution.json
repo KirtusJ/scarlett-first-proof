@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/run-001/source-snapshot/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/authentic-output"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "elapsed_seconds": 2.035963645001175,
+  "exit": 0,
+  "started_utc": "2026-12-08T22:45:20.061233+00:00",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 110,
+  "stdout_sha256": "64cdba052a3064ce6fc3d17198c9c10d006859f7d3b420657d414c7644ef8735",
+  "stream_representation": "original subprocess bytes",
+  "timed_out": false
+}

@@ -1,0 +1,68 @@
+{
+  "detailed_report_sha256": "54d44b56370b6ed1e3e0c01addef7fc75ca20865089715b42dcd1f1367930bf4",
+  "findings": [
+    {
+      "action": "Keep the published-table average distinct from the computed numeric-only mean in downstream analysis; retain the existing exception note.",
+      "claim": "All 44 published averages and threshold labels reproduce the primary table; 43 averages also equal the rounded numeric-only referee mean. The remaining declared exception is verified from explicit score fields and does not change its threshold class.",
+      "id": "R-B3-001",
+      "severity": "informational",
+      "status": "verified-declared-exception"
+    }
+  ],
+  "interpretation_limits": [
+    "Labels summarize published referee judgments; this audit does not grade proofs or establish mathematical truth.",
+    "Exact numeric means exclude explicit NA and empty score fields; neither is silently replaced with zero. The two omission types remain distinct in the evidence.",
+    "All declared averages reproduce the published table. One declared item has an explicit reviewer vector whose numeric-only mean differs from its published-table average; the note explains this distinction and both yield the same threshold class.",
+    "Counting the declared exception's explicit NA as zero reproduces its published table value arithmetically. The source evidence does not establish the authors' computational process.",
+    "No Batch2 qualitative classification was reviewed; only Batch3 labels and the relevant README description, numeric correctness-field format, source byte hashes and primary correctness table were assessed.",
+    "No model call, E-output access, random calibration mapping, source edit or external publication occurred."
+  ],
+  "label_commit": "6f198ffc99dda7385048f08cddcbd751f537886b",
+  "label_file_sha256": "7f375302a82e48aba6356ee7b7c0918263f1067b5591c4619aaadc36cfd08a20",
+  "schema": "director-d-r-batch3-label-aggregate/1",
+  "source_table_pdf_page_index": 25,
+  "source_table_url": "https://hexagonmath.org/pdf/2610.00244v1",
+  "summary": {
+    "all_reviewer_working_bytes_match_git": true,
+    "all_upstream_reviewer_tex_inventory_covered": true,
+    "class_counts": {
+      "invalid": 11,
+      "middle": 10,
+      "valid": 23
+    },
+    "declared_averages_match_published_table": 44,
+    "declared_referee_score_lists_match": 44,
+    "empty_score_fields_for_labeled_items": 2,
+    "excluded_undetermined_inventory_justified": true,
+    "excluded_undetermined_records": 3,
+    "explicit_NA_records_for_labeled_items": 3,
+    "inventory_exactly_matches_all_determined_submissions": true,
+    "label_items": 44,
+    "numeric_mean_rounded_matches": 43,
+    "numeric_scores_for_labeled_items": 110,
+    "published_table_mean_discrepancies": 1,
+    "published_table_mean_matches": 43,
+    "review_records_all_submissions": 118,
+    "review_records_for_labeled_items": 115,
+    "selected_submission_hashes_match": 44,
+    "source_path_conventions_match": 44,
+    "submission_working_bytes_equal_pinned_git": 44,
+    "threshold_labels_match_numeric_means": 44,
+    "threshold_labels_match_published_table": 44,
+    "undisclosed_numeric_mean_discrepancies": 0,
+    "unique_ids": 44,
+    "unique_problem_system_pairs": 44,
+    "unique_submission_paths": 44,
+    "unknown_score_format_records": 0,
+    "upstream_determined_submissions": 44,
+    "upstream_non_submission_markers": 5,
+    "upstream_reviewer_tex_files": 118,
+    "upstream_submission_tex_files": 45,
+    "upstream_undetermined_submissions": 1
+  },
+  "summary_field_definitions": {
+    "declared_averages_match_published_table": "All declared label-file averages equal the published table: 44.",
+    "published_table_mean_matches": "Rounded numeric-only means equal to the published table: 43; this is not the count of declared averages matching the table."
+  },
+  "upstream_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f"
+}

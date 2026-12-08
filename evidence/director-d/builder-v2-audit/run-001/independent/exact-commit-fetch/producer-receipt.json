@@ -1,0 +1,20 @@
+{
+ "source": "https://github.com/1stproof/batch-3",
+ "commit": "1f11f5bca63c08ea1c27dcc101ac226b149b4caf",
+ "input_sha256": "07de7fbf33031185792a61685c757b990118f8cf85d67d477a9160b732aba29a",
+ "builder_version": 2,
+ "problems": 10,
+ "files_verified": 15,
+ "roles": {
+  "grader_only": 3,
+  "model_input": 10,
+  "not_model_input": 2
+ },
+ "checks": [
+  "P1 pin",
+  "P2 closed inventory, digests and KEY.md",
+  "P3 separation",
+  "P4 format",
+  "P5 no overwrite"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "independent_cases": [
+    {
+      "expected_exit": 0,
+      "name": "unchanged-synthetic",
+      "purpose": "Accept independently constructed canonical fixture",
+      "stderr_contains": null
+    },
+    {
+      "expected_exit": 1,
+      "name": "traversal-outside-source",
+      "purpose": "Reject formerly accepted path traversal",
+      "stderr_contains": "P2 failed: inventory differs"
+    },
+    {
+      "expected_exit": 0,
+      "name": "working-symlink-and-key",
+      "purpose": "Ignore uncommitted input symlink and KEY edits; retain pinned bytes",
+      "stderr_contains": null
+    },
+    {
+      "expected_exit": 1,
+      "name": "committed-input-symlink",
+      "purpose": "Reach actual builder regular-mode guard with matching synthetic pin and inventory",
+      "stderr_contains": "is not a regular file"
+    },
+    {
+      "expected_exit": 1,
+      "name": "changed-actual-key",
+      "purpose": "Reject changed committed KEY digest independently of manifest duplicate field",
+      "stderr_contains": "disagrees with KEY.md"
+    },
+    {
+      "expected_exit": 1,
+      "name": "missing-actual-key",
+      "purpose": "Require real KEY blob at pin",
+      "stderr_contains": "P2 failed"
+    },
+    {
+      "expected_exit": 1,
+      "name": "missing-key-fields",
+      "purpose": "Require manifest key_sha256 fields",
+      "stderr_contains": "disagrees with KEY.md"
+    },
+    {
+      "expected_exit": 1,
+      "name": "incomplete-inventory",
+      "purpose": "Reject omitted grader path",
+      "stderr_contains": "P2 failed: inventory differs"
+    },
+    {
+      "expected_exit": 1,
+      "name": "escaped-grader-leak",
+      "purpose": "Reject escaped whole-reference inclusion in decoded input",
+      "stderr_contains": "grader-only text appears in a decoded problem"
+    },
+    {
+      "expected_exit": 1,
+      "name": "plain-grader-leak",
+      "purpose": "Reject plain whole-reference inclusion",
+      "stderr_contains": "grader-only text appears in a decoded problem"
+    },
+    {
+      "expected_exit": 0,
+      "name": "exact-commit-fetch",
+      "purpose": "Fetch old pin through a local URL rewrite after default branch advances",
+      "stderr_contains": null
+    },
+    {
+      "expected_exit": 0,
+      "name": "grader-role-launder",
+      "purpose": "Characterize residual: declared not_model_input role skips a grader-directory file in P3",
+      "stderr_contains": null
+    }
+  ],
+  "producer_suite": "unchanged target test source, 14 declared cases with REHEARSAL_SOURCE",
+  "scope": "Synthetic fixture commits only; no audit-branch commit, source fix, inference, guest or external post",
+  "source_hashes": {
+    "audit_builder_v2.py": "a32a8f3d49fc3ee46e0f75ac5a08610c574c2eb515438a03de4701c0095b446c",
+    "observe_producer.py": "7200bd743601d98412d2902eff692706dfed553983ad5dcd5edc79f1e2e7a222"
+  }
+}

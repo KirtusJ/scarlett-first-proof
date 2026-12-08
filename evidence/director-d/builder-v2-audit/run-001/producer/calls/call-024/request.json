@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpopjrmhgu/repo/rehearsal/batch3/make_manifest.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpopjrmhgu/source",
+    "--commit",
+    "d24276c49019047667c931ecdd121b6bf410dd84"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "index": 24,
+  "kind": "manifest_generator",
+  "representation": "Producer requests text=True: decoded process streams re-encoded as UTF-8; not original transport bytes",
+  "started_utc": "2026-12-08T22:45:26.895044+00:00",
+  "test": "__main__.Synthetic.test_escaped_grader_text_in_a_decoded_problem_is_refused"
+}

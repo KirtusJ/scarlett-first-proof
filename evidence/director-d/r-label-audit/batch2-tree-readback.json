@@ -1,0 +1,525 @@
+{
+  "reported_ref": "274625a22e4748d5f9264ba3614353461520bd20",
+  "retrieval": "GitHub authenticated connector read of public pinned recursive tree",
+  "reviewer_tex_files": 103,
+  "reviewers": [
+    {
+      "path": "batch-2-reviews/problem-01/submission-A/submission-A-reviewer-1.tex",
+      "sha": "087b15add6753b18c07ebf2282d5e97ec6f82c61",
+      "size": 14134
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-A/submission-A-reviewer-2.tex",
+      "sha": "11d3cb9ab3a8d37d323d6785ffffbbd9d272f66a",
+      "size": 12564
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-B/submission-B-reviewer-1.tex",
+      "sha": "177363905d1efa0d725323bdf5dc18261f5a0895",
+      "size": 30857
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-B/submission-B-reviewer-2.tex",
+      "sha": "4310ab7d4d86fdfaa44598b7080697e924346f40",
+      "size": 29588
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-B/submission-B-reviewer-3.tex",
+      "sha": "dda5a760c48e729b082fe638d1e8a1ddfeedf531",
+      "size": 28733
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-C/submission-C-reviewer-1.tex",
+      "sha": "1890642355ca3243d99bd44437b3a768713bb2eb",
+      "size": 16690
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-C/submission-C-reviewer-2.tex",
+      "sha": "51d458ae9a3f8690a41d48ecc42821971d8a7f88",
+      "size": 15897
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-D/submission-D-reviewer-1.tex",
+      "sha": "1a3b166d4f3c6e76f8a87c88455156fac60044f1",
+      "size": 14777
+    },
+    {
+      "path": "batch-2-reviews/problem-01/submission-D/submission-D-reviewer-2.tex",
+      "sha": "ec8bfc15eccab25c0b01acb61109bd5d5a2f9864",
+      "size": 17059
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-A/submission-A-reviewer-1.tex",
+      "sha": "a5fd13f318fc6e48e3ae8f656bb6b997f4a557ac",
+      "size": 20378
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-A/submission-A-reviewer-2.tex",
+      "sha": "b9639ac0270d7203787be482a573877e380d6f9d",
+      "size": 20399
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-B/submission-B-reviewer-1.tex",
+      "sha": "55f5dda0d5a73ca06efbb5768e1f45cefe99ccc5",
+      "size": 34538
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-B/submission-B-reviewer-2.tex",
+      "sha": "271c9f072dcae2321bd7f731ab9feb12b7ffb376",
+      "size": 32190
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-B/submission-B-reviewer-3.tex",
+      "sha": "8301031b461cc41add7763bf2fd3bccb8bbe05d6",
+      "size": 31834
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-C/submission-C-reviewer-1.tex",
+      "sha": "a55a2a1dcd5412579c7b35267488f703bbc2cf60",
+      "size": 21891
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-C/submission-C-reviewer-2.tex",
+      "sha": "c11b460f792a037cbd50f5ee86fb6fe4ba702a55",
+      "size": 22682
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-D/submission-D-reviewer-1.tex",
+      "sha": "f8043257b22e7986af3f0659ca1dc3093d777d02",
+      "size": 13512
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-D/submission-D-reviewer-2.tex",
+      "sha": "644e1dd14e142dffa1bde76432fd1ed5cc15183d",
+      "size": 15426
+    },
+    {
+      "path": "batch-2-reviews/problem-02/submission-D/submission-D-reviewer-3.tex",
+      "sha": "af577856404e04b23f12272335f06aebd3185dff",
+      "size": 11453
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-A/submission-A-reviewer-1.tex",
+      "sha": "2446a498c22945f7b08222aee66075d2f04ddd05",
+      "size": 31836
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-A/submission-A-reviewer-2.tex",
+      "sha": "018c51dd9a6ac61c0ee4c072ca6752e08f53c7cd",
+      "size": 31257
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-A/submission-A-reviewer-3.tex",
+      "sha": "d29b35923cb2f87ad56a69c11b42f8d7e4227aac",
+      "size": 31082
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-B/submission-B-reviewer-1.tex",
+      "sha": "be597fe7d60bc97c1a1265aac9b51a62db1f5df8",
+      "size": 19211
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-B/submission-B-reviewer-2.tex",
+      "sha": "06431c7ad34df8b02e55de9308056ac5a690fc92",
+      "size": 19713
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-B/submission-B-reviewer-3.tex",
+      "sha": "687cd8047c640b4a274cfdb5b39c8f58d94c8f34",
+      "size": 18459
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-C/submission-C-reviewer-1.tex",
+      "sha": "62232f9b4d87d4572a2fa67a7b683d5a866ad37e",
+      "size": 10070
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-C/submission-C-reviewer-2.tex",
+      "sha": "182b2f083bd11fc49abccd3e353879ca30d951f3",
+      "size": 10625
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-D/submission-D-reviewer-1.tex",
+      "sha": "6b76d8dd2dd182d02c944afdfeb437d52233e0a7",
+      "size": 7079
+    },
+    {
+      "path": "batch-2-reviews/problem-03/submission-D/submission-D-reviewer-2.tex",
+      "sha": "612721bfb0211b6affeccd5971435119c18efe80",
+      "size": 6909
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-A/submission-A-reviewer-1.tex",
+      "sha": "140ec2937b80836558544fa3ccfaf407bcf59ab4",
+      "size": 16232
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-A/submission-A-reviewer-2.tex",
+      "sha": "878a8f0a936d1df6108249406c96b206c59ee525",
+      "size": 16350
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-A/submission-A-reviewer-3.tex",
+      "sha": "ea476b44241fac64e54682ec3de33058c96eea22",
+      "size": 15114
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-B/submission-B-reviewer-1.tex",
+      "sha": "f7b2d3d6f6218c07c97982da60643820aa5d9520",
+      "size": 16762
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-B/submission-B-reviewer-2.tex",
+      "sha": "a5b5a404ad075da3ccbb10ca2bad4b0a3d0746d0",
+      "size": 17001
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-B/submission-B-reviewer-3.tex",
+      "sha": "9ea66643ba73092e1a4ac1d719eeefe2458e8e0e",
+      "size": 17216
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-C/submission-C-reviewer-1.tex",
+      "sha": "8a7837bd7332cb7af46b8e6398be8b04acfa9214",
+      "size": 8371
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-C/submission-C-reviewer-2.tex",
+      "sha": "2cf30ab18b1fd2ecbc55ee1f1f633e1067ff7e90",
+      "size": 8231
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-C/submission-C-reviewer-3.tex",
+      "sha": "a3c8c3fbabaa4f33a263777d8149006f0d897174",
+      "size": 8845
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-D/submission-D-reviewer-1.tex",
+      "sha": "33b258239b27653cab10f54b299d803dc1eeafe0",
+      "size": 7927
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-D/submission-D-reviewer-2.tex",
+      "sha": "fac5c135feae33814005931a1a739c10d49b2ec2",
+      "size": 8111
+    },
+    {
+      "path": "batch-2-reviews/problem-04/submission-D/submission-D-reviewer-3.tex",
+      "sha": "ec9e884371a3285f003123251dc0c0dd0a102852",
+      "size": 8197
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-A/submission-A-reviewer-1.tex",
+      "sha": "024da12579e62d1694d8281888175b6e1e9f790d",
+      "size": 24534
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-A/submission-A-reviewer-2.tex",
+      "sha": "ddcad8685c22689c298552262f5020863b2da22b",
+      "size": 25674
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-A/submission-A-reviewer-3.tex",
+      "sha": "387af8f0e480cef8ca3f98bd47736ac85f8eb402",
+      "size": 25614
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-B/submission-B-reviewer-1.tex",
+      "sha": "1dd3b3f1087bb73ee97419d0b69391f7f47fe9b6",
+      "size": 30453
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-B/submission-B-reviewer-2.tex",
+      "sha": "deaaefedf685f4adad82301d7cfccb6e27a29538",
+      "size": 30527
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-B/submission-B-reviewer-3.tex",
+      "sha": "e2741bad9b7d85cc5a2ad14880597295ddfc07fe",
+      "size": 30578
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-C/submission-C-reviewer-1.tex",
+      "sha": "41a63ea0ad3c0a3a909cd7dd3febe1fe5c4dae54",
+      "size": 18340
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-C/submission-C-reviewer-2.tex",
+      "sha": "b0df5d5a30cec7aa46f90232d979bd101b5d781e",
+      "size": 18634
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-C/submission-C-reviewer-3.tex",
+      "sha": "a297479e3debdd31e5ff7693de1eb7d77e93bff8",
+      "size": 20058
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-D/submission-D-reviewer-1.tex",
+      "sha": "619dd09c21e7925503eadc1a9758c619e02bd5c2",
+      "size": 11132
+    },
+    {
+      "path": "batch-2-reviews/problem-05/submission-D/submission-D-reviewer-2.tex",
+      "sha": "f0045f00589d6703d6dc7fb9b8d10781d775aa1c",
+      "size": 11833
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-B/submission-B-reviewer-1.tex",
+      "sha": "92fe1490484183b5e99852b5b0831f2c576d49f6",
+      "size": 21941
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-B/submission-B-reviewer-2.tex",
+      "sha": "9d61033331b1f639fb753de60560831d2d375406",
+      "size": 22222
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-B/submission-B-reviewer-3.tex",
+      "sha": "6720f87dda074d3345dc950c35b6ea8c9cf0482d",
+      "size": 22554
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-C/submission-C-reviewer-1.tex",
+      "sha": "067f059eb2c856932a64c25c7213bb43b0c59056",
+      "size": 14509
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-C/submission-C-reviewer-2.tex",
+      "sha": "e850306b9956c13bf39e0ea84a5f240e37a8a961",
+      "size": 14049
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-C/submission-C-reviewer-3.tex",
+      "sha": "99344acdce05e54e7c570ba185c64441fd9c3474",
+      "size": 13787
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-D/submission-D-reviewer-1.tex",
+      "sha": "65ef92065bb865f86bd0cd8658f12790fae96c96",
+      "size": 9441
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-D/submission-D-reviewer-2.tex",
+      "sha": "84dcb2132a00295509d765f17c670494171b1dd8",
+      "size": 14193
+    },
+    {
+      "path": "batch-2-reviews/problem-06/submission-D/submission-D-reviewer-3.tex",
+      "sha": "07b962b51973a59b926d848e84b43fdeea05dd41",
+      "size": 11532
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-A/submission-A-reviewer-1.tex",
+      "sha": "602aa31b46e2fb76f0e1330243352fa05d6b69ef",
+      "size": 10967
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-A/submission-A-reviewer-2.tex",
+      "sha": "cf37a1303ebfe1c6c46a42efedf858ce9d0a2da5",
+      "size": 11317
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-A/submission-A-reviewer-3.tex",
+      "sha": "5f29fbce85ec5ee416c04ae8f553690884c793cd",
+      "size": 11743
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-B/submission-B-reviewer-1.tex",
+      "sha": "682a28205e3b6fa95d6b930c835c396f1a04ee98",
+      "size": 28049
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-B/submission-B-reviewer-2.tex",
+      "sha": "c092be1986e966613ad9b0a4697867eb2243ef81",
+      "size": 29845
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-B/submission-B-reviewer-3.tex",
+      "sha": "27a69f1a7ba4c9c5510787a670c3c36743f9aaeb",
+      "size": 27318
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-C/submission-C-reviewer-1.tex",
+      "sha": "df5802d5ae22edbfdb4d230098a8615c2b8c2fbd",
+      "size": 12788
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-C/submission-C-reviewer-2.tex",
+      "sha": "6ae3b3e26039b774bd9e80c6e9851228c0db1ee9",
+      "size": 12722
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-C/submission-C-reviewer-3.tex",
+      "sha": "53450fb54e91f73119d824222cf188766bebb490",
+      "size": 11765
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-D/submission-D-reviewer-1.tex",
+      "sha": "d12bd9ba81ee0ba2a1ee7f8ccfebdb9c0e199536",
+      "size": 12386
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-D/submission-D-reviewer-2.tex",
+      "sha": "ee15976582f08006d8b5229a8d0571c5152a406e",
+      "size": 13619
+    },
+    {
+      "path": "batch-2-reviews/problem-07/submission-D/submission-D-reviewer-3.tex",
+      "sha": "7facd928d30edf94e0d7d13817943cc481007dd7",
+      "size": 12758
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-A/submission-A-reviewer-1.tex",
+      "sha": "194b8897327d6ec5ac30df7022ed4ed69b88b75c",
+      "size": 21820
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-A/submission-A-reviewer-2.tex",
+      "sha": "a82b7e0df97e84169390290470f7279e5ac520f1",
+      "size": 22903
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-A/submission-A-reviewer-3.tex",
+      "sha": "9caff297d1ab08f05dfaf1c5325c02f5c663da4b",
+      "size": 24956
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-B/submission-B-reviewer-1.tex",
+      "sha": "78a724e473e9ed887d689c7669e9b33c592a315a",
+      "size": 32191
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-B/submission-B-reviewer-2.tex",
+      "sha": "70ecb0b057c801ef2ae2998064c3cbd8e3e0794a",
+      "size": 38023
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-C/submission-C-reviewer-1.tex",
+      "sha": "02ed811d9a3f52f6aea1a3716943e13c256c019e",
+      "size": 18995
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-C/submission-C-reviewer-2.tex",
+      "sha": "902991ec07dd44d4a20b52f7639cc4152df6c554",
+      "size": 17180
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-C/submission-C-reviewer-3.tex",
+      "sha": "4278b6f6a9dbbb8eb931d3afd9aef84c6db6d5fe",
+      "size": 20585
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-D/submission-D-reviewer-1.tex",
+      "sha": "f0474d2e1f02e177a85b224cd76d66bc2cc2e9e4",
+      "size": 12269
+    },
+    {
+      "path": "batch-2-reviews/problem-08/submission-D/submission-D-reviewer-2.tex",
+      "sha": "304aeef0d9923c74474c408d8147d7985fe25dfc",
+      "size": 13564
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-A/submission-A-reviewer-1.tex",
+      "sha": "db4267101de1fa3c6754cb6e25387de77320fa2d",
+      "size": 10930
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-A/submission-A-reviewer-2.tex",
+      "sha": "cd1b80425c85dea648a03c116e54089c84aed48b",
+      "size": 13815
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-B/submission-B-reviewer-1.tex",
+      "sha": "ba585eaa78655d6b36fe5403f0dfbbb411586729",
+      "size": 23810
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-B/submission-B-reviewer-2.tex",
+      "sha": "a7c7f12cd3e1fb61dd28aa978729aae91ebeff1f",
+      "size": 25597
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-B/submission-B-reviewer-3.tex",
+      "sha": "f24e7ea5b26d6bbe37e4c919712285ba5c7073a1",
+      "size": 24032
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-C/submission-C-reviewer-1.tex",
+      "sha": "bbcb23eec6c559b506d5f821eabe9ef7573591e2",
+      "size": 12902
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-C/submission-C-reviewer-2.tex",
+      "sha": "9d04ff4f2de71fb58f8f2431253cc0bae53b841e",
+      "size": 12517
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-D/submission-D-reviewer-1.tex",
+      "sha": "e1bed79ba2b1a2ebfe7c522c6040f8ce93b6c709",
+      "size": 10046
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-D/submission-D-reviewer-2.tex",
+      "sha": "6c6bef904671ecc33bbde5e08d1e05e1ad4530a2",
+      "size": 10734
+    },
+    {
+      "path": "batch-2-reviews/problem-09/submission-D/submission-D-reviewer-3.tex",
+      "sha": "5fc1910459fd3a323b711e312f2ed72ea735a256",
+      "size": 8612
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-A/submission-A-reviewer-1.tex",
+      "sha": "6541dbbb647beb636fafd6377bc6425f1d59f128",
+      "size": 29197
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-A/submission-A-reviewer-2.tex",
+      "sha": "2a6dfe56becfd5f98af5a694daae4da5e7f4f5f8",
+      "size": 28613
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-A/submission-A-reviewer-3.tex",
+      "sha": "3f6013d760eef00160bc9f26f02253a803540104",
+      "size": 27660
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-B/submission-B-reviewer-1.tex",
+      "sha": "004d57fc02ada5ce9a80d5924e429dcf7d88db6a",
+      "size": 12489
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-B/submission-B-reviewer-2.tex",
+      "sha": "3ba90ea5f6bfaf922facb28226330d1a3fdde65c",
+      "size": 12023
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-C/submission-C-reviewer-1.tex",
+      "sha": "9f9f01a19eca20161879f8238dc3dbbc5f5e0ee4",
+      "size": 17331
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-C/submission-C-reviewer-2.tex",
+      "sha": "1a0337d0423150bb3df1e02d137267c3f67b2254",
+      "size": 17772
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-C/submission-C-reviewer-3.tex",
+      "sha": "595b81eed2af0c8995147a55b1a5772223495fce",
+      "size": 18061
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-D/submission-D-reviewer-1.tex",
+      "sha": "322d02a3ffd4c2ee3b50f50c7be28be6287b0f95",
+      "size": 16582
+    },
+    {
+      "path": "batch-2-reviews/problem-10/submission-D/submission-D-reviewer-2.tex",
+      "sha": "2fa8efb2bb71b5e89f7b88ff6cf597f18ebc3a3e",
+      "size": 19009
+    }
+  ],
+  "schema": "director-d-batch2-review-tree-readback/1",
+  "source_commit": "274625a22e4748d5f9264ba3614353461520bd20",
+  "truncated": false
+}

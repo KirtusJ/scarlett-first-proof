@@ -1,0 +1,54 @@
+{
+  "actual_builder_processes": 27,
+  "actual_manifest_generator_processes": 9,
+  "authentic_input_verified": true,
+  "independent_symlink_builder_guard_observed": "P2 is not a regular file, using correct synthetic pin and matching inventory",
+  "later_commit": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+  "new_model_inference_calls": 0,
+  "no_claim_of_authentic_contamination": true,
+  "producer_symlink_builder_guard_observed": "P1 missing authentic commit, not regular-file predicate",
+  "producer_symlink_test_calls": [
+    {
+      "exit": 0,
+      "index": 43,
+      "kind": "git_or_setup"
+    },
+    {
+      "exit": 0,
+      "index": 44,
+      "kind": "git_or_setup"
+    },
+    {
+      "exit": 0,
+      "index": 45,
+      "kind": "git_or_setup"
+    },
+    {
+      "exit": 0,
+      "index": 46,
+      "kind": "git_or_setup"
+    },
+    {
+      "exit": 1,
+      "index": 47,
+      "kind": "manifest_generator"
+    },
+    {
+      "exit": 1,
+      "index": 48,
+      "kind": "builder"
+    }
+  ],
+  "public_network_fetch_executed": false,
+  "role_pair_exact_manifest_differences": [
+    {
+      "after": "not_model_input",
+      "before": "grader_only",
+      "path": "/files/11/role"
+    }
+  ],
+  "role_pair_observation": "Original grader_only rejects at P3; changing the single entry to declared not_model_input accepts a complete synthetic reference in the decoded canonical problem.",
+  "role_pair_source_commit_equal": true,
+  "schema": "director-d-builder-v2-findings/1",
+  "target_commit": "73bfee2028a81692047e97030655e11ada7a3d58"
+}

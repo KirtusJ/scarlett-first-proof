@@ -1,0 +1,58 @@
+[
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/source",
+      "init",
+      "--quiet"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/source",
+      "add",
+      "--all"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/source",
+      "-c",
+      "user.name=D synthetic control",
+      "-c",
+      "user.email=control@invalid",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "--quiet",
+      "-m",
+      "D synthetic fixture"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/source",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "ec867e3fb090034b9b18dc47cf8290503f98feda\n"
+  }
+]

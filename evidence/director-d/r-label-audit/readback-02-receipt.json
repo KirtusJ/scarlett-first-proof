@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "evidence/director-d/r-label-audit/readback.py",
+    "--repo",
+    ".",
+    "--upstream",
+    "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+    "--private-inputs",
+    "/workspace/scratch/6615dc653393/director-d-private",
+    "--helper",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-calibration/evidence/director-d/custody",
+    "--out",
+    "evidence/director-d/r-label-audit/records"
+  ],
+  "elapsed_seconds": 0.5809506139994483,
+  "exit_code": 0,
+  "new_model_calls": 0,
+  "schema": "director-d-r-readback-execution/1",
+  "source_sha256": "bb173fa10fee95414b6d758242f72eef20d71c3d2a30d54e5d1e94c285a29530",
+  "started_utc": "2026-12-08T22:48:29.385837+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "43c0949db0a9601b75915c20eea94dd26d169d2a0c97c37bef534af1070c1e1d"
+}

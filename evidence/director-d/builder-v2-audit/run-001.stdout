@@ -1,0 +1,36 @@
+Independent authentic source reconstruction
+Unchanged producer controls with child-call observer
+Independent control: unchanged-synthetic
+Independent control: traversal-outside-source
+Independent control: working-symlink-and-key
+Independent control: committed-input-symlink
+Independent control: changed-actual-key
+Independent control: missing-actual-key
+Independent control: missing-key-fields
+Independent control: incomplete-inventory
+Independent control: escaped-grader-leak
+Independent control: plain-grader-leak
+Independent control: exact-commit-fetch
+Independent control: grader-role-launder
+{
+  "producer": {
+    "errors": [],
+    "failures": [],
+    "skipped": [],
+    "successful": true,
+    "tests_run": 14
+  },
+  "independent_observations_met": 12,
+  "independent_total": 12,
+  "actual_execution_counts": {
+    "producer_test_suite_processes": 1,
+    "producer_suite_builder_children": 14,
+    "producer_suite_manifest_generator_children": 9,
+    "producer_suite_git_setup_children": 38,
+    "authentic_independent_replay_builder_processes": 1,
+    "independent_mutation_builder_processes": 12,
+    "total_builder_processes": 27
+  },
+  "authentic_input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "source_unchanged": true
+}

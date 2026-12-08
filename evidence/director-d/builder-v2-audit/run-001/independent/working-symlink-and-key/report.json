@@ -1,0 +1,18 @@
+{
+  "actual_builder_invocations": 1,
+  "actual_exit": 0,
+  "builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "decoded_contains_complete_synthetic_grader": false,
+  "expected_exit": 0,
+  "expected_observation_met": true,
+  "expected_stderr_contains": null,
+  "helper_sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+  "input_sha256": "07de7fbf33031185792a61685c757b990118f8cf85d67d477a9160b732aba29a",
+  "matches_independent_bytes": true,
+  "name": "working-symlink-and-key",
+  "output_exists": true,
+  "purpose": "Ignore uncommitted input symlink and KEY edits; retain pinned bytes",
+  "source_commit": "1f11f5bca63c08ea1c27dcc101ac226b149b4caf",
+  "synthetic_only": true,
+  "timed_out": false
+}
