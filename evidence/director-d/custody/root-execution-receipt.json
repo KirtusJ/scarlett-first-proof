@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "evidence/director-d/custody/test_custody.py",
+    "--report",
+    "evidence/director-d/custody/root-control-report.json"
+  ],
+  "elapsed_seconds": 1.8425073600010364,
+  "exit_code": 0,
+  "new_model_calls": 0,
+  "output_sha256": {
+    "root-control-report.json": "bc6b6b0491ba60833ad888c6fc6b20b9f608b69a12b6f584ad2b9a5cc9ed6dd2",
+    "root-controls.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "root-controls.stdout": "32be5067f915bb6ee863939e23a923afe6b7b83848f0eaaaadff923d2f6ec251"
+  },
+  "private_keys_written": false,
+  "real_private_key_used": false,
+  "schema": "director-d-custody-root-execution/1",
+  "source_sha256": {
+    "README.md": "15cd8ee2488fa74e37de9a91391c35dfa330ae0c7ae1bf328ee55072d219d5e7",
+    "custody.py": "a1f6af508eb8509042e1f7554cd63c3a9880fd63d07d6a2579c47c66a1098ce9",
+    "recipient-public-key.pem": "14d9ccc0ca263aa1735c473c254ebe29e9d3a7b6b65985523559d86b3afd2e18",
+    "recipient.json": "c71341724d4cd834cebb5d03c804a0fd48f1d563bc8c87f5efe30859370541b7",
+    "test_custody.py": "776ada6f7a2e7c707f0000c39f286d75364b04e21b92c932e6d9329a90bcfc80"
+  },
+  "started_utc": "2026-12-08T22:37:27.454256+00:00"
+}

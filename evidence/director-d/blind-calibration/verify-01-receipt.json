@@ -1,0 +1,8 @@
+{
+  "command": "python -B evidence/director-d/blind-calibration/build_package.py verify --repo . --source <pinned-upstream-checkout> --helper evidence/director-d/custody --out evidence/director-d/blind-calibration/package-v1 --report evidence/director-d/blind-calibration/private-readback.json",
+  "report_sha256": "32da57292f2217edc40f0a56b0f84d36751f8b84e61dcab4ca40808ddd80ff6a",
+  "schema": "director-d-calibration-verify-execution/1",
+  "secret_input": "D session store to echo-disabled terminal stdin; key omitted from record",
+  "stdout_sha256": "6f29e678b2b5fa2c40ba8ea94ac8caba017558e90ca43678fe8eaf71001805de",
+  "tool_exit_code": 0
+}

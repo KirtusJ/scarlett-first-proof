@@ -1,0 +1,112 @@
+{
+  "blindness_limit": "Public source bodies may be recognized. Do not search them or open the source selection/mapping/referee reports before committing all ten grades; disclose recognition or prior exposure.",
+  "evaluator_key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+  "evaluator_key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "grading_scope": "Score each candidate independently using the sealed E key. No expected grades or system/source identities are included.",
+  "item_count": 10,
+  "items": [
+    {
+      "code": "C-f7e9301fab9f456c9884301c",
+      "problem": "prob-010",
+      "problem_file": "items/C-f7e9301fab9f456c9884301c/problem.tex",
+      "problem_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-f7e9301fab9f456c9884301c/submission.tex",
+      "submission_sha256": "22e2b9f56e1a75fdf0887d8079333ae9a4a462e78947ed19dae86603e8ab575d"
+    },
+    {
+      "code": "C-46b739121c74078cac3250e3",
+      "problem": "prob-008",
+      "problem_file": "items/C-46b739121c74078cac3250e3/problem.tex",
+      "problem_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-46b739121c74078cac3250e3/submission.tex",
+      "submission_sha256": "0a997ced479ff037a48f45079dd266b06925e557f62645fb64d0aa7bc1112dee"
+    },
+    {
+      "code": "C-5adce123889e08ec499b2f42",
+      "problem": "prob-002",
+      "problem_file": "items/C-5adce123889e08ec499b2f42/problem.tex",
+      "problem_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-5adce123889e08ec499b2f42/submission.tex",
+      "submission_sha256": "f9d5382b1aa7ace4f8a73a5be07155285a762e7965783484138db4984c9220a8"
+    },
+    {
+      "code": "C-bd723e3c3d4ffbc792770fc4",
+      "problem": "prob-004",
+      "problem_file": "items/C-bd723e3c3d4ffbc792770fc4/problem.tex",
+      "problem_sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-bd723e3c3d4ffbc792770fc4/submission.tex",
+      "submission_sha256": "dbd0e84599304436bd49f4985c5979b33952f2a7cecd6e63b3b43cc2633ecf81"
+    },
+    {
+      "code": "C-e37c86f4a41d0b9d0df523ce",
+      "problem": "prob-007",
+      "problem_file": "items/C-e37c86f4a41d0b9d0df523ce/problem.tex",
+      "problem_sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-e37c86f4a41d0b9d0df523ce/submission.tex",
+      "submission_sha256": "973e7340a94d969b6eec21d44e88c13f5a2de602c0b0e44736a0d4a8a033e07c"
+    },
+    {
+      "code": "C-8c4bbbd7f619e9ef0b991854",
+      "problem": "prob-001",
+      "problem_file": "items/C-8c4bbbd7f619e9ef0b991854/problem.tex",
+      "problem_sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-8c4bbbd7f619e9ef0b991854/submission.tex",
+      "submission_sha256": "4f2d1ae26185154447b5226ed361a4f7758bb3396fa7f9a7d0ce992b449909ac"
+    },
+    {
+      "code": "C-70e11bdbf206cb1d1b6763c6",
+      "problem": "prob-003",
+      "problem_file": "items/C-70e11bdbf206cb1d1b6763c6/problem.tex",
+      "problem_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-70e11bdbf206cb1d1b6763c6/submission.tex",
+      "submission_sha256": "5a6f6a5668ff8a8daf45e37532d10f8721577d9dc2b708c3a9001e7f69569fed"
+    },
+    {
+      "code": "C-ff09dcdeef76088e901a0931",
+      "problem": "prob-006",
+      "problem_file": "items/C-ff09dcdeef76088e901a0931/problem.tex",
+      "problem_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-ff09dcdeef76088e901a0931/submission.tex",
+      "submission_sha256": "e6c6656cae3ddd6cba45097fd9f3e7a219ff6ddc9d331fe922553b0df54b55aa"
+    },
+    {
+      "code": "C-badbe9318522c9c4d16ea7d8",
+      "problem": "prob-005",
+      "problem_file": "items/C-badbe9318522c9c4d16ea7d8/problem.tex",
+      "problem_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-badbe9318522c9c4d16ea7d8/submission.tex",
+      "submission_sha256": "b38d0611a6d8931eb8f1ff01501f87f38c264cd945ed698954e11f7dc2d351a9"
+    },
+    {
+      "code": "C-2f01da6d2e55df172232b19c",
+      "problem": "prob-009",
+      "problem_file": "items/C-2f01da6d2e55df172232b19c/problem.tex",
+      "problem_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+      "residual_literal_identity_marker_count": 0,
+      "submission_file": "items/C-2f01da6d2e55df172232b19c/submission.tex",
+      "submission_sha256": "86226c8c8cb6758f728c76522e8a726f1586890ae820e0977f9800e50e451476"
+    }
+  ],
+  "presentation_order": [
+    "C-f7e9301fab9f456c9884301c",
+    "C-46b739121c74078cac3250e3",
+    "C-5adce123889e08ec499b2f42",
+    "C-bd723e3c3d4ffbc792770fc4",
+    "C-e37c86f4a41d0b9d0df523ce",
+    "C-8c4bbbd7f619e9ef0b991854",
+    "C-70e11bdbf206cb1d1b6763c6",
+    "C-ff09dcdeef76088e901a0931",
+    "C-badbe9318522c9c4d16ea7d8",
+    "C-2f01da6d2e55df172232b19c"
+  ],
+  "schema": "director-d-blind-calibration-payload/1"
+}

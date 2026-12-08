@@ -1,0 +1,168 @@
+{
+  "schema": "scarlett.director-d.e-protocol-source-review/1",
+  "target_commit": "e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+  "observed_utc": "2026-12-08T22:17:23.529408+00:00",
+  "review_status": "SOURCE_REVIEW_COMPLETED; renderer execution and acceptance remain root responsibilities",
+  "inspected_sources": [
+    {
+      "path": "experiments/e-batch3/protocol.json",
+      "sha256": "0c3ff47dfb8afc3427ca44cfb7e86f04a3c1192e608fe4891ab30e5c4ec917f8",
+      "bytes": 4048
+    },
+    {
+      "path": "experiments/e-batch3/render.py",
+      "sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+      "bytes": 4012
+    },
+    {
+      "path": "experiments/e-batch3/nonclaim.tex",
+      "sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+      "bytes": 214
+    },
+    {
+      "path": "experiments/e-batch3/README.md",
+      "sha256": "483345689e4e49a9a81c922f44b8816d56936a911e3400a6506a8c05581e4720",
+      "bytes": 5799
+    },
+    {
+      "path": "tests/test_e_render.py",
+      "sha256": "3e6abae4827f832d59049fc25a5a3b2f7178f11bd9159d407dda594e384c6a49",
+      "bytes": 3053
+    }
+  ],
+  "operations_performed": [
+    "Read five named source files using git show at the exact supplied commit",
+    "Compute SHA-256 identities of those source bytes",
+    "Compare the nonclaim digest with protocol.json",
+    "Derive the count of characters removed by R2"
+  ],
+  "renderer_executed": false,
+  "renderer_controls_executed": false,
+  "inference_calls": 0,
+  "production_files_edited": false,
+  "excluded_material_inspected": false,
+  "excluded_scope": [
+    "calibration.json",
+    "selected solutions",
+    "selected referee reports",
+    "E outputs",
+    "secret arm mapping",
+    "model inference",
+    "external posts"
+  ],
+  "directly_checked": {
+    "nonclaim_declared_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+    "nonclaim_actual_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+    "nonclaim_digest_matches": true,
+    "context_tokens": null,
+    "max_generated_tokens_per_problem": null,
+    "title_characters": 26,
+    "removed_lf_normalized_characters": 28
+  },
+  "findings": [
+    {
+      "id": "D-E-01",
+      "kind": "SOURCE_OBSERVED",
+      "subject": "Draft protocol versus render readiness",
+      "basis": [
+        "experiments/e-batch3/protocol.json: status and model",
+        "experiments/e-batch3/render.py: main"
+      ],
+      "finding": "The protocol explicitly remains draft; context_tokens and max_generated_tokens_per_problem are null. The renderer produces messages only and does not enforce a frozen execution protocol or include model, context, temperature, seed or generation cap in those messages.",
+      "consequence": "A successful render is preparation evidence, not authorization/readiness evidence for an E inference run.",
+      "action": "Before any run, bind B's finalized numeric budgets and exact model/runtime identity to an immutable protocol revision; carry that revision into the actual request/execution receipt. No inference performed in this review."
+    },
+    {
+      "id": "D-E-02",
+      "kind": "SOURCE_OBSERVED",
+      "subject": "Input and output receipt binding",
+      "basis": [
+        "experiments/e-batch3/render.py: R1-R4 and receipt construction"
+      ],
+      "finding": "The source checks raw input and prompt SHA-256 values, checks the transformed template digest, constructs one user message using unchanged problem latex, and hashes the UTF-8 JSON bytes it writes. renders.json records those input/template/message digests but does not itself identify the protocol bytes, renderer bytes or executed runtime.",
+      "consequence": "An external execution receipt must supply the exact code/protocol provenance before the render can be attributed to a frozen E configuration.",
+      "action": "In root's fresh replay, record protocol/render.py source hashes and actual command/exit/streams; independently recompute every rendered file hash and its exact declared message content."
+    },
+    {
+      "id": "D-E-03",
+      "kind": "SOURCE_OBSERVED_WITH_CONDITIONAL_UNEXECUTED_RISKS",
+      "subject": "Pinned input versus general schema validation",
+      "basis": [
+        "experiments/e-batch3/render.py: problems loop and written mapping"
+      ],
+      "finding": "The renderer does not validate ten problems, unique safe IDs, the full expected ID set, or an explicit input schema. Duplicate IDs would overwrite a prior file and written-map entry; path-bearing IDs could choose paths outside the new output directory. These consequences are inferred from source and were not executed.",
+      "qualification": "R1 rejects changes to the currently pinned input bytes. These are not demonstrated bypasses of that pin, and the actual pinned input was outside this subreview's permitted reading scope.",
+      "action": "Verify the pinned input has exactly the intended ten unique safe IDs and string latex values. Treat controls using an altered protocol/input pin as conditional reuse tests, not acceptance failures of unchanged frozen inputs."
+    },
+    {
+      "id": "D-E-04",
+      "kind": "SOURCE_DERIVED",
+      "subject": "Title removal and normalization",
+      "basis": [
+        "experiments/e-batch3/render.py: template_from and R2",
+        "experiments/e-batch3/README.md: title assumption"
+      ],
+      "finding": "R2 removes the exact 26-character title plus two LF newlines, which is 28 LF-normalized characters; the README says 27. The implementation normalizes CRLF pairs, not arbitrary lone CR line endings.",
+      "derived_values": {
+        "title_characters": 26,
+        "removed_lf_normalized_characters": 28
+      },
+      "qualification": "This review did not fetch the official prompt or establish First Proof's actual baseline message framing. The README already identifies title omission as an assumption.",
+      "action": "Correct or clarify the 27-character statement; retain the distinction between reproducing the declared E template and matching the organizer's actual baseline."
+    },
+    {
+      "id": "D-E-05",
+      "kind": "SOURCE_OBSERVED_WITH_UNEXECUTED_TEST_GAP",
+      "subject": "Renderer test oracle and skipped-test status",
+      "basis": [
+        "tests/test_e_render.py: ERender and test_pinned_inputs_render_the_recorded_messages"
+      ],
+      "finding": "The positive test checks the renders.json digest and selected message substrings, but does not recompute each message file hash against the receipt, require the exact role/top-level body, or compare exact full content. All four tests are skipped unless both E_INPUT and E_PROMPT are set.",
+      "qualification": "Current renderer source hashes the same data it writes; this test gap is not evidence of a wrong deposited or freshly rendered output. No tests were executed by this subreview.",
+      "action": "Root's independent replay should verify the actual message bytes and report the actual run/skip count; an exit-zero test command alone does not establish four executed controls."
+    },
+    {
+      "id": "D-E-06",
+      "kind": "SOURCE_AMBIGUITY",
+      "subject": "E1/E2 call lineage and total budget",
+      "basis": [
+        "experiments/e-batch3/protocol.json: arms and model",
+        "experiments/e-batch3/README.md: Arms"
+      ],
+      "finding": "The phrase \"the same call as E1\" does not unambiguously distinguish one shared generation used by both arms from separate calls using identical settings. The inspected files do not resolve whether the generation cap is per arm or combined, or specify total call/retry/failure accounting.",
+      "qualification": "Other owner artifacts were outside this five-file review and may settle these points.",
+      "action": "Freeze the intended reuse or separate-invocation design before running; bind each released E1/E2 document to the actual source call, problem, final protocol and full cost/failed-attempt accounting."
+    },
+    {
+      "id": "D-E-07",
+      "kind": "SOURCE_OBSERVED_AND_CONDITIONAL_LOGIC",
+      "subject": "Nonclaim and release/decision scope",
+      "basis": [
+        "experiments/e-batch3/nonclaim.tex",
+        "experiments/e-batch3/protocol.json: arms, decision, limits",
+        "experiments/e-batch3/README.md: Arms and Risks"
+      ],
+      "finding": "The nonclaim bytes match their declared digest. The declared gate authorizes no positive mathematical release without a deterministic whole-claim check; these inspected files contain no executed gate. If all ten E2 documents are the fixed nonclaim and all are graded zero, D2 reduces to E1 having negative mean and its nonnegative-E2 clause holds automatically.",
+      "qualification": "The zero grade is a condition, not a result observed here. An E result on this policy would not establish proof ability, general model superiority, Batch 4 referee behavior or the highest eligible field score; the protocol already records those transfer/field limits.",
+      "action": "Verify A's actual release gate and per-problem output links separately. Keep D1/D2 as the bounded internal decision rule and preserve the stated external limits."
+    },
+    {
+      "id": "D-E-08",
+      "kind": "VISIBLE_SOURCE_DISCREPANCY_DEFERRED_TO_ROOT",
+      "subject": "Calibration wording visible in allowed sources",
+      "basis": [
+        "experiments/e-batch3/protocol.json: calibration",
+        "experiments/e-batch3/README.md: Our own grader"
+      ],
+      "finding": "The protocol says C must match referee sign on a hash-fixed sample of ten; the README says sign agreement on all eight decisive items, with two in-between items. These descriptions need an exact acceptance-rule reconciliation.",
+      "qualification": "calibration.json and all selected submissions/referee reports were deliberately not read. This finding is only about the two visible descriptions.",
+      "action": "Root owns the separate calibration audit and should determine the controlling frozen rule from the authorized source."
+    }
+  ],
+  "limits": [
+    "Source inferences about altered input schemas or test blind spots were not executed here.",
+    "No grading, contamination, referee, solution or official-baseline claim was independently established by this review.",
+    "The actual prompt and problem input files were not inspected by this subreview.",
+    "The protocol/source review does not establish that a renderer, release gate or inference run executed."
+  ]
+}

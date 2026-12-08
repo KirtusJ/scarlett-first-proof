@@ -1,0 +1,11 @@
+{
+  "schema": "director-d-recipient/1",
+  "recipient": "Director D, current session",
+  "created_utc": "2026-12-08T22:24:45.440117+00:00",
+  "algorithm": "RSA-4096",
+  "key_id": "sha256:fd1a5f90bd444529c6f09f4c251222337712be87a1e1f57c79053e7cb2143664",
+  "fingerprint_basis": "DER SubjectPublicKeyInfo",
+  "public_pem_sha256": "14d9ccc0ca263aa1735c473c254ebe29e9d3a7b6b65985523559d86b3afd2e18",
+  "private_key_custody": "D session storage; never written to Git or the shared worktree",
+  "scope": "Recipient encryption key; does not authenticate an evidence producer or establish a run"
+}

@@ -1,0 +1,47 @@
+{
+  "all_bytes_outside_system_title_token_preserved": true,
+  "builder_sha256": "01656392d14a68b25d5e09c75a4e1ba66ce94965d58e085067de31986718725e",
+  "c_grades_observed": 0,
+  "c_key_readback": {
+    "access_order_scope": "Public immutable commitment preceded this package; C's prior exposure remains self-reported.",
+    "commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+    "key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "manifest_files_checked": 19,
+    "manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839"
+  },
+  "commitment_rule": "SHA256(ASCII('director-d-calibration-map-v1') || NUL || 32-byte salt || canonical mapping JSON UTF-8)",
+  "created_utc": "2026-12-08T22:39:47.667422+00:00",
+  "custody_helper_sha256": "a1f6af508eb8509042e1f7554cd63c3a9880fd63d07d6a2579c47c66a1098ce9",
+  "e_candidates_used": 0,
+  "encrypted_custody_sha256": "01d82607cc3bc2ddf378d9e5b8a623d62e09ad36fdb86fc918358afddc1d60ff",
+  "item_count": 10,
+  "literal_identity_scan": {
+    "remaining_marker_count": 0,
+    "scope": "Case-insensitive literal names only; no claim of semantic anonymity.",
+    "systems_checked": [
+      "astra",
+      "humanize",
+      "merlean",
+      "proofcouncil",
+      "siege"
+    ]
+  },
+  "mapping_canonicalization": "sorted object keys, separators comma/colon, ensure_ascii=False, finite JSON only, no final newline",
+  "mapping_commitment_sha256": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+  "new_model_calls": 0,
+  "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+  "private_mapping_written_to_files": false,
+  "recipient_key_id": "fd1a5f90bd444529c6f09f4c251222337712be87a1e1f57c79053e7cb2143664",
+  "recipient_private_key_used_by_builder": false,
+  "schema": "director-d-blind-calibration-receipt/1",
+  "selection_commit": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+  "selection_items_unchanged_from_v2": true,
+  "selection_sha256": "ba1f1f4944a8cee575b651aa062f7c85a82b178f6309006ba9e1fdeeacb3a4af",
+  "source_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "source_license_sha256": {
+    "DATA-LICENSE.md": "22ca0ca7ad5b8319d6b0caa18e66604366ed4d2df9614a010d10656f05ba00ca",
+    "LICENSE-DOCS": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+    "NOTICE": "7aaf4869e3981dd53f8574ed91501f75494f7d76c2806f8955081118d8b36b00"
+  },
+  "title_only_transforms": 10
+}

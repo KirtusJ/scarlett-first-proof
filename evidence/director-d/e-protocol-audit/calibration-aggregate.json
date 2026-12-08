@@ -1,0 +1,29 @@
+{
+  "schema": "director-d-calibration-aggregate-audit/1",
+  "protocol_commit": "e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+  "upstream_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "calibration_sha256": "100a7096e3dabc0c3ce3fc7fed2f13e19dfdccfcf78519b9fa83094e68725994",
+  "script_sha256": "19e33361824b6f0c570b67317ac767882495a8845f3a83649ea1039cf0844245",
+  "detailed_numeric_report_sha256": "f48e890e1c1d2bea873b218d792be64bea16b58926e628a38888913bf2153fbe",
+  "selected_submission_count": 10,
+  "selected_submission_hashes_match": 10,
+  "explicit_referee_scores": 26,
+  "rounded_averages_match": 10,
+  "decisive_sign_checks": 8,
+  "decisive_sign_checks_match": 8,
+  "record_only_items": 2,
+  "conditional_selection_matches": 10,
+  "selection_encoding_explicit_in_protocol": false,
+  "v2_same_item_count_without_exclusion": 4,
+  "passed": true,
+  "model_calls": 0,
+  "e_outputs_opened": 0,
+  "c_calibration_grades_observed": 0,
+  "random_mapping_created": false,
+  "limitations": [
+    "Only explicit numeric correctness scores and source hashes were audited.",
+    "This is not C's calibration result or an independent mathematical grade.",
+    "Changing a deterministic selection label alone does not guarantee unseen calibration items.",
+    "A matching public aggregate does not authenticate private custody or a blinded handoff."
+  ]
+}
