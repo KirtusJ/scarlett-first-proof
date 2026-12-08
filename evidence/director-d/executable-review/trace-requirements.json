@@ -1,0 +1,140 @@
+{
+  "schema": "director-d-model-tool-trace-requirements/1",
+  "status": "AWAITING_MODEL_TRACE",
+  "kind": "Review requirements, not an executed model trace or a JSON Schema validator",
+  "source_pins": {
+    "fixtures_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "wrapper_commit": "da9d7e17c9d9e6239245ec252a9b08fe22a45fb7",
+    "wrapper_sha256": "db896018422d32aeda4513f5cf844e17bee409bb6b81330754ba19a826ab7339",
+    "inspector_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+    "hash_basis": "Canonical Git blob bytes; separately label any checkout representation"
+  },
+  "frozen_trial_order": [["acr", "x"], ["ordinary", "y"], ["ordinary", "x"], ["acr", "y"]],
+  "planned_generation_caps": {"query": 300, "interpretation": 400},
+  "observed_new_model_calls_in_this_deposit": 0,
+  "model_received_result_verified": false,
+  "per_trial_identity": [
+    "experiment_id",
+    "trial_id",
+    "arm",
+    "candidate_blob_sha256",
+    "query_call_id",
+    "selection_attempt_id",
+    "host_run_id",
+    "interpretation_call_id"
+  ],
+  "freeze_before_inference": [
+    "Exact complete request-construction and query-extraction source",
+    "Common problem, candidate and tool bytes",
+    "Model weights, tokenizer/chat template, executable and settings",
+    "Order, seed, context configuration, per-stage generation limits and timeout policy",
+    "Exact result/error/skip representation passed into interpretation",
+    "Fresh-context rule and complete call/attempt ledger format",
+    "No director controls, expected outcomes or evaluator-only key in model messages"
+  ],
+  "links": [
+    {
+      "from": "frozen_trial",
+      "to": "query_model_request",
+      "required_evidence": [
+        "Full actual request artifact and hash, with original-versus-reserialized representation labelled",
+        "Candidate and problem bytes bound to precise request fields",
+        "Declared and observed model/runtime settings distinguished",
+        "Actual response, usage, finish reason and transport outcome"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "from": "query_model_response",
+      "to": "host_input",
+      "required_evidence": [
+        "Complete response and decoded model-content artifact",
+        "Frozen extraction rule and exact selected UTF-8 byte span or declared canonicalization",
+        "Full selected input bytes and hash, even if host captures only an oversize prefix",
+        "Query-call ID and selection-attempt ID bound to host run_id",
+        "No hidden correction, fallback graph, retry or director-selected replacement"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "from": "host_input",
+      "to": "completed_host_receipt",
+      "required_evidence": [
+        "Wrapper command completion and actual wrapper exit",
+        "run.json with source pins, raw capture scope, stdin hash and invocation state",
+        "Pinned inspector snapshot, stdout/stderr and tool exit when actually invoked",
+        "Canonical validated input only after graph validation succeeds",
+        "Distinct statuses for host rejection, tool rejection, skip, timeout and tool error"
+      ],
+      "preflight_state": "OBSERVED_ON_DIRECTOR_CONTROLS",
+      "model_trial_state": "NOT_OBSERVED"
+    },
+    {
+      "from": "completed_host_receipt",
+      "to": "released_payload",
+      "required_evidence": [
+        "Success requires completed wrapper, EXECUTED, wrapper exit 0 and tool exit 0",
+        "Raw input, stdout and result hashes verified against retained bytes",
+        "Result bytes exactly equal stdout; result file existence alone is insufficient",
+        "Failure/skip payload derived from the actual status under the frozen representation",
+        "No successful graph result released after partial write, timeout, rejection or skip"
+      ],
+      "preflight_state": "OBSERVED_ON_DIRECTOR_CONTROLS",
+      "model_trial_state": "NOT_OBSERVED"
+    },
+    {
+      "from": "released_payload",
+      "to": "interpretation_model_request",
+      "required_evidence": [
+        "Actual outgoing request artifact, hash and representation label",
+        "Exact destination message/content field and decoded UTF-8 byte segment",
+        "For success, decoded segment equals result.json including final newline",
+        "For other statuses, exact frozen error/skip representation with no fabricated result",
+        "Interpretation-call ID, trial ID and host run_id bound in one manifest"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "from": "interpretation_model_request",
+      "to": "interpretation_model_response",
+      "required_evidence": [
+        "Actual complete response artifact, usage, finish reason and transport outcome",
+        "Response bound to request and trial; partial/truncated output retained",
+        "Decision and claimed evidence remain attributable to the model output",
+        "Independent C grading is separate from trace consistency"
+      ],
+      "state": "NOT_OBSERVED"
+    }
+  ],
+  "inventory_checks": [
+    "All attempted model calls and host attempts listed, including failures",
+    "Four frozen trials and eight planned model calls reconciled with actual ledger",
+    "Per-stage 300/400 generation ceilings checked without equating them to actual compute",
+    "At most one host attempt per trial; no silent retry after invalid input",
+    "No cross-trial model messages or result substitution",
+    "Independent recomputation applied to each exact valid model-selected query",
+    "Result equality cannot replace input identity or invocation freshness"
+  ],
+  "status_mapping": {
+    "EXECUTED": {"wrapper_exit": 0, "inspector_invoked": true, "graph_result_allowed": true},
+    "TOOL_REJECTED": {"wrapper_exit": 2, "inspector_invoked": true, "graph_result_allowed": false},
+    "HOST_REJECTED": {"wrapper_exit": 2, "inspector_invoked": false, "graph_result_allowed": false},
+    "SKIPPED": {"wrapper_exit": 3, "inspector_invoked": false, "graph_result_allowed": false},
+    "TIMEOUT": {"wrapper_exit": 124, "inspector_invoked": true, "graph_result_allowed": false},
+    "TOOL_ERROR": {"wrapper_exit": 4, "inspector_invoked": "use actual receipt; do not infer", "graph_result_allowed": false}
+  },
+  "limits": [
+    "Unsigned local receipts and hashes do not authenticate a remote principal",
+    "A shape-valid result is not an independently verified graph result",
+    "A model-visible payload does not establish model understanding",
+    "Finite graph controls do not establish proof validity or universal correctness",
+    "No new model inference or final-request verification occurred in this deposit"
+  ],
+  "next_owners": {
+    "G1": "Freeze request construction, run authorized experiment, preserve full trace",
+    "A": "Maintain host wrapper and receipt boundary",
+    "D": "Audit actual query, result and next-request links when deposited",
+    "C": "Grade mathematical relevance and retain/reject/unresolved outcomes",
+    "B": "Check actual rendered request context fit with the pinned runtime"
+  }
+}

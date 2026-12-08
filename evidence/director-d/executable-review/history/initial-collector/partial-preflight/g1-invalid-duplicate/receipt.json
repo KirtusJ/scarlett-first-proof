@@ -1,0 +1,49 @@
+{
+  "run_id": "f5afc534-c6da-4ee9-bb58-e53d70b0ae3d",
+  "invocation_id": "16d87761-d3c3-428e-9e82-e56d982a0047",
+  "case": "g1-invalid-duplicate",
+  "query_origin": "G1-deposited preflight, newly invoked by D",
+  "model_selected_query": false,
+  "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/tmp/director-d-graph-source-6r3wpb7f/graph_tool.py"
+  ],
+  "started_utc": "2026-12-08T21:52:24.253857+00:00",
+  "elapsed_seconds": 0.02846538700032397,
+  "stdin_bytes": 30,
+  "stdin_sha256": "73d1d74f7445fcb8ba11b4ed5fb4a23f8f18e57e671d16e520701491fee2b57d",
+  "stdout_bytes": 28,
+  "stdout_sha256": "68c73c2dd4647245be219f96fc1b1561c32862b432f6f558434f89b2f53269e8",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "actual_process_invoked": true,
+  "exit": 2,
+  "timed_out": false,
+  "strict_reference_input": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "n": 2
+  },
+  "reference_error": "ValueError: Duplicate edge",
+  "independently_computed_result": null,
+  "observed_result": {
+    "error": "Duplicate edge"
+  },
+  "expected_exit": 2,
+  "expectation_met": true,
+  "scope": "New local tool observation; not a historical or model-selected tool execution."
+}

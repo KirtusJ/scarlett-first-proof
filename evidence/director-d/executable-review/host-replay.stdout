@@ -1,0 +1,12 @@
+{
+  "passed": 14,
+  "total": 14,
+  "actual_inspector_invocations": 10,
+  "binding_control": {
+    "different_raw_queries": true,
+    "equal_result_bytes": true,
+    "all_host_invocation_ids_distinct": true
+  },
+  "new_model_inference_calls": 0,
+  "model_received_result_verified": false
+}

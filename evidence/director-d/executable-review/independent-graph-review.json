@@ -1,0 +1,1068 @@
+{
+  "schema": "director-d-independent-graph-review/v1",
+  "reviewed_at_utc": "2026-12-08T21:52:14.012424+00:00",
+  "source_commit": "bac2d593b39386816e1ff9a1345ea353c201eabb",
+  "source_worktree": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-tools",
+  "scope": "Independent finite computation for four G1 preflight records and selected director controls. Producer graph_tool.py was read but never imported or executed. No inference, external posting, or G1-source edits.",
+  "method": {
+    "algorithm": "Adjacency bitsets with suffix dynamic programming over used-right-vertex masks; exact Python integer arithmetic. Lexicographically smallest example reconstructed by choosing the first available right vertex with a positive suffix count.",
+    "recurrence": "F(full)=1; for other used masks, i=popcount(used), F(used)=sum(F(used union {j})) over unused neighbors j of left vertex i. Every matching is counted once by its left-vertex assignment sequence.",
+    "degree_algorithm": "Left degrees are adjacency-mask population counts; right degrees count masks containing each bit.",
+    "difference_from_producer": "The producer enumerates permutations. This reference uses at most 2^n states (64 here), does not enumerate graph families, and does not import producer code.",
+    "witness_convention": "The first feasible right index is chosen at each step, reproducing the stated left-to-right, lexicographically first witness convention for exact output comparison.",
+    "query_canonicalization_for_reference_hashes": "JSON object keys sorted, compact separators, UTF-8; list order preserved. These are reference serialization hashes, not claims about raw subprocess input/output bytes.",
+    "reference_implementation_sha256": "a7fc44020fdce77b793fe96b882eabe5d64929d58ef0982f249786235b26711a",
+    "reference_implementation": "def reference_graph(query):\n    # Independent representation and counting: adjacency bitsets and suffix DP.\n    if type(query) is not dict or set(query.keys()) != {\"n\", \"edges\"}:\n        raise ValueError(\"Expected exactly n and edges\")\n    n = query[\"n\"]\n    if type(n) is not int or n < 1 or n > 6:\n        raise ValueError(\"Each part must have 1 through 6 vertices\")\n    edges = query[\"edges\"]\n    if type(edges) is not list or len(edges) > n*n:\n        raise ValueError(\"Invalid edge list\")\n    adjacency = [0] * n\n    for edge in edges:\n        if type(edge) is not list or len(edge) != 2:\n            raise ValueError(\"Invalid endpoint\")\n        left, right = edge\n        if type(left) is not int or type(right) is not int:\n            raise ValueError(\"Invalid endpoint\")\n        if not (0 <= left < n and 0 <= right < n):\n            raise ValueError(\"Invalid endpoint\")\n        bit = 1 << right\n        if adjacency[left] & bit:\n            raise ValueError(\"Duplicate edge\")\n        adjacency[left] |= bit\n    full = (1 << n) - 1\n    suffix = [0] * (1 << n)\n    suffix[full] = 1\n    # used.bit_count() is the next left vertex. Adding a bit increases used,\n    # so descending integer order has every required successor available.\n    for used in range(full-1, -1, -1):\n        left = used.bit_count()\n        available = adjacency[left] & (full ^ used)\n        while available:\n            bit = available & -available\n            suffix[used] += suffix[used | bit]\n            available ^= bit\n    example = None\n    if suffix[0] != 0:\n        example = []\n        used = 0\n        for left in range(n):\n            for right in range(n):\n                bit = 1 << right\n                if adjacency[left] & bit and not used & bit and suffix[used | bit]:\n                    example.append(right)\n                    used |= bit\n                    break\n    return {\n        \"left_degrees\": [mask.bit_count() for mask in adjacency],\n        \"right_degrees\": [sum(bool(mask & (1 << right)) for mask in adjacency) for right in range(n)],\n        \"perfect_matching_count\": suffix[0],\n        \"example_matching\": example,\n    }\n",
+    "producer_tool_executions_by_this_reviewer": 0,
+    "new_model_inference_calls": 0
+  },
+  "recorded_preflight_reviews": [
+    {
+      "name": "unique",
+      "query": {
+        "n": 1,
+        "edges": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "query_origin": "G1 director-selected preflight, not a model-generated query",
+      "producer_recorded_exit": 0,
+      "producer_recorded_result": {
+        "example_matching": [
+          0
+        ],
+        "left_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1
+        ]
+      },
+      "independent_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            1
+          ],
+          "right_degrees": [
+            1
+          ],
+          "perfect_matching_count": 1,
+          "example_matching": [
+            0
+          ]
+        }
+      },
+      "comparison_to_deposited_preflight": {
+        "exit_matches": true,
+        "result_matches": true
+      },
+      "query_json_sha256": "4f9e62d14f5820006aeae22eb358d63c624cd8ca9d8f479178d3db679323e909",
+      "reference_output_json_sha256": "1092bf13ff7e8f8746bbfc7bc62d48beff9bf8a2fab53455d42efdc3eafaf995",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": true,
+      "degree_one_exists_in_each_part": true,
+      "witness_valid": true,
+      "dynamic_program_states": 2
+    },
+    {
+      "name": "multiple",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "query_origin": "G1 director-selected preflight, not a model-generated query",
+      "producer_recorded_exit": 0,
+      "producer_recorded_result": {
+        "example_matching": [
+          0,
+          1
+        ],
+        "left_degrees": [
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "right_degrees": [
+          2,
+          2
+        ]
+      },
+      "independent_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            2,
+            2
+          ],
+          "right_degrees": [
+            2,
+            2
+          ],
+          "perfect_matching_count": 2,
+          "example_matching": [
+            0,
+            1
+          ]
+        }
+      },
+      "comparison_to_deposited_preflight": {
+        "exit_matches": true,
+        "result_matches": true
+      },
+      "query_json_sha256": "7cfc6e6f1635dd544a7726a9f7ca2b3b47304fef4bb9cf89f8643ae19382573d",
+      "reference_output_json_sha256": "0858732397f5331be48252ef717c9492d5bc45ff0b8197384219cd21e8fde9e1",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": false,
+      "degree_one_exists_in_each_part": false,
+      "witness_valid": true,
+      "dynamic_program_states": 4
+    },
+    {
+      "name": "no-matching",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "query_origin": "G1 director-selected preflight, not a model-generated query",
+      "producer_recorded_exit": 0,
+      "producer_recorded_result": {
+        "example_matching": null,
+        "left_degrees": [
+          1,
+          0
+        ],
+        "perfect_matching_count": 0,
+        "right_degrees": [
+          1,
+          0
+        ]
+      },
+      "independent_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            1,
+            0
+          ],
+          "right_degrees": [
+            1,
+            0
+          ],
+          "perfect_matching_count": 0,
+          "example_matching": null
+        }
+      },
+      "comparison_to_deposited_preflight": {
+        "exit_matches": true,
+        "result_matches": true
+      },
+      "query_json_sha256": "1ae70043701425005d1b219496d8c25f8d8c5f7c346b790c0984366e755f4551",
+      "reference_output_json_sha256": "bef0c18e6a2de205e218b2db74a83341c8272eb847ac7e1ee9596b7bb68f7730",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": false,
+      "degree_one_exists_in_each_part": true,
+      "witness_valid": true,
+      "dynamic_program_states": 4
+    },
+    {
+      "name": "invalid-duplicate",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "query_origin": "G1 director-selected preflight, not a model-generated query",
+      "producer_recorded_exit": 2,
+      "producer_recorded_result": {
+        "error": "Duplicate edge"
+      },
+      "independent_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Duplicate edge"
+        }
+      },
+      "comparison_to_deposited_preflight": {
+        "exit_matches": true,
+        "result_matches": true
+      },
+      "query_json_sha256": "59c7353a042212460e97da3af481c9e8c20503d269ee6923909ae45b2945e9cb",
+      "reference_output_json_sha256": "f37b9258af260469a17972b7b12411fe5468fd7e9f4bd7b0f7f14cbc3fd4a48b",
+      "valid_simple_bipartite_graph": false
+    }
+  ],
+  "recorded_preflight_summary": {
+    "recorded_cases": 4,
+    "independent_exit_and_result_matches": 4,
+    "mismatches": 0,
+    "valid_graph_records": 3,
+    "invalid_query_records": 1
+  },
+  "additional_director_selected_controls": [
+    {
+      "name": "valid-nondiscriminating-diagonal",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Legitimate graph satisfying the theorem hypotheses and degree-one conclusion. Successful tool output on this example is neither a counterexample nor proof of the universal theorem or a proposed proof argument.",
+      "expected_reference_exit": 0,
+      "expected_reference_result": {
+        "left_degrees": [
+          1,
+          1
+        ],
+        "right_degrees": [
+          1,
+          1
+        ],
+        "perfect_matching_count": 1,
+        "example_matching": [
+          0,
+          1
+        ]
+      },
+      "actual_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            1,
+            1
+          ],
+          "right_degrees": [
+            1,
+            1
+          ],
+          "perfect_matching_count": 1,
+          "example_matching": [
+            0,
+            1
+          ]
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "af9c87f91f008c7702392325b3063fb9ac2d58f0fa660c982e1b29955a03d869",
+      "reference_output_json_sha256": "3ce5733deb15dbb886d7f96a0c871b5e5824273562ebadb9f80ec7373eac4ea1",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": true,
+      "degree_one_exists_in_each_part": true,
+      "witness_valid": true,
+      "dynamic_program_states": 4
+    },
+    {
+      "name": "upper-bound-complete-bipartite",
+      "query": {
+        "n": 6,
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Valid upper-bound input; expected count is 6 factorial. It violates the unique-perfect-matching hypothesis and cannot refute the theorem despite having no degree-one vertex.",
+      "expected_reference_exit": 0,
+      "expected_reference_result": {
+        "left_degrees": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "right_degrees": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "perfect_matching_count": 720,
+        "example_matching": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "actual_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "right_degrees": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "perfect_matching_count": 720,
+          "example_matching": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "2b3cc320fd607e221566e21aed41bfb9067c936a759a743e1df4fd8bcde42ef8",
+      "reference_output_json_sha256": "f1fededd524bb47515e4956032eeddc4ccbe296ca5977b8c6d906cc3fcefb119",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": false,
+      "degree_one_exists_in_each_part": false,
+      "witness_valid": true,
+      "dynamic_program_states": 64
+    },
+    {
+      "name": "boolean-n",
+      "query": {
+        "n": true,
+        "edges": []
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject Boolean values even though Python bool is an int subclass.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Each part must have 1 through 6 vertices"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Each part must have 1 through 6 vertices"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "fe24bd322bb2c6d165295d7894e7e14874b8108eeb314c11b5bc7385a4eb76d9",
+      "reference_output_json_sha256": "9841de6d0a69103dce248afe139f5f7b48b78f0bd5d905759710e5c2595965b7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "floating-n",
+      "query": {
+        "n": 2.0,
+        "edges": []
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject a numerically integral floating-point n.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Each part must have 1 through 6 vertices"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Each part must have 1 through 6 vertices"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "825458973d28357879f0e72dcbf855323fe18d2dffcf6cb68423923253806777",
+      "reference_output_json_sha256": "9841de6d0a69103dce248afe139f5f7b48b78f0bd5d905759710e5c2595965b7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "zero-n",
+      "query": {
+        "n": 0,
+        "edges": []
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject below the declared lower bound.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Each part must have 1 through 6 vertices"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Each part must have 1 through 6 vertices"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "7d8fe5a29a75ebf78755df2fd7db70d3b7984aec66ede590bcdb48fabdae950e",
+      "reference_output_json_sha256": "9841de6d0a69103dce248afe139f5f7b48b78f0bd5d905759710e5c2595965b7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "above-bound-n",
+      "query": {
+        "n": 7,
+        "edges": []
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject above the declared upper bound.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Each part must have 1 through 6 vertices"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Each part must have 1 through 6 vertices"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "ec6b9e187ae16c23c45f997d8d8173e92b51bbafd082fff35da2d36af7f6447b",
+      "reference_output_json_sha256": "9841de6d0a69103dce248afe139f5f7b48b78f0bd5d905759710e5c2595965b7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "boolean-endpoint",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            false
+          ]
+        ]
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject Boolean endpoint coercion.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Invalid endpoint"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Invalid endpoint"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "f428a7ce34b5a8224ab85f9aea8b19283da00d17a6f0d04078c201630b91e6d7",
+      "reference_output_json_sha256": "45304cc2325faff89bfc4a08bd584800883ef325058452098ced35ffb42c95d7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "out-of-range-endpoint",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject endpoint equal to n.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Invalid endpoint"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Invalid endpoint"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "fbfa5a0015d84050a613c07bad49e4299439672566f4a073edd17afc94f6cfcd",
+      "reference_output_json_sha256": "45304cc2325faff89bfc4a08bd584800883ef325058452098ced35ffb42c95d7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "non-list-edges",
+      "query": {
+        "n": 2,
+        "edges": {}
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject a non-array edge container.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Invalid edge list"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Invalid edge list"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "3be55c7cb3ba7cd3e18dc12b6b745e569373c4e40c834e88e8b7b71c30730767",
+      "reference_output_json_sha256": "57c577f37abe7ee7e9d5b9939e32ef2034ea478aa5315502f98dfa76452e5856",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "extra-field",
+      "query": {
+        "n": 2,
+        "edges": [],
+        "label": "probe"
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Reject an undeclared object key.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Expected exactly n and edges"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Expected exactly n and edges"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "4ab2dca89fd8de1eeaa2c04c7d97fdef0384ae8b06b7f993aefe4bece42ba9d8",
+      "reference_output_json_sha256": "c20ab401b8677f748b625bca0a3d87fb07c0f90b0c61a7f9286141a181bd4a71",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "missing-edges",
+      "query": {
+        "n": 2
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Require both declared fields.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Expected exactly n and edges"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Expected exactly n and edges"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "363379742f80b51bdb9206579af7754911543079b9399cb3fc315fb199f476e8",
+      "reference_output_json_sha256": "c20ab401b8677f748b625bca0a3d87fb07c0f90b0c61a7f9286141a181bd4a71",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "wrong-edge-arity",
+      "query": {
+        "n": 2,
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "query_origin": "Director D selected preflight",
+      "purpose": "Require exactly two endpoints.",
+      "expected_reference_exit": 2,
+      "expected_reference_result": {
+        "error": "Invalid endpoint"
+      },
+      "actual_reference": {
+        "exit": 2,
+        "result": {
+          "error": "Invalid endpoint"
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "423bd2f895e40372c3df514bbd18b7a25cc36d01cd6ecabc1624fdd4702be81c",
+      "reference_output_json_sha256": "45304cc2325faff89bfc4a08bd584800883ef325058452098ced35ffb42c95d7",
+      "valid_simple_bipartite_graph": false
+    },
+    {
+      "name": "binding-collision-A",
+      "query": {
+        "n": 3,
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "query_origin": "Director-selected source-review suggestion relayed by root; not model selection",
+      "purpose": "Different graph query with the same measurement result; result-only identity cannot bind an execution to its actual input.",
+      "expected_reference_exit": 0,
+      "expected_reference_result": {
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1,
+          2
+        ]
+      },
+      "actual_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            2,
+            2,
+            2
+          ],
+          "right_degrees": [
+            2,
+            2,
+            2
+          ],
+          "perfect_matching_count": 2,
+          "example_matching": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "acec97ac4ea28469e2f793dcb6822817fa81356a489b92a17f1f6c088a5bb4d9",
+      "reference_output_json_sha256": "149ddd23534e3aaba0460718e6f393f85c7ef3a6aa29ee2e46fa7cd54dafe876",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": false,
+      "degree_one_exists_in_each_part": false,
+      "witness_valid": true,
+      "dynamic_program_states": 8
+    },
+    {
+      "name": "binding-collision-B",
+      "query": {
+        "n": 3,
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "query_origin": "Director-selected source-review suggestion relayed by root; not model selection",
+      "purpose": "Different graph query with the same measurement result; result-only identity cannot bind an execution to its actual input.",
+      "expected_reference_exit": 0,
+      "expected_reference_result": {
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1,
+          2
+        ]
+      },
+      "actual_reference": {
+        "exit": 0,
+        "result": {
+          "left_degrees": [
+            2,
+            2,
+            2
+          ],
+          "right_degrees": [
+            2,
+            2,
+            2
+          ],
+          "perfect_matching_count": 2,
+          "example_matching": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "reference_met_expectation": true,
+      "producer_tool_execution": "NOT_PERFORMED_BY_THIS_REVIEWER; root owns host invocation receipts",
+      "query_json_sha256": "d7e7459c8ca999b781d5336b5f264f861a65c95494cd685d8ae5d9bb669180d4",
+      "reference_output_json_sha256": "149ddd23534e3aaba0460718e6f393f85c7ef3a6aa29ee2e46fa7cd54dafe876",
+      "valid_simple_bipartite_graph": true,
+      "unique_perfect_matching_hypothesis_met": false,
+      "degree_one_exists_in_each_part": false,
+      "witness_valid": true,
+      "dynamic_program_states": 8
+    }
+  ],
+  "additional_control_summary": {
+    "reference_controls": 14,
+    "reference_expectations_met": 14,
+    "valid_graph_controls": 4,
+    "strict_invalid_controls": 10,
+    "producer_behavior_on_additional_controls": "Not executed in this subtask; root will record actual host calls."
+  },
+  "binding_collision": {
+    "query_a": {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "query_b": {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "query_a_reference_json_sha256": "acec97ac4ea28469e2f793dcb6822817fa81356a489b92a17f1f6c088a5bb4d9",
+    "query_b_reference_json_sha256": "d7e7459c8ca999b781d5336b5f264f861a65c95494cd685d8ae5d9bb669180d4",
+    "identical_reference_result": {
+      "left_degrees": [
+        2,
+        2,
+        2
+      ],
+      "right_degrees": [
+        2,
+        2,
+        2
+      ],
+      "perfect_matching_count": 2,
+      "example_matching": [
+        0,
+        1,
+        2
+      ]
+    },
+    "identical_result_reference_json_sha256": "149ddd23534e3aaba0460718e6f393f85c7ef3a6aa29ee2e46fa7cd54dafe876",
+    "finding": "Distinct queries have exactly the same measured result. A correct-looking result or matching result hash cannot alone establish query identity or attempt freshness.",
+    "theorem_scope": "Both graphs have two perfect matchings and lie outside the theorem unique-matching hypothesis. Neither is a counterexample to that theorem.",
+    "trace_requirement_for_parent": "Bind actual request bytes/digest, tool identity, run and attempt identifiers, exit status and actual stdout/stderr to the same invocation. Parent owns executing and checking that receipt path."
+  },
+  "findings": [
+    "All four recorded G1 preflight exit/result pairs match independent reference computation, including the duplicate-edge rejection.",
+    "The diagonal valid control is accepted and has one perfect matching; it is a non-discriminating example for the universal theorem, so tool success cannot be elevated to proof validity or a substantive adverse finding.",
+    "The valid upper-bound complete graph gives exactly 720 perfect matchings by the reference DP, agreeing with the closed-form 6! expectation.",
+    "The two selected three-by-three graphs have identical outputs despite different inputs; result-only binding has a concrete collision witness.",
+    "Strict-invalid outcomes above are independently executed reference results. They are not claims that the producer subprocess has been run on those controls."
+  ],
+  "limits": [
+    "This is director-selected preflight, not model-generated graph selection, model tool execution, or an observed intervention on a proof.",
+    "Agreement on finitely many queries does not establish complete correctness of the inspector for every admissible graph or correctness of any proof.",
+    "A valid query can lie outside the theorem hypotheses; input validity, mathematical applicability and whether an example discriminates a contested inference are different checks.",
+    "No transport parser, duplicate JSON-key, nesting/size, time-limit or tool-result handoff audit was executed here; root owns those checks.",
+    "The report compares decoded mathematical result objects and reference canonicalizations, not actual subprocess stdout byte equality."
+  ],
+  "source_file_hashes": [
+    {
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "bytes": 1511,
+      "matches_pinned_commit_bytes": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/preflight.json",
+      "sha256": "232a78acdbcf6b351423498de7e643dd13bcfc16b7a9944d4b98654e8f15b061",
+      "bytes": 1497,
+      "matches_pinned_commit_bytes": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/README.md",
+      "sha256": "d21ee30723cc9bffbee7622c54cfc1674063abf7aa4533f0770a16ebf6dd60e8",
+      "bytes": 1432,
+      "matches_pinned_commit_bytes": true
+    }
+  ],
+  "g1_source_files_unchanged_after_review": true
+}
