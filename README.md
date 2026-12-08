@@ -8,11 +8,21 @@ The question was whether a proof survives a mistaken objection and whether a rea
 
 | Case | Who supplied the challenge | What the run established |
 | --- | --- | --- |
-| Solver's candidate | Qwen selected modulus 2. A fresh call to the same model proposed no counterexample. | The checker verified the two residue classes and released the frozen candidate. |
+| Solver's candidate | Qwen selected modulus 2. The reviewer's first reply was cut off at its 220-token cap after giving witness −1 (no counterexample). A bounded retry, which differed from the first request, also gave −1. The retry had a cap of 32 tokens, no `reason` field in the schema, and an appended instruction to return only the integer field. | The checker verified the two residue classes and released the frozen candidate. |
 | Genuine gap | We supplied a candidate claiming divisibility by 4. The model reviewer missed the gap. | The checker found $n=2$, where the product is 2, and withheld the candidate. The original evenness theorem survived. |
 | Mistaken objection | We supplied both a correct modulus-2 candidate and a reviewer objection at $n=2$. | Since 2 is even, the checker dismissed the objection. The released proof matched the frozen candidate byte for byte. |
 
-The proof template and checking procedure were specified in advance. The solver selected a modulus, and the reviewer could nominate a witness. The host ran Qwen2.5-1.5B-Instruct through llama.cpp. An exact checker ran in a PCP OS x86-64 UEFI guest. The 53.28-second run included an unattended retry after a truncated review. The run time measures one local execution. [Decisions](evidence/pilot/result.json) · [Missed objection](evidence/pilot/false-lemma-reviewer-response.json) · [Accepted proof](evidence/pilot/unattended.pdf) · [Guest receipt](evidence/pilot/guest-receipt.json)
+The proof template and checking procedure were specified in advance. The solver selected a modulus, and the reviewer could nominate a witness. The host ran Qwen2.5-1.5B-Instruct through llama.cpp. An exact checker ran in a PCP OS x86-64 UEFI guest. The 53.28-second run included an unattended retry after a truncated review. The run time measures one local execution. The audit compares the ELF and serial-log hashes with `guest-receipt.json`, but the same run produced all three, so it shows consistency, not provenance. An external audit decoded the packet constants embedded in `FPCHECK.ELF`, (2,−1), (4,−1), (2,2) with divisor 2, and matched its disassembly to `check.c`. The ELF cannot be rebuilt from this repository: the linker script, the Windows toolchain and the PCP OS base image are outside it. [Decisions](evidence/pilot/result.json) · [Missed objection](evidence/pilot/false-lemma-reviewer-response.json) · [Accepted proof](evidence/pilot/unattended.pdf) · [Guest receipt](evidence/pilot/guest-receipt.json)
+
+## What the model reviews have shown (stated in one place, 8 December 2026)
+
+**Across every model review deposited in this repository, the model has never found a real flaw.**
+- Pilot, true lemma: the model returned "no witness". The lemma is true, so this answer could not fail.
+- Pilot, false lemma (divisibility by 4): the model missed the counterexample n = 2.
+- Unique-matching case: the model accepted the false step.
+- Three-arm comparison: the ACR arm used the language of checking but ran no check that could tell a valid step from a false one.
+
+Every rejection on record came from a deterministic checker or a director. The evidence supports this: **the release gate decided correctly when an exact checker settled the claim. It does not show that the model reviews anything.** (This summary was drawn up by an external audit commissioned by the principal.)
 
 ## Check the evidence
 
