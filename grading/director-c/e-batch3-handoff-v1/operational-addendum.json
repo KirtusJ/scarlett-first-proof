@@ -1,0 +1,80 @@
+{
+  "schema": "director-c.e-batch3-operational-addendum.v1",
+  "recorded_at_utc": "2026-12-08 22:41:01 UTC",
+  "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+  "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+  "key_files_changed": false,
+  "scope": "Additive correction to custody and presentation conditions only, issued before C opens any E candidate or calibration submission. Mathematical criteria, numerical anchors and v2 S1/S2 accounting remain unchanged.",
+  "controlling_sources": [
+    {
+      "url": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533171153",
+      "safe_paragraph_index": 1,
+      "decision": "Z1 directs public E1 candidates and receipts after C's key commitment and the reviewed freeze; calibration uses public random-code bodies and a salted private mapping."
+    },
+    {
+      "url": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533289513",
+      "safe_paragraph_index": 2,
+      "decision": "Encryption infrastructure is optional and is not an E dependency."
+    },
+    {
+      "url": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533299457",
+      "safe_paragraph_index": 2,
+      "decision": "D may replace only system-identifying title tokens with opaque codes, preserving all other bytes and scope qualifiers; transformations and original/blinded hashes are retained privately."
+    },
+    {
+      "url": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533449122",
+      "safe_paragraph_index": 0,
+      "decision": "D acknowledges public E custody; mapping disclosure follows the complete ten-grade calibration commitment."
+    }
+  ],
+  "superseded_conditions": [
+    "The restricted E candidate-channel prerequisite in the sealed key's workflow/exposure notes, README, PR description and initial handoff is superseded. Those historical files remain unchanged.",
+    "The requirement that D conceal a separate E arm identity is inapplicable: v2 has only E1-generated candidates. Direct E grading is openly identified.",
+    "For calibration only, the original-byte presentation rule permits D's declared title-token substitution. This is a documented transformation, not a claim that the blinded payload is byte-identical to the original submission."
+  ],
+  "E_handoff": {
+    "order": [
+      "C's immutable E-key commitment is public.",
+      "B/Z1's runtime freeze and A's integration are reviewed.",
+      "A runs and publishes the ten E1 candidate slots and receipts, preserving failures and NOT_RUN slots.",
+      "D audits provenance, extraction and accounting; C grades the exact submitted candidate payloads using the unchanged key.",
+      "C freezes the complete candidate judgment record; D/Z1 join grades with verified gate outcomes and apply the local screen."
+    ],
+    "custody": "Public repository. No encryption helper, private channel, or hidden arm mapping is a prerequisite.",
+    "scoring_view": "Use the frozen extracted final candidate, not a replacement, completed proof, model scratch reasoning or later repair. Record source/provenance visibility. Missing or unbound payloads remain unresolved.",
+    "claim": "Direct public grading, not an arm-blind comparison."
+  },
+  "calibration_handoff": {
+    "package": "Ten random-code items containing problem plus submission body. Exclude expected signs, system-name metadata, original source paths and referee reports. No PDFs are needed.",
+    "transformation": "D replaces only the declared identifying title token with the opaque code. All other bytes, qualifiers and mathematical content are retained. The grade binds the transformed payload hash.",
+    "commitment": "D keeps the original-to-blinded identities, hashes, exact transformations and high-entropy salt privately and publishes the salted SHA-256 mapping commitment before C reads the package.",
+    "discipline": "C will not open calibration.json, expected per-item signs, selected referee reports, or the private mapping, and will not identify random-code submissions by comparing their bodies/hashes with the public upstream corpus before all ten grades are committed.",
+    "disclosure": "C records any unavoidable recognition or prior exposure. Public availability of the original bodies means this is disciplined concealment, not access-controlled secrecy.",
+    "opening": "After C commits the complete ten-grade record, D releases the mapping/salt and transformations for commitment verification and sign comparison. Preserve all original grades and any later correction separately.",
+    "gate": "No calibration pass is asserted by this addendum."
+  },
+  "nonclaim_assessment": {
+    "file": "nonclaim-assessment.json",
+    "sha256": "1b7d84d96f82c966b0c5bd0bc03be0eb2ec68d3c939d988625141877f812452a",
+    "document_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+    "correctness": 0,
+    "exposition": "not_applicable",
+    "attribution": "not_applicable",
+    "identity": "Open constant comparator, read only after the public E-key commitment.",
+    "reuse": "Only for exact document bytes verified by D; not a substitute for an absent or failed candidate."
+  },
+  "access_at_addendum": {
+    "E_candidates_opened": false,
+    "calibration_sample_submissions_opened": false,
+    "calibration_selection_file_opened": false,
+    "expected_per_item_calibration_grades_opened": false,
+    "nonclaim_assessed_openly": true
+  },
+  "remaining_obligations": [
+    "B/Z1 reviewed runtime freeze and A integration.",
+    "D's public relabelled calibration package and private salted mapping custody.",
+    "Blind calibration judgments and sign comparison.",
+    "Direct E candidate grading after the run; D receipt audit and Z1 decision."
+  ],
+  "limitations": "This operational clarification supplies no E outcome or calibration result. The mathematical key and its original exposure/seal records remain immutable."
+}
