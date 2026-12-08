@@ -1,0 +1,2696 @@
+{
+  "schema": "scarlett.e-host-preflight/1",
+  "run_id": "2f1f5aa4-300b-4585-9975-267b63badae5",
+  "started_at_utc": "2026-12-08T22:47:41.194825+00:00",
+  "status": "VERIFIED",
+  "exit_code": 0,
+  "checker_sha256_before": "208d5137027ee84bb81d357633c9be0cf60f1a29cf01ea96f031e5e61a2689c0",
+  "manifests": {
+    "weights": {
+      "path": "weights-manifest.json",
+      "bytes": 1176,
+      "sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb",
+      "complete": true,
+      "hash_scope": "complete manifest",
+      "expected_sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb",
+      "matched": true,
+      "stat_before": {
+        "device": 65040,
+        "inode": 938469,
+        "size": 1176,
+        "mode": 33188,
+        "mtime_ns": 1796769466309217590,
+        "ctime_ns": 1796769466309217590
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 938469,
+        "size": 1176,
+        "mode": 33188,
+        "mtime_ns": 1796769466309217590,
+        "ctime_ns": 1796769466309217590
+      },
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 938469,
+        "size": 1176,
+        "mode": 33188,
+        "mtime_ns": 1796769466309217590,
+        "ctime_ns": 1796769466309217590
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 938469,
+        "size": 1176,
+        "mode": 33188,
+        "mtime_ns": 1796769466309217590,
+        "ctime_ns": 1796769466309217590
+      },
+      "identity_stable": true
+    },
+    "runtime": {
+      "path": "runtime-manifest.json",
+      "bytes": 8937,
+      "sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+      "complete": true,
+      "hash_scope": "complete manifest",
+      "expected_sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+      "matched": true,
+      "stat_before": {
+        "device": 65040,
+        "inode": 938432,
+        "size": 8937,
+        "mode": 33188,
+        "mtime_ns": 1796769466306964024,
+        "ctime_ns": 1796769466306964024
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 938432,
+        "size": 8937,
+        "mode": 33188,
+        "mtime_ns": 1796769466306964024,
+        "ctime_ns": 1796769466306964024
+      },
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 938432,
+        "size": 8937,
+        "mode": 33188,
+        "mtime_ns": 1796769466306964024,
+        "ctime_ns": 1796769466306964024
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 938432,
+        "size": 8937,
+        "mode": 33188,
+        "mtime_ns": 1796769466306964024,
+        "ctime_ns": 1796769466306964024
+      },
+      "identity_stable": true
+    }
+  },
+  "directories": {
+    "weights": {
+      "requested_path": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models",
+      "resolved_path": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models",
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184145,
+        "size": 4096,
+        "mode": 16877,
+        "mtime_ns": 1796765861678258788,
+        "ctime_ns": 1796765861678258788
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184145,
+        "size": 4096,
+        "mode": 16877,
+        "mtime_ns": 1796765861678258788,
+        "ctime_ns": 1796765861678258788
+      },
+      "identity_stable": true,
+      "error": null
+    },
+    "runtime": {
+      "requested_path": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081",
+      "resolved_path": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081",
+      "stat_before": {
+        "device": 65040,
+        "inode": 1183996,
+        "size": 4096,
+        "mode": 16877,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646830735419
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1183996,
+        "size": 4096,
+        "mode": 16877,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646830735419
+      },
+      "identity_stable": true,
+      "error": null
+    }
+  },
+  "weights": [
+    {
+      "file": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+      "expected": {
+        "bytes": 3993201344,
+        "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 3993201344,
+        "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184147,
+        "size": 3993201344,
+        "mode": 33188,
+        "mtime_ns": 1796765827783832987,
+        "ctime_ns": 1796765827787832799
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184147,
+        "size": 3993201344,
+        "mode": 33188,
+        "mtime_ns": 1796765827783832987,
+        "ctime_ns": 1796765827787832799
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184147,
+        "size": 3993201344,
+        "mode": 33188,
+        "mtime_ns": 1796765827783832987,
+        "ctime_ns": 1796765827787832799
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184147,
+        "size": 3993201344,
+        "mode": 33188,
+        "mtime_ns": 1796765827783832987,
+        "ctime_ns": 1796765827787832799
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184147,
+        "size": 3993201344,
+        "mode": 33188,
+        "mtime_ns": 1796765827783832987,
+        "ctime_ns": 1796765827787832799
+      }
+    },
+    {
+      "file": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+      "expected": {
+        "bytes": 689872288,
+        "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 689872288,
+        "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184479,
+        "size": 689872288,
+        "mode": 33188,
+        "mtime_ns": 1796765861674258973,
+        "ctime_ns": 1796765861678258788
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184479,
+        "size": 689872288,
+        "mode": 33188,
+        "mtime_ns": 1796765861674258973,
+        "ctime_ns": 1796765861678258788
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184479,
+        "size": 689872288,
+        "mode": 33188,
+        "mtime_ns": 1796765861674258973,
+        "ctime_ns": 1796765861678258788
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184479,
+        "size": 689872288,
+        "mode": 33188,
+        "mtime_ns": 1796765861674258973,
+        "ctime_ns": 1796765861678258788
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184479,
+        "size": 689872288,
+        "mode": 33188,
+        "mtime_ns": 1796765861674258973,
+        "ctime_ns": 1796765861678258788
+      }
+    }
+  ],
+  "runtime": [
+    {
+      "file": "libggml-base.so.1.2.0",
+      "expected": {
+        "bytes": 951992,
+        "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 951992,
+        "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-base.so.1.2.0"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      }
+    },
+    {
+      "file": "libggml-cpu-piledriver.so",
+      "expected": {
+        "bytes": 1417248,
+        "sha256": "41aa766d0e90f91fa996a41ec57160090c4340b0ad9427a12252058773b3afe8"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1417248,
+        "sha256": "41aa766d0e90f91fa996a41ec57160090c4340b0ad9427a12252058773b3afe8",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-piledriver.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184004,
+        "size": 1417248,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646408254968
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184004,
+        "size": 1417248,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646408254968
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184004,
+        "size": 1417248,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646408254968
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184004,
+        "size": 1417248,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646408254968
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184004,
+        "size": 1417248,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646408254968
+      }
+    },
+    {
+      "file": "libggml-cpu-haswell.so",
+      "expected": {
+        "bytes": 1485752,
+        "sha256": "19b3d7ebf31cfb525792c4f7716d41300fb5c30587aaecf321716867907f7051"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1485752,
+        "sha256": "19b3d7ebf31cfb525792c4f7716d41300fb5c30587aaecf321716867907f7051",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-haswell.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184111,
+        "size": 1485752,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646716240654
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184111,
+        "size": 1485752,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646716240654
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184111,
+        "size": 1485752,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646716240654
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184111,
+        "size": 1485752,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646716240654
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184111,
+        "size": 1485752,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646716240654
+      }
+    },
+    {
+      "file": "libggml.so.1.2.0",
+      "expected": {
+        "bytes": 51040,
+        "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 51040,
+        "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml.so.1.2.0"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      }
+    },
+    {
+      "file": "libggml-cpu-sse42.so",
+      "expected": {
+        "bytes": 998264,
+        "sha256": "69ab68c2d2bb4402e585315ed76eaf901bd8427c99f3dbad303a5171981911ef"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 998264,
+        "sha256": "69ab68c2d2bb4402e585315ed76eaf901bd8427c99f3dbad303a5171981911ef",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-sse42.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184133,
+        "size": 998264,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646824235635
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184133,
+        "size": 998264,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646824235635
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184133,
+        "size": 998264,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646824235635
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184133,
+        "size": 998264,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646824235635
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184133,
+        "size": 998264,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646824235635
+      }
+    },
+    {
+      "file": "libllama-perplexity-impl.so",
+      "expected": {
+        "bytes": 171912,
+        "sha256": "3e20882ae11dab1e8c1a5c0380efa77e6874ce50ae511a5be8c723a4f0e36f29"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 171912,
+        "sha256": "3e20882ae11dab1e8c1a5c0380efa77e6874ce50ae511a5be8c723a4f0e36f29",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-perplexity-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184131,
+        "size": 171912,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646816926001
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184131,
+        "size": 171912,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646816926001
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184131,
+        "size": 171912,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646816926001
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184131,
+        "size": 171912,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646816926001
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184131,
+        "size": 171912,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646816926001
+      }
+    },
+    {
+      "file": "libggml.so.1",
+      "expected": {
+        "bytes": 51040,
+        "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 51040,
+        "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libggml.so.1.2.0",
+        "resolved_relative": "libggml.so.1.2.0"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184029,
+        "size": 16,
+        "mode": 41471,
+        "mtime_ns": 1796765646628244744,
+        "ctime_ns": 1796765646628244744
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184029,
+        "size": 16,
+        "mode": 41471,
+        "mtime_ns": 1796765646628244744,
+        "ctime_ns": 1796765646628244744
+      }
+    },
+    {
+      "file": "libggml.so",
+      "expected": {
+        "bytes": 51040,
+        "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 51040,
+        "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libggml.so.1",
+        "resolved_relative": "libggml.so.1.2.0"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184108,
+        "size": 51040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646706954949
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184110,
+        "size": 12,
+        "mode": 41471,
+        "mtime_ns": 1796765646707534498,
+        "ctime_ns": 1796765646707534498
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184110,
+        "size": 12,
+        "mode": 41471,
+        "mtime_ns": 1796765646707534498,
+        "ctime_ns": 1796765646707534498
+      }
+    },
+    {
+      "file": "libggml-cpu-sandybridge.so",
+      "expected": {
+        "bytes": 1390504,
+        "sha256": "f56a87a7e364c1c212717170f692ebbe67bf496e4480397b06d4a664ed6fe24e"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1390504,
+        "sha256": "f56a87a7e364c1c212717170f692ebbe67bf496e4480397b06d4a664ed6fe24e",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-sandybridge.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184122,
+        "size": 1390504,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646752238981
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184122,
+        "size": 1390504,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646752238981
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184122,
+        "size": 1390504,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646752238981
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184122,
+        "size": 1390504,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646752238981
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184122,
+        "size": 1390504,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646752238981
+      }
+    },
+    {
+      "file": "libggml-cpu-x64.so",
+      "expected": {
+        "bytes": 998272,
+        "sha256": "7a2ead467710ed227b6120df270aa5928e487dfd53545c38e15cf1e6a135f201"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 998272,
+        "sha256": "7a2ead467710ed227b6120df270aa5928e487dfd53545c38e15cf1e6a135f201",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-x64.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184017,
+        "size": 998272,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646556248089
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184017,
+        "size": 998272,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646556248089
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184017,
+        "size": 998272,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646556248089
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184017,
+        "size": 998272,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646556248089
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184017,
+        "size": 998272,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646556248089
+      }
+    },
+    {
+      "file": "libggml-cpu-ivybridge.so",
+      "expected": {
+        "bytes": 1421376,
+        "sha256": "f8c5c3aea3ec8ce3bf0526caa83c17f93f7245d496cd5753a0e86ef53e2f3645"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1421376,
+        "sha256": "f8c5c3aea3ec8ce3bf0526caa83c17f93f7245d496cd5753a0e86ef53e2f3645",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-ivybridge.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184123,
+        "size": 1421376,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646764238424
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184123,
+        "size": 1421376,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646764238424
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184123,
+        "size": 1421376,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646764238424
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184123,
+        "size": 1421376,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646764238424
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184123,
+        "size": 1421376,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646764238424
+      }
+    },
+    {
+      "file": "libmtmd.so",
+      "expected": {
+        "bytes": 3081360,
+        "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 3081360,
+        "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libmtmd.so.1",
+        "resolved_relative": "libmtmd.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184000,
+        "size": 12,
+        "mode": 41471,
+        "mtime_ns": 1796765646312259428,
+        "ctime_ns": 1796765646312259428
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184000,
+        "size": 12,
+        "mode": 41471,
+        "mtime_ns": 1796765646312259428,
+        "ctime_ns": 1796765646312259428
+      }
+    },
+    {
+      "file": "libggml-cpu-cascadelake.so",
+      "expected": {
+        "bytes": 1660760,
+        "sha256": "ea10b5e2c757b4565ae070423488a627259c29ecb45f288293942f8d804097bf"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1660760,
+        "sha256": "ea10b5e2c757b4565ae070423488a627259c29ecb45f288293942f8d804097bf",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-cascadelake.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184124,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646780237680
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184124,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646780237680
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184124,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646780237680
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184124,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646780237680
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184124,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646780237680
+      }
+    },
+    {
+      "file": "libggml-base.so.1",
+      "expected": {
+        "bytes": 951992,
+        "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 951992,
+        "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libggml-base.so.1.2.0",
+        "resolved_relative": "libggml-base.so.1.2.0"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184114,
+        "size": 21,
+        "mode": 41471,
+        "mtime_ns": 1796765646726035341,
+        "ctime_ns": 1796765646726035341
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184114,
+        "size": 21,
+        "mode": 41471,
+        "mtime_ns": 1796765646726035341,
+        "ctime_ns": 1796765646726035341
+      }
+    },
+    {
+      "file": "libggml-rpc.so",
+      "expected": {
+        "bytes": 339584,
+        "sha256": "8fbbff37e000c565c0c238f2c390013fbbcd6f1c299532ae91e55e5b7780cdd5"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 339584,
+        "sha256": "8fbbff37e000c565c0c238f2c390013fbbcd6f1c299532ae91e55e5b7780cdd5",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-rpc.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184025,
+        "size": 339584,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646609390001
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184025,
+        "size": 339584,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646609390001
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184025,
+        "size": 339584,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646609390001
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184025,
+        "size": 339584,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646609390001
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184025,
+        "size": 339584,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646609390001
+      }
+    },
+    {
+      "file": "libllama-quantize-impl.so",
+      "expected": {
+        "bytes": 107608,
+        "sha256": "bd7b395d47baa66f75f260ce6da831ff784e718e6752c0a1c7510077989f0e45"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 107608,
+        "sha256": "bd7b395d47baa66f75f260ce6da831ff784e718e6752c0a1c7510077989f0e45",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-quantize-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184012,
+        "size": 107608,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646525055970
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184012,
+        "size": 107608,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646525055970
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184012,
+        "size": 107608,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646525055970
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184012,
+        "size": 107608,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646525055970
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184012,
+        "size": 107608,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646525055970
+      }
+    },
+    {
+      "file": "libllama-common.so",
+      "expected": {
+        "bytes": 7402064,
+        "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 7402064,
+        "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libllama-common.so.1",
+        "resolved_relative": "libllama-common.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1183999,
+        "size": 20,
+        "mode": 41471,
+        "mtime_ns": 1796765646312259428,
+        "ctime_ns": 1796765646312259428
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1183999,
+        "size": 20,
+        "mode": 41471,
+        "mtime_ns": 1796765646312259428,
+        "ctime_ns": 1796765646312259428
+      }
+    },
+    {
+      "file": "libllama-bench-impl.so",
+      "expected": {
+        "bytes": 491032,
+        "sha256": "3ef1c9a0800eaa928c83fe250c1e4232e009275bfa5841826916a7c65da6c9ff"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 491032,
+        "sha256": "3ef1c9a0800eaa928c83fe250c1e4232e009275bfa5841826916a7c65da6c9ff",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-bench-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184112,
+        "size": 491032,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646721425641
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184112,
+        "size": 491032,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646721425641
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184112,
+        "size": 491032,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646721425641
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184112,
+        "size": 491032,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646721425641
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184112,
+        "size": 491032,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646721425641
+      }
+    },
+    {
+      "file": "libggml-cpu-cannonlake.so",
+      "expected": {
+        "bytes": 1640576,
+        "sha256": "1b94070f092e4655ff905dd3417ec4623e9af4277a25021d697d50ab401c1400"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1640576,
+        "sha256": "1b94070f092e4655ff905dd3417ec4623e9af4277a25021d697d50ab401c1400",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-cannonlake.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184020,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646572247346
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184020,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646572247346
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184020,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646572247346
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184020,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646572247346
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184020,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646572247346
+      }
+    },
+    {
+      "file": "libmtmd.so.1.1.1",
+      "expected": {
+        "bytes": 3081360,
+        "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 3081360,
+        "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libmtmd.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      }
+    },
+    {
+      "file": "libllama-completion-impl.so",
+      "expected": {
+        "bytes": 150832,
+        "sha256": "9581b4aac8db5ea71335eb406054334c9b5e74a4e5978be42534dca4a380f342"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 150832,
+        "sha256": "9581b4aac8db5ea71335eb406054334c9b5e74a4e5978be42534dca4a380f342",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-completion-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184026,
+        "size": 150832,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646612580901
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184026,
+        "size": 150832,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646612580901
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184026,
+        "size": 150832,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646612580901
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184026,
+        "size": 150832,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646612580901
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184026,
+        "size": 150832,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646612580901
+      }
+    },
+    {
+      "file": "libllama-server-impl.so",
+      "expected": {
+        "bytes": 8315712,
+        "sha256": "e10905bed4cb8217e20182d349e2df22b49e4e211e0376097eead41d67c0301e"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 8315712,
+        "sha256": "e10905bed4cb8217e20182d349e2df22b49e4e211e0376097eead41d67c0301e",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-server-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184002,
+        "size": 8315712,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646396255525
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184002,
+        "size": 8315712,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646396255525
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184002,
+        "size": 8315712,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646396255525
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184002,
+        "size": 8315712,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646396255525
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184002,
+        "size": 8315712,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646396255525
+      }
+    },
+    {
+      "file": "libggml-cpu-icelake.so",
+      "expected": {
+        "bytes": 1660760,
+        "sha256": "b4e536ca2cf75e192a5dd6ff1114bd01422b458a35d06ea2a580ad03a356f7c1"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1660760,
+        "sha256": "b4e536ca2cf75e192a5dd6ff1114bd01422b458a35d06ea2a580ad03a356f7c1",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-icelake.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184024,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646604245860
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184024,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646604245860
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184024,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646604245860
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184024,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646604245860
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184024,
+        "size": 1660760,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646604245860
+      }
+    },
+    {
+      "file": "libllama-common.so.1.1.1",
+      "expected": {
+        "bytes": 7402064,
+        "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 7402064,
+        "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-common.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      }
+    },
+    {
+      "file": "libllama.so",
+      "expected": {
+        "bytes": 6103624,
+        "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 6103624,
+        "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libllama.so.1",
+        "resolved_relative": "libllama.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184030,
+        "size": 13,
+        "mode": 41471,
+        "mtime_ns": 1796765646628244744,
+        "ctime_ns": 1796765646628244744
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184030,
+        "size": 13,
+        "mode": 41471,
+        "mtime_ns": 1796765646628244744,
+        "ctime_ns": 1796765646628244744
+      }
+    },
+    {
+      "file": "libllama.so.1",
+      "expected": {
+        "bytes": 6103624,
+        "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 6103624,
+        "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libllama.so.1.1.1",
+        "resolved_relative": "libllama.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184007,
+        "size": 17,
+        "mode": 41471,
+        "mtime_ns": 1796765646504250507,
+        "ctime_ns": 1796765646504250507
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184007,
+        "size": 17,
+        "mode": 41471,
+        "mtime_ns": 1796765646504250507,
+        "ctime_ns": 1796765646504250507
+      }
+    },
+    {
+      "file": "libllama-common.so.1",
+      "expected": {
+        "bytes": 7402064,
+        "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 7402064,
+        "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libllama-common.so.1.1.1",
+        "resolved_relative": "libllama-common.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184031,
+        "size": 7402064,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646700241398
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184129,
+        "size": 24,
+        "mode": 41471,
+        "mtime_ns": 1796765646816143935,
+        "ctime_ns": 1796765646816143935
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184129,
+        "size": 24,
+        "mode": 41471,
+        "mtime_ns": 1796765646816143935,
+        "ctime_ns": 1796765646816143935
+      }
+    },
+    {
+      "file": "libggml-cpu-sapphirerapids.so",
+      "expected": {
+        "bytes": 1923040,
+        "sha256": "ffd6ab5657d05ebc7ea6bd45bf67b5b191f18745e18ef9bb179326cefe8598a8"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1923040,
+        "sha256": "ffd6ab5657d05ebc7ea6bd45bf67b5b191f18745e18ef9bb179326cefe8598a8",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-sapphirerapids.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184028,
+        "size": 1923040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646628244744
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184028,
+        "size": 1923040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646628244744
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184028,
+        "size": 1923040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646628244744
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184028,
+        "size": 1923040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646628244744
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184028,
+        "size": 1923040,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646628244744
+      }
+    },
+    {
+      "file": "libggml-cpu-zen4.so",
+      "expected": {
+        "bytes": 1660832,
+        "sha256": "0cd1a73f92eb164763fcaf4269bc8c89d1200e3c22a0502a3fc7e72b9107f14a"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1660832,
+        "sha256": "0cd1a73f92eb164763fcaf4269bc8c89d1200e3c22a0502a3fc7e72b9107f14a",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-zen4.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184011,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646520249762
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184011,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646520249762
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184011,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646520249762
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184011,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646520249762
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184011,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646520249762
+      }
+    },
+    {
+      "file": "libllama.so.1.1.1",
+      "expected": {
+        "bytes": 6103624,
+        "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 6103624,
+        "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1183998,
+        "size": 6103624,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646312259428
+      }
+    },
+    {
+      "file": "libggml-base.so",
+      "expected": {
+        "bytes": 951992,
+        "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 951992,
+        "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libggml-base.so.1",
+        "resolved_relative": "libggml-base.so.1.2.0"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184016,
+        "size": 951992,
+        "mode": 33261,
+        "mtime_ns": 1796760339000000000,
+        "ctime_ns": 1796765646544248647
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184003,
+        "size": 17,
+        "mode": 41471,
+        "mtime_ns": 1796765646396255525,
+        "ctime_ns": 1796765646396255525
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184003,
+        "size": 17,
+        "mode": 41471,
+        "mtime_ns": 1796765646396255525,
+        "ctime_ns": 1796765646396255525
+      }
+    },
+    {
+      "file": "libmtmd.so.1",
+      "expected": {
+        "bytes": 3081360,
+        "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 3081360,
+        "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": true,
+        "link_target": "libmtmd.so.1.1.1",
+        "resolved_relative": "libmtmd.so.1.1.1"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184126,
+        "size": 3081360,
+        "mode": 33261,
+        "mtime_ns": 1796760341000000000,
+        "ctime_ns": 1796765646808236379
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184018,
+        "size": 16,
+        "mode": 41471,
+        "mtime_ns": 1796765646556248089,
+        "ctime_ns": 1796765646556248089
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184018,
+        "size": 16,
+        "mode": 41471,
+        "mtime_ns": 1796765646556248089,
+        "ctime_ns": 1796765646556248089
+      }
+    },
+    {
+      "file": "libllama-cli-impl.so",
+      "expected": {
+        "bytes": 285744,
+        "sha256": "f64b22f559e1ca0aa37103798a657ff39cfa1e8547a07e96ee6fcfa697977fce"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 285744,
+        "sha256": "f64b22f559e1ca0aa37103798a657ff39cfa1e8547a07e96ee6fcfa697977fce",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-cli-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184022,
+        "size": 285744,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576421628
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184022,
+        "size": 285744,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576421628
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184022,
+        "size": 285744,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576421628
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184022,
+        "size": 285744,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576421628
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184022,
+        "size": 285744,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576421628
+      }
+    },
+    {
+      "file": "libggml-cpu-cooperlake.so",
+      "expected": {
+        "bytes": 1660832,
+        "sha256": "33f058a496f34135b578a1664561e6ab980874f14b3882e29369ae2c67615904"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1660832,
+        "sha256": "33f058a496f34135b578a1664561e6ab980874f14b3882e29369ae2c67615904",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-cooperlake.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184120,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646740239539
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184120,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646740239539
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184120,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646740239539
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184120,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646740239539
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184120,
+        "size": 1660832,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646740239539
+      }
+    },
+    {
+      "file": "libllama-fit-params-impl.so",
+      "expected": {
+        "bytes": 44304,
+        "sha256": "8de42a9ae7007a80369d3179fa8c3b4b046368de54aef5dfff4ea4a1ca2c9e52"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 44304,
+        "sha256": "8de42a9ae7007a80369d3179fa8c3b4b046368de54aef5dfff4ea4a1ca2c9e52",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-fit-params-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184118,
+        "size": 44304,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646730100381
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184118,
+        "size": 44304,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646730100381
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184118,
+        "size": 44304,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646730100381
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184118,
+        "size": 44304,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646730100381
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184118,
+        "size": 44304,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646730100381
+      }
+    },
+    {
+      "file": "libggml-cpu-alderlake.so",
+      "expected": {
+        "bytes": 1481656,
+        "sha256": "cb82f48dfd03a9fcf434ed798a20aeb98e1429a34e28762db9d45f114e1680d3"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1481656,
+        "sha256": "cb82f48dfd03a9fcf434ed798a20aeb98e1429a34e28762db9d45f114e1680d3",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-alderlake.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184001,
+        "size": 1481656,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646328258685
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184001,
+        "size": 1481656,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646328258685
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184001,
+        "size": 1481656,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646328258685
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184001,
+        "size": 1481656,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646328258685
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184001,
+        "size": 1481656,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646328258685
+      }
+    },
+    {
+      "file": "libllama-batched-bench-impl.so",
+      "expected": {
+        "bytes": 48904,
+        "sha256": "929ed97bc4373f18eb09ede1a6d6ded4aafa3657cdce7fd849b94e9e22ed4bb4"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 48904,
+        "sha256": "929ed97bc4373f18eb09ede1a6d6ded4aafa3657cdce7fd849b94e9e22ed4bb4",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libllama-batched-bench-impl.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184116,
+        "size": 48904,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646729188403
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184116,
+        "size": 48904,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646729188403
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184116,
+        "size": 48904,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646729188403
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184116,
+        "size": 48904,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646729188403
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184116,
+        "size": 48904,
+        "mode": 33261,
+        "mtime_ns": 1796760342000000000,
+        "ctime_ns": 1796765646729188403
+      }
+    },
+    {
+      "file": "libggml-cpu-skylakex.so",
+      "expected": {
+        "bytes": 1640576,
+        "sha256": "9630213a99658ab7b0d220075cbb374ef291bef0a475ead3dfb376940db9caee"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 1640576,
+        "sha256": "9630213a99658ab7b0d220075cbb374ef291bef0a475ead3dfb376940db9caee",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "libggml-cpu-skylakex.so"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184023,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646588246602
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184023,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646588246602
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184023,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646588246602
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184023,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646588246602
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184023,
+        "size": 1640576,
+        "mode": 33261,
+        "mtime_ns": 1796760340000000000,
+        "ctime_ns": 1796765646588246602
+      }
+    },
+    {
+      "file": "llama-server",
+      "expected": {
+        "bytes": 30840,
+        "sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c"
+      },
+      "status": "VERIFIED",
+      "observed": {
+        "bytes": 30840,
+        "sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+        "complete": true,
+        "hash_scope": "complete file"
+      },
+      "path": {
+        "symlink": false,
+        "link_target": null,
+        "resolved_relative": "llama-server"
+      },
+      "stat_before": {
+        "device": 65040,
+        "inode": 1184021,
+        "size": 30840,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576001059
+      },
+      "stat_after": {
+        "device": 65040,
+        "inode": 1184021,
+        "size": 30840,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576001059
+      },
+      "target_path_stat_after": {
+        "device": 65040,
+        "inode": 1184021,
+        "size": 30840,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576001059
+      },
+      "identity_stable": true,
+      "error": null,
+      "path_stat_before": {
+        "device": 65040,
+        "inode": 1184021,
+        "size": 30840,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576001059
+      },
+      "path_stat_after": {
+        "device": 65040,
+        "inode": 1184021,
+        "size": 30840,
+        "mode": 33261,
+        "mtime_ns": 1796760348000000000,
+        "ctime_ns": 1796765646576001059
+      }
+    }
+  ],
+  "errors": [],
+  "host": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "pid": 6,
+    "cpu_count": 9,
+    "resource_scope": "Current shared host observations, not guaranteed allocation or measured inference capacity",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "memory": {
+      "MemTotal": "10206444 kB",
+      "MemAvailable": "9330108 kB",
+      "SwapTotal": "0 kB",
+      "SwapFree": "0 kB"
+    },
+    "output_filesystem": {
+      "total_bytes": 20957446144,
+      "free_bytes": 3311230976,
+      "used_bytes": 16555696128
+    }
+  },
+  "scope": "Measured local listed files only; not remote attestation, evidence that a process loaded them, mathematical validation or a model invocation",
+  "inventory_scope": "Every declared record is checked; unlisted directory entries are not assessed",
+  "model_loaded_or_called": false,
+  "network_requests": 0,
+  "model_declaration": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f"
+  },
+  "declared_counts": {
+    "weights": 2,
+    "runtime": 39
+  },
+  "checker_sha256_after": "208d5137027ee84bb81d357633c9be0cf60f1a29cf01ea96f031e5e61a2689c0",
+  "source_unchanged": true,
+  "verified_counts": {
+    "weights": 2,
+    "runtime": 39
+  },
+  "finished_at_utc": "2026-12-08T22:47:52.482504+00:00",
+  "elapsed_seconds": 11.287819647001015
+}

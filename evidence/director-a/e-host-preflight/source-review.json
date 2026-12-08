@@ -1,0 +1,26 @@
+{
+  "schema": "scarlett.e-host-source-review/1",
+  "recorded_at_utc": "2026-12-08T22:46:59.254871+00:00",
+  "reviewer": "/root/e_batch_contract",
+  "kind": "Independent agent source review, not an executable test or external attestation",
+  "reviewed_sources": {
+    "harness/e_host_preflight/check.py": "208d5137027ee84bb81d357633c9be0cf60f1a29cf01ea96f031e5e61a2689c0",
+    "harness/e_host_preflight/README.md": "091e6ecabd8c3adcafc0f9a14dfe417232950b1621a5b1ff6320aee309a3327b"
+  },
+  "result": "No remaining source-review blocker reported",
+  "observations": [
+    "Both manifest byte pins and complete declared inventories are validated before listed binary files are opened.",
+    "Runtime alias targets are resolved beneath their root and opened without following raced path components.",
+    "The post-read resolved target is reopened under the pinned root descriptor; its recorded identity must equal the hashed descriptor.",
+    "Manifest path and descriptor identities are reconciled using no-follow opens.",
+    "Declared expectations, actual byte observations, prefix captures, and failures remain distinct."
+  ],
+  "qualification": "A simple atomic file replacement can already alter the old inode ctime and be rejected. No reproduced prior false acceptance is claimed by this source-only review. Any retained race reproduction is separate executable evidence.",
+  "excluded": [
+    "No model files opened or hashed by this reviewer",
+    "No runtime executable launched",
+    "No E inference",
+    "No calibration submission or grading key inspected",
+    "No source changes to approved supervisor"
+  ]
+}

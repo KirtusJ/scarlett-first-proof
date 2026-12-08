@@ -1,0 +1,124 @@
+{
+  "schema": "scarlett.e-host-launch-plan/1",
+  "status": "PROPOSED_NOT_A_RUNNABLE_LAUNCH",
+  "prepared_at_utc": "2026-12-08T22:42:20.590384+00:00",
+  "base_commit": "34be284912faa22b5fa079d19ab39534233a955d",
+  "approved_supervisor_commit": "91d7ef8a2d324baac6a3cccc7ef48ed9a8de5e00",
+  "lead_review_reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533414358",
+  "publication_policy_reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533171153",
+  "c_key_commitment": {
+    "experiment": "E",
+    "sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533406214",
+    "commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+    "inspection": "Public commitment metadata read; grading key and references not opened"
+  },
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "render_manifest_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+  "model_alias": "qwen2.5-7b-instruct-q4_k_m",
+  "b_settings": {
+    "state": "Measured proposal, not a committed reviewed freeze",
+    "reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533048864",
+    "context_tokens": 16384,
+    "max_generated_tokens_per_problem": 4096,
+    "temperature": 0,
+    "seed": 17,
+    "prompt_tokens": {
+      "prob-001": 2880,
+      "prob-002": 876,
+      "prob-003": 9985,
+      "prob-004": 774,
+      "prob-005": 888,
+      "prob-006": 357,
+      "prob-007": 1108,
+      "prob-008": 4624,
+      "prob-009": 2153,
+      "prob-010": 3112
+    },
+    "freeze_commit": null,
+    "preflight_source_sha256": null
+  },
+  "prospective_client_settings": {
+    "per_problem_timeout_seconds": 3600,
+    "socket_timeout_seconds": 3600,
+    "heartbeat_seconds": 5,
+    "max_response_bytes": 8388608,
+    "stream": false,
+    "reason": "Nonstreaming responses may remain silent through long prefill and generation; the socket timeout must not expire at the earlier 30-second transport default. Parent enforces the absolute deadline."
+  },
+  "resources": {
+    "cpu_affinity_proposal": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "concurrent_model_processes": 1,
+    "cache_control": "Use the reviewed B server settings; no cold-cache claim, hashing may warm cache",
+    "weights_directory": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models",
+    "runtime_directory": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081",
+    "file_mutation": "Existing B files are read only; no duplicate download or permissions change"
+  },
+  "expected_manifests": {
+    "weights": {
+      "path": "evidence/model-feasibility/qwen-7b-weight-download.json",
+      "sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb"
+    },
+    "runtime": {
+      "path": "evidence/model-feasibility/host-and-runtime.json",
+      "sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab"
+    }
+  },
+  "remaining_before_model_generation": [
+    "B committed and reviewed runtime/context freeze and raw preflight source",
+    "Lead release after D calibration package and C complete blind-grade commitment before any sign release",
+    "Review and integration of the separate host-preflight receipt/checker",
+    "Fresh successful host byte check immediately before owned server launch",
+    "Record exact server command/PID/start identity/health/props and bind the host receipt to the completed launch record"
+  ],
+  "model_calls": 0,
+  "limitations": [
+    "Resource plan is not throughput or completion evidence",
+    "File digests are not remote-model attestation",
+    "This plan is intentionally not accepted by the supervisor launch schema",
+    "Calibration prerequisites are tracked from lead instructions; no passed-calibration claim is made"
+  ],
+  "updated_at_utc": "2026-12-08T22:48:48.628854+00:00",
+  "supervisor_integration": {
+    "status": "MERGED_AT_APPROVED_HEAD",
+    "main_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+    "reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533544585"
+  },
+  "calibration_release_prerequisites": {
+    "lead_reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533544585",
+    "d_package": {
+      "status": "DELIVERED_FOR_REVIEW",
+      "commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+      "manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+      "mapping_commitment_sha256": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+      "reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533662278",
+      "inspection": "Public coordination metadata only; no calibration submissions or private mapping opened"
+    },
+    "c_complete_grade_commit": null,
+    "c_grades_required_before_sign_release": true,
+    "calibration_pass_claim": false
+  },
+  "local_render_preparation": {
+    "receipt": "render-preparation.json",
+    "sha256": "0fd7d368ca3b1cda282d8f22c8e86a5eb7d8f59fdd5edd4381e669136e021db8",
+    "render_manifest_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+    "model_calls": 0
+  },
+  "preparation_host_observation": {
+    "run_id": "2f1f5aa4-300b-4585-9975-267b63badae5",
+    "path": "host-observation-01/run.json",
+    "sha256": "baa29d27aca0aa26765dc8ad7fbd447123b9c57f9dcf8ee6607fba79f778cf86",
+    "status": "VERIFIED",
+    "verified_counts": {
+      "weights": 2,
+      "runtime": 39
+    },
+    "is_launch_time_attestation": false,
+    "refresh_required_before_owned_launch": true
+  }
+}

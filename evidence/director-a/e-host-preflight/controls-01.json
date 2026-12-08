@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 2.993515980999291,
+  "source_sha256": {
+    "check.py": "9b0a85c5c643f0c6ea8c26d0d9bd6cebe978494ff45efea6d68c5ff8e7845dc1",
+    "test_check.py": "f479b23365b162184e70602711aea5d631819520c27e00841810426f504ec498"
+  },
+  "sources_unchanged": true,
+  "stdout_path": "/tmp/director-a-e-host-controls-1.stdout",
+  "stderr_path": "/tmp/director-a-e-host-controls-1.stderr"
+}

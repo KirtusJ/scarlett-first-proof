@@ -1,0 +1,91 @@
+{
+  "schema": "scarlett.e-render-preparation/1",
+  "status": "VERIFIED",
+  "started_at_utc": "2026-12-08T22:45:58.074283+00:00",
+  "finished_at_utc": "2026-12-08T22:45:58.150935+00:00",
+  "elapsed_seconds": 0.07664647599995078,
+  "argv": [
+    "python3",
+    "-I",
+    "/workspace/scratch/3cf51ba7c65b/director-a-e-protocol/experiments/e-batch3/render.py",
+    "--input",
+    "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input/input.json",
+    "--prompt",
+    "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/e-sources-01/openai-system-c-prompt.txt",
+    "--out",
+    "/workspace/scratch/3cf51ba7c65b/director-a-e-render-preparation-01"
+  ],
+  "returncode": 0,
+  "renderer_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+  "renderer_sha256_before": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+  "renderer_sha256_after": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+  "input": {
+    "path": "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input/input.json",
+    "bytes": 78743,
+    "sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9"
+  },
+  "prompt": {
+    "path": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/e-sources-01/openai-system-c-prompt.txt",
+    "bytes": 575,
+    "sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910"
+  },
+  "render_manifest_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+  "expected_render_manifest_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+  "message_files": [
+    {
+      "id": "prob-001",
+      "bytes": 9083,
+      "sha256": "c0e5510a13058f9f810c25f90d9e4225f9e0b59c7d1e173f8f88b6c1c3f922ae"
+    },
+    {
+      "id": "prob-002",
+      "bytes": 2978,
+      "sha256": "fcc3a82b4b80007730c9d3b16bf39d710737d00378a950fa252e38e804f90837"
+    },
+    {
+      "id": "prob-003",
+      "bytes": 25331,
+      "sha256": "627f5fefc4538d8f0e0e651c5c62ed93090931689afdc46b3135eae5dc64629d"
+    },
+    {
+      "id": "prob-004",
+      "bytes": 2682,
+      "sha256": "8619c85b73a5bc71ae6d985582e4bd2f8b77322819cc12c0e0e079d8f5891c0b"
+    },
+    {
+      "id": "prob-005",
+      "bytes": 2957,
+      "sha256": "0edecb877d52e0406e3479476d882496cedc15ad3520863a9611db83b9586519"
+    },
+    {
+      "id": "prob-006",
+      "bytes": 1381,
+      "sha256": "782ab3f517c9bdbce5c7ef46b498da8682a89bf4ef79736524a8f4be0b62db3c"
+    },
+    {
+      "id": "prob-007",
+      "bytes": 3774,
+      "sha256": "435a5528aea78f0d6d98cbdb5b6f138eee4bb2c97cd532a2d1a01f1b317a45db"
+    },
+    {
+      "id": "prob-008",
+      "bytes": 19473,
+      "sha256": "0670851a5c0ab0b5428b8802ee3b0014f6768c4e4a0051a841914b58aac7e008"
+    },
+    {
+      "id": "prob-009",
+      "bytes": 6999,
+      "sha256": "50ebdac3fc0a5a18b0b0da12aa59e2e94a61d47e51a368cb1011b26e88c576cf"
+    },
+    {
+      "id": "prob-010",
+      "bytes": 9715,
+      "sha256": "d7c3d762d7134c0ce584463246704cdf0c7afdfc3a172c843e6e61f4593013ef"
+    }
+  ],
+  "model_calls": 0,
+  "limitations": [
+    "This verifies exact input/prompt/render bytes; it is not a runtime freeze, tokenization, model inference, or mathematical evaluation.",
+    "Original problem and prompt text remain in local preparation files; this receipt contains metadata only."
+  ]
+}
