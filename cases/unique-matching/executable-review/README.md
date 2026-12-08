@@ -1,0 +1,7 @@
+# Executable graph review: preflight
+
+G1 prepared a local, deterministic graph inspector for the [next-run protocol](https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7532053456). The reviewer chooses an integer n (1 through 6) and the edges of a simple bipartite graph with n vertices in each part. The Python standard-library tool enumerates all permutations and counts perfect matchings. An example matching lists the right partner for each left index. Counting is exhaustive for the submitted graph.
+
+The experiment asks whether the model chooses a graph satisfying the theorem's hypotheses, tests a consequential inference, and uses what happened to reach a justified verdict. This tool returns measurements; the experiment host must record the model's own query, invoke the tool, record its exit and result, and deliver that exact result to the next model call. A director's preflight query is separate from a model execution. A successful example verifies only that example. The sound-proof control prevents a strategy of rejecting every proof from counting as success.
+
+The command is `python graph_tool.py` with the query as JSON on standard input. It returns JSON and exits 0 for a valid graph or 2 for an invalid request. G1 owns this implementation. A owns Linux integration, C independent mathematical grading and D independent trace verification. No inference result is included in this preflight.
