@@ -1,0 +1,210 @@
+{
+  "source_git_blob_z1": "0ba75540abc0417fd3906afdd83cb1870a7a6bdf",
+  "source_git_blob_baseline": "7b63d3c96bca29b08f57888ebf451db54d7a76f3",
+  "rows": [
+    {
+      "length": 2,
+      "pairings": 1,
+      "smoothing_admitted_structurally": 1,
+      "forest_admitted_structurally": 1
+    },
+    {
+      "length": 4,
+      "pairings": 3,
+      "smoothing_admitted_structurally": 3,
+      "forest_admitted_structurally": 3
+    },
+    {
+      "length": 6,
+      "pairings": 15,
+      "smoothing_admitted_structurally": 14,
+      "forest_admitted_structurally": 14,
+      "different_syntax_equivalent": 3
+    },
+    {
+      "length": 8,
+      "pairings": 105,
+      "smoothing_admitted_structurally": 82,
+      "forest_admitted_structurally": 82,
+      "different_syntax_equivalent": 36
+    },
+    {
+      "length": 10,
+      "pairings": 945,
+      "smoothing_admitted_structurally": 547,
+      "forest_admitted_structurally": 547,
+      "different_syntax_equivalent": 340
+    },
+    {
+      "length": 12,
+      "pairings": 10395,
+      "smoothing_admitted_structurally": 3958,
+      "forest_admitted_structurally": 3958,
+      "different_syntax_equivalent": 2979
+    }
+  ],
+  "word_counts": [
+    {
+      "length": 2,
+      "all": 1,
+      "rank_at_most_3": 1,
+      "additional": 0
+    },
+    {
+      "length": 4,
+      "all": 4,
+      "rank_at_most_3": 4,
+      "additional": 0
+    },
+    {
+      "length": 6,
+      "all": 28,
+      "rank_at_most_3": 28,
+      "additional": 0
+    },
+    {
+      "length": 8,
+      "all": 302,
+      "rank_at_most_3": 288,
+      "additional": 14
+    },
+    {
+      "length": 10,
+      "all": 4228,
+      "rank_at_most_3": 3543,
+      "additional": 685
+    }
+  ],
+  "witnesses": [
+    {
+      "word": "aAAaaAAaaA",
+      "rank": 1,
+      "cells": [
+        7,
+        9,
+        4,
+        0,
+        0
+      ],
+      "euler": 2
+    },
+    {
+      "word": "aAAaaAbBaA",
+      "rank": 2,
+      "cells": [
+        5,
+        6,
+        3,
+        0,
+        0
+      ],
+      "euler": 2
+    },
+    {
+      "word": "aAbBaAbBaA",
+      "rank": 2,
+      "cells": [
+        7,
+        9,
+        4,
+        0,
+        0
+      ],
+      "euler": 2
+    },
+    {
+      "word": "aAbBaAAaaA",
+      "rank": 2,
+      "cells": [
+        5,
+        6,
+        3,
+        0,
+        0
+      ],
+      "euler": 2
+    },
+    {
+      "word": "aAbBaABbaA",
+      "rank": 2,
+      "cells": [
+        5,
+        6,
+        3,
+        0,
+        0
+      ],
+      "euler": 2
+    },
+    {
+      "word": "aAbBaAcCaA",
+      "rank": 3,
+      "cells": [
+        5,
+        6,
+        3,
+        0,
+        0
+      ],
+      "euler": 2
+    }
+  ],
+  "structural_mismatches": [],
+  "literal_source_cases": 341,
+  "literal_source_mismatches": [],
+  "out_of_domain_raw_calls": [
+    {
+      "word": "",
+      "returned": true,
+      "counts": {
+        "0": 1
+      },
+      "euler": 1
+    },
+    {
+      "word": "11",
+      "returned": true,
+      "counts": {
+        "0": 1
+      },
+      "euler": 1
+    },
+    {
+      "word": "!!",
+      "returned": true,
+      "counts": {
+        "0": 1
+      },
+      "euler": 1
+    },
+    {
+      "word": "aAaA",
+      "returned": true,
+      "counts": {
+        "0": 2,
+        "1": 1
+      },
+      "euler": 1
+    },
+    {
+      "word": "aa",
+      "returned": true,
+      "counts": {},
+      "euler": 0
+    },
+    {
+      "word": "a",
+      "returned": true,
+      "counts": {},
+      "euler": 0
+    },
+    {
+      "word": "aABbA",
+      "returned": true,
+      "counts": {},
+      "euler": 0
+    }
+  ],
+  "elapsed_seconds": 1.647126,
+  "scope": "all endpoint pairings through 12 endpoints, parity closure of symbolic smoothing vs forest conditions; literal-source counts checked through 8 endpoints plus six length-10 witnesses; no geometric theorem or model inference"
+}
