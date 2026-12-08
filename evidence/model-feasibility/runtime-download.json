@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13081/llama-b13081-bin-ubuntu-x64.tar.gz",
+  "http_status": 200,
+  "archive_bytes": 23838663,
+  "sha256": "206fcd594b62718b1d28743e7b1d7a3a410adf82ada73dbc3b24bcf11328fffd",
+  "expected_sha256": "206fcd594b62718b1d28743e7b1d7a3a410adf82ada73dbc3b24bcf11328fffd",
+  "observed": "fresh root download, full digest verified; source release API supplied expected digest",
+  "download_verify_extract_seconds": 9.470989952999844
+}

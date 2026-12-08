@@ -1,0 +1,187 @@
+{
+  "schema": "director-b-model-feasibility-manifest/1",
+  "base_commit": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
+  "scope": "new B-owned source and evidence only; model weights and runtime binaries are external pinned downloads",
+  "files": {
+    "docs/model-feasibility/EXECUTABLE_REVIEW_BUDGET.md": {
+      "bytes": 2767,
+      "sha256": "abb8a207a8fa91862c22f9a7c30901b61ef7e1d116a455611b2585ddf7dd90d9"
+    },
+    "docs/model-feasibility/README.md": {
+      "bytes": 14692,
+      "sha256": "bfab7f96e6370911362ae8ce1e0159b8888a4244781f8f326d8d69e49fee8a59"
+    },
+    "docs/model-feasibility/REVIEW.md": {
+      "bytes": 1416,
+      "sha256": "1dce972cce11813a4db7784eb8f07defca877c5d41834edd265157439fb155e7"
+    },
+    "evidence/model-feasibility/audit.py": {
+      "bytes": 4107,
+      "sha256": "38615fd17fb923d942745dfc6f48815b46837955c579a7a91446b830dc1e6102"
+    },
+    "evidence/model-feasibility/audit.txt": {
+      "bytes": 389,
+      "sha256": "c06532d249c6e34b27211999eb2691aa4ecbd6bd531aeb6d7803777917bfc49c"
+    },
+    "evidence/model-feasibility/executable-review-budget.json": {
+      "bytes": 3166,
+      "sha256": "1ba6ccd6a38ff062e0b5c54b626afe21d8efb5709b1f4381d77522c18dfd2b33"
+    },
+    "evidence/model-feasibility/host-and-runtime.json": {
+      "bytes": 8937,
+      "sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab"
+    },
+    "evidence/model-feasibility/license-source-observations.json": {
+      "bytes": 1624,
+      "sha256": "98cbbb7b2a4e25f024a27985fcc8698f728e56809ef6123d2456ea2037e7d49c"
+    },
+    "evidence/model-feasibility/llama-server-help.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/model-feasibility/llama-server-help.stdout.txt": {
+      "bytes": 64006,
+      "sha256": "d56492216fc0c9d191325276436941a8e2e19345f655f37698f7b8a1c74498bf"
+    },
+    "evidence/model-feasibility/llama-server-version.stderr.txt": {
+      "bytes": 90,
+      "sha256": "a4bba38f6c4ad41f11f7fe9ccceafd630e9112777fc1267038c87250908f092c"
+    },
+    "evidence/model-feasibility/llama-server-version.stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/model-feasibility/model-source-observations.json": {
+      "bytes": 3883,
+      "sha256": "16e3fac88c747d26579786953f6f75eaf31b3e58c951fa9d369e7b76e4fc9a55"
+    },
+    "evidence/model-feasibility/probe-executions.json": {
+      "bytes": 2751,
+      "sha256": "8ae8c1503a10c43e1e39b0ca479361e37e20eea579ec1060d887c5ec2f931410"
+    },
+    "evidence/model-feasibility/probe-plan.json": {
+      "bytes": 1719,
+      "sha256": "86f9ca1b0a08ade32348dac22739fcf40bb55de1d66f4ea348d5f15078b5d782"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/answer.txt": {
+      "bytes": 322,
+      "sha256": "b22f4d6f38ecd5d8f2fd98d4fda0fa3a900661153ad100270a096c9a56630fb4"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/health.json": {
+      "bytes": 15,
+      "sha256": "a29ee2b15c494311c52521766e44af56a3ad2248e7a8ab465e5206463c13d288"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/probe-plan.json": {
+      "bytes": 1719,
+      "sha256": "86f9ca1b0a08ade32348dac22739fcf40bb55de1d66f4ea348d5f15078b5d782"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/process-samples.json": {
+      "bytes": 25607,
+      "sha256": "dfb76ca0826c04ddc1e9f509923c3f658c8d614ce060e9464b433fc131c3c372"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/request.json": {
+      "bytes": 359,
+      "sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/response-chunks.json": {
+      "bytes": 25101,
+      "sha256": "f6a372fbe6c34d562d47d751d9476972d356348b6a899124c2a902b3b7a02884"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/response.sse": {
+      "bytes": 18012,
+      "sha256": "fd1de12bd0bd45eb659f98ae97ebcc2ece17ed29b60342ed8df9a1b0e80f2a6c"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/result.json": {
+      "bytes": 3632,
+      "sha256": "24e29478064d996d97e4db2ec09e5cbe78ff9337b364c567224da82e3caa41bd"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/server-props.json": {
+      "bytes": 4621,
+      "sha256": "c6839a65548d3b62dc589611d3d1f432e93db75607bc24ae32b5e1107db2cba6"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/server.stderr.txt": {
+      "bytes": 2006,
+      "sha256": "7034e1b3d0035ea33772127e015eb7a5d89345904fdfe7a0dfe2e3236df4b23f"
+    },
+    "evidence/model-feasibility/qwen-1_5b-cpu-01/server.stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/model-feasibility/qwen-1_5b-hub-metadata.json": {
+      "bytes": 1667,
+      "sha256": "5a3a5893e619b9808cef51c6d0af070ff56864d94e0ee4ef30d845b3aa178bde"
+    },
+    "evidence/model-feasibility/qwen-1_5b-weight-download.json": {
+      "bytes": 632,
+      "sha256": "6b39cb61f2b6480f8ca5240410046b56cfe1d2654ca26f1b3f9cd3c4f822c64b"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/answer.txt": {
+      "bytes": 381,
+      "sha256": "a1acdc9347e1e2007bb9fbb0ed1f1bcd8757363461453ad9bd33e763070c72a8"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/health.json": {
+      "bytes": 15,
+      "sha256": "a29ee2b15c494311c52521766e44af56a3ad2248e7a8ab465e5206463c13d288"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/probe-plan.json": {
+      "bytes": 1719,
+      "sha256": "86f9ca1b0a08ade32348dac22739fcf40bb55de1d66f4ea348d5f15078b5d782"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/process-samples.json": {
+      "bytes": 100748,
+      "sha256": "144e340db7255eb7c36de4acc898ddc20d6a9b7c7fea93886c8abd518af37e3a"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/request.json": {
+      "bytes": 357,
+      "sha256": "6351466c34c38a430a5fe060c9d502cdbc8309bbf8ae00580dd2653490d389dc"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/response-chunks.json": {
+      "bytes": 29742,
+      "sha256": "2d1e17bf14ff5e734d4adb4e88ef88187921a66e331819f2aa860ff94791224f"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/response.sse": {
+      "bytes": 21288,
+      "sha256": "af40b970513351ebd02b2f3ce2a82cf8151a81a5a4e281c070734b0a0312e607"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/result.json": {
+      "bytes": 3853,
+      "sha256": "da633e9529d1148993403b6a72e0f4fbe23aa522e4ed52c8ea40483c109639c2"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/server-props.json": {
+      "bytes": 4632,
+      "sha256": "7f70bc098a15d2ac12e0251d441bf61126906fe38bc3b5b8685640ce5e838a77"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/server.stderr.txt": {
+      "bytes": 2019,
+      "sha256": "b15c3a6cc81209a0300f4ea0a7ae7a6b08e314f8762f73374a6e25733c7904e7"
+    },
+    "evidence/model-feasibility/qwen-7b-cpu-01/server.stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/model-feasibility/qwen-7b-hub-metadata.json": {
+      "bytes": 1962,
+      "sha256": "3803286388fed33f007df2b3c7c4c96709837c8fe96def81b5a50ec68f563551"
+    },
+    "evidence/model-feasibility/qwen-7b-weight-download.json": {
+      "bytes": 1176,
+      "sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb"
+    },
+    "evidence/model-feasibility/run_probe.py": {
+      "bytes": 10607,
+      "sha256": "721e2b5bbf4fce2759f89035562f1c10eb14af8608478d945116b74038451435"
+    },
+    "evidence/model-feasibility/runtime-download.json": {
+      "bytes": 493,
+      "sha256": "24c8c03a8954041129b4a43653f829d5df7dddc7ec969072468053d3d64ac789"
+    },
+    "evidence/model-feasibility/runtime-release-metadata.json": {
+      "bytes": 2278,
+      "sha256": "654a786be4c5bf22aa49f3e79da2ed27defdf95d17ce7712a65a08d73edc1b66"
+    },
+    "evidence/model-feasibility/summary.json": {
+      "bytes": 2158,
+      "sha256": "f180b9b0a6afbd0e9530e89632d6191e2f7a73db78bb4e1d03380ea9414c21df"
+    }
+  }
+}

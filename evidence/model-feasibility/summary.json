@@ -1,0 +1,56 @@
+{
+  "scope": "Two single synthetic local observations, not proof-quality or matched-throughput inference",
+  "base_commit": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
+  "models": [
+    {
+      "label": "qwen-1_5b",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "weight_bytes": 1117320736,
+      "server_ready_seconds": 4.056395587000225,
+      "first_content_delta_seconds": 0.5523070330000337,
+      "request_wall_seconds": 4.357792828000129,
+      "usage": {
+        "completion_tokens": 65,
+        "prompt_tokens": 41,
+        "total_tokens": 106,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "runtime_reported_generation_tokens_per_second": 16.80451621373244,
+      "completion_tokens_divided_by_request_wall_seconds": 14.915807741560236,
+      "sampled_peak_rss_kib": 1838920,
+      "sampled_peak_rss_gib": 1.7537307739257812,
+      "finish_reason": "stop",
+      "server_exit_code": 0
+    },
+    {
+      "label": "qwen-7b",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+      "weight_bytes": 4683073632,
+      "server_ready_seconds": 11.098476338000182,
+      "first_content_delta_seconds": 2.6219103249995896,
+      "request_wall_seconds": 22.247996252999656,
+      "usage": {
+        "completion_tokens": 78,
+        "prompt_tokens": 41,
+        "total_tokens": 119,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "runtime_reported_generation_tokens_per_second": 3.923398347780526,
+      "completion_tokens_divided_by_request_wall_seconds": 3.5059337080517263,
+      "sampled_peak_rss_kib": 7746432,
+      "sampled_peak_rss_gib": 7.3875732421875,
+      "finish_reason": "stop",
+      "server_exit_code": 0
+    }
+  ],
+  "source_reference": "model-source-observations.json",
+  "runtime_reference": "runtime-release-metadata.json",
+  "measurement_plan": "probe-plan.json",
+  "observations_are": "Director B hosted executions; source/licensing checks delegated and parent read back; no independent external certification"
+}

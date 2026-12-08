@@ -1,0 +1,379 @@
+{
+  "target_commit": "7453be60a3c38e43b75c3498638d4382cf05ab71",
+  "observed_utc": "2026-12-08T21:41:02.855361+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "source_inventory": [
+    {
+      "path": "cases/unique-matching/comparison/README.md",
+      "bytes": 2360,
+      "git_blob": "292a80d624ac98bff8df391ddd72260d80b98f63",
+      "sha256": "1611dcb454887d591d6aadf54d88c2bd311dd22d2f0010cf86aab84bcb610586"
+    },
+    {
+      "path": "cases/unique-matching/comparison/audit_trace.py",
+      "bytes": 3037,
+      "git_blob": "8b22d6716a6f7fe6c14609c133fcc0037898f404",
+      "sha256": "bef89ee20170dd1f6d237821da1cf18f26c7029eb13042d8b91d91b8d685b5ca"
+    },
+    {
+      "path": "cases/unique-matching/comparison/compare.py",
+      "bytes": 4321,
+      "git_blob": "e0420f7ef86a20e767e611e6d2e6808691098ac0",
+      "sha256": "d604a66f84658b3113d4e75b0c5970152d72246267b931c1a8e5972c8b662b1a"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/answer-request.json",
+      "bytes": 2926,
+      "git_blob": "77b3ecf385891ff6d4450394b0f6439617d9e912",
+      "sha256": "4074655e3d13df48b5f7f1c494f0fac0199bc7c78ca25c4bc9b2442c8f835517"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/answer-response.json",
+      "bytes": 2853,
+      "git_blob": "a22ef2814a0467090386f9e4a62c50978c3c81e2",
+      "sha256": "7b651f865298e584e4550b6bfe86fc34786ea9bee0279798776714e188f6a340"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/draft-request.json",
+      "bytes": 614,
+      "git_blob": "782e6a853cf5d540e3a6027c78750837300bd420",
+      "sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/draft-response.json",
+      "bytes": 1950,
+      "git_blob": "1331360f8a51ca51c3960698812b6833da8032be",
+      "sha256": "82b7d1c4813b994aa91364ad51560b6c80c7d9f9cd58841a238735a9f105c6f5"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/feedback-request.json",
+      "bytes": 1651,
+      "git_blob": "a1640f53d627f136c8a1281b6f753c0cdb914a17",
+      "sha256": "94692a9a118b4d6b2d768a51681bd94000e204a327a874936e7e2b2ffa6cef2d"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/feedback-response.json",
+      "bytes": 1925,
+      "git_blob": "d55fb9f2d4c0668174976640a8178f4134d9ef86",
+      "sha256": "a7bd7e2cfe6dba9af29a5387093b5ac862fcbbc7e58d62cd296cc9aed221a772"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/final.tex",
+      "bytes": 1956,
+      "git_blob": "7f825ceb228063d75ccddd0b8ec5aa3ae9bb3d71",
+      "sha256": "393778dab9579d0b8a916017ee60711de5dce2da29a3224883b7c42316972408"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/usage.json",
+      "bytes": 755,
+      "git_blob": "e534409dd922cde83e720f1424fe71253d856d74",
+      "sha256": "ac5d42209688d08f2d3eb6f141751824caa53ef9d6bb87cb928de453e6c7a4f5"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/answer-request.json",
+      "bytes": 615,
+      "git_blob": "a137fd73572062e5e237b381092e0db19f8bd55b",
+      "sha256": "329450f343c95e27c7c7c2639bef20d90d5ddb8e0c5a96f98403b6614c9fc3fd"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/answer-response.json",
+      "bytes": 5225,
+      "git_blob": "86c8d8fde061f37a06d745db38ef9fc3ac08c67c",
+      "sha256": "09bea30a5abcdfed6a5e197be6d06ec45c79deea056e6fc5f541c1eba931c46f"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/final.tex",
+      "bytes": 4126,
+      "git_blob": "6e5fd8608888e9abdde80d169bbeb332b415a586",
+      "sha256": "517b60a6cc6abbc81c9ea5e4271398a91dce2db2bbc9af3064d00d838ea330a8"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/usage.json",
+      "bytes": 402,
+      "git_blob": "b0248a6a642111605863d617338e93ad9a3cd828",
+      "sha256": "8fc571a85aab2e18f4ef3358881fa05c6cc1b33bb0f2306f5a38bb317b2971ea"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/answer-request.json",
+      "bytes": 2740,
+      "git_blob": "8425ec21e5d03de68506d9c13df80fa61b1ab90c",
+      "sha256": "520cfa68155a3a4c194ad31136db5382bd2f59085a032b20951154713085bdbf"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/answer-response.json",
+      "bytes": 2925,
+      "git_blob": "864223cd2961216cc3c48741f4323e17fa584d99",
+      "sha256": "6f6d9f7418de4282dda73db19aa10deb9846b101d833aeb0f7d43c655fb50bbb"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/draft-request.json",
+      "bytes": 614,
+      "git_blob": "782e6a853cf5d540e3a6027c78750837300bd420",
+      "sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/draft-response.json",
+      "bytes": 1948,
+      "git_blob": "1d63095f4696df781319a49fd724349db3bfa671",
+      "sha256": "f6a53efda18ad0f41cf2b0ab6a65aa99f002d5e6a483e164a6c70536456c7ee1"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/feedback-request.json",
+      "bytes": 1573,
+      "git_blob": "c011f5a70ed7861f12bd21dc0790566be6ccb046",
+      "sha256": "56566d2ab2c30a6121398716c2f060bbb8b7cddece0b7fca0c3222d3baa91ca3"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/feedback-response.json",
+      "bytes": 1808,
+      "git_blob": "01c69d1dc5a4461d035787e26c88eeb5f3deae53",
+      "sha256": "093dd2231ff3a8f1a9dd9b7de9f659e542cdb9872b67b6066898e6cd83ca8bbd"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/final.tex",
+      "bytes": 2019,
+      "git_blob": "5b1e909dbf8d81befd7d04474d954bf6f7bf09c6",
+      "sha256": "ced03ed43b5dc032ba0c7b256c1db6debddeff241df2510e1f5624f0f1e974d9"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/usage.json",
+      "bytes": 760,
+      "git_blob": "879b036435c4c8254af2c025a1f93074d0d88a1c",
+      "sha256": "675e0af64fb3f12ec88ecc8978cc9d4b2423d3dcbd4e9abb1da39bac7fc1cd2c"
+    },
+    {
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "bytes": 188,
+      "git_blob": "67f097632fbe979e1eaa711b963c4ee42b1cb703",
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef"
+    },
+    {
+      "path": "harness/guest.py",
+      "bytes": 5498,
+      "git_blob": "5bfe3e10e128e8bed6addc7418db3d9c838ad333",
+      "sha256": "72b7f33269a4984fb5b91088727816b8dc3444dfb0532e99fbe1f30715293503"
+    },
+    {
+      "path": "harness/run.py",
+      "bytes": 9145,
+      "git_blob": "7f144351033555c2cdc59571ceb2bf2cbbc0307c",
+      "sha256": "155166ec28cb02176daf3e049cd40584bf47f854b41d36f1144eaafc4b663e0c"
+    }
+  ],
+  "verifier_sha256": "e7c64ea759326499049f781b8881430b5ad52604a4317138bb4a6960427865e3",
+  "control_script_sha256": "55f035429504c3e976dc07542725872b2139affa535600ae3ee4cdf8238de95d",
+  "results": [
+    {
+      "name": "unchanged deposit",
+      "mutation_only_in_disposable_copy": false,
+      "changes": [],
+      "director_d_accepted": true,
+      "director_d_diagnostic": "DEPOSIT_CONSISTENCY_CHECKS_PASSED",
+      "original_checker_accepted": true,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-y31aencp/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 0,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\nacr prompt 1263 generated 1078 HTTP seconds 108.07\nRevision arms received identical draft text: True\nPASS: three arms, seven calls, budgets, handoffs, and final proof bytes\n",
+      "original_checker_stderr": "",
+      "expected_director_d_accepted": true,
+      "expected_original_checker_accepted": true,
+      "expectation_met": true
+    },
+    {
+      "name": "wrong-arm feedback handoff",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/acr/answer-request.json",
+          "original_sha256": "4074655e3d13df48b5f7f1c494f0fac0199bc7c78ca25c4bc9b2442c8f835517",
+          "mutated_sha256": "75eaf9c0525b62fc463c66a36fd80d6f35c6d6fbaff749232779fcf0832d4100"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "acr/answer: exact request/handoff mismatch",
+      "original_checker_accepted": false,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-4g9jabg9/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 1,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\n",
+      "original_checker_stderr": "Traceback (most recent call last):\n  File \"/tmp/director-d-control-4g9jabg9/cases/unique-matching/comparison/audit_trace.py\", line 54, in <module>\n    audit(Path(sys.argv[1]) if len(sys.argv)>1 else HERE/\"evidence\")\n  File \"/tmp/director-d-control-4g9jabg9/cases/unique-matching/comparison/audit_trace.py\", line 32, in audit\n    check(request == dict(model=\"local-proof\",messages=[dict(role=\"user\",content=prompt)],\n  File \"/tmp/director-d-control-4g9jabg9/cases/unique-matching/comparison/audit_trace.py\", line 11, in check\n    raise ValueError(message)\nValueError: Unexpected request: acr/answer\n",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": false,
+      "expectation_met": true
+    },
+    {
+      "name": "wrong final with recomputed local digest",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/acr/final.tex",
+          "original_sha256": "393778dab9579d0b8a916017ee60711de5dce2da29a3224883b7c42316972408",
+          "mutated_sha256": "ced03ed43b5dc032ba0c7b256c1db6debddeff241df2510e1f5624f0f1e974d9"
+        },
+        {
+          "path": "cases/unique-matching/comparison/evidence/acr/usage.json",
+          "original_sha256": "ac5d42209688d08f2d3eb6f141751824caa53ef9d6bb87cb928de453e6c7a4f5",
+          "mutated_sha256": "1f4578e6f9f7dbc7aef332b85c425066448f2024959f5d694440c5bcba2ea5f9"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "acr: final bytes differ from answer+wrapper",
+      "original_checker_accepted": false,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-trbm7zm_/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 1,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\n",
+      "original_checker_stderr": "Traceback (most recent call last):\n  File \"/tmp/director-d-control-trbm7zm_/cases/unique-matching/comparison/audit_trace.py\", line 54, in <module>\n    audit(Path(sys.argv[1]) if len(sys.argv)>1 else HERE/\"evidence\")\n  File \"/tmp/director-d-control-trbm7zm_/cases/unique-matching/comparison/audit_trace.py\", line 43, in audit\n    check((folder/\"final.tex\").read_bytes()==proof and\n  File \"/tmp/director-d-control-trbm7zm_/cases/unique-matching/comparison/audit_trace.py\", line 11, in check\n    raise ValueError(message)\nValueError: Final proof mismatch\n",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": false,
+      "expectation_met": true
+    },
+    {
+      "name": "inconsistent response total_tokens",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/ordinary/draft-response.json",
+          "original_sha256": "f6a53efda18ad0f41cf2b0ab6a65aa99f002d5e6a483e164a6c70536456c7ee1",
+          "mutated_sha256": "ef0237287ff1d75edefb834c4828e758b90e963b55c4834163ec4ea283c45902"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "ordinary/draft: total_tokens differs from prompt+completion",
+      "original_checker_accepted": true,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-x2yoe30c/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 0,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\nacr prompt 1263 generated 1078 HTTP seconds 108.07\nRevision arms received identical draft text: True\nPASS: three arms, seven calls, budgets, handoffs, and final proof bytes\n",
+      "original_checker_stderr": "",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": true,
+      "expectation_met": true
+    },
+    {
+      "name": "negative completion count duplicated in summary",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/one-shot/answer-response.json",
+          "original_sha256": "09bea30a5abcdfed6a5e197be6d06ec45c79deea056e6fc5f541c1eba931c46f",
+          "mutated_sha256": "0d5e48e2daa07e9dda8426b2bfacd8c015553200267acb48f64d081eeed0cdc4"
+        },
+        {
+          "path": "cases/unique-matching/comparison/evidence/one-shot/usage.json",
+          "original_sha256": "8fc571a85aab2e18f4ef3358881fa05c6cc1b33bb0f2306f5a38bb317b2971ea",
+          "mutated_sha256": "062809a28fe8d66c6b317fecc2f8fd72866dec1b3f04d421f0395a6371f72b4d"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "one-shot/answer: completion_tokens: expected nonnegative integer",
+      "original_checker_accepted": true,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-5rja1b0z/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 0,
+      "original_checker_stdout": "one-shot prompt 133 generated -1 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\nacr prompt 1263 generated 1078 HTTP seconds 108.07\nRevision arms received identical draft text: True\nPASS: three arms, seven calls, budgets, handoffs, and final proof bytes\n",
+      "original_checker_stderr": "",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": true,
+      "expectation_met": true
+    },
+    {
+      "name": "timing and usage generation counters disagree",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/ordinary/draft-response.json",
+          "original_sha256": "f6a53efda18ad0f41cf2b0ab6a65aa99f002d5e6a483e164a6c70536456c7ee1",
+          "mutated_sha256": "4fe9f20d95836f52c7fad5d206015d8b11d68b0f6044f3b53d53fc5eacd09721"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "ordinary/draft: timing/usage token counters disagree",
+      "original_checker_accepted": true,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-igf9a052/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 0,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\nacr prompt 1263 generated 1078 HTTP seconds 108.07\nRevision arms received identical draft text: True\nPASS: three arms, seven calls, budgets, handoffs, and final proof bytes\n",
+      "original_checker_stderr": "",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": true,
+      "expectation_met": true
+    },
+    {
+      "name": "extra unindexed request/response pair",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/ordinary/retry-request.json",
+          "original_sha256": null,
+          "mutated_sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2"
+        },
+        {
+          "path": "cases/unique-matching/comparison/evidence/ordinary/retry-response.json",
+          "original_sha256": null,
+          "mutated_sha256": "f6a53efda18ad0f41cf2b0ab6a65aa99f002d5e6a483e164a6c70536456c7ee1"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "evidence inventory mismatch: missing=[] extra=['cases/unique-matching/comparison/evidence/ordinary/retry-request.json', 'cases/unique-matching/comparison/evidence/ordinary/retry-response.json']",
+      "original_checker_accepted": true,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-vxjq680r/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 0,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds 71.09\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\nacr prompt 1263 generated 1078 HTTP seconds 108.07\nRevision arms received identical draft text: True\nPASS: three arms, seven calls, budgets, handoffs, and final proof bytes\n",
+      "original_checker_stderr": "",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": true,
+      "expectation_met": true
+    },
+    {
+      "name": "negative client duration",
+      "mutation_only_in_disposable_copy": true,
+      "changes": [
+        {
+          "path": "cases/unique-matching/comparison/evidence/one-shot/usage.json",
+          "original_sha256": "8fc571a85aab2e18f4ef3358881fa05c6cc1b33bb0f2306f5a38bb317b2971ea",
+          "mutated_sha256": "ec607a85e130e7a275036eb1f917027260a873fc2bfb6400036c81d5f4f4a451"
+        }
+      ],
+      "director_d_accepted": false,
+      "director_d_diagnostic": "one-shot/answer: client seconds: invalid duration",
+      "original_checker_accepted": true,
+      "original_checker_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/director-d-control-r4f9h_sm/cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "original_checker_exit": 0,
+      "original_checker_stdout": "one-shot prompt 133 generated 1200 HTTP seconds -1\nordinary prompt 1238 generated 1156 HTTP seconds 92.36\nacr prompt 1263 generated 1078 HTTP seconds 108.07\nRevision arms received identical draft text: True\nPASS: three arms, seven calls, budgets, handoffs, and final proof bytes\n",
+      "original_checker_stderr": "",
+      "expected_director_d_accepted": false,
+      "expected_original_checker_accepted": true,
+      "expectation_met": true
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "scope": "Finite acceptance-boundary controls; no inference, mathematical grading, historical tampering allegation, or general sensitivity claim."
+}

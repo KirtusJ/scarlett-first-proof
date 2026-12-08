@@ -1,0 +1,66 @@
+{
+  "scope": "Director D: offline audit of G1's frozen seven-call comparison deposit; no new inference and no edits to frozen material.",
+  "development_base": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
+  "assignment": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7531910626",
+  "prerun_contract": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7531842428",
+  "owned_paths": [
+    "evidence/director-d/",
+    "docs/director-d-replay-integrity.md"
+  ],
+  "target_commit": null,
+  "target_state": "AWAITING_G1_EVIDENCE_ONLY_SHA",
+  "declared_arms": {
+    "one_shot": [
+      {
+        "stage": "final",
+        "cap": 1200
+      }
+    ],
+    "ordinary_revision": [
+      {
+        "stage": "draft",
+        "cap": 300
+      },
+      {
+        "stage": "feedback",
+        "cap": 250
+      },
+      {
+        "stage": "final",
+        "cap": 650
+      }
+    ],
+    "acr": [
+      {
+        "stage": "draft",
+        "cap": 300
+      },
+      {
+        "stage": "feedback",
+        "cap": 250
+      },
+      {
+        "stage": "final",
+        "cap": 650
+      }
+    ]
+  },
+  "checks": [
+    "Bind every inspected raw request, raw response, declared plan, source and final file to an exact commit and SHA-256.",
+    "Enumerate seven calls and match each response to a request; preserve and report missing observables.",
+    "Recompute per-stage, per-arm and full-run reported prompt/generated/total tokens; cross-check timing token counters when supplied.",
+    "Compare all declared caps, temperature=0, seed=17, model/context records and common initial prompt to the frozen contract.",
+    "Check each exact draft-to-feedback and draft/feedback-to-final handoff from raw response content against the next raw request; identify transformations.",
+    "Reconstruct each final document from the exact selected response and fixed wrapper; compare bytes and declared digests.",
+    "Report every finish reason, cutoff, retry, missing/extra call, malformed record, or cap/context discrepancy.",
+    "Recompute recorded request durations and sum separately from unobserved total compute/model loading.",
+    "Demonstrate the audit rejects a small set of materially inconsistent disposable copies; never mutate the frozen deposit."
+  ],
+  "limits": [
+    "Provider-reported token usage is not independent tokenization.",
+    "Replaying deposited records cannot authenticate their historical execution or prove fresh inference.",
+    "Mathematical grading belongs to C/G1; model license/feasibility/prices belong to B.",
+    "This audit plan was drafted after the announced experiment plan; it is not a claim of prior registration before inference.",
+    "No authority to submit the application or publish a competition-performance claim."
+  ]
+}

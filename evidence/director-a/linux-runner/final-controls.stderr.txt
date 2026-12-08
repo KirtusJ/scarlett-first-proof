@@ -1,0 +1,20 @@
+test_bearer_token_is_sent_but_not_persisted (__main__.LinuxRunnerContract.test_bearer_token_is_sent_but_not_persisted) ... ok
+test_connection_failure_is_recorded (__main__.LinuxRunnerContract.test_connection_failure_is_recorded) ... ok
+test_exact_input_answer_usage_and_raw_http_bytes (__main__.LinuxRunnerContract.test_exact_input_answer_usage_and_raw_http_bytes) ... ok
+test_existing_output_is_unchanged_and_no_request_is_sent (__main__.LinuxRunnerContract.test_existing_output_is_unchanged_and_no_request_is_sent) ... ok
+test_http_error_is_recorded_without_retry (__main__.LinuxRunnerContract.test_http_error_is_recorded_without_retry) ... ok
+test_invalid_http_status_line_is_recorded (__main__.LinuxRunnerContract.test_invalid_http_status_line_is_recorded) ... ok
+test_invalid_utf8_input_stops_before_http (__main__.LinuxRunnerContract.test_invalid_utf8_input_stops_before_http) ... ok
+test_length_cutoff_preserves_answer_as_incomplete (__main__.LinuxRunnerContract.test_length_cutoff_preserves_answer_as_incomplete) ... ok
+test_malformed_chunk_preserves_observable_partial_body (__main__.LinuxRunnerContract.test_malformed_chunk_preserves_observable_partial_body) ... ok
+test_malformed_json_preserves_received_body (__main__.LinuxRunnerContract.test_malformed_json_preserves_received_body) ... ok
+test_missing_or_nonstring_answer_is_not_invented (__main__.LinuxRunnerContract.test_missing_or_nonstring_answer_is_not_invented) ... ok
+test_missing_usage_remains_unavailable (__main__.LinuxRunnerContract.test_missing_usage_remains_unavailable) ... ok
+test_premature_content_length_eof_is_not_a_complete_response (__main__.LinuxRunnerContract.test_premature_content_length_eof_is_not_a_complete_response) ... ok
+test_redirect_does_not_forward_request_or_token (__main__.LinuxRunnerContract.test_redirect_does_not_forward_request_or_token) ... ok
+test_socket_timeout_is_recorded (__main__.LinuxRunnerContract.test_socket_timeout_is_recorded) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.669s
+
+OK
