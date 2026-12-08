@@ -1,0 +1,40 @@
+{
+  "problem": {
+    "path": "../comparison/problem.tex",
+    "sha256": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148"
+  },
+  "candidate_x": {
+    "path": "candidate-x.txt",
+    "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967"
+  },
+  "candidate_y": {
+    "path": "candidate-y.txt",
+    "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2"
+  },
+  "tool": {
+    "path": "graph_tool.py",
+    "sha256": "cc45f2a22887c018e3cf71bc9da6d127f12301706b27122cb542a2c25b5931dc"
+  },
+  "order": [
+    [
+      "acr",
+      "x"
+    ],
+    [
+      "ordinary",
+      "y"
+    ],
+    [
+      "ordinary",
+      "x"
+    ],
+    [
+      "acr",
+      "y"
+    ]
+  ],
+  "generation_caps": {
+    "query": 300,
+    "interpretation": 400
+  }
+}

@@ -5,3 +5,4 @@ harness/check.c -text
 evidence/** -text
 *.md text eol=lf
 cases/unique-matching/comparison/evidence/** -text
+cases/unique-matching/executable-review/candidate-*.txt -text
