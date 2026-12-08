@@ -1,0 +1,20 @@
+0.00.034.471 I srv  llama_server: initializing ...
+0.00.034.502 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.034.687 I srv  init_listene: The UI is disabled
+0.00.034.701 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.034.825 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.036.444 I srv    load_model: loading model '/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf'
+0.00.558.044 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.09.941.909 I cmn          init: llama threadpool init, n_threads = 4
+0.11.002.281 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.11.007.010 I srv  server_run_i: model loaded
+0.11.007.489 I srv  server_on_li: listening on http://127.0.0.1:34175
+0.11.091.166 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.11.091.303 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.33.336.177 I slot print_timing: id  0 | task 0 | prompt eval time =    2618.94 ms /    41 tokens (   63.88 ms per token,    15.66 tokens per second)
+0.33.336.200 I slot print_timing: id  0 | task 0 |        eval time =   19625.84 ms /    78 tokens (  254.88 ms per token,     3.92 tokens per second)
+0.33.336.201 I slot print_timing: id  0 | task 0 |       total time =   22244.78 ms /   119 tokens
+0.33.336.242 I slot print_timing: id  0 | task 0 |    graphs reused =         77
+0.33.336.243 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.33.336.293 I slot      release: id  0 | task 0 | stop processing: n_tokens = 118, truncated = 0
+0.33.337.478 I srv    operator(): operator(): cleaning up before exit...

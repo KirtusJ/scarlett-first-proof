@@ -1,0 +1,83 @@
+{
+  "scope": "G1 executable-review context arithmetic; no model inference or exact assembled-prompt tokenization performed",
+  "source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "fixture_source_url": "https://github.com/KirtusJ/scarlett-first-proof/blob/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/fixtures.json",
+  "fixture_git_blob": "ea0942269723c1154efacbb01e7a8888534b1a75",
+  "fixtures": {
+    "problem": {
+      "path": "../comparison/problem.tex",
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef"
+    },
+    "candidate_x": {
+      "path": "candidate-x.txt",
+      "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967"
+    },
+    "candidate_y": {
+      "path": "candidate-y.txt",
+      "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2"
+    },
+    "tool": {
+      "path": "graph_tool.py",
+      "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd"
+    },
+    "order": [
+      [
+        "acr",
+        "x"
+      ],
+      [
+        "ordinary",
+        "y"
+      ],
+      [
+        "ordinary",
+        "x"
+      ],
+      [
+        "acr",
+        "y"
+      ]
+    ],
+    "generation_caps": {
+      "query": 300,
+      "interpretation": 400
+    },
+    "hash_basis": "SHA-256 of git blob contents (git show COMMIT:path); checkout line endings may differ."
+  },
+  "observed_case_files": [
+    {
+      "path": "cases/unique-matching/executable-review/README.md",
+      "git_blob": "cbf22adbe66ef81c9ab01fd55375201516c1bcbf"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "git_blob": "dd8d36eef872a8ffbde3e494327da594f708e7dd"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "git_blob": "4dfdd6b16bf00c8c0cbe09b2004896c9b1d7be31"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/fixtures.json",
+      "git_blob": "ea0942269723c1154efacbb01e7a8888534b1a75"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "git_blob": "90134a2a865ab866d84bb8b566e7a56252bcf3e2"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/preflight.json",
+      "git_blob": "d94a825ab368ec4a7552e96a8f73e8f2a8ecbd93"
+    }
+  ],
+  "weight_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "configured_context": 2048,
+  "trials": 4,
+  "planned_model_calls": 8,
+  "maximum_generated_tokens": 2800,
+  "query_stage_max_input_tokens_including_chat_template": 1748,
+  "interpretation_stage_max_input_tokens_including_chat_template": 1648,
+  "disposition": "CONDITIONAL_PENDING_EXACT_REQUESTS",
+  "remaining": "The inspected case deposit contains candidate/tool/fixture/preflight files but no complete raw model requests or prompt-construction implementation for the new eight-call experiment. Exact rendered prompt counts, full tool-result messages and complete request wall times remain unmeasured.",
+  "next_owner": "G1 freezes exact request construction; B can then tokenize with the existing pinned runtime without generating comparison outputs."
+}

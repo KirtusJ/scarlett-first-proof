@@ -1,0 +1,3 @@
+qwen-1_5b: PASS — artifact bindings, stream/usage, configured cap/context, latency ordering, sampled RSS and stopped server receipt
+qwen-7b: PASS — artifact bindings, stream/usage, configured cap/context, latency ordering, sampled RSS and stopped server receipt
+Offline consistency only; no independent authentication, retokenization, latency reproduction or model-quality assessment.
