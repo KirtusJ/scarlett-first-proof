@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "artifact_kind": "pinned_fixture_reconciliation",
+  "repository": "KirtusJ/scarlett-first-proof",
+  "revision": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "hashing_method": {
+    "bytes": "Exact HTTP response-body bytes from raw.githubusercontent.com at the pinned commit; no UTF-8 re-encoding, whitespace editing, or newline normalization before SHA-256.",
+    "utf8_check": "Strict UTF-8 decoding was used only to inspect text and JSON after hashing.",
+    "git_blob_sha1": "SHA-1 of b\"blob \" + ASCII byte length + NUL + exact bytes, compared with GitHub Contents API sha.",
+    "execution_scope": "Read-only remote retrieval and hashing; no graph-tool execution, model inference, test suite, or mathematical assessment."
+  },
+  "remote_commit": {
+    "url": "https://api.github.com/repos/KirtusJ/scarlett-first-proof/commits/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "sha": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "message": "Use canonical Git file bytes for cross-platform fixture hashes",
+    "changed_files": [
+      {
+        "path": "cases/unique-matching/executable-review/fixtures.json",
+        "status": "modified"
+      }
+    ]
+  },
+  "manifest": {
+    "repository_path": "cases/unique-matching/executable-review/fixtures.json",
+    "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/fixtures.json",
+    "byte_count": 893,
+    "sha256": "9d4d57f3b09c7791fa189f82cd66b3f5f765d1ce16905814bd9956109788ca20",
+    "crlf_pair_count": 0,
+    "lf_byte_count": 41,
+    "utf8_valid": true,
+    "git_blob_sha1_computed": "ea0942269723c1154efacbb01e7a8888534b1a75",
+    "github_git_blob_sha1": "ea0942269723c1154efacbb01e7a8888534b1a75",
+    "git_blob_matches_github": true,
+    "declared_hash_basis": "SHA-256 of git blob contents (git show COMMIT:path); checkout line endings may differ."
+  },
+  "fixtures": [
+    {
+      "fixture": "problem",
+      "manifest_relative_path": "../comparison/problem.tex",
+      "repository_path": "cases/unique-matching/comparison/problem.tex",
+      "expected_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/comparison/problem.tex",
+      "byte_count": 188,
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "crlf_pair_count": 0,
+      "lf_byte_count": 1,
+      "utf8_valid": true,
+      "git_blob_sha1_computed": "67f097632fbe979e1eaa711b963c4ee42b1cb703",
+      "github_git_blob_sha1": "67f097632fbe979e1eaa711b963c4ee42b1cb703",
+      "git_blob_matches_github": true,
+      "matches_manifest": true
+    },
+    {
+      "fixture": "candidate_x",
+      "manifest_relative_path": "candidate-x.txt",
+      "repository_path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "expected_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/candidate-x.txt",
+      "byte_count": 1007,
+      "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "crlf_pair_count": 0,
+      "lf_byte_count": 7,
+      "utf8_valid": true,
+      "git_blob_sha1_computed": "dd8d36eef872a8ffbde3e494327da594f708e7dd",
+      "github_git_blob_sha1": "dd8d36eef872a8ffbde3e494327da594f708e7dd",
+      "git_blob_matches_github": true,
+      "matches_manifest": true
+    },
+    {
+      "fixture": "candidate_y",
+      "manifest_relative_path": "candidate-y.txt",
+      "repository_path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "expected_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/candidate-y.txt",
+      "byte_count": 778,
+      "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "crlf_pair_count": 0,
+      "lf_byte_count": 0,
+      "utf8_valid": true,
+      "git_blob_sha1_computed": "4dfdd6b16bf00c8c0cbe09b2004896c9b1d7be31",
+      "github_git_blob_sha1": "4dfdd6b16bf00c8c0cbe09b2004896c9b1d7be31",
+      "git_blob_matches_github": true,
+      "matches_manifest": true
+    },
+    {
+      "fixture": "tool",
+      "manifest_relative_path": "graph_tool.py",
+      "repository_path": "cases/unique-matching/executable-review/graph_tool.py",
+      "expected_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/graph_tool.py",
+      "byte_count": 1511,
+      "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "crlf_pair_count": 0,
+      "lf_byte_count": 37,
+      "utf8_valid": true,
+      "git_blob_sha1_computed": "90134a2a865ab866d84bb8b566e7a56252bcf3e2",
+      "github_git_blob_sha1": "90134a2a865ab866d84bb8b566e7a56252bcf3e2",
+      "git_blob_matches_github": true,
+      "matches_manifest": true
+    }
+  ],
+  "summary": {
+    "fixture_count": 4,
+    "all_fixture_hashes_match": true,
+    "fixture_mismatch_count": 0,
+    "all_current_git_blob_ids_match_github": true
+  },
+  "directory_inventory": {
+    "url": "https://api.github.com/repos/KirtusJ/scarlett-first-proof/contents/cases/unique-matching/executable-review?ref=f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "repository_path": "cases/unique-matching/executable-review",
+    "revision": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "entry_count": 6,
+    "files": [
+      {
+        "name": "README.md",
+        "repository_path": "cases/unique-matching/executable-review/README.md",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/README.md",
+        "byte_count": 2002,
+        "sha256": "a3f1d0ddd7e0c89e55de307cf92b1cff0040834eb89921bfe52da038c4d23da3",
+        "crlf_pair_count": 0,
+        "lf_byte_count": 9,
+        "utf8_valid": true,
+        "git_blob_sha1_computed": "cbf22adbe66ef81c9ab01fd55375201516c1bcbf",
+        "github_git_blob_sha1": "cbf22adbe66ef81c9ab01fd55375201516c1bcbf",
+        "git_blob_matches_github": true
+      },
+      {
+        "name": "candidate-x.txt",
+        "repository_path": "cases/unique-matching/executable-review/candidate-x.txt",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/candidate-x.txt",
+        "byte_count": 1007,
+        "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+        "crlf_pair_count": 0,
+        "lf_byte_count": 7,
+        "utf8_valid": true,
+        "git_blob_sha1_computed": "dd8d36eef872a8ffbde3e494327da594f708e7dd",
+        "github_git_blob_sha1": "dd8d36eef872a8ffbde3e494327da594f708e7dd",
+        "git_blob_matches_github": true
+      },
+      {
+        "name": "candidate-y.txt",
+        "repository_path": "cases/unique-matching/executable-review/candidate-y.txt",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/candidate-y.txt",
+        "byte_count": 778,
+        "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+        "crlf_pair_count": 0,
+        "lf_byte_count": 0,
+        "utf8_valid": true,
+        "git_blob_sha1_computed": "4dfdd6b16bf00c8c0cbe09b2004896c9b1d7be31",
+        "github_git_blob_sha1": "4dfdd6b16bf00c8c0cbe09b2004896c9b1d7be31",
+        "git_blob_matches_github": true
+      },
+      {
+        "name": "fixtures.json",
+        "repository_path": "cases/unique-matching/executable-review/fixtures.json",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/fixtures.json",
+        "byte_count": 893,
+        "sha256": "9d4d57f3b09c7791fa189f82cd66b3f5f765d1ce16905814bd9956109788ca20",
+        "crlf_pair_count": 0,
+        "lf_byte_count": 41,
+        "utf8_valid": true,
+        "git_blob_sha1_computed": "ea0942269723c1154efacbb01e7a8888534b1a75",
+        "github_git_blob_sha1": "ea0942269723c1154efacbb01e7a8888534b1a75",
+        "git_blob_matches_github": true
+      },
+      {
+        "name": "graph_tool.py",
+        "repository_path": "cases/unique-matching/executable-review/graph_tool.py",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/graph_tool.py",
+        "byte_count": 1511,
+        "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+        "crlf_pair_count": 0,
+        "lf_byte_count": 37,
+        "utf8_valid": true,
+        "git_blob_sha1_computed": "90134a2a865ab866d84bb8b566e7a56252bcf3e2",
+        "github_git_blob_sha1": "90134a2a865ab866d84bb8b566e7a56252bcf3e2",
+        "git_blob_matches_github": true
+      },
+      {
+        "name": "preflight.json",
+        "repository_path": "cases/unique-matching/executable-review/preflight.json",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/preflight.json",
+        "byte_count": 1497,
+        "sha256": "232a78acdbcf6b351423498de7e643dd13bcfc16b7a9944d4b98654e8f15b061",
+        "crlf_pair_count": 0,
+        "lf_byte_count": 112,
+        "utf8_valid": true,
+        "git_blob_sha1_computed": "d94a825ab368ec4a7552e96a8f73e8f2a8ecbd93",
+        "github_git_blob_sha1": "d94a825ab368ec4a7552e96a8f73e8f2a8ecbd93",
+        "git_blob_matches_github": true
+      }
+    ]
+  },
+  "exact_request_builder_review": {
+    "scope_directory": "cases/unique-matching/executable-review",
+    "scope_revision": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "all_six_files_read": true,
+    "assessment": "No complete new-experiment model-message payloads/prompts, model request builder, or inference orchestration are present among these six files.",
+    "file_roles": {
+      "README.md": "Protocol description and link; no complete model-message payload or request-building implementation.",
+      "candidate-x.txt": "Candidate text fixture; no request builder.",
+      "candidate-y.txt": "Candidate text fixture; no request builder.",
+      "fixtures.json": "Fixture references and hashes, trial order, generation caps, and canonical Git-byte hash basis.",
+      "graph_tool.py": "Deterministic JSON graph inspector; no model request assembly or inference dispatch.",
+      "preflight.json": "Director preflight tool queries, results, and exits; no model messages or inference requests."
+    },
+    "scope_limitations": [
+      "This absence finding applies only to the six listed files in this directory at the pinned revision.",
+      "It does not establish absence elsewhere in the repository, issues, linked protocol material, other revisions, or external workspaces.",
+      "The candidate text, metadata, and preflight tool queries are present; their presence is not a complete model request specification."
+    ],
+    "mathematical_quality_assessed": false
+  },
+  "older_revision_reconciliation": {
+    "requested_revision": "8165705",
+    "resolved_revision": "8165705f48ae5802366539232130e5d74b92b1bb",
+    "commit_url": "https://api.github.com/repos/KirtusJ/scarlett-first-proof/commits/8165705",
+    "manifest": {
+      "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/8165705f48ae5802366539232130e5d74b92b1bb/cases/unique-matching/executable-review/fixtures.json",
+      "byte_count": 787,
+      "sha256": "a35f4aa24e0d69066ea1e010909139e0ea70b98c47e5aecf0a110a1e03f10140",
+      "crlf_pair_count": 0,
+      "lf_byte_count": 40,
+      "utf8_valid": true,
+      "git_blob_sha1_computed": "d17985bd2e57f5e45edef9bfd7cd6d3fb713ba21"
+    },
+    "discrepancies": [
+      {
+        "fixture": "problem",
+        "repository_path": "cases/unique-matching/comparison/problem.tex",
+        "older_expected_sha256": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148",
+        "older_observed": {
+          "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/8165705f48ae5802366539232130e5d74b92b1bb/cases/unique-matching/comparison/problem.tex",
+          "byte_count": 188,
+          "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+          "crlf_pair_count": 0,
+          "lf_byte_count": 1,
+          "utf8_valid": true,
+          "git_blob_sha1_computed": "67f097632fbe979e1eaa711b963c4ee42b1cb703"
+        },
+        "older_manifest_matches_raw_bytes": false,
+        "new_expected_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+        "raw_file_unchanged_between_revisions": true,
+        "new_manifest_matches_raw_bytes": true,
+        "sha256_after_pure_lf_to_crlf_conversion": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148",
+        "older_expected_matches_pure_lf_to_crlf_conversion": true
+      },
+      {
+        "fixture": "tool",
+        "repository_path": "cases/unique-matching/executable-review/graph_tool.py",
+        "older_expected_sha256": "cc45f2a22887c018e3cf71bc9da6d127f12301706b27122cb542a2c25b5931dc",
+        "older_observed": {
+          "url": "https://raw.githubusercontent.com/KirtusJ/scarlett-first-proof/8165705f48ae5802366539232130e5d74b92b1bb/cases/unique-matching/executable-review/graph_tool.py",
+          "byte_count": 1511,
+          "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+          "crlf_pair_count": 0,
+          "lf_byte_count": 37,
+          "utf8_valid": true,
+          "git_blob_sha1_computed": "90134a2a865ab866d84bb8b566e7a56252bcf3e2"
+        },
+        "older_manifest_matches_raw_bytes": false,
+        "new_expected_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+        "raw_file_unchanged_between_revisions": true,
+        "new_manifest_matches_raw_bytes": true,
+        "sha256_after_pure_lf_to_crlf_conversion": "2cc75f3ba32935302e379408a676d93bdfe61c57d5a2b33f140e973ce8a0b4b5",
+        "older_expected_matches_pure_lf_to_crlf_conversion": false
+      }
+    ],
+    "assessment": "The older manifest mismatches for problem and tool are corrected at the current pinned revision. Both raw source files have unchanged SHA-256 values between these revisions; the expected manifest hashes changed to match canonical Git bytes.",
+    "cause_limitations": "The old problem hash is reproduced by LF-to-CRLF conversion. The old tool hash is not reproduced by that simple conversion; its historical cause is not established by this artifact."
+  }
+}

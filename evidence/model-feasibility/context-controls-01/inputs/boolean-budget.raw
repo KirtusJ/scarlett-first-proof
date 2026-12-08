@@ -1,0 +1,20 @@
+{
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant."
+    },
+    {
+      "role": "user",
+      "content": "Explain a simple method for organizing a collection of numbered notes. Use plain prose and keep the explanation concise."
+    }
+  ],
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": true,
+  "stream": true,
+  "stream_options": {
+    "include_usage": true
+  }
+}
