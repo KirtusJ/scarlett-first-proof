@@ -1,0 +1,133 @@
+{
+  "id": "prob-007",
+  "subject": "Deformation spaces of quadratic rational maps, mapping classes, and Dehn twists",
+  "authors": [
+    "Tanya Firsova",
+    "Mikhail Mazin"
+  ],
+  "problem_source": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-07/problem.tex",
+    "sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236"
+  },
+  "human_reference": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-07/human-solution.tex",
+    "sha256": "87d3596b403a6a0f21d75a2bedaaf1cbcf5fe533c47c766110999634ab685c3f"
+  },
+  "required_claim": "For each quadratic rational map f whose critical point c1 has exact period four and whose other critical value v lies outside that cycle, with A={c1,f(c1),f^2(c1),f^3(c1)}, B=A∪{v}, and D_f={tau in Teich(B):f^*(tau)=i_*(tau)}, explicitly describe an isotopy class of simple closed curves gamma in S^2 minus B and a positive integer k such that T_gamma^k preserves D_f and has an infinite orbit on its connected components. In particular, identify a component D0 for which all its nonnegative iterates are distinct.",
+  "reference_answer": "The reference constructs a single Dehn twist up to sign, so k=1 suffices. Normalize the cycle to 0→∞→1→rho→0. Choose small epsilon>0, a=1/2+epsilon, v_a=1-(a^2+a-1)^2/[4a(a-1)(2a-1)], and the base marking B0={0,1,∞,a,v_a}. Take the circle C_R:|z|=R with 1<R<v_a. In the Hurwitz coordinates (x,y), let alpha circle (1/2,1/2) on the diagonal and let beta lie on y=a: travel from x=a toward x=1, detour counterclockwise halfway around b=sqrt(1-a), circle 1 once counterclockwise, and reverse the approach. Push v_a along the image of beta under v(x)=1-(x^2+a-1)^2/[4x(x-1)(x+a-1)], keeping 0,1,∞,a fixed. If h_beta is this point-push homeomorphism, the desired curve at B0 is h_beta(C_R). Its inverse left twist represents g=beta alpha beta^{-1}, which preserves D_f and has no positive power in the stabilizer of the chosen component. For the given f, transport this curve back by the inverse marking obtained by lifting a path from f to the base point inside Per'_4. Equivalently, the base-point curve is T_{psi_L}(C_R) for the boundary curve psi_L described in the reference.",
+  "proof_obligations": [
+    {
+      "id": "007-O1",
+      "requirement": "Specify a curve up to isotopy relative to the five marked points with enough data to reproduce it, and show it is simple and avoids B. For the reference construction, choose epsilon so the paths avoid the deleted Hurwitz curves, specify the beta detour and its orientation, and take the image of C_R under the indicated point-push homeomorphism.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: fig: W_f, line 169; def:alpha and def:beta, lines 180–216; lines 455–471 and 515–559"
+    },
+    {
+      "id": "007-O2",
+      "requirement": "Identify a nonzero twist power about that curve with a mapping class that acts on the deformation space. In the reference, alpha is T_{C_R}^{-1} in the stated left-twist convention, so beta alpha beta^{-1}=T_{h_beta(C_R)}^{-1}. Preserve a consistent convention for composition and twist direction.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 437–447; lines 465–471; fig:image of beta 2 and subsequent text, lines 552–559"
+    },
+    {
+      "id": "007-O3",
+      "requirement": "Prove preservation of D_f, not merely liftability. Under pi_1(W_f)≅L_f, the two coordinate projections induce f^* and i_*. Both kill alpha, so both kill beta alpha beta^{-1}; thus this class is a self-equivalence.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 102–116; lines 172–178; lemma and proof, lines 222–232"
+    },
+    {
+      "id": "007-O4",
+      "requirement": "Connect the orbit assertion to the correct component stabilizer G0=image(pi_1(V_f)→pi_1(W_f)) and prove that every positive power of the chosen class lies outside G0. Infinite order of the twist or disconnectedness of D_f alone does not give this.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: line 116; lines 142 and 178; theorem, lines 234–235"
+    },
+    {
+      "id": "007-O5",
+      "requirement": "If using the auxiliary-space proof, correctly identify the image group pi_1(Q)=Z×F2, its generators a_bar,b_bar,c_bar with central infinite-order z=a_bar c_bar b_bar, the image of g as b_bar a_bar b_bar^{-1}, and the image of G0 as H=<a_bar,b_bar^2,c_bar^2>. The squared meridians arise from tangencies, and the based paths determine the conjugacies.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: definitions of X,Q and s, lines 239–268; lines 320–343; lines 390–400"
+    },
+    {
+      "id": "007-O6",
+      "requirement": "In that group proof, establish H∩<z>={1} by an appropriate result or direct argument and use it for every n>0: if b_bar a_bar^n b_bar^{-1} lies in H, repeated multiplication by b_bar^2 a_bar c_bar^2 gives z^{2n} in H, a contradiction.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 407–428; cited HK Lemma 2.13 at line 428"
+    },
+    {
+      "id": "007-O7",
+      "requirement": "Handle the original arbitrary f, rather than only the special real base point. A path inside Per'_4 lifted from the identity marking gives a marking from B to B0; pull the constructed curve back and transport the component action. State why inversion of the twist, if used for convention, leaves preservation and infinite-orbit conclusions intact.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 180–184; final transport, line 561; inverse-twist identification, lines 467 and 552"
+    }
+  ],
+  "alternative_routes": [
+    "Any explicit curve with a verified preserving power and an infinite component orbit is acceptable; the specific base point, loops alpha/beta, and auxiliary three-line complement are not mandatory.",
+    "An isotopy-class description by a fully specified braid, point-push, or image of a simple curve under a specified homeomorphism counts as explicit. A closed analytic parametrization or a final drawn curve is unnecessary; the reference itself uses this type of description at lines 556–561.",
+    "The cited center-intersection lemma may be replaced by a direct free-group argument. From G=Z×<a_bar,b_bar>, c_bar=z a_bar^{-1}b_bar^{-1}; projection maps H's generators to a_bar,b_bar^2,(a_bar^{-1}b_bar^{-1})^2. Proving these form a free basis of the subgroup of F2 with even b_bar exponent shows the projection is injective on H and therefore H∩<z> is trivial. This is an algebraic alternative inferred from the displayed presentation, not an extra literature claim.",
+    "A direct calculation of component monodromy or a different faithful obstruction to positive-power membership in the stabilizer can replace the reference's quotient-group calculation."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Claim that the un-conjugated circle separating {v,∞} produces an infinite orbit of the chosen base component without a separate argument.",
+      "why_material": "At the reference base point its twist corresponds to alpha in V_f, so it fixes the chosen component D0. The conjugation is essential to the displayed infinite-orbit proof. This does not rule out a separately proved infinite orbit of another component for the un-conjugated circle. The task requires one infinite orbit, and a partition of marked points alone does not specify a curve's isotopy class.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: def:alpha, lines 193–198; lines 218–235; lines 467–471 and 552–559"
+    },
+    {
+      "claim_or_gap": "Claim an arbitrary conjugate of a self-equivalence is again a self-equivalence.",
+      "why_material": "Membership in the equalizer of f^* and i_* is not justified by conjugation alone. Here it follows because alpha lies in both projection kernels.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 116 and 178; lines 222–232"
+    },
+    {
+      "claim_or_gap": "Infer an infinite orbit merely from infinite order of a twist, or show only g not in G0.",
+      "why_material": "A group element can have infinite order while preserving a component or having a finite component orbit. Every positive power must be excluded from that component's stabilizer.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: line 116; theorem, lines 234–235; lines 407–428"
+    },
+    {
+      "claim_or_gap": "Replace the subgroup <a_bar,b_bar^2,c_bar^2> by an unbased meridian list, omit the squared terms, or conclude nonmembership from a finite parity obstruction alone.",
+      "why_material": "Tangencies give exponent two and the based paths fix conjugacy. Finite parity tests cannot exclude all positive powers; the reference instead uses the infinite center and its trivial intersection with H.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 327–335, 390–400, and 407–428"
+    },
+    {
+      "claim_or_gap": "Treat the auxiliary map s(x,y)=(x+y,xy) as an injective map of fundamental groups without proof.",
+      "why_material": "The argument only needs a homomorphism taking a candidate power outside the image of the stabilizer. Unproved injectivity or an incorrect image subgroup could invalidate the inference.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 250–268 and 390–409"
+    },
+    {
+      "claim_or_gap": "Leave the curve only on the convenient normalized marked sphere and assert it answers the question for every f.",
+      "why_material": "The requested curve lies on the original marked sphere, and the component action depends on the marking. The reference supplies a path lift and pulls the construction back.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 180–184 and 561"
+    },
+    {
+      "claim_or_gap": "Invoke H∩center(G)={1} without establishing it, or treat it as a consequence of G≅Z×F2 alone.",
+      "why_material": "This is a specific property of the embedded subgroup H; many subgroups of Z×F2 meet the center nontrivially. It is the decisive final obstruction in the reference.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: eq:split, lines 339–343; lines 414–428"
+    }
+  ],
+  "partial_result_boundaries": [
+    "Showing D_f is disconnected or has infinitely many components does not supply the requested explicit twist action. Showing the constructed mapping class is a self-equivalence also leaves its component orbit to prove; see batch-3-human-solution/problem-07/human-solution.tex, lines 116, 178, and 222–235.",
+    "The algebraic element beta alpha beta^{-1} and its nonmembership proof are substantial progress, but without identifying it as a twist about an explicit simple curve the geometric part remains unfinished; see batch-3-human-solution/problem-07/human-solution.tex, sections 'The fundamental groups' and 'The Dehn twists'.",
+    "A correctly specified curve and preservation proof with only finitely many powers checked leaves the infinite-orbit requirement open. A correct construction confined to the special base map leaves transport to arbitrary f open.",
+    "An explicitly acknowledged unresolved step is partial. A claimed complete solution that simply asserts the component-stabilizer or central-intersection conclusion has an essential proof gap, not a blank."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "The Hurwitz-space covering, liftable-group identifications, coordinate projections, and component-stabilizer framework are attributed in the source principally to Hironaka–Koch, with related deformation-space and lifting results attributed to Firsova–Kahn–Selinger and Koch–Pilgrim–Selinger.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 99–119, 126–142, and 172–178; bibliography HK/FKS/KPS, lines 569–580"
+    },
+    {
+      "result": "The trivial intersection of the parabola-image subgroup with the center is specifically invoked as Hironaka–Koch, Lemma 2.13. A correct self-contained algebraic proof may replace this invocation.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: line 428; bibliography HK, line 573"
+    },
+    {
+      "result": "The point-push/Dehn-twist correspondence and conjugation rule are standard background credited to Birman and Farb–Margalit, with the left-twist sign specified in the text.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: lines 443 and 467; lines 552–559; bibliography B/FM, lines 565–567"
+    },
+    {
+      "result": "The explicit alpha/beta construction, its power obstruction, and the final curve description are supplied by Tanya Firsova and Mikhail Mazin.",
+      "reference_location": "batch-3-human-solution/problem-07/human-solution.tex: author lines 12 and 17; lines 193–235, 407–428, and 515–561"
+    }
+  ],
+  "scope_notes": [
+    "The exact task is batch-3-problems/problem-07/problem.tex, lines 57–69. It asks for an infinite orbit, not transitivity or infinite orbits for every component.",
+    "The source uses gamma both for a fundamental-group element and, in the problem, for a curve. This key calls the element g when needed and keeps the curve separate.",
+    "With the source's left-twist convention the constructed g is an inverse twist; its inverse is also a self-equivalence, and a positive power of the inverse stabilizes a component exactly when the corresponding negative power does. Thus a twist-sign convention does not force a larger exponent.",
+    "The source's external topological results were not separately retrieved. The specific HK central-intersection claim is a cited dependency in the active proof; the alternative free-group argument above explains a route to verify it rather than treating the citation as infallible.",
+    "Adapted in original paraphrase from the identified CC-BY-SA-4.0 source; authorship is retained above. This key records mathematical obligations and does not predict or score any unseen submission."
+  ]
+}

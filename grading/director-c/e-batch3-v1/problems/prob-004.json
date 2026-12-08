@@ -1,0 +1,157 @@
+{
+  "id": "prob-004",
+  "subject": "Symplectic topology; almost complex structures; simple normal crossings divisors",
+  "authors": [
+    "Bernd Siebert"
+  ],
+  "problem_source": {
+    "repository": "1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-04/problem.tex",
+    "sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36"
+  },
+  "human_reference": {
+    "repository": "1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-04/human-solution.tex",
+    "sha256": "b054ad505b28aaa2a79feeb7a83095ebfb63ee7110be0c290dfc35a3205e4a3c"
+  },
+  "required_claim": "For every closed symplectic 2n-manifold (M,ω) and symplectic simple normal crossings divisor D⊂M, decide whether, after the permitted deformation, there is a tame almost complex structure with the stated local equations. The answer is yes: there exist a path of symplectic forms ω_t, 0≤t≤1, with ω_0=ω, [ω_t]=[ω] and D symplectic SNC throughout, and a global ω_1-tame J such that each point has smooth complex-valued coordinates (z_1,…,z_n) in which D={z_1⋯z_r=0} and z_1,…,z_r are J-holomorphic, for some 0≤r≤n. At points outside D take r=0; the remaining coordinates need not be J-holomorphic. Source: batch-3-problems/problem-04/problem.tex:57–68.",
+  "reference_answer": "The human reference answers affirmatively with exactly the permitted cohomologous deformation. It first uses symplectic regularization and a relative simultaneous Donaldson–Auroux construction to enlarge D by auxiliary symplectic divisors. Repeated auxiliary representatives let each normal line on a stratum be expressed by divisor lines whose components do not contain that stratum. A framed, compatible induction over stratum dimension gives pseudo-holomorphic structures on these normal lines and regularized almost complex structures near the enlarged divisor. Tameness follows in the split normal model, and a relative extension gives J on M. The normal fiber coordinates supply the required transverse holomorphic defining functions for the original D. Source: batch-3-human-solution/problem-04/human-solution.tex:64–83; 540–962.",
+  "proof_obligations": [
+    {
+      "id": "004-O1",
+      "requirement": "Produce the strong local conclusion: for every set of branches through a point, jointly transverse J-holomorphic defining functions exist. Merely making each tangent bundle TD_i J-invariant, or making each D_i a J-holomorphic submanifold in the weaker usual sense, is not the requested conclusion. Complete the defining functions to smooth coordinates, and handle points outside D with r=0.",
+      "reference_location": "batch-3-problems/problem-04/problem.tex:59–68; batch-3-human-solution/problem-04/human-solution.tex:114–121; 940–955"
+    },
+    {
+      "id": "004-O2",
+      "requirement": "Track the allowed symplectic deformation precisely: the actual path must remain cohomologous to the original ω and keep D symplectic SNC throughout; final tameness is with respect to its endpoint. If using the reference's rational approximation for Donaldson theory, show it is only auxiliary, not an unlicensed change of the final cohomology class.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:405–412; 563–588; 707–711; 957–962"
+    },
+    {
+      "id": "004-O3",
+      "requirement": "When using divisor line bundles, establish locally trivial pseudo-holomorphic structures with J-holomorphic transition functions, canonical sections, and the normal/divisor-line identification. An arbitrary smooth complex line bundle or arbitrary (0,1)-connection is not enough. If using quotients of defining functions, justify their smooth, nowhere-zero, J-holomorphic extension across each smooth branch.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:90–112; 126–197 (Lem: f/g is J-hol for smooth D; Prop: O(D); Eqn: divisor-normal-bundle)"
+    },
+    {
+      "id": "004-O4",
+      "requirement": "If following the auxiliary-divisor route, establish the relative simultaneous Donaldson–Auroux assertion with transversality on every original stratum for every subcollection of new sections. Verify that all resulting intersections have the expected codimension and positive symplectic orientations, and that they are symplectic for the form needed in the main argument.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:209–218 (Thm: strong Bertini); 230–387, especially 313–387; 575–595"
+    },
+    {
+      "id": "004-O5",
+      "requirement": "Provide enough auxiliary line-bundle representatives to construct all normal-line structures without circularly prescribing a divisor that contains the base stratum. In the reference, n+1 copies and the identities L_i⊗Q and Q yield successor divisors, with a difference of two divisors for original components. Explain their line-bundle identification and their changes on deeper strata.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:600–704 (Eqn: isos of line bundles, Eqn: Dagger divisors, Eqn: successor line bundle); 649–670"
+    },
+    {
+      "id": "004-O6",
+      "requirement": "Resolve the relative gluing problem for normal data, including coherence at all multiple intersections. In the reference, fixed framings, compatible isotopies, the four successor rules, and chain independence make prescribed boundary isomorphisms extend smoothly; the pulled-back pseudo-holomorphic structure must agree with the old germ, not just with its topological class or restriction at isolated points.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:713–725 (framed extension statement); 727–838 (Eqn: phi alpha A and compatibility rules); 871–924"
+    },
+    {
+      "id": "004-O7",
+      "requirement": "Construct compatible almost complex structures over all strata and over a neighborhood of D. For the reference induction, prove that the total-space normal models agree under the regularization transition maps after shrinking, and that successive stages really extend earlier neighborhoods. A partition of unity on arbitrary almost complex tensors does not automatically preserve either J^2=−1 or the holomorphic defining functions.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:393–513 (Lem: regularized local model); 840–929 (Step IV)"
+    },
+    {
+      "id": "004-O8",
+      "requirement": "Verify tameness: on each zero section the base and fiber complex structures must be tame for the split symplectic form; openness then gives a neighborhood. Preserve this while extending over strata and then over M. For real-rank-two normal bundles, justify that the constructed complex orientation is the required symplectic orientation.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:414–443 (Eqn: regularized symplectic form, Eqn: regularized splitting); 511–535; 851–869; 907–924"
+    },
+    {
+      "id": "004-O9",
+      "requirement": "Finish with a global ω_1-tame J that agrees with the constructed germ near D and explicitly recover the original divisor's local equation even if auxiliary components also meet the point. The extension away from the divisor must preserve its holomorphic normal coordinates.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:517–536 (Lem: Extension of J from divisor); 931–962 (Step V)"
+    }
+  ],
+  "alternative_routes": [
+    "Any proof of the quantified existence statement with the allowed deformation and strong local defining functions is acceptable. Auxiliary Donaldson divisors, successor ordering, and the particular framed induction are not mandatory.",
+    "A different regularization or neighborhood construction can replace the reference's normal model if it establishes actual J-holomorphic normal coordinates, compatibility at every multiple intersection, and tameness.",
+    "A stronger existence theorem may be invoked if its exact conclusion supplies locally defined transverse holomorphic functions and if its deformation/cohomology hypotheses match the question. A theorem that only preserves divisor tangent spaces is too weak.",
+    "A direct compatible construction of pseudo-holomorphic normal bundles can replace the auxiliary-divisor argument, but it must solve the relative extension/gluing problem rather than assuming every smooth line bundle admits the needed structure for an arbitrary chosen J.",
+    "A construction for the original ω would be stronger and would settle the question if correct. The question does not require avoiding the permitted cohomologous deformation, nor does it require J to be globally integrable or ω-compatible."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Equating 'D is J-invariant' with the existence of local J-holomorphic defining functions.",
+      "why_material": "The latter is the strong condition asked for. It imposes transverse holomorphic coordinate functions and locally pseudo-holomorphic normal data, not merely an invariant tangent distribution.",
+      "reference_location": "batch-3-problems/problem-04/problem.tex:59–64; batch-3-human-solution/problem-04/human-solution.tex:90–121; 432–454"
+    },
+    {
+      "claim_or_gap": "Assuming an arbitrary complex line bundle over an almost complex base has local J-holomorphic frames after choosing any (0,1)-connection.",
+      "why_material": "The reference explicitly defines pseudo-holomorphic structures by existence of such frames and constructs them through divisors. A bare connection does not supply the required local solutions or transition functions.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:90–102; 152–197; 907–909"
+    },
+    {
+      "claim_or_gap": "Using equality of Chern classes or a smooth bundle isomorphism to conclude relative pseudo-holomorphic compatibility automatically.",
+      "why_material": "The already prescribed data near deeper strata must extend with the correct germ and compatibility. The reference uses framed isotopy classes and a cutoff extension to address this topological and relative obstruction.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:692–704; 713–725; 744–838; 871–924"
+    },
+    {
+      "claim_or_gap": "Choosing each normal model or each stratum's almost complex structure independently and asserting that they glue.",
+      "why_material": "Crossings require compatibility of all normal directions and transition maps, including chain independence through nested strata. Agreement of the underlying smooth bundles is insufficient.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:473–506; 769–838; 857–924"
+    },
+    {
+      "claim_or_gap": "Applying an individual Donaldson hypersurface theorem repeatedly without controlling every intersection with earlier and original strata.",
+      "why_material": "The enlarged divisor must remain symplectic SNC with positive intersection orientations. Simultaneous relative transversality for all subcollections is the input used by the reference.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:209–218; 313–387"
+    },
+    {
+      "claim_or_gap": "Replacing ω by a rational/integral form as the final form without preserving its cohomology class.",
+      "why_material": "The problem authorizes only a path inside the original cohomology class. The reference explicitly distinguishes its auxiliary rational form from the two actual cohomologous deformations.",
+      "reference_location": "batch-3-problems/problem-04/problem.tex:66–68; batch-3-human-solution/problem-04/human-solution.tex:567–588; 957–962"
+    },
+    {
+      "claim_or_gap": "Claiming that local almost complex structures can be averaged directly while retaining the desired holomorphic functions.",
+      "why_material": "An affine average need not be an almost complex structure, and even a corrected tame interpolation may destroy the special local equations. The valid extension is relative to a fixed neighborhood of the divisor.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:515–535; 931–938"
+    },
+    {
+      "claim_or_gap": "Proving the theorem only for a smooth divisor, pairwise crossings, or an integrable ambient complex manifold.",
+      "why_material": "The question covers arbitrary symplectic SNC divisors with up to n branches meeting. The compatibility and induction arguments must handle all deeper strata.",
+      "reference_location": "batch-3-problems/problem-04/problem.tex:58–64; batch-3-human-solution/problem-04/human-solution.tex:64–75; 649–670; 840–955"
+    }
+  ],
+  "partial_result_boundaries": [
+    "Constructing a tame J for which each D_i is an invariant submanifold is a weaker result unless the local holomorphic defining functions are also supplied.",
+    "A correct construction for a smooth divisor or low-dimensional crossings is a special case and does not by itself establish arbitrary SNC compatibility.",
+    "A valid relative simultaneous divisor theorem, a normal-bundle construction on one stratum, or a local regularized model is substantive intermediate progress, but global coherence and extension remain to be proved.",
+    "An argument that is correct assuming a compatible framed normal system should explicitly identify that assumption if its construction is missing.",
+    "A construction after a deformation that changes the cohomology class does not meet the allowed-deformation clause unless a further justified argument restores the prescribed class.",
+    "An explicit acknowledgement that the relative normal-bundle/gluing step is unresolved is a bounded partial result; naming it standard does not complete the existence proof."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "The existence of a regularization after a deformation through cohomologous symplectic forms, as used in the source, is attributed to Tehrani–McLean–Zinger, Theorem 2.13; their Definition 2.12 supplies the regularization convention.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:204–207; 405–412; 563–565; 707–711; bibliography 991–994"
+    },
+    {
+      "result": "The approximately holomorphic sections and vector-bundle transversality machinery are attributed to Donaldson and Auroux, especially Auroux Theorem 2. The relative simultaneous theorem is developed within this reference using that machinery, rather than merely being stated as the ordinary individual-divisor theorem.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:78–83; 201–218; 230–341; bibliography 969–977"
+    },
+    {
+      "result": "The removable-singularity input for the quotient of two smooth transverse defining functions is attributed to Harvey–Polking, Theorem 4.1(b), followed by elliptic regularity.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:126–149; bibliography 979–983"
+    },
+    {
+      "result": "The convex parametrization/contractibility used for relative extension of tame almost complex structures is attributed to McDuff–Salamon, Proposition 2.5.13, Proof 3.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:517–535; 857–869; bibliography 985–989"
+    },
+    {
+      "result": "The main theorem, auxiliary successor-divisor construction, framing system, and induction as presented in this human reference are credited to Bernd Siebert.",
+      "reference_location": "batch-3-human-solution/problem-04/human-solution.tex:53–83; 540–962"
+    }
+  ],
+  "scope_notes": [
+    "Prepared solely from the specified problem and human reference at the pinned commit. No published AI solutions, submission-specific reports, calibration expectations, trial outputs, or arm mappings were read.",
+    "The theorem requires only the first r coordinates to be J-holomorphic. The phrase 'smooth complex coordinates' means a smooth chart valued in C^n; demanding all n coordinates be J-holomorphic everywhere would change the problem to global integrability.",
+    "The permitted conclusion is tameness for the endpoint ω_1. The reference does not claim that its construction always works for the unchanged original form.",
+    "The reference's central nontrivial compatibility claims are the regularized local-model lemma (lines 473–506), the framed compatible-system argument (lines 713–838), and the extension over each stratum (lines 871–924). They should be evaluated as mathematical claims, not accepted solely because a submission repeats their names.",
+    "The line-bundle representatives in Step II may intersect the base stratum; the required condition is that none of their components contains it. 'Avoiding the stratum' should not be read as disjointness.",
+    "The external cited theorems and the claimed relative strengthening were identified from the source but were not independently checked in the original publications. This key records the needed conclusions and hypotheses without asserting that every compressed step is automatically valid.",
+    "This summary is an original-language adaptation of source by Bernd Siebert under CC-BY-SA-4.0. Preserve the author's name, pinned source metadata, and the same license on redistribution.",
+    "No numerical grades or expectations for unseen submissions are specified."
+  ]
+}

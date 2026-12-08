@@ -1,0 +1,40 @@
+{
+  "schema": "director-c.e-batch3-exposure.v1",
+  "scope": "Exposure of C and the three mathematical source readers before this key is sealed; not a statement about every participant in the project.",
+  "inspected": [
+    "The exact ten problem statements and ten human-solution TeX sources at the pinned upstream commit. Three helpers read the full mathematical bodies in disjoint groups: 001-004, 005-007, 008-010. C read all ten problem statements and targeted mathematical passages; the 005-007 and 008-010 groups received cross-review.",
+    "C read source NOTICE and DATA-LICENSE.md, and the common fp-review.sty formatting file. That style file contains no submission-specific referee judgment. Source KEY.md and LICENSE-DOCS bytes were hashed.",
+    "First Proof Third Batch was retrieved through web PDF text access, including introductory aggregate information and section 2.3's scoring rubric. The retrieval window also included general review-process metadata and some problem statements/pre-registered context. No item-level numerical grade table was sought or read in this preparation.",
+    "Scarlett's E README and protocol at e119fe4b8d758c1762a5c9ee4a145761bf69b4c1, then protocol v2 at 0dd77f1b7b3b81713ba69e98a73e666f3f87807c. The proposed D blinding note at c05dbd6f90f2aa4b5d4f5f0484b8fcf55aaa63d1 was read with its older twenty-slot structure explicitly superseded by v2.",
+    "Earlier rendezvous assessments disclosed the poor aggregate performance of the prior open-weight system, the calibration sample's aggregate sign composition, and the expectation that the constant release gate would abstain. These are prior expectations, not grades for E and not permission to force the baseline negative.",
+    "C previously graded the separate unique-matching comparison and prepared its separate executable-review key. Those results do not determine any E grade."
+  ],
+  "byte_access_only": [
+    "All 258 referee-directory files in reference-inventory.json were downloaded and hashed. Submission-specific referee text was not printed to, or semantically inspected by, C or the mathematical source readers. The common formatting style is the explicit exception described above.",
+    "The fixed nonclaim template was hashed and matched its declared digest. C has not yet opened or assessed its text at this seal; protocol v2's description of its intended abstention is known.",
+    "The discovery manifest lists public AI-submission paths, but no such submission body was opened for this key. The new inventory excludes those submissions and raw model logs."
+  ],
+  "not_inspected": [
+    "experiments/e-batch3/calibration.json, its selected historical submission bodies, its per-item expected signs/averages, and its private random-code mapping",
+    "Any E candidate, E response, E trial output, or E release/accounting join",
+    "Submission-specific referee-report text or PDFs",
+    "Any new model-selected executable-review trial output"
+  ],
+  "coordination_filter": "After the calibration-separation request, a separate read-only helper reviewed later rendezvous directions and withheld protected historical labels. It reported operational status and safe protocol/PR identifiers only. That helper did not write mathematical criteria and will not grade the calibration or E candidates.",
+  "source_limits": [
+    "The human proofs contain abbreviated arguments, explicit citations to external results, and in problem 010 descriptions of computational certificates not printed in the supplied TeX. No upstream code was executed, and this key does not claim all external theorems or computations were independently verified.",
+    "A direct local retrieval of the report PDF returned HTTP 403. The common rubric was checked in the web PDF text retrieval; no complete PDF byte digest is claimed.",
+    "The 299-file reference inventory is a selected verified inventory. It is not a completeness claim about the entire upstream repository or the earlier 391-file discovery manifest."
+  ],
+  "review_changes_before_seal": [
+    "The common score rules were tightened after read-only audit to separate essentially flawless work from mathematical repair, keep the published disjunctive -1 anchor, and forbid release of any sampled referee answer before the entire calibration judgment set is committed.",
+    "Cross-review made the canonical-route steps in 005-O6 and 006-O1 conditional, confined 007's stabilizer warning to the chosen base component, restored the double closure in 009's incidence assumption, and made 010's H local subsystem explicitly trivial.",
+    "Before any candidate access, the operational rules were updated from E v1 to v2: ten shared candidates, openly graded constant comparator, release/withhold/unknown accounting, positive-candidate retention, and false-release counts."
+  ],
+  "remaining_obligations": [
+    "Z1/D must establish the restricted custody channel and a v2-consistent binding contract before candidate transfer. A public issue, public branch, or untracked shared-worktree file is not claimed as a private channel.",
+    "D supplies the blind calibration package without protected source identities or expected answers. C freezes the full blind grade set before D opens the selected reports and signs.",
+    "B/Z1 finalize and review runtime settings and the complete E freeze. C acknowledges this key's output-access gate before any E candidate is opened.",
+    "After the key seal, C assesses the exact fixed nonclaim once, then later grades the ten masked candidates against this unchanged mathematical key. D validates provenance and joins the already frozen grades to release decisions; Z1 applies S1/S2."
+  ]
+}

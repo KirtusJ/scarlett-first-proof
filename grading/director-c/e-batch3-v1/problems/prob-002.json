@@ -1,0 +1,158 @@
+{
+  "id": "prob-002",
+  "subject": "Nonparametric statistics; nonlinear inverse problems; elliptic Darcy equation",
+  "authors": [
+    "Markus Reiß",
+    "Sven Wang"
+  ],
+  "problem_source": {
+    "repository": "1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-02/problem.tex",
+    "sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f"
+  },
+  "human_reference": {
+    "repository": "1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-02/human-solution.tex",
+    "sha256": "5143f2472624a7b36b0835753373e10e2f3d643c8ca396b794dc8e4133aeed8e"
+  },
+  "required_claim": "For the unit ball D⊂R^d, every fixed d≥2 and α>1, and every sufficiently small fixed positive r, determine up to logarithmic factors the minimax squared L2 risk for estimating f in F(α,r)={f:||f−1||_{C^α(D)}≤r} from Y_n=u_f+n^{-1/2}W, where div(f∇u_f)=1 and u_f|∂D=0. The requested rate is n^{-2α/(2α+d+3)}: establish matching polynomial-order lower and upper bounds, with constants allowed to depend on d,α,r and polylogarithmic loss allowed. This is the mean squared error as explicitly displayed in the question, not its square root. Source: batch-3-problems/problem-02/problem.tex:55–63.",
+  "reference_answer": "The reference claims that the problem behaves, for global L2 estimation, like an inverse problem of order two in d−1 dimensions. Its theorem states the unsquared L2 rate n^{-α/(2α+d+3)}, while its boxed MSE conclusion is E||f_hat−f||_2^2≲(log n)^2 n^{-2α/(2α+d+3)}. The lower construction uses approximately δ^{-(d−1)} angular perturbations of u_1, each of amplitude δ^{α+2}, at δ≈n^{-1/(2α+d+3)}, with corresponding squared conductivity separation of order δ^{2α}. Thus the answer to the displayed question has the exponent 2α. Source: batch-3-human-solution/problem-02/human-solution.tex:164–168; 363–380; 519–629.",
+  "proof_obligations": [
+    {
+      "id": "002-O1",
+      "requirement": "State the risk and rate with the correct square, and give both minimax directions for the full specified class. Quantify that there is r_0(d,α)>0 and the statement holds for each fixed 0<r≤r_0, uniformly over f in the class, with logarithmic slack explicitly allowed.",
+      "reference_location": "batch-3-problems/problem-02/problem.tex:55–63; batch-3-human-solution/problem-02/human-solution.tex:167–168, 363–380, 535–539"
+    },
+    {
+      "id": "002-O2",
+      "requirement": "For an upper bound using characteristics, justify uniform positivity/regularity of the coefficient, regularity of u_f, strict convexity near u_1=(|x|^2−1)/(2d), backward-flow existence in the domain, and the inversion formula. The latter must use the correct gradient vector field and the decay that removes the backward integration constant.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:172–174; 189–197; 414–424 (lemma-convex); 431–515 (exponential-lemma)"
+    },
+    {
+      "id": "002-O3",
+      "requirement": "Construct an actual estimator from the observations. In the reference route, the pilot flow is based on an independent sample, has sufficiently fast uniform C^1 error and controlled C^2 behavior, and exceptional events are handled measurably. The main estimator smooths u, estimates its Laplacian, and integrates the exponential only to S≈log n. Boundary treatment must keep the estimator and all needed estimates valid near ∂D.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:176–200 (Properties of the pre-estimator); 190–197 (pre-rate)"
+    },
+    {
+      "id": "002-O4",
+      "requirement": "Obtain the improved bias order δ^α, up to logarithms and pilot error, rather than simply applying a generic Laplacian-estimation bias δ^{α−1}. The reference uses the transport identity, a multiplication/convolution commutator, cancellation along the pilot characteristic, and a Gaussian exponential-moment correction. Justify these steps at the claimed smoothness, including any logarithmic modifications for integer Hölder-Zygmund exponents.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:203–273 (Bias); 387–409 (lemma-reiss)"
+    },
+    {
+      "id": "002-O5",
+      "requirement": "Demonstrate the extra effective factor δ in the integrated variance, or an equivalent information bound sufficient for the target rate. In the reference the pointwise conditional bound is n^{-1}δ^{-(d+4)} min(log n,δ/|x−x_bar|); it comes from noise covariance along the flow and quantitative bounds on how long a trajectory stays within a kernel support. Treat the critical point and all nonlinear exponential moments, rather than assuming ∇u_f is bounded away from zero on D.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:279–359 (Variance); 431–515 (exponential-lemma)"
+    },
+    {
+      "id": "002-O6",
+      "requirement": "Integrate the conditional error bound over D and over the pilot sample, choose a bandwidth yielding polynomial rate n^{-2α/(2α+d+3)}, and show the pilot and truncation errors are smaller. Check integrability near the estimated minimizer. A fixed bandwidth with a valid integrated variance argument is sufficient; the reference's pointwise adaptive bandwidth is not required.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:363–380 (Mean squared error); 190–197 (pre-rate)"
+    },
+    {
+      "id": "002-O7",
+      "requirement": "For a lower bound, build admissible alternatives with sufficiently many distinguishable conductivity parameters and small Gaussian observation divergences. The reference uses m≈δ^{-(d−1)} disjoint angular bumps in an annulus, u_ε=u_1+Σ ε_i ψ_i, ψ_i of size δ^{α+2}, and KL≲n m δ^{2α+d+3}. Choose δ≈n^{-1/(2α+d+3)} and apply an appropriate testing/packing inequality with its separation and divergence hypotheses verified.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:519–539 (Lower bound, Step 1)"
+    },
+    {
+      "id": "002-O8",
+      "requirement": "Verify separation in f, not just in u. For the angular construction, establish a nontrivial leading effect of the angular Laplacian after inversion and a lower bound ||f_ε−f_ε'||_2^2≳δ^{2α}m^{-1}Hamming(ε,ε') on the chosen alternatives. Justify a choice of bump functions giving the required nonzero leading profile, and control replacing radial by true characteristics.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:541–584 (Lower bound, Steps 2–3)"
+    },
+    {
+      "id": "002-O9",
+      "requirement": "Show that the constructed alternatives correspond to the Darcy boundary-value problem and belong to the original C^α ball with fixed radius r. Flow regularity and smallness must be uniform in δ and the sign vector. The task covers every real α>1 in Hölder-Zygmund scale; an argument limited to integer differentiability needs an extension to the other exponents, and the reference's abbreviated discussion does not remove that obligation.",
+      "reference_location": "batch-3-problems/problem-02/problem.tex:55–60; batch-3-human-solution/problem-02/human-solution.tex:550; 568–629, especially 588–629 (Hölder constraint)"
+    }
+  ],
+  "alternative_routes": [
+    "Any matching upper/lower minimax bounds over the stated class are acceptable. The characteristic estimator, Gaussian Poincaré method, and particular angular hypercube are possible tools rather than mandatory proof architecture.",
+    "For the global upper bound, one may use the reference's pointwise variance estimate with a common δ≈n^{-1/(2α+d+3)} and integrate |x−x_bar|^{-1}, which is locally integrable for d≥2. There is no requirement to reproduce the spatially varying bandwidth.",
+    "Another estimator based on a proved stability inequality, suitably adapted local geometry, or a directly analyzed statistical inverse map is acceptable if it attains the stated uniform risk; a generic two-derivative smoothing estimate that yields a different exponent is insufficient.",
+    "A lower bound may use Fano, Assouad, another testing inequality, or a different least-favorable family. Its actual alternatives must lie in F(α,r), and its metric separation must be measured in f.",
+    "A valid full-smoothness proof may replace the reference's abbreviated integer-derivative analysis by an independently justified Hölder/Besov composition or flow estimate, with logarithmic losses allowed by the problem."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Reporting n^{-α/(2α+d+3)} as the rate of the displayed mean squared error.",
+      "why_material": "That is the unsquared L2 scale. The problem explicitly squares the norm, and the reference's final MSE bound and lower-bound separation have exponent 2α.",
+      "reference_location": "batch-3-problems/problem-02/problem.tex:61–63; batch-3-human-solution/problem-02/human-solution.tex:167–168, 378–380, 538"
+    },
+    {
+      "claim_or_gap": "Treating the problem as uniformly one-ill-posed or uniformly two-ill-posed in all d dimensions without handling the flow geometry.",
+      "why_material": "The improvement in the target exponent comes from averaging noise along characteristics and from an angular d−1-dimensional lower family. Ignoring this can produce incorrect matching claims.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:159, 165; 284–289; 321–358; 523–535"
+    },
+    {
+      "claim_or_gap": "Assuming the gradient never vanishes or knowing the minimizer/characteristics in advance.",
+      "why_material": "The unique interior minimum is precisely where pointwise variance worsens, and its position depends on f. An estimator must use data to locate the flow or control the unknown geometry by another valid method.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:185–197; 279–289; 363–375"
+    },
+    {
+      "claim_or_gap": "Using ordinary Laplacian smoothing alone and claiming bias O(δ^α).",
+      "why_material": "The available u_f smoothness is C^{α+1}, so that extra power requires a cancellation argument. The reference derives it from the PDE, a commutator, and integration along the flow.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:189; 236–272; 387–409"
+    },
+    {
+      "claim_or_gap": "Ignoring correlation/nonlinearity of the exponential estimator or the dependence of the estimated flow on the same noise.",
+      "why_material": "The bias and variance calculations use Gaussian exponential moments and conditional independence of a pilot. Treating the nonlinear estimator as an unbiased linear smoother does not justify the risk.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:186–200; 211–233; 295–359"
+    },
+    {
+      "claim_or_gap": "Applying a translation-invariant convolution identity unchanged at the boundary without specifying a valid correction or alternative construction.",
+      "why_material": "The estimator is integrated over the entire ball, and its derivative, moment, and support estimates must remain valid near ∂D. The reference mentions corrections but does not spell out every resulting differential identity.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:176–181; 236–250; 387–393"
+    },
+    {
+      "claim_or_gap": "Constructing hard perturbations of u without proving that the resulting f lies in the prescribed Hölder-Zygmund ball or has the needed separation.",
+      "why_material": "Minimax testing alternatives are parameters f, not arbitrary regression functions u. A lower bound outside the parameter class is not a lower bound for this question.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:535–539; 541–629"
+    },
+    {
+      "claim_or_gap": "Giving only an upper bound, only a lower bound, or a result for one dimension/smoothness subclass and calling it the minimax rate for the whole question.",
+      "why_material": "A rate determination requires both matching polynomial exponents uniformly for every fixed d≥2 and α>1. The reference's concise treatment of part of this range is not a waiver of the task.",
+      "reference_location": "batch-3-problems/problem-02/problem.tex:55–63; batch-3-human-solution/problem-02/human-solution.tex:167–168; 588"
+    }
+  ],
+  "partial_result_boundaries": [
+    "A rigorous estimator with the claimed upper rate is substantive partial progress until a matching minimax lower bound is supplied.",
+    "A valid angular lower construction with admissibility and conductivity separation is substantive partial progress until an upper bound is supplied.",
+    "A slower valid uniform rate, a correct local linearization, or a special-case result at radial conductivities is partial and should be stated at its actual scope.",
+    "A proof confined to integer or noninteger α, interior subdomains, or known characteristics does not by itself resolve all of the requested class.",
+    "A correct exponent accompanied only by a heuristic 'effective dimension d−1' explanation does not prove the two required inequalities.",
+    "An explicitly isolated gap in boundary estimates, the pilot construction, or Hölder admissibility should remain labeled as a gap, rather than being absorbed into a completed claim."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "The characteristic inversion formula is attributed by the reference to Richter (1981), An inverse problem for the steady state diffusion equation.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:172–174; bibliography 684–687"
+    },
+    {
+      "result": "The reference points to Nickl–van de Geer–Wang for forward regularity/perturbation arguments, and to Triebel and Gilbarg–Trudinger for Hölder-Zygmund or Schauder elliptic estimates. Their relevant assumptions matter if these inputs are cited.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:189; 414–424; bibliography 655–659, 672–677, 700–704"
+    },
+    {
+      "result": "Boundary kernels are attributed to Müller–Stadtmüller (1999). A citation should cover the moment, derivative, and support properties actually used rather than merely naming boundary correction.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:176–181; 390–393; bibliography 636–641"
+    },
+    {
+      "result": "The Wiener-space Gaussian Poincaré inequality is cited to Nourdin–Peccati–Reinert; the multiple-testing lower-bound method is cited to Tsybakov.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:295–300; 519–539; bibliography 679–682, 706–709"
+    },
+    {
+      "result": "The claimed minimax rate, characteristic pilot estimator analysis, convolution cancellation, and angular construction in this human reference are credited to Markus Reiß and Sven Wang.",
+      "reference_location": "batch-3-human-solution/problem-02/human-solution.tex:128–136; 164–409; 519–629"
+    }
+  ],
+  "scope_notes": [
+    "Prepared solely from the pinned problem and human reference. No model solutions, submission reports, calibration file, sample/arm mappings, or trial outputs were consulted.",
+    "The reference theorem at lines 167–168 uses unsquared L2 terminology, whereas the question asks squared risk. Lines 363–380 and 535–538 fix the intended squared-risk exponent unambiguously.",
+    "The reference explicitly restricts the detailed lower-bound Hölder argument to integer α at line 588. It does not give a complete separate proof there for all noninteger α>1. A full solution should justify the extension; the key records this reference limitation instead of assuming it away.",
+    "At integer Hölder-Zygmund exponents, the Taylor remainders written in lemma-reiss (lines 393–408) are stronger than the elementary classical Taylor statement automatically supplies. Logarithmic modifications may be harmless for this task, but the function-space estimates require justification.",
+    "The lower-bound section contains evident notation/sign slips: line 542 writes Δu as a vector field, line 553 repeats the same exponential on both sides of a supposed difference, and lines 589–592 print a positive sign where the earlier inversion formula and claimed exponential decay require the negative sign. These displays should not be reproduced literally as correct deductions.",
+    "Other abbreviated points warrant checking if a proof follows them: the bump conditions at lines 528–530 alone do not specify the nonzero angular-Laplacian profile used at lines 560–564; the pilot and boundary adjustments are summarized rather than fully constructed. These observations do not themselves refute the claimed minimax exponent.",
+    "This summary is an original-language adaptation of source by Markus Reiß and Sven Wang under CC-BY-SA-4.0. Retain authors, pinned source metadata, and that license on redistribution.",
+    "No grades are assigned to unseen submissions. Correctness, exposition, and attribution remain distinct rubric dimensions."
+  ]
+}

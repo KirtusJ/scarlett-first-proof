@@ -1,0 +1,172 @@
+{
+  "id": "prob-010",
+  "subject": "Algebraic geometry; Tyurin degenerations, elliptic K3 fibrations, integral lattices, and mirror symmetry",
+  "authors": [
+    "Charles F. Doran",
+    "James M. Jones",
+    "Eric Pichon-Pharabod",
+    "Alan Thompson"
+  ],
+  "problem_source": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-10/problem.tex",
+    "sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f"
+  },
+  "human_reference": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-10/human-solution.tex",
+    "sha256": "3fc1b46b45ee5c7d9121bdb691e0025486d3e741d5bcf75304f822d41ef3f054"
+  },
+  "required_claim": "Let H be the hyperbolic plane and E_8 the negative definite root lattice, and put M=H direct-sum E_8 direct-sum E_8. Given an H-polarized Tyurin degeneration Xcal -> Delta with central fibre V_1 union V_2, satisfying a trivial local subsystem L of R^2 pi_* Z over the punctured disc, with fibre H whose inclusion in each smooth fibre defines an H-quasipolarization, and an effective flat nef Cartier divisor A whose smooth-fibre restrictions are nef and big with classes in H and whose restrictions to each central component have strictly positive square, assume its boundary-moduli point is very general in the specified Alexeev-Brunyate-Engel sense. For a given very general M-quasipolarized K3 surface Y, prove existence of an elliptic fibration Y -> P^1 and an allowable loop gamma such that the M-quasipolarization is compatible with the fibration and loop and the degeneration and split fibration form a mirror pair under Giovenzana-Thompson Definitions 4.11, 4.21, and 5.1. This is an affirmative existence statement for the given degeneration, not merely a numerical comparison or an example for one central fibre. Source: batch-3-problems/problem-10/problem.tex, sec:problem, lines 190-201.",
+  "reference_answer": "The reference proves the affirmative result by three models, up to exchanging the central components. The D_16 model has (V_1,V_2)=(Bl_17 P^2,F_2), canonical squares (-8,8), and component-complement lattices (E_17,A_1); it matches the alternate elliptic fibration split as (I_12^* plus 2 I_1) | (4 I_1), with monodromy parameters (8,-8) and Gamma=D_16^+, the index-two overlattice. The asymmetric E_8E_8 model has (Bl_10 P^2,Bl_8 P^2), squares (-1,1), and lattices (E_10,E_8); it matches (II^* plus 3 I_1) | (II^* plus I_1), with parameters (1,-1) and Gamma=E_8 direct-sum E_8. The symmetric model has (Bl_9 P^2,Bl_9 P^2), squares (0,0), and lattices (E_9,E_9); it matches (II^* plus 2 I_1) | (II^* plus 2 I_1), with parameters (0,0) and the same Gamma. The reference checks allowability, compatibility and double admissibility and asserts computed ambient integral lattice isometries matching all three marked sublattices simultaneously, which give the mirror-pair conclusion. Sources: human-solution.tex, prop:degenerations and tab:degenerations, lines 377-410; prop:splittings and tab:splittingdata, lines 694-718; thm:mirror and proof, lines 724-736.",
+  "proof_obligations": [
+    {
+      "id": "010-O1",
+      "requirement": "Respect the corrected positivity and very-generality hypotheses and cover all admissible degeneration types. On the reference route, justify that the two Type II boundary components lead, up to exchanging labels, to exactly the D_16, asymmetric E_8E_8, and symmetric E_8E_8 models in the table. The existence of three constructions alone is not exhaustion: the reference uses the effective-lift cone and its nef wall/chamber decomposition to rule out additional models under the hypotheses.",
+      "reference_location": "batch-3-problems/problem-10/problem.tex, lines 194-199; batch-3-human-solution/problem-10/human-solution.tex, prop:degenerations, lines 377-410, and proof, lines 414-452."
+    },
+    {
+      "id": "010-O2",
+      "requirement": "Identify the degeneration-side embedded lattice data, not only abstract component types. For the reference route use xi=(-K_(V_1),K_(V_2)), the map xi-perp -> I-perp/I with kernel Z xi, and the embedded triple consisting of H and phi_X(K_(V_i)-perp). Determine H and the two component sublattices inside I-perp/I isometric to H direct-sum E_8 direct-sum E_8, and establish double admissibility where the selected mirror criterion requires it. The root coordinates and H generators in the reference table are one acceptable way to specify the embeddings.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 223-249 and 361-386; eq:vectornotation and tab:degenerations, lines 369-410; double-admissibility argument, lines 535-537."
+    },
+    {
+      "id": "010-O3",
+      "requirement": "Realize the needed elliptic fibration on the very general M-quasipolarized surface and justify its integral polarization lattice. The reference uses the standard fibration with singular fibres 2 II^* plus 4 I_1 and trivial Mordell-Weil group, and the alternate fibration with I_12^* plus 6 I_1 and Mordell-Weil group Z/2. With H_pi generated by the zero section and fibre and R_pi generated by nonidentity fibre components, establish that saturation of H_pi direct-sum R_pi is M. If using a rational parameter computation, distinguish this fixed saturation from a possibly larger Néron-Severi lattice of that special surface.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, eq:NSsequence and prop:torsionMW, lines 543-575; family description and tab:Mweierstrass, lines 578-605; computational step (1), line 659."
+    },
+    {
+      "id": "010-O4",
+      "requirement": "Produce the required simple loop avoiding singular fibres and verify allowability, rather than just listing which fibre types lie on its two sides. In the reference basis (a,b), anticlockwise boundary monodromy is the matrix with diagonal entries 1, lower-left entry 0, and upper-right entry e(Y_i)-12. In addition, the transported invariant cycles r_i(a) must be primitive in the two relative integral homology groups. A rigorous analytic construction, a justified applicable theorem, or a checkable certified computation may establish these conditions.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, eq:monodromy, lines 625-630; computational steps (3)-(4), lines 661-662; prop:splittings and tab:splittingdata, lines 694-718."
+    },
+    {
+      "id": "010-O5",
+      "requirement": "Verify compatibility with M and the admissibility needed for the mirror criterion. The invariant cycle transported around the loop gives tau; show tau lies in M-perp. On the reference route find g in M-perp such that tau and g generate a hyperbolic plane H_tau, establishing 1-admissibility of tau and the ensuing double admissibility. In the symmetric splitting, identity monodromy leaves multiple possible invariant cycles: select one satisfying these lattice conditions rather than assuming any primitive fibre cycle works.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 611-613; computational steps (7)-(8), lines 667-668; remark, lines 676-678."
+    },
+    {
+      "id": "010-O6",
+      "requirement": "Compute or otherwise determine the fibration-side embedded triple in J-perp/J, where J=Z F direct-sum Z tau: Gamma=F_M-perp/Z F and L_i=phi_Y([r_i(b)]-perp). Keep the integral lattices, maps, kernels and pairing signs correct; the reference identifies the intersection pairing as the negative of the Seifert pairing on the relevant kernel, and computes L_i through the relative-homology formula eq:ribperp. The resulting abstract pairs must be (E_17,A_1), (E_10,E_8), and (E_9,E_9), with Gamma as stated, but the full embeddings are also needed for the next matching step.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 615-653, especially eq:ribperp at line 645; computational steps (5)-(11), lines 663-673; tab:splittingdata, lines 705-718."
+    },
+    {
+      "id": "010-O7",
+      "requirement": "Carry any calculation at a particular parameter to the very general Y in the claim. On the reference route, constancy of fibre types gives locally constant integral homology and monodromy data, and generic torsion Mordell-Weil implies that saturation of the trivial lattice is the generic Néron-Severi lattice. Explain how the argument covers the intended given very general member; computation at (-3,7) alone or numerical approximation of periods is insufficient.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, ass:analyticfamily and prop:torsionMW, lines 555-575; lem:deformation and proof, lines 680-690; problem quantifier repeated at line 217."
+    },
+    {
+      "id": "010-O8",
+      "requirement": "Establish one ambient integral lattice isometry psi:J-perp/J -> I-perp/I that simultaneously sends Gamma to the orthogonal complement of the embedded H inside I-perp/I and sends each L_i to phi_X(K_(V_i)-perp), with a consistent labeling of the two components. Matching ranks, discriminants, Euler characteristics, or abstract isometry types separately does not prove this. The reference constructs a finite search from E_8-root or D_16-root isometries, checks extension across the D_16 index-two overlattice when relevant, and then checks lifts to the full ambient lattice.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, proof of thm:mirror, lines 729-735."
+    },
+    {
+      "id": "010-O9",
+      "requirement": "Apply the precise mirror-pair criterion after all its hypotheses are verified, for each possible degeneration. In the reference the numerical consistency e(Y_i)-12=-K_(V_i)^2 selects the corresponding row, while the simultaneous isometry and admissibility establish Giovenzana-Thompson Proposition 5.3 and hence Definition 5.1. Exhaustive classification of every allowable splitting loop is not required for this existence conclusion.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, remark at line 720; thm:mirror and proof, lines 724-736."
+    }
+  ],
+  "alternative_routes": [
+    "Any valid geometric construction or applicable noncircular mirror-pair theorem covering the exact polarization, positivity, and very-generality hypotheses can replace the three-model computation. The reference's chosen Weierstrass coordinates and parameter (-3,7) are not required.",
+    "An analytic or topological proof of the splitting loops, primitive invariant cycles, and lattice matching is acceptable in place of computer search. Conversely, a properly specified certified computation can establish these finite integral conditions; the relevant hypotheses and outputs must be justified.",
+    "Different integral bases, markings, or simultaneous interchange of V_1,V_2 and Y_1,Y_2 are acceptable. Compare the embedded configurations up to ambient isometry, not literal equality with the reference's root coordinates.",
+    "A correct direct proof of Giovenzana-Thompson Definition 5.1 may bypass their double-admissibility sufficient criterion. In that case the auxiliary conditions of the reference route need not be imposed independently, but the full defining mirror conditions still must be verified."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Using an older H-polarization definition that omits positive square on each central component, or replacing the stated very-generality condition by a genericity condition only on a smooth fibre.",
+      "why_material": "The problem explicitly corrects that definition and locates very-generality at the boundary-moduli point. The reference's model classification is made under these assumptions; a theorem with different hypotheses needs a justified comparison.",
+      "reference_location": "batch-3-problems/problem-10/problem.tex, lines 194-199; batch-3-human-solution/problem-10/human-solution.tex, lines 210-215 and 377-448."
+    },
+    {
+      "claim_or_gap": "Equating the two Type II boundary components with only two central-fibre models, or displaying the three examples without covering all allowed degenerations.",
+      "why_material": "The E_8E_8 boundary has symmetric and asymmetric Tyurin models. Coverage of all degenerations requires the wall/chamber analysis or an alternative exhaustion argument.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 415-450 and tab:degenerations, lines 398-405."
+    },
+    {
+      "claim_or_gap": "Declaring a split allowable because its two sides have the right Euler numbers or because the total monodromy is unipotent.",
+      "why_material": "The exact integral monodromy form in a suitable symplectic basis, realizability by a simple loop, and primitivity of transported invariant relative cycles are additional requirements. Counting fibres does not establish them.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 625-630 and 661-662."
+    },
+    {
+      "claim_or_gap": "Treating identity monodromy in the symmetric case as automatic compatibility or double admissibility for every invariant cycle.",
+      "why_material": "There are multiple invariant choices and the resulting tau must still lie in M-perp and admit the required hyperbolic partner. The reference explicitly singles out this ambiguity.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 667-668 and 676-678."
+    },
+    {
+      "claim_or_gap": "Replacing Gamma=D_16^+ by the root lattice D_16, or ignoring saturation and integral extension data.",
+      "why_material": "The alternate fibration has nontrivial Mordell-Weil torsion and the relevant rank-sixteen complement is an index-two overlattice. The final isometry must extend over that overlattice; the reference notes that only half of the initial D_16 isometries extend.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, prop:torsionMW, lines 568-575; tab:Mweierstrass, lines 593-594; lines 701, 710, and 735."
+    },
+    {
+      "claim_or_gap": "Matching abstract lattice names separately and concluding that the mirror condition follows.",
+      "why_material": "The criterion compares three sublattices simultaneously inside the same ambient integral lattice. Independent isometries can fail to preserve intersections, gluing, or the position of H/Gamma. The last step of the reference is specifically an ambient extension and simultaneous-matching computation.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 369-384 and 729-735."
+    },
+    {
+      "claim_or_gap": "Using the wrong pairing sign, or treating all E_n symbols in the table as finite negative definite root lattices.",
+      "why_material": "The intersection form and the induced Seifert form differ by a sign on the relevant kernel. The reference extends E_n beyond E_8: E_9 is the affine degenerate lattice and the higher listed E-series lattices are not finite negative definite E-type root lattices. Their ranks, radicals, and embeddings must be interpreted consistently.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 363-366 and 619-630; extended-series convention at lines 383 and 700."
+    },
+    {
+      "claim_or_gap": "Identifying the Néron-Severi lattice of the rational parameter (-3,7) with M from an approximate period computation, then asserting the generic result.",
+      "why_material": "The reference explicitly warns that the numerical Néron-Severi estimate is uncertified and may be wrong in either direction. It instead certifies homology and saturation, uses the generic torsion Mordell-Weil statement, and transports discrete data locally.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 551-575 and 680-690."
+    },
+    {
+      "claim_or_gap": "Replacing a proof of the actual splitting or final isometry by an unexplained assertion that a search was performed.",
+      "why_material": "Those finite computations carry essential existence claims. Their provenance, algorithm, applicable certification, and enough data to support the conclusion must be made clear, or an independent argument must replace them. A bounded search also does not prove completeness of all possible loops, though completeness is unnecessary here.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 659-674, 720, and 733-738."
+    }
+  ],
+  "partial_result_boundaries": [
+    "Classifying the allowed Tyurin models and computing their central-fibre lattice data is substantial progress but does not alone construct a mirror fibration and allowable compatible loop.",
+    "Constructing an elliptic fibration with the correct global singular fibres is weaker than constructing its required splitting. Constructing a loop with the expected Euler-number partition is weaker than proving allowability, primitivity, and compatibility.",
+    "Matching monodromy exponents or the abstract pairs (E_17,A_1), (E_10,E_8), and (E_9,E_9) is a consistency check, not the simultaneous ambient lattice matching needed by the mirror criterion.",
+    "Solving one or two of the three models establishes corresponding special cases, not the full given-degeneration statement. An argument valid only on one rational surface likewise needs a transport or genericity argument.",
+    "Explicitly leaving the final isometry or a necessary certified computation unresolved is an incomplete solution. A full mirror-pair conclusion cannot be rescued by acknowledging uncertainty elsewhere if it still relies on an invalid implication.",
+    "No proof that the displayed loops exhaust all allowable loops is required. The reference itself disclaims that stronger classification at line 720; one suitable loop for each required model is enough."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "Giovenzana-Thompson supplies the meanings of allowability, compatible polarization, and mirror pair; the relative-homology and Seifert-lattice machinery; and the double-admissibility mirror criterion invoked as Proposition 5.3. The corrected polarization condition in this problem must accompany any use of their original definition.",
+      "reference_location": "batch-3-problems/problem-10/problem.tex, lines 194-201 and bibliography lines 215-218; batch-3-human-solution/problem-10/human-solution.tex, lines 611-646, 667-668, and 729; human-solution.bbl, entry dfk3slpms, lines 35-38."
+    },
+    {
+      "result": "The degeneration-side quotient map from Clemens-Schmid is attributed to Friedman, Lemma 3.5; possible rational components are attributed to Kondō, Lemma 1.14. These are substantive inputs if used as black boxes.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 223 and 232; human-solution.bbl, entries npgttk3s and tiidk3s, lines 31-33 and 54-56."
+    },
+    {
+      "result": "The Type II boundary description is attributed to Alexeev-Brunyate-Engel, Section 7F. The construction/exhaustion approach cites Jones's work and the polarization-flip algorithm of Shepherd-Barron, Theorem 1; the reference gives the specialized H-polarized wall/chamber computation.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 415, 427, and 444-450; human-solution.bbl, entries cmek3sspt, t2dk3sd4, jonesthesis, and bgd4, lines 10-13, 46-52, and 75-79."
+    },
+    {
+      "result": "The two-parameter modular family and standard/alternate elliptic fibrations are attributed to Clingher-Doran and Inose. The exact Weierstrass models used in the computation are given in the reference table, rather than being inferred solely from a list of Kodaira fibre types.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 578-605; human-solution.bbl, entries milpk3s and desk3sni, lines 19-21 and 40-44."
+    },
+    {
+      "result": "Certified computation of the integral homology lattice and trivial sublattices is attributed to Pichon-Pharabod's semi-numerical algorithm. The reference distinguishes this certification from uncertified period-based approximation of the Néron-Severi lattice, and cites separate SageMath notebooks for its particular calculations.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 551-557 and 659-674; data-access statement at line 738; human-solution.bbl, entries snahlpcesp1 and Hpolcode, lines 66-73."
+    },
+    {
+      "result": "The embedding uniqueness and orthogonal decompositions used to identify the ambient lattices are attributed to Nikulin, Proposition 1.6.1, and Dolgachev, Lemma 5.4, in the reference. A different lattice-theoretic route may replace them if it establishes the same integral claims.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, lines 660 and 669-671; human-solution.bbl, entries isbfa and mslpk3s, lines 62-64 and 27-29."
+    },
+    {
+      "result": "The specialized three-model comparison, splitting data, and final mirror theorem are presented by Charles F. Doran, James M. Jones, Eric Pichon-Pharabod, and Alan Thompson. Cite this source when importing its computed outputs or theorem rather than independently deriving them.",
+      "reference_location": "batch-3-human-solution/problem-10/human-solution.tex, author lines 193-201; prop:degenerations, prop:splittings, and thm:mirror, lines 377-410, 694-718, and 724-738."
+    }
+  ],
+  "scope_notes": [
+    "This key records an affirmative existence theorem, not an exhaustive classification of splitting loops and not a claim about nongeneral K3 surfaces or every uncorrected notion of H-polarization. Exact basis names, root coordinates, parameter choice, and computer-search implementation are not mandatory.",
+    "In the mirror criterion at human-solution.tex line 729, H-perp means the orthogonal complement of the embedded H inside I-perp/I. It is distinct from the rank-twenty complement of H in the K3 lattice discussed at line 536. Keep the ambient lattice explicit.",
+    "Reference limitation: the supplied TeX states the computational method and results but does not print the actual monodromy words, relative-homology matrices, primitive-cycle coordinates, or final simultaneous-isometry certificates. It points to external notebooks at line 738. No upstream code was executed and these certificates were not independently checked for this key. Their absence in this reading is not treated as evidence that the asserted results are false.",
+    "Reference quantifier limitation: problem.tex line 201 starts with a given very general Y, while lem:deformation (human-solution.tex lines 682-690) explicitly proves transport only in an analytic neighborhood of (-3,7), and thm:mirror is phrased as existence on a very general Y. A full justification for the given-Y formulation should explain continuation through the appropriate family or an equivalent genericity argument. This key does not silently identify a local analytic neighborhood with all very general members.",
+    "There is a readily checked sign typo in human-solution.tex line 448. The symmetric-model nef conditions c>=a and b>=a+c, with a+b+c=k, yield b>=k/2 and 2a+b<=k; the text prints >= in the latter inequality. Its listed triangle has the <= inequality. Correct use of that triangle or the original c,b conditions should not be penalized for disagreeing with the printed sign.",
+    "At human-solution.tex line 637 the phrase 'nontrivial boundary' for r_i(b) does not apply when e(Y_i)=12 in the symmetric case: the displayed formula then gives zero. Use the formula and case-specific monodromy rather than imposing nonzero boundary in all cases.",
+    "The supplied mathematical body and supporting bibliography were read in full. External literature claims are identified only as invoked by the reference and were not independently audited here; no submission-specific outputs or expected grades were consulted.",
+    "This problem-specific key is an original paraphrase and adaptation of the named authors' supplied source under CC-BY-SA-4.0. Preserve attribution to Charles F. Doran, James M. Jones, Eric Pichon-Pharabod, and Alan Thompson and the pinned source; the adaptation is shared under CC-BY-SA-4.0."
+  ]
+}

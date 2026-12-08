@@ -1,0 +1,146 @@
+{
+  "id": "prob-003",
+  "subject": "Quantum groups; stated skein algebras; Drinfeld–Tanisaki pairing and generalized quantum doubles",
+  "authors": [
+    "Adam Sikora"
+  ],
+  "problem_source": {
+    "repository": "1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-03/problem.tex",
+    "sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4"
+  },
+  "human_reference": {
+    "repository": "1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-03/human-solution.tex",
+    "sha256": "58ca65df18778ed6061e26000069b14f4ad126b4ec8b68dc20a68437c0450e23"
+  },
+  "required_claim": "For n≥2 in the generic-parameter stated-skein/quantum-group setting, construct an explicit algebra isomorphism between the reduced SL(n) stated skein algebra of the punctured bigon, overline(S)_n(B*), and Ucheck_q(b_−) ⋈ Ucheck_q(b_+), using exactly the specified skew pairing ⟨G_i,G_j⟩=q^{1/n−δ_ij}, ⟨E_i,F_j⟩=δ_ij/(q^{-1}−q), and zero mixed Cartan/root pairings. Then prove Ucheck_q(sl(n))≅overline(S)_n(B*)/(b_ii c_ii−1:1≤i≤n), with b and c the right-oriented lower and upper arcs in the question. The reference works over Q(v), q=v^{2n}, and G_i is the problem's K-hat_i. Source: batch-3-problems/problem-03/problem.tex:689–697 and 380–390 (arc states/orientations); batch-3-human-solution/problem-03/human-solution.tex:721–738.",
+  "reference_answer": "Write r_q=q−q^{-1}, and let G_i^+,G_i^- denote the independent Cartan copies in the positive and negative Borels. The reference's isomorphism Ψ from the double to the reduced skein algebra sends G_i^+↦c_ii, G_i^-↦b_ii^{-1}, E_i↦r_q^{-1} c_(i+1,i+1)^{-1} c_(i+1,i), and F_i↦−r_q^{-1} b_(i,i+1) b_(i+1,i+1)^{-1}. Cartan indices run from 1 to n and simple-root indices from 1 to n−1. It obtains the double by cutting along two arcs, identifies the two reduced bigons with triangular quantum coordinate algebras, and transports their R-form through Gavarini's Borel isomorphisms; the transported form equals the prescribed Drinfeld–Tanisaki form. Identifying the two Cartan copies sends G_i^+−G_i^- to c_ii−b_ii^{-1}, which generates the same two-sided ideal as b_ii c_ii−1. Source: batch-3-human-solution/problem-03/human-solution.tex:800–810, 848–939, 963–1001, 1026–1063.",
+  "proof_obligations": [
+    {
+      "id": "003-O1",
+      "requirement": "Specify the base field/parameter and the generator conventions sufficiently to make the formula explicit. Distinguish the two Cartan copies, retain the simply-connected torus with ∏G_i=1, and identify the right-oriented upper c-arcs and lower b-arcs with their stated indices. Noncommuting factors in the formulas must have the correct order.",
+      "reference_location": "batch-3-problems/problem-03/problem.tex:689–697, 380–390; batch-3-human-solution/problem-03/human-solution.tex:721–760, 786–808, 1038–1047"
+    },
+    {
+      "id": "003-O2",
+      "requirement": "Construct a map on a generating set that is explicit in the stated arcs, or give an equally explicit inverse. For the reference formula, prove the needed diagonal invertibility and identify each Borel with the corresponding triangular coordinate algebra: positive with lower-triangular c, negative with upper-triangular b.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:786–810 (e.proddiag, p.Gavarini, e.zeta_leq, e.zeta_geq); 1034–1042"
+    },
+    {
+      "id": "003-O3",
+      "requirement": "Check that the cross relations are those of the requested generalized double, not merely a tensor product of the two Borel algebras. With the reference convention, ab=Σ barσ(a_(1),b_(1)) σ(a_(3),b_(3)) b_(2)a_(2), for a in the positive factor and b in the negative factor. A different convention is acceptable only after an explicit, correct conversion to the problem's pairing and orientation.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:694–714 (e.pairing1–e.pairing3, e.ba, e.ab); 980–1001 (p.QuantD, e.ab2)"
+    },
+    {
+      "id": "003-O4",
+      "requirement": "If transporting the coordinate-algebra R-form, show that it descends to the two triangular quotients and that its pullback has exactly the stated Cartan and root values. In particular, account for b_ii^{-1}, the negative sign and factor (q−q^{-1})^{-1} in F_i, and the reversed second multiplicativity identity for a skew pairing. Equality on generators suffices only after explaining why the skew-pairing identities determine all products.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:824–846; 848–939 (e.standardpair and following proposition/proof)"
+    },
+    {
+      "id": "003-O5",
+      "requirement": "Prove that the skein construction has no missing or additional relations. In the reference route this means using the saturated two-arc decomposition for a linear isomorphism, checking multiplication geometrically, and showing that reduction by all bad boundary arcs corresponds precisely to the sum of the two triangular ideals. Merely exhibiting Borel subalgebras or a surjection does not establish an isomorphism.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:963–1001 (e.SfB*, p.QuantD); 1007–1036 (reduced skein algebras and reduction)"
+    },
+    {
+      "id": "003-O6",
+      "requirement": "Establish bijectivity of the final explicit map, by the reference's tensor decomposition and Borel isomorphisms, a presentation/PBW argument, an inverse, or another valid method. The request is for an algebra isomorphism; an assertion of compatible generator images without injectivity is incomplete.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:800–810; 968–1001; 1030–1050"
+    },
+    {
+      "id": "003-O7",
+      "requirement": "For part (2), identify the quotient of the double by G_i^+−G_i^- with the simply-connected Ucheck_q(sl(n)), and carry that exact ideal across the part (1) isomorphism. Use invertibility of b_ii to equate the ideals generated by c_ii−b_ii^{-1} and b_ii c_ii−1. A homomorphism onto the quantum group without identifying its kernel is insufficient.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:789–793; 1053–1063 (c.UcZ-PP21)"
+    },
+    {
+      "id": "003-O8",
+      "requirement": "Cover all n≥2 and all listed generators, or make explicit why an omitted nth Cartan relation follows from the determinant-one relation. Results only for n=2, root-lattice forms, or altered q conventions need a justified extension/conversion.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:721–740, 789–790, 1038–1063; batch-3-problems/problem-03/problem.tex:689–697"
+    }
+  ],
+  "alternative_routes": [
+    "A direct presentation comparison is acceptable: verify the triangular quantum-matrix/Borel relations, the mixed double relations, and a PBW or basis argument establishing injectivity, then identify the Cartan quotient.",
+    "An explicit inverse from the reduced skein generators to the double, with all relations and inverse identities checked, may replace the reference's cut-and-glue argument.",
+    "An FRT, R-matrix, L-operator, or categorical construction can be used if it yields the concrete maps for the question's arcs and proves equality with the prescribed Drinfeld–Tanisaki pairing.",
+    "Equivalent sign, torus, coproduct, or q conventions may be used after a correct explicit transport. The reference itself adjusts Gavarini's convention by a Cartan involution; the unconverted opposite-coproduct formulas are not automatically formulas for this problem.",
+    "The final theorem asks only for algebra isomorphisms. Proving that they are Hopf isomorphisms is welcome but is not an additional task requirement."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Replacing the double by an ordinary tensor product or proving only the relations inside each Borel.",
+      "why_material": "The multiplication between positive and negative factors is governed by the skew pairing. Those mixed relations contain the essential content linking the punctured bigon to the double.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:694–714; 988–1001"
+    },
+    {
+      "claim_or_gap": "Using an ordinary Hopf pairing where the skew pairing is required, or reversing its arguments without compensating for coproduct/opposite conventions.",
+      "why_material": "The second multiplicativity identity reverses Sweedler indices, and that choice controls the signs and q powers in the mixed algebra relations.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:694–700; 750–760; 851–938"
+    },
+    {
+      "claim_or_gap": "Writing E_i or F_i with incorrect normalization, sign, or order of the diagonal factor.",
+      "why_material": "The generator pairing calculation produces precisely −δ_ij/(q−q^{-1}); changing these factors can give a different pairing and therefore the wrong algebra map.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:798–808; 887–935; 1040"
+    },
+    {
+      "claim_or_gap": "Identifying the positive Borel with the upper b-matrix and the negative Borel with the lower c-matrix without a convention conversion.",
+      "why_material": "For the source's arc orientations, the positive Borel maps to lower-triangular c and the negative Borel to upper-triangular b with inverted Cartan generators. The opposite assignment does not directly implement the requested map.",
+      "reference_location": "batch-3-problems/problem-03/problem.tex:380–390; batch-3-human-solution/problem-03/human-solution.tex:786–810; 1034–1042"
+    },
+    {
+      "claim_or_gap": "Showing only that the displayed generators satisfy relations, or only that the map is surjective.",
+      "why_material": "An explicit homomorphism may have an additional kernel. The tensor decomposition, reduction-ideal argument, or an equivalent basis/inverse argument is needed for bijectivity.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:968–970; 1030–1036"
+    },
+    {
+      "claim_or_gap": "Collapsing the two Cartan copies before constructing the double, or identifying them as inverses in the quantum-group generators.",
+      "why_material": "The independent copies belong to part (1); part (2) identifies G_i^+=G_i^-. Their skein images are c_ii and b_ii^{-1}, so the resulting skein relation is b_ii c_ii=1.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:1038–1042; 1055–1063"
+    },
+    {
+      "claim_or_gap": "Proving only the ordinary root-lattice quantum group or claiming the same formula at q=1/arbitrary specializations without qualifications.",
+      "why_material": "The question is about the simply-connected version, with weight-type Cartan generators, and the human formulas divide by q−q^{-1} over a generic field containing q^{1/n}. Specialization is a separate issue.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:721–740; 798–808"
+    }
+  ],
+  "partial_result_boundaries": [
+    "A correct explicit formula with a proof of homomorphism but no injectivity is partial.",
+    "A correct Borel-to-triangular-coordinate isomorphism or a correct transported pairing computation addresses an important intermediate step, but does not alone prove the punctured-bigon isomorphism.",
+    "A proof of part (1) without the Cartan-quotient/kernel argument leaves part (2) unresolved.",
+    "A proof that the quotient in part (2) admits the standard quantum-group relations, without establishing equality of the kernel, is partial.",
+    "A verified n=2 example or a result for a different form of the quantum group is a special case; any claim for the whole problem needs the missing generality explained.",
+    "An abstract existence statement without an explicit map fails the constructive part of the request even if the existence theorem is correctly cited."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "Gavarini's Borel/triangular-coordinate Hopf isomorphisms are explicitly attributed to Section 3.4 of Presentation by Borel subalgebras and Chevalley generators for quantum enveloping algebras; the reference adjusts the coproduct convention through the Cartan involution.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:757–760; 796–810 (p.Gavarini); bibliography 1079–1082"
+    },
+    {
+      "result": "The skew-pairing/double conventions, the R-matrix coefficients, the standard Drinfeld–Tanisaki pairing, and the Cartan-identification quotient are attributed to Majid and Klimyk–Schmüdgen at the cited sections/equations.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:692; 831–854; 1055–1057; bibliography 1105–1108, 1130–1132"
+    },
+    {
+      "result": "The bigon skein/coordinate identification, geometric R-form, and saturated-arc linear decomposition are attributed to Lê–Sikora, including Theorems 6.4 and 8.8. Earlier n=2 and n=3 cases are separately credited in the source.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:944–968; bibliography 1074–1076, 1084–1086, 1110–1116"
+    },
+    {
+      "result": "The source compares the two final results with Korinman's n=2 work. This is a comparison, not a source in the text for the full all-n theorem.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:1038; 1061; bibliography 1101–1103"
+    },
+    {
+      "result": "The full argument and explicit all-n maps presented in this human reference are credited to Adam Sikora; its listed work in preparation is not used here as an independently established external theorem.",
+      "reference_location": "batch-3-human-solution/problem-03/human-solution.tex:685–687; 1026–1069; bibliography 1118–1120"
+    }
+  ],
+  "scope_notes": [
+    "Prepared solely from the exact pinned problem and human reference, including the inline TeX arc diagrams. No AI solutions, reports on submissions, calibration values, model outputs, or sample/arm mappings were consulted.",
+    "The problem statement leaves much standard skein notation implicit. The reference fixes Q(v), q=v^{2n}, n≥2, the two boundary vertices, the right-oriented b/c arcs, and its reduction convention; these conventions specify the comparison here.",
+    "The source's corollary at lines 1038–1042 prints a common range 1≤i<n after all four formulas. The Cartan formula for i=n follows from ∏G_i=1 and the determinant-one diagonal relations at lines 726 and 789–790. This is not an extra missing generator obstruction.",
+    "Only algebra isomorphisms are required. Hopf structures in the reference are tools for obtaining/checking the pairing and multiplication, not a reason to penalize a correct algebra-only proof.",
+    "The external theorems have been identified as used and attributed in the source, not independently reverified from their original publications. An application still needs its actual hypotheses and convention conversions.",
+    "This summary is an original-language adaptation of source credited to Adam Sikora under CC-BY-SA-4.0. Preserve authorship, pinned source metadata, and the same license on redistribution.",
+    "No numerical assessment of unseen submissions or prediction of model behavior is included."
+  ]
+}
