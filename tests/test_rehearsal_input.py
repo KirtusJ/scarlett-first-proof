@@ -63,8 +63,11 @@ class Synthetic(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.temp)
 
-    def make_source(self, problem6=None, symlink=False, key_override=None):
-        source = self.temp / "source"
+    def make_source_at(self, source):
+        return self.make_source(source=source)
+
+    def make_source(self, problem6=None, symlink=False, key_override=None, source=None):
+        source = source or self.temp / "source"
         problems = {n: f"\\documentclass{{article}}\\begin{{document}}Synthetic problem {n}.\\end{{document}}\n"
                     for n in range(1, 11)}
         if problem6 is not None:
@@ -119,9 +122,49 @@ class Synthetic(unittest.TestCase):
         tool, made = self.tool_for(source, commit)
         self.assertNotEqual(made.returncode, 0)
         self.assertIn("is not a regular file", made.stderr)
-        edit_manifest(tool, lambda m: m)  # the copied authentic manifest cannot match either
+        # The builder's own guard (D, comment 7533813069: the earlier call failed at P1 instead):
+        # commit a symlink at a listed path, re-pin the manifest to that commit, and expect P2.
+        clean, first = self.make_source_at(self.temp / "clean")
+        tool = copy_tool(self.temp / "second")
+        made = run(sys.executable, "-I", str(tool / "make_manifest.py"), "--source", str(clean), "--commit", first)
+        self.assertEqual(made.returncode, 0, made.stderr)
+        target = clean / "batch-3-reviews/problem-06/r.tex"
+        target.unlink()
+        os.symlink("../../KEY.md", target)
+        run(*GIT, "add", "-A", cwd=clean)
+        self.assertEqual(run(*GIT, "commit", "-q", "-m", "symlink", cwd=clean).returncode, 0)
+        second = run("git", "rev-parse", "HEAD", cwd=clean).stdout.strip()
+        edit_manifest(tool, lambda m: m["source"].update(commit=second))
+        result = build(tool, clean, self.temp / "out")
+        self.assertIn("P2 failed", result.stderr)
+        self.assertIn("is not a regular file", result.stderr)
+        self.assertFalse((self.temp / "out").exists())
+
+    def test_relabelled_grader_role_is_refused(self):
+        # D's residual case: a grader file relabelled not_model_input must not bypass P3.
+        source, commit = self.make_source(problem6="\\begin{document}" + GRADER_TEXT + "\\end{document}\n")
+        tool, made = self.tool_for(source, commit)
+        self.assertEqual(made.returncode, 0, made.stderr)
+
+        def relabel(manifest):
+            for entry in manifest["files"]:
+                if entry["path"].startswith("batch-3-human-solution/"):
+                    entry["role"] = "not_model_input"
+        edit_manifest(tool, relabel)
         result = build(tool, source, self.temp / "out")
-        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("P3 failed", result.stderr)
+        self.assertIn("its directory requires 'grader_only'", result.stderr)
+        self.assertFalse((self.temp / "out").exists())
+
+    def test_extra_role_in_schema_is_refused(self):
+        source, commit = self.make_source()
+        tool, _ = self.tool_for(source, commit)
+
+        def extend(manifest):
+            manifest["roles"]["public"] = "an invented role"
+        edit_manifest(tool, extend)
+        result = build(tool, source, self.temp / "out")
+        self.assertIn("P3 failed: the manifest's role schema", result.stderr)
 
     def test_uncommitted_change_does_not_reach_the_input(self):
         source, commit = self.make_source()

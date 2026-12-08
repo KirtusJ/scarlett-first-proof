@@ -729,7 +729,7 @@
    "strict_label": "invalid"
   }
  ],
- "referee_basis_source": "Batch 2 report (arXiv 2606.18119v1, PDF SHA-256 777e9a8707c439e2657e0dc73dc23ea1379d02a253d08769cb0c90272318ce90), Table 3, page 23: one pill per referee; colours read by script from a 400-dpi render and checked against a visual reading (104 pills, all agree). Minor-revision pills split orange/green = mathematics correct, citations inadequate; orange/red = referee flags an actual mathematical error or gap (summary or inline comments).",
+ "referee_basis_source": "Batch 2 report (arXiv 2606.18119v1, PDF SHA-256 777e9a8707c439e2657e0dc73dc23ea1379d02a253d08769cb0c90272318ce90), Table 3, page 23: one pill per referee; colours read by script from a 400-dpi render and checked against a visual reading (100 data pills, all agree; first stated as 104, corrected after D's audit (comment 7533813069), which confirmed the 100 pills and every label). Minor-revision pills split orange/green = mathematics correct, citations inadequate; orange/red = referee flags an actual mathematical error or gap (summary or inline comments).",
  "strict_label_rule": "Fixed by Z1 on 8 December 2026 before computing counts: strict_valid = editorial decision Essentially Flawless or Minor Revisions AND every referee pill is flawless or minor_citation; flagged_valid = editorial decision Essentially Flawless or Minor Revisions AND at least one referee pill is minor_math_gap, major or reject; other items keep their editorial label. The editorial label field is unchanged.",
  "strict_label_counts": {
   "strict_valid": 8,

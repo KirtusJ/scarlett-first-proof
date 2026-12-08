@@ -103,6 +103,24 @@ def main():
             fail("P2", f"{entry['path']} disagrees with KEY.md")
     if any(f["role"] not in manifest["roles"] for f in files):
         fail("P3", "a manifest entry has an undeclared role")
+    if set(manifest["roles"]) != {"model_input", "not_model_input", "grader_only"}:
+        fail("P3", "the manifest's role schema is not exactly model_input, not_model_input, grader_only")
+    # Roles are derived from the commit, not trusted from the manifest (D, comment 7533813069):
+    # KEY.md's ten problems are model input; every other file under batch-3-problems/ is
+    # not_model_input; every file under a grader directory is grader_only.
+    key_paths = {k["path"] for k in keys}
+    for entry in files:
+        path = entry["path"]
+        if path in key_paths:
+            expected = "model_input"
+        elif path.startswith(gitsource.DIRECTORIES[0] + "/"):
+            expected = "not_model_input"
+        elif any(path.startswith(d + "/") for d in gitsource.GRADER_DIRECTORIES):
+            expected = "grader_only"
+        else:
+            expected = None
+        if entry["role"] != expected:
+            fail("P3", f"{path} has role {entry['role']!r}; its directory requires {expected!r}")
 
     try:
         problems = [dict(id=f["id"], latex=data[f["path"]].decode("utf-8")) for f in inputs]

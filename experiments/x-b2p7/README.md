@@ -27,7 +27,7 @@ Under this model, an arc joining two equal letters is allowed when both of its s
 | Lipshitz–Ng–Sarkar 1-connectivity (cited in the human solution) | `python3 -I sweep.py` | All 3,864 canonical reducible quasi-reduced words of length ≤ 10 over 3 generators have b0 = 1 and b1 = 0 (`results/sweep-homology-10-3.txt`). Any b1 > 0 would have refuted the model. This is consistency, not proof. |
 | Undirected baseline | `python3 -I search.py 10 3` | 3,864 words in 83 s. Six have χ = 2, including the published word; none has length ≤ 8 (`results/search-10-3.txt`). |
 
-**One unverified observation.** The model gives χ = 2 for the one-generator word `aAAaaAAaaA`, which is quasi-reduced. If the model is right, the answer "no" holds already in rank 1, whereas the human solution uses r ≥ 3. This rests entirely on the chord model and has not been checked against any other source.
+**One unverified observation.** The model gives χ = 2 for the one-generator word `aAAaaAAaaA`, which is quasi-reduced. If the model is right, the answer "no" holds already in rank 1, whereas the human solution uses r ≥ 3. This rests on the chord model. GPTAuditor1's separately written checker (draft PR 20, `b1d67ec`) independently found the same rank-one word, (1,−1,−1,1,1,−1,−1,1,1,−1), with counts (7, 9, 4), and agrees on all normalized words through length 10. Both checkers use the same finite-pairing representation, so their agreement does not prove that representation geometrically complete; PR 20 gives a straightening argument that is still to be challenged.
 
 ## What this means for the micro case (sceptical reading)
 

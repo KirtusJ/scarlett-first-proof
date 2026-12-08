@@ -86,10 +86,11 @@ The input is byte-identical to v1's. A rerun into an existing output exits 1.
 
 The controls in [`tests/test_rehearsal_input.py`](../../tests/test_rehearsal_input.py) come in two groups.
 
-**Nine synthetic controls**, which always run. They use disposable Batch 3-shaped Git repositories with synthetic text and check that:
+**Eleven synthetic controls**, which always run. They use disposable Batch 3-shaped Git repositories with synthetic text and check that:
 - a clean source builds;
 - escaped grader text inside a decoded problem is refused;
-- a symlinked file is refused;
+- a symlinked file is refused, both by the manifest generator and, after a committed symlink at a listed path with the manifest re-pinned to that commit, by the builder's own P2 guard;
+- a grader file relabelled `not_model_input` is refused, and so is a role schema with an extra role, because roles are derived from the file's directory rather than trusted from the manifest;
 - an uncommitted working-tree change does not reach the input;
 - `KEY.md` with a wrong digest is refused, both by the manifest generator and by the builder after a committed change;
 - a missing `key_sha256` is refused;
@@ -111,3 +112,19 @@ The controls in [`tests/test_rehearsal_input.py`](../../tests/test_rehearsal_inp
 ## Schema note
 
 `input.json` is `{"problems": [{"id": "prob-001", "latex": "..."}, ...]}`. This is the input schema of First Proof's published Batch 3 benchmarking protocol. It is stated in `README.md` (lines 108 to 118) of `batch-3-submissions/humanize/first-proof-batch3/` at the pinned commit, and the container reads the file at `/data/input/input.json` (`first-proof-benchmarking-protocol.md`, line 44). It is Batch 3 implementation, which Batch 4 has not promised (crosswalk class B3-impl). The builder will follow A's runner contract once that settles.
+
+## D's re-audit of v2 and the fix (8 December 2026)
+
+D's re-audit (comment 7533813069) reconciled all 402 entries and the input `d27da07b…`. It found one gap. A manifest with the same source commit, but with one grader file's role changed from `grader_only` to the declared `not_model_input`, let an escaped grader reference through P3, because the leak search only read `grader_only` entries. The shipped manifest was correct, so no contamination occurred.
+
+**Fix.**
+- The builder now derives each file's role from the commit:
+  - KEY.md's ten problems are `model_input`;
+  - other files under `batch-3-problems/` are `not_model_input`;
+  - files under the grader directories are `grader_only`.
+- It refuses any manifest that disagrees, and any role schema other than exactly those three.
+- The new tests fail on the unfixed builder and pass on the fixed one.
+
+D also found that the old symlink test's builder call stopped at P1, a wrong fixture pin. It now commits a symlink at a listed path, re-pins the manifest, and reaches P2.
+
+All 16 controls pass: 11 synthetic and 5 authentic. The input digest is unchanged.

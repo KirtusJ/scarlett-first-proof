@@ -17,7 +17,7 @@ Of 20 past First Proof problems, one (Batch 2 problem 7) had a whole answer that
 - **Batch 3 confound:** 10 of the 11 invalid items are Humanize's, the open-weight entry, so style can stand in for mathematics. Batch 2's 19 rejects are spread over all four systems (Momus 9, Moonshot 4, ChatGPT 5.5 Pro 4, ProofCouncil 2). That is why Batch 2 is the development split.
 - **Discrepancy found while building the labels.** For Batch 3 MerLean problem 7, the reviewer files give NA, 0.5 and 1. The report's 1/2 matches counting NA as 0; the mean of the numeric scores is 0.75. The label is valid either way.
 - **Batch 2 "Minor Revisions": resolved (Z1, 8 December 2026; D to audit).** The split is in the report's Table 3 (page 23), which has one pill per referee.
-  - A script read the pill colours from a 400-dpi render of the PDF (SHA-256 `777e9a87…`), and they were checked against a visual reading: all 104 agree.
+  - A script read the pill colours from a 400-dpi render of the PDF (SHA-256 `777e9a87…`), and they were checked against a visual reading: all 100 data pills agree (first stated as 104, a miscount corrected by D's audit, comment 7533813069, which independently confirmed all 39 decisions, the 100 pills and the fixed-rule labels; the twelve minor cases split 5 strict / 7 flagged).
   - The rule was fixed before the counts were computed, and is recorded in the JSON:
     - **strict_valid:** editorially flawless or minor, and every referee says flawless or citation-only. There are **8**: ProofCouncil problems 1, 2, 3 and 5; Moonshot 1 and 6; ChatGPT 5.5 Pro 1 and 6; Momus none.
     - **flagged_valid:** editorially flawless or minor, but at least one referee flags a mathematical gap or asks for major revision. There are **9**.
