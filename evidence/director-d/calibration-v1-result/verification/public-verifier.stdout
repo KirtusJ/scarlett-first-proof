@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "salted_commitment_verified": true,
+  "frozen_grade_set_verified": 10,
+  "decisive_matches": 8,
+  "decisive_items": 8,
+  "record_only_items": 2,
+  "calibration_pass": true,
+  "private_key_required": false,
+  "new_model_calls": 0,
+  "scope": "Public byte commitments and preregistered signs; no independent mathematical regrading or blinding attestation."
+}

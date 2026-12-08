@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "judgments": 10,
+  "payload_files_verified": 20,
+  "key_files_unchanged": 20,
+  "auxiliary_reports_verified": 10,
+  "package_files_in_manifest": 18,
+  "grades_sha256": "14c941e5f8eca1bfc414119023f68c16c58ca4c30b8da04bdfd074758b5142ba",
+  "manifest_sha256": "c2d7a32210a02fdff59059165545c0eafc557080b7d2870a23462c9eacf2a1b4",
+  "mapping_opened": false,
+  "expected_signs_opened": false,
+  "mathematical_truth_certified_by_script": false
+}
