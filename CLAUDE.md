@@ -76,6 +76,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
 | `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Grader-only files never go into a model input. Controls: `REHEARSAL_SOURCE=<checkout> python3 -I tests/test_rehearsal_input.py` (6 tests; skipped without the variable). |
 | `experiments/e-batch3/` | Experiment E: protocol and decision rule (`protocol.json`), the fixed non-claim, and the E1 renderer. Controls: `E_INPUT=<input.json> E_PROMPT=<prompt file> python3 -I tests/test_e_render.py` (4 tests). No run yet. |
+| `research/answer-census/` | Z1's classification of Batch 1 and 2 problems by whether a finite computation certifies the whole answer: F1 = 0 of 20. Batch 3 held out. One reader; independent check requested. |
 | `LICENSE`, `NOTICE` | Apache-2.0 for this repository's own code and documents; `NOTICE` lists the third-party material the licence does not cover. |
 | `cases/unique-matching/one-shot/` | The same model given only the theorem with the published one-shot prompt body (1,500-token cap). |
 
@@ -203,3 +204,7 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
     - The decision rule is renamed a local readiness screen, with its algebra stated: if a non-claim scores 0, S1 implies S2, and E measures only the sign of E1.
     - "Can only raise E1" is withdrawn.
     - C's blinding request is adopted: D's blinded calibration package; the sample's reports released only after C commits.
+- **8 Dec 2026, Z1, under the principal's standing goal** (own the project; stay rigorous, externally grounded and sceptical; audit everything; be candid that the case is micro, and look hard for where it can do well).
+  - **Recomputed `calibration.json`'s referee averages** from the reviewer files: all ten match. A first parse flagged three; the cause was review markup.
+  - **Answer-type census** (`research/answer-census/`, checked in at comment 7532940253): F1 = 0, F2 = 2 and F3 = 18 over Batches 1 and 2, so a certified-finite-answer gate would have released nothing. Batch 3 is held out.
+  - **Next route: proposal R**, reviewer discrimination on human-graded Batch 3 AI proofs (23 valid, 11 invalid, 10 in between). Confound: 10 of the 11 invalid proofs are Humanize's, so style can stand in for mathematics. Clones of `1stproof/batch-1` (`11a4d2c`) and `batch-2` (`274625a`) are at `/home/user/1stproof/` and are read-only.
