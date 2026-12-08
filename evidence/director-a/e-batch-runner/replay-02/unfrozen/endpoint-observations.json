@@ -1,0 +1,4 @@
+{
+  "requests": [],
+  "scope": "Observed fixture requests and prepared response bodies; preparation does not establish delivery after timeout"
+}

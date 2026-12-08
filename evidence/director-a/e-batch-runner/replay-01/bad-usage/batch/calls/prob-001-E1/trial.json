@@ -1,0 +1,66 @@
+{
+  "trial_id": "a192925b-0f65-4f9a-a856-3411ff0fc3c8",
+  "batch_id": "79ebc588-6eec-4689-bd3f-a5171f25328c",
+  "problem_id": "prob-001",
+  "arm": "E1",
+  "status": "FAILED",
+  "outputs": {
+    "E0": {
+      "path": "E0/prob-001.tex",
+      "bytes": 164,
+      "sha256": "20fb4c60d25d5f558a8c515b0b8518683ee654bffae66eb40935d2931797af5a"
+    }
+  },
+  "derived_arms": {
+    "E0": {
+      "additional_model_calls": 0
+    }
+  },
+  "evidence_path": "calls/prob-001-E1",
+  "execution": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-I",
+      "-B",
+      "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/bad-usage/batch/sources/transport.py",
+      "--problem",
+      "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/bad-usage/batch/calls/prob-001-E1/message.txt",
+      "--endpoint",
+      "http://127.0.0.1:32907/v1/chat/completions",
+      "--model",
+      "synthetic-fixture",
+      "--out",
+      "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/bad-usage/batch/calls/prob-001-E1/transport",
+      "--evidence-kind",
+      "synthetic",
+      "--socket-timeout-seconds",
+      "1.0",
+      "--max-tokens",
+      "100",
+      "--temperature",
+      "0.0",
+      "--seed",
+      "17",
+      "--max-response-bytes",
+      "1048576"
+    ],
+    "pid": 195,
+    "returncode": 0,
+    "timeout": false,
+    "process_group_killed": false,
+    "child_reaped": true,
+    "started_at_utc": "2026-12-08T22:23:25.970609+00:00",
+    "finished_at_utc": "2026-12-08T22:23:26.060891+00:00",
+    "elapsed_seconds": 0.09029363999979978,
+    "streams": {
+      "stdout.txt": {
+        "bytes": 246,
+        "sha256": "1d9f5b95c50452631264adecdf18963b7c1eb95aa17fc7154ea3c1ac32b7ed9f"
+      },
+      "stderr.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}

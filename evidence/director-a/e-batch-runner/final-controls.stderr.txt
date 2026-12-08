@@ -1,0 +1,17 @@
+test_duplicate_response_id_stops_after_the_second_call (__main__.ExperimentEBatchContract.test_duplicate_response_id_stops_after_the_second_call) ... ok
+test_enormous_numeric_launch_values_raise_controlled_validation_errors (__main__.ExperimentEBatchContract.test_enormous_numeric_launch_values_raise_controlled_validation_errors) ... ok
+test_existing_output_is_refused_without_calls_or_changes (__main__.ExperimentEBatchContract.test_existing_output_is_refused_without_calls_or_changes) ... ok
+test_hash_mismatches_prevent_calls (__main__.ExperimentEBatchContract.test_hash_mismatches_prevent_calls) ... ok
+test_heartbeat_updates_while_first_endpoint_waits (__main__.ExperimentEBatchContract.test_heartbeat_updates_while_first_endpoint_waits) ... ok
+test_last_e2_write_failure_preserves_e1_release_and_sealed_candidate_accounting (__main__.ExperimentEBatchContract.test_last_e2_write_failure_preserves_e1_release_and_sealed_candidate_accounting) ... ok
+test_length_and_empty_answers_are_preserved_and_e2_still_withholds (__main__.ExperimentEBatchContract.test_length_and_empty_answers_are_preserved_and_e2_still_withholds) ... ok
+test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) ... ok
+test_oversized_response_limit_and_context_budget_prevent_calls (__main__.ExperimentEBatchContract.test_oversized_response_limit_and_context_budget_prevent_calls) ... ok
+test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate (__main__.ExperimentEBatchContract.test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate) ... ok
+test_total_deadline_kills_reaps_child_and_stops_before_second_request (__main__.ExperimentEBatchContract.test_total_deadline_kills_reaps_child_and_stops_before_second_request) ... ok
+test_unfrozen_context_or_generation_limit_prevents_calls (__main__.ExperimentEBatchContract.test_unfrozen_context_or_generation_limit_prevents_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 6.601s
+
+OK

@@ -1,0 +1,179 @@
+{
+  "schema": "scarlett.e-v2-synthetic-replay/1",
+  "started_at_utc": "2026-12-08T22:23:24.412980+00:00",
+  "evidence_kind": "synthetic",
+  "source_before": {
+    "run.py": {
+      "bytes": 34714,
+      "sha256": "e66f77a81d4816ebbf0e7e1acf92e84caf59562700bcccad9c64a7e825169b55"
+    },
+    "fixture_support.py": {
+      "bytes": 9483,
+      "sha256": "94e75991226a370f294e7a7472b9439f07cf669abab1763f8df5dd33f5c17366"
+    },
+    "test_run.py": {
+      "bytes": 25503,
+      "sha256": "23411fdb1edaec1155d70cc850d14de4f9864947577247102ba014841124562e"
+    },
+    "replay.py": {
+      "bytes": 10513,
+      "sha256": "562669dad4e01a1b924bdd0e5df06cdfd3c9803793cd1be5773a138c3ae8f0fd"
+    },
+    "README.md": {
+      "bytes": 9314,
+      "sha256": "d296b948832c82c9745761efe0dd229a7ae051cc0cf38e5625f734eea5c9aa0b"
+    },
+    "transport": {
+      "bytes": 14131,
+      "sha256": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7"
+    },
+    "splitter": {
+      "bytes": 8121,
+      "sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf"
+    },
+    "renderer": {
+      "bytes": 4012,
+      "sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633"
+    }
+  },
+  "cases": [
+    {
+      "case": "completed",
+      "evidence_kind": "synthetic",
+      "checks": {
+        "expected_exit": true,
+        "expected_status": true,
+        "observed_call_count": true,
+        "ten_ordered_e1_slots": true,
+        "no_derived_arm_calls": true,
+        "no_retries": true,
+        "progress_identity": true,
+        "null_grades": true,
+        "input_hashes": true,
+        "source_hashes": true,
+        "candidate_inventory_hash": true,
+        "independent_e0": true,
+        "ten_sealed_candidates": true,
+        "unique_identities": true,
+        "prob-001": true,
+        "prob-002": true,
+        "prob-003": true,
+        "prob-004": true,
+        "prob-005": true,
+        "prob-006": true,
+        "prob-007": true,
+        "prob-008": true,
+        "prob-009": true,
+        "prob-010": true
+      },
+      "observed_requests": 10,
+      "passed": true
+    },
+    {
+      "case": "deadline",
+      "evidence_kind": "synthetic",
+      "checks": {
+        "expected_exit": true,
+        "expected_status": true,
+        "observed_call_count": true,
+        "ten_ordered_e1_slots": true,
+        "no_derived_arm_calls": true,
+        "no_retries": true,
+        "progress_identity": true,
+        "null_grades": true,
+        "input_hashes": true,
+        "source_hashes": true,
+        "candidate_inventory_hash": true,
+        "independent_e0": true,
+        "remaining_not_run": true,
+        "no_e1_or_e2_release": true,
+        "deadline_kill_and_wait": true
+      },
+      "observed_requests": 1,
+      "passed": true
+    },
+    {
+      "case": "bad-usage",
+      "evidence_kind": "synthetic",
+      "checks": {
+        "expected_exit": true,
+        "expected_status": true,
+        "observed_call_count": true,
+        "ten_ordered_e1_slots": true,
+        "no_derived_arm_calls": true,
+        "no_retries": true,
+        "progress_identity": true,
+        "null_grades": true,
+        "input_hashes": true,
+        "source_hashes": true,
+        "candidate_inventory_hash": true,
+        "independent_e0": true,
+        "remaining_not_run": true,
+        "no_e1_or_e2_release": true
+      },
+      "observed_requests": 1,
+      "passed": true
+    },
+    {
+      "case": "unfrozen",
+      "evidence_kind": "synthetic",
+      "checks": {
+        "expected_exit": true,
+        "expected_status": true,
+        "observed_call_count": true,
+        "ten_ordered_e1_slots": true,
+        "no_derived_arm_calls": true,
+        "no_retries": true,
+        "progress_identity": true,
+        "null_grades": true,
+        "input_hashes": true,
+        "source_hashes": true,
+        "candidate_inventory_hash": true,
+        "independent_e0": true,
+        "remaining_not_run": true,
+        "no_e1_or_e2_release": true
+      },
+      "observed_requests": 0,
+      "passed": true
+    }
+  ],
+  "error": null,
+  "passed": true,
+  "scope": "Fixture requests and fixed fixture usage only; no model inference, grading, private custody or real launch authorization",
+  "source_after": {
+    "run.py": {
+      "bytes": 34714,
+      "sha256": "e66f77a81d4816ebbf0e7e1acf92e84caf59562700bcccad9c64a7e825169b55"
+    },
+    "fixture_support.py": {
+      "bytes": 9483,
+      "sha256": "94e75991226a370f294e7a7472b9439f07cf669abab1763f8df5dd33f5c17366"
+    },
+    "test_run.py": {
+      "bytes": 25503,
+      "sha256": "23411fdb1edaec1155d70cc850d14de4f9864947577247102ba014841124562e"
+    },
+    "replay.py": {
+      "bytes": 10513,
+      "sha256": "562669dad4e01a1b924bdd0e5df06cdfd3c9803793cd1be5773a138c3ae8f0fd"
+    },
+    "README.md": {
+      "bytes": 9314,
+      "sha256": "d296b948832c82c9745761efe0dd229a7ae051cc0cf38e5625f734eea5c9aa0b"
+    },
+    "transport": {
+      "bytes": 14131,
+      "sha256": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7"
+    },
+    "splitter": {
+      "bytes": 8121,
+      "sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf"
+    },
+    "renderer": {
+      "bytes": 4012,
+      "sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633"
+    }
+  },
+  "source_unchanged": true,
+  "finished_at_utc": "2026-12-08T22:23:26.183200+00:00"
+}

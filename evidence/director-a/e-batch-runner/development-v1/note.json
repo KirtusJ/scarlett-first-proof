@@ -1,0 +1,38 @@
+{
+  "schema": "scarlett.e-v1-development-note/1",
+  "at_utc": "2026-12-08T22:17:18.997930+00:00",
+  "scope": "Superseded initial implementation for Z1 v1. Synthetic only; no live model/E result. Preserved when v2 direction arrived.",
+  "observations": [
+    {
+      "actor": "auxiliary tests agent",
+      "command": "E_TRANSPORT=<strict HTTP runner> E_SPLITTER=<bridge> E_RENDERER=<Z1 renderer> python -B harness/e_batch_runner/test_run.py",
+      "reported_exit_code": 0,
+      "reported_test_methods": 10,
+      "reported_elapsed_seconds": 7.594,
+      "note": "Agent-reported actual development execution before latest numeric-bound edits; exact raw process streams not collected in this note."
+    },
+    {
+      "actor": "auxiliary source reviewer",
+      "finding": "positive_number(10**1000, 86400) raised OverflowError in precondition check",
+      "resolution": "Parent reordered bounded comparison ahead of math.isfinite and added bounded request duration/context plus OverflowError handling before this snapshot. No inference performed."
+    }
+  ],
+  "files": {
+    "run.py.txt": {
+      "bytes": 29703,
+      "sha256": "e2a03632186cdc72f6cad9eadbd7cc44b1e60a646f93f79ac450f349df81ac98"
+    },
+    "test_run.py.txt": {
+      "bytes": 15541,
+      "sha256": "ced28c80e5b57de9dfe0f58cd2edc507c192518ca37132d8b11f97d2fadb99fa"
+    },
+    "README.md.txt": {
+      "bytes": 6231,
+      "sha256": "057995afff771c3399b8028dee6725962f73071e53cfa4124c50a871360c2668"
+    },
+    "fixture_support.py.txt": {
+      "bytes": 8744,
+      "sha256": "9d14adbf9ebd4b62664117efa56184059a17ccb9c4ee81953a8d7c091281544d"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"model":"synthetic-fixture","messages":[{"role":"user","content":"SYNTHETIC transport instruction.\n% SYNTHETIC prob-010 — α\r\n\\(1+1=2\\)\r\n\nReturn fixture text only.\n"}],"stream":false,"n":1,"max_tokens":100,"temperature":0.0,"seed":17}

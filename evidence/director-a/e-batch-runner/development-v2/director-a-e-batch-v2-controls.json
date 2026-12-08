@@ -1,0 +1,15 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 5.250990628999716,
+  "source_sha256": {
+    "run.py": "3e8f20179bd1a071ff8a7ce6f25d0bdc95597610ef3d2ce778ea723c518d1b67",
+    "test_run.py": "f34a66bd380ca1091b68e75ae8ace39b316387ad531996ebcd09dba6ca6a9cc9",
+    "fixture_support.py": "74df412c9b63ae1f660c9fdac8d4584c66252f14c6d57b32535936eacecbde84",
+    "transport": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+    "splitter": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+    "renderer": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633"
+  },
+  "sources_unchanged": true,
+  "stdout_path": "/tmp/director-a-e-batch-v2-controls.stdout",
+  "stderr_path": "/tmp/director-a-e-batch-v2-controls.stderr"
+}

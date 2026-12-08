@@ -1,0 +1,5 @@
+SYNTHETIC transport instruction.
+% SYNTHETIC prob-009 — α
+\(1+1=2\)
+
+Return fixture text only.

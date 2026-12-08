@@ -1,0 +1,1 @@
+{"status": "FAILED", "batch_id": "d71a45b4-2fe1-4fa5-a2c1-e773f3f80db0", "completed_trials": 0, "receipt": "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-02/bad-usage/batch/run.json"}

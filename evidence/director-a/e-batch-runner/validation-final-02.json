@@ -1,0 +1,91 @@
+{
+  "schema": "scarlett.e-v2-validation/1",
+  "stage": "public-E direction correction after Z1 comments 7533171153 and 7533289513",
+  "supersedes_for_current_source": "validation-final-01.json",
+  "started_at_utc": "2026-12-08T22:31:29.542572+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "source_sha256_before": {
+    "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+    "harness/e_batch_runner/replay.py": "562669dad4e01a1b924bdd0e5df06cdfd3c9803793cd1be5773a138c3ae8f0fd",
+    "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+    "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a",
+    "harness/e_batch_runner/README.md": "dc5e3047ab3e2fb2ceadb5b54cf23895cdd591cb72c0dd26f385444a3c84509b"
+  },
+  "dependencies": {
+    "transport": {
+      "path": "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/linux_runner/runner.py",
+      "sha256": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7"
+    },
+    "splitter": {
+      "path": "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/batch_input/split.py",
+      "sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf"
+    },
+    "renderer": {
+      "path": "/workspace/scratch/3cf51ba7c65b/director-a-e-protocol/experiments/e-batch3/render.py",
+      "sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633"
+    }
+  },
+  "evidence_kind": "synthetic",
+  "executions": [
+    {
+      "label": "controls",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/e_batch_runner/test_run.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 6.712083645999883,
+      "streams": {
+        "stdout": {
+          "path": "final-02-controls.stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "path": "final-02-controls.stderr.txt",
+          "bytes": 2226,
+          "sha256": "27d0cc670a8b3f1aa33be98fced9d44830740fe818dd39dab734e1e866690945"
+        }
+      }
+    },
+    {
+      "label": "replay",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/e_batch_runner/replay.py",
+        "--out",
+        "evidence/director-a/e-batch-runner/replay-02",
+        "--renderer",
+        "/workspace/scratch/3cf51ba7c65b/director-a-e-protocol/experiments/e-batch3/render.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.902395802000683,
+      "streams": {
+        "stdout": {
+          "path": "final-02-replay.stdout.txt",
+          "bytes": 59,
+          "sha256": "5ba164ded6c3e79ec8c0a4d67be440b1ee3e376ddeff1c45454ac8d9e01ce9e1"
+        },
+        "stderr": {
+          "path": "final-02-replay.stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  ],
+  "scope": "No model inference, grading, publication of live candidates or actual launch authorization",
+  "source_sha256_after": {
+    "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+    "harness/e_batch_runner/replay.py": "562669dad4e01a1b924bdd0e5df06cdfd3c9803793cd1be5773a138c3ae8f0fd",
+    "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+    "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a",
+    "harness/e_batch_runner/README.md": "dc5e3047ab3e2fb2ceadb5b54cf23895cdd591cb72c0dd26f385444a3c84509b"
+  },
+  "source_unchanged": true,
+  "replay_passed": true,
+  "passed": true,
+  "finished_at_utc": "2026-12-08T22:31:38.157525+00:00"
+}

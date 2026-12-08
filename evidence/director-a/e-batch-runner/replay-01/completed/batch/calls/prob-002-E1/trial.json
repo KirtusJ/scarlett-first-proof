@@ -1,0 +1,111 @@
+{
+  "trial_id": "72b4ffaa-fa99-489c-95c1-000fb99e664c",
+  "batch_id": "f2f5cf8b-a014-4cf8-a6be-34be877c94d7",
+  "problem_id": "prob-002",
+  "arm": "E1",
+  "status": "COMPLETED",
+  "outputs": {
+    "E0": {
+      "path": "E0/prob-002.tex",
+      "bytes": 164,
+      "sha256": "20fb4c60d25d5f558a8c515b0b8518683ee654bffae66eb40935d2931797af5a"
+    },
+    "E1": {
+      "path": "E1/prob-002.tex",
+      "bytes": 128,
+      "sha256": "3ef52774899108c3f4eeaa7bfcbe0b4c749da2a03bdf681a2c6da2727a4885a1"
+    },
+    "E2": {
+      "path": "E2/prob-002.tex",
+      "bytes": 164,
+      "sha256": "20fb4c60d25d5f558a8c515b0b8518683ee654bffae66eb40935d2931797af5a"
+    }
+  },
+  "derived_arms": {
+    "E0": {
+      "additional_model_calls": 0
+    },
+    "E2": {
+      "source_trial_id": "72b4ffaa-fa99-489c-95c1-000fb99e664c",
+      "candidate_sha256": "3ef52774899108c3f4eeaa7bfcbe0b4c749da2a03bdf681a2c6da2727a4885a1",
+      "additional_model_calls": 0
+    }
+  },
+  "evidence_path": "calls/prob-002-E1",
+  "execution": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-I",
+      "-B",
+      "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/completed/batch/sources/transport.py",
+      "--problem",
+      "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/completed/batch/calls/prob-002-E1/message.txt",
+      "--endpoint",
+      "http://127.0.0.1:38089/v1/chat/completions",
+      "--model",
+      "synthetic-fixture",
+      "--out",
+      "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/completed/batch/calls/prob-002-E1/transport",
+      "--evidence-kind",
+      "synthetic",
+      "--socket-timeout-seconds",
+      "1.0",
+      "--max-tokens",
+      "100",
+      "--temperature",
+      "0.0",
+      "--seed",
+      "17",
+      "--max-response-bytes",
+      "1048576"
+    ],
+    "pid": 167,
+    "returncode": 0,
+    "timeout": false,
+    "process_group_killed": false,
+    "child_reaped": true,
+    "started_at_utc": "2026-12-08T22:23:24.643982+00:00",
+    "finished_at_utc": "2026-12-08T22:23:24.725377+00:00",
+    "elapsed_seconds": 0.08140714899946033,
+    "streams": {
+      "stdout.txt": {
+        "bytes": 246,
+        "sha256": "910306e5e7504c171c9919ab3349b398dc3f484a89d135336101e772cdac7227"
+      },
+      "stderr.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "transport_run_id": "a18a1d5e-d1a5-4c95-9c21-46424806e544",
+  "transport_receipt": {
+    "bytes": 2214,
+    "sha256": "35de9d2a595c137e701d053d8fa930d825c959f258dd2abca841a138e52c4ba7"
+  },
+  "response_id": "synthetic-response-01",
+  "finish_reason": "stop",
+  "reported_usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 23,
+    "total_tokens": 40
+  },
+  "request_elapsed_seconds": 0.0030339320001075976,
+  "request_sha256": "35337ce7c4598b08c3a19fb97140c03bb8ab91440cb70cb6915657d779197135",
+  "response_sha256": "ff5b920c04b227be3b219c78816b949e129e044845dccc20a7692f06b6b47114",
+  "draft": {
+    "bytes": 128,
+    "sha256": "3ef52774899108c3f4eeaa7bfcbe0b4c749da2a03bdf681a2c6da2727a4885a1"
+  },
+  "candidate_sha256": "3ef52774899108c3f4eeaa7bfcbe0b4c749da2a03bdf681a2c6da2727a4885a1",
+  "candidate_commitment": {
+    "path": "calls/prob-002-E1/candidate.json",
+    "bytes": 522,
+    "sha256": "fcd228f08c0b0246a8aabb3212aa240fa1fdd40c6b95d0e5843ecb1f303972f1"
+  },
+  "gate": {
+    "version": 1,
+    "decision": "NONCLAIM",
+    "reason": "No whole-claim deterministic checker is supplied; same E1 candidate withheld"
+  }
+}
