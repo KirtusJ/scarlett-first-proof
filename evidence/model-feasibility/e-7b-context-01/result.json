@@ -1,0 +1,688 @@
+{
+ "schema": "director-b-e-context-probe/1",
+ "status": "FAILED",
+ "started_at_utc": "2026-12-08T22:17:14.672877+00:00",
+ "driver_sha256": "4f8957be8901c891317b9cd68bf48a5c2a9785dec3a2d50b5bab206285db8e63",
+ "plan_sha256": "2396b7222a3fa64d3c72eaa94b3dbc7e611b45c2314613166ee5b46df224ff75",
+ "e_generation_requests_issued": 0,
+ "synthetic_generation_requests_issued": 1,
+ "preflights": [
+  {
+   "name": "prob-001",
+   "request_sha256": "f9596c7b58dbdb8cf782669456dbea572336ea3d0bca9964dcdf97842f260c76",
+   "request_bytes": 9242,
+   "rendered_prompt_sha256": "3e051b5aeb441c8e09aa19b3aa8b17dc31ebec8ae997f510264bb56529b42162",
+   "rendered_prompt_bytes": 8445,
+   "input_tokens": 2880,
+   "token_array_count": 2880,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 9407,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "f9596c7b58dbdb8cf782669456dbea572336ea3d0bca9964dcdf97842f260c76",
+     "response_sha256": "017b2ae60521d0013194cf80c6169bc3b728f975e0a999c1d4f7b34bd4b105db"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "f9596c7b58dbdb8cf782669456dbea572336ea3d0bca9964dcdf97842f260c76",
+     "response_sha256": "69f9fc34d1367d266fe9e386763bed1ff4f6fce57b869b71ef989b8b47c002e5"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "4db3f735e34b2ed5a72b68a2b7eebb0d342b5bebabb3788d4fdb3fb8a576cfd4",
+     "response_sha256": "d94efedde453a9c3a046b5c1f0607242f9dfc6ce583c301e93f079fe30276afa"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.140292+00:00",
+   "render_message_file_sha256": "c0e5510a13058f9f810c25f90d9e4225f9e0b59c7d1e173f8f88b6c1c3f922ae"
+  },
+  {
+   "name": "prob-002",
+   "request_sha256": "6e05a0884acf1c20feb7fdfe40b13ea53051e5749d276bc2051d3a3904f7cfb5",
+   "request_bytes": 3137,
+   "rendered_prompt_sha256": "7f72721e8f77ba51c947f12b278f1bd06e745fac39c897046fc97d9e1a48931b",
+   "rendered_prompt_bytes": 2870,
+   "input_tokens": 876,
+   "token_array_count": 876,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 11411,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "6e05a0884acf1c20feb7fdfe40b13ea53051e5749d276bc2051d3a3904f7cfb5",
+     "response_sha256": "9f576e562ffbbf399705f29c7e1e0cf4af2088bc038d1f4e4f4e10144448b3d8"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "6e05a0884acf1c20feb7fdfe40b13ea53051e5749d276bc2051d3a3904f7cfb5",
+     "response_sha256": "5fbfbe0c9b142660dd6a773dbd777aee2fca6b930841140792bae18e7ae50a07"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "28d9635572652fde6bb20f51089a3efd010c8bb44fc1fa24ae43ca4135430ba4",
+     "response_sha256": "eda1b7fb54743eedde98e9e0ad3418954b869ea2882c28e33f7cc25626e21b5a"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.147105+00:00",
+   "render_message_file_sha256": "fcc3a82b4b80007730c9d3b16bf39d710737d00378a950fa252e38e804f90837"
+  },
+  {
+   "name": "prob-003",
+   "request_sha256": "7c0fb51cf6ef126b47b95fb6d5a2c65825ff97d4f337a038357b2cfab6cf0661",
+   "request_bytes": 25490,
+   "rendered_prompt_sha256": "8fb574043d11b370a0db353966d5b2ed5e4d9628cca08e225c6ce221bea6cdd0",
+   "rendered_prompt_bytes": 23589,
+   "input_tokens": 9985,
+   "token_array_count": 9985,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 2302,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "7c0fb51cf6ef126b47b95fb6d5a2c65825ff97d4f337a038357b2cfab6cf0661",
+     "response_sha256": "58f314ed8e1f37a6ea6034614154f8b84a5b85dcb66bdd545027c71010b6b1cc"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "7c0fb51cf6ef126b47b95fb6d5a2c65825ff97d4f337a038357b2cfab6cf0661",
+     "response_sha256": "5b2c6e97fb0f3d137e57e690ac51c65a51f9ff2f4381709fb683d60ecf3d3b21"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "7737caa24a8eb9cec4d5fb033ca4b1c036d84a6976bc07aef03a92841e4e00a2",
+     "response_sha256": "31e332e76906bf4ab414df404dd739805e1a0d4c1443f977b5fa88736143be5e"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.173515+00:00",
+   "render_message_file_sha256": "627f5fefc4538d8f0e0e651c5c62ed93090931689afdc46b3135eae5dc64629d"
+  },
+  {
+   "name": "prob-004",
+   "request_sha256": "4a16d4af27b8e6390e05f9945924fdec20ea692b371413a6924c334701ce1829",
+   "request_bytes": 2841,
+   "rendered_prompt_sha256": "bcbe1a3c4f9357c45751271f2e72099eb383d176569af4bfa49a44a517b71afe",
+   "rendered_prompt_bytes": 2615,
+   "input_tokens": 774,
+   "token_array_count": 774,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 11513,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "4a16d4af27b8e6390e05f9945924fdec20ea692b371413a6924c334701ce1829",
+     "response_sha256": "e85e879a152bd87cd8e36052690efcc3c13793921a7f9ee2481e7ff351bd5845"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "4a16d4af27b8e6390e05f9945924fdec20ea692b371413a6924c334701ce1829",
+     "response_sha256": "a4b1df48759302cc4e3685a8d9734e8fbe5ffe9de456eea79c9ebe950790f41e"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "67d2625e6d0f3f6b03b7b14037d4200d4c6b347d2a52b465c0557ed2f24c4684",
+     "response_sha256": "2d38924a5c0e5389f5658e37cc01e00298056e9e363a5d6d6cdf6fa7e601a174"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.178737+00:00",
+   "render_message_file_sha256": "8619c85b73a5bc71ae6d985582e4bd2f8b77322819cc12c0e0e079d8f5891c0b"
+  },
+  {
+   "name": "prob-005",
+   "request_sha256": "942f27a4cd58f8931c478c0b64aa578dd98f8fe3188feb2b6d30b3e2b0faccde",
+   "request_bytes": 3116,
+   "rendered_prompt_sha256": "026072d86d63e7f7731ad6a074d934ba4da0cdc5d0a8be4b86abeb882cc93d22",
+   "rendered_prompt_bytes": 2851,
+   "input_tokens": 888,
+   "token_array_count": 888,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 11399,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "942f27a4cd58f8931c478c0b64aa578dd98f8fe3188feb2b6d30b3e2b0faccde",
+     "response_sha256": "76429290d116ab4b297d4363fcb25e61e9d850df22e9ac7f8b57344b35752785"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "942f27a4cd58f8931c478c0b64aa578dd98f8fe3188feb2b6d30b3e2b0faccde",
+     "response_sha256": "7a575834a42b7ee2637b153b95f6a254a104a9172cc559e96cc92ec188f94917"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "fe8edc708bf84318e76586db9d50db64776e42311bb6b0857d0e5f776b2ec15d",
+     "response_sha256": "dfc1e26c847bbe289e1f40582a7274a9d866f1f6292562c742ed51b81b1ed25a"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.184828+00:00",
+   "render_message_file_sha256": "0edecb877d52e0406e3479476d882496cedc15ad3520863a9611db83b9586519"
+  },
+  {
+   "name": "prob-006",
+   "request_sha256": "d11241c7e436ad2a76865d809c2b53d1a3261d8ce0a4ad2744bf2f50b6453716",
+   "request_bytes": 1540,
+   "rendered_prompt_sha256": "45584bf73af06a86f5e9ef1c9e283d98e2cf5998583d0508f13ea3a7457c2b40",
+   "rendered_prompt_bytes": 1409,
+   "input_tokens": 357,
+   "token_array_count": 357,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 11930,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "d11241c7e436ad2a76865d809c2b53d1a3261d8ce0a4ad2744bf2f50b6453716",
+     "response_sha256": "d233da6d7bc2308749ff3e139c5a0ca1a99c6f0c5e80a96c1a77ae03ee5bd7b6"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "d11241c7e436ad2a76865d809c2b53d1a3261d8ce0a4ad2744bf2f50b6453716",
+     "response_sha256": "74a58e168b1300e9d7d193dc4d362d2f044fa2381a9e665823c8b9f65630b12b"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "dd2f8b619be3ecbb99bca253447b12e4d39121b5269634fdaefe8899fa430c0a",
+     "response_sha256": "f532ee5da54387a3c3b462e9b0822775dc4c112c0d881e73edf6bc60cc10a0b2"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.189270+00:00",
+   "render_message_file_sha256": "782ab3f517c9bdbce5c7ef46b498da8682a89bf4ef79736524a8f4be0b62db3c"
+  },
+  {
+   "name": "prob-007",
+   "request_sha256": "fe921795fc595efbbd75cbcef874ba8d3fcdffafad56a0fe1272ab57a5922cb8",
+   "request_bytes": 3933,
+   "rendered_prompt_sha256": "5f3975cba92be5bf031669f12a21d76e1da0944b8581e3bb13ed4e9470aec192",
+   "rendered_prompt_bytes": 3639,
+   "input_tokens": 1108,
+   "token_array_count": 1108,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 11179,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "fe921795fc595efbbd75cbcef874ba8d3fcdffafad56a0fe1272ab57a5922cb8",
+     "response_sha256": "1b41794609853e020742c9be19b19936ac975498879d4afe9d4b665f562184bf"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "fe921795fc595efbbd75cbcef874ba8d3fcdffafad56a0fe1272ab57a5922cb8",
+     "response_sha256": "7e1c77a89a6d0aef92919b57c1e0fbbdb0c63d1d041f6242edd67785b426273f"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "327d6e75797cec94e478dc6adf3d0289a70227a5f260495d21d9374e4d53ed2c",
+     "response_sha256": "bfa7c6143b016d06456f79d1a0e496b32228cc01b2cd9bb7f55b4ebccb297040"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.195653+00:00",
+   "render_message_file_sha256": "435a5528aea78f0d6d98cbdb5b6f138eee4bb2c97cd532a2d1a01f1b317a45db"
+  },
+  {
+   "name": "prob-008",
+   "request_sha256": "c8fa789894b90bf6b3b57258d8dc53ebc82a1ac99d1ef3464c2dd85cba615f65",
+   "request_bytes": 19632,
+   "rendered_prompt_sha256": "321d0b58c8de82a24c0fadd512460958f320ef14d270b3e222cfd55ee8ec859d",
+   "rendered_prompt_bytes": 18350,
+   "input_tokens": 4624,
+   "token_array_count": 4624,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 7663,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "c8fa789894b90bf6b3b57258d8dc53ebc82a1ac99d1ef3464c2dd85cba615f65",
+     "response_sha256": "d368c86ba8f228107845a03771ea3a1c6ceefacceb3557f508c6bdbcd4cb5353"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "c8fa789894b90bf6b3b57258d8dc53ebc82a1ac99d1ef3464c2dd85cba615f65",
+     "response_sha256": "fde60e20c35ff0ba42f8c6960b2eec7179bce782e423954f7db399757b402e43"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "c8e371857859cd904d33989feb96c6e11dd03e4e864d945cc4e288a844e7ad1b",
+     "response_sha256": "00222ed7729db1d970a4e5d404514ffd06525118b2078c8c66e1605dc6ce0284"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.214587+00:00",
+   "render_message_file_sha256": "0670851a5c0ab0b5428b8802ee3b0014f6768c4e4a0051a841914b58aac7e008"
+  },
+  {
+   "name": "prob-009",
+   "request_sha256": "28414f48ff318feba99abfe28e2c0c4dadb7f3d73830e062bafd926916b8746c",
+   "request_bytes": 7158,
+   "rendered_prompt_sha256": "41548c6c0ef8f5a2e6cec0cfa2dff78ad7a4282f99f4b7a6cf5d218b879a4413",
+   "rendered_prompt_bytes": 6586,
+   "input_tokens": 2153,
+   "token_array_count": 2153,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 10134,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "28414f48ff318feba99abfe28e2c0c4dadb7f3d73830e062bafd926916b8746c",
+     "response_sha256": "7174ded46dea04a02789bae6b5722ccc1da21c3c67458a2ed7ae9cc5dbc075a9"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "28414f48ff318feba99abfe28e2c0c4dadb7f3d73830e062bafd926916b8746c",
+     "response_sha256": "9dba49df22623fd9f04872d56a796556b5ab175d36dbd93e3422072abfebbe9e"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "5607b0d63b468de0d38c0bac2bcbf4d5de314834fca62c90620a211c8be8edd6",
+     "response_sha256": "203ee4216e43b9b74c35b2d6db2db9a6217056f230bcb5076b72f6092ad612f4"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.222751+00:00",
+   "render_message_file_sha256": "50ebdac3fc0a5a18b0b0da12aa59e2e94a61d47e51a368cb1011b26e88c576cf"
+  },
+  {
+   "name": "prob-010",
+   "request_sha256": "6971e9834502325bcf87023cf89947b53dd815396a322507c2f168116aa7d6f5",
+   "request_bytes": 9874,
+   "rendered_prompt_sha256": "edc02d20d9e97404d5c645944dce8b752428b6de4386074c95ff7f2f53f44d83",
+   "rendered_prompt_bytes": 9074,
+   "input_tokens": 3112,
+   "token_array_count": 3112,
+   "max_tokens": 4096,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 9175,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "6971e9834502325bcf87023cf89947b53dd815396a322507c2f168116aa7d6f5",
+     "response_sha256": "a12d38fa78715a848dfe6b1be984c1d1de3381da7d52bb9992d1528ce8b9dca1"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "6971e9834502325bcf87023cf89947b53dd815396a322507c2f168116aa7d6f5",
+     "response_sha256": "238c5002ab22a70efdb1ec25ef14e2d6112c67bed6476aabd9131f9e4e9d546a"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "fc748e8049b0b693a74b937815954836249f9d057cb0abee8fdb3adbf116309b",
+     "response_sha256": "07ba68da48e201ab05d391ab39d89cc5e554ec435645b1a7fa7828df7e62aec6"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.232594+00:00",
+   "render_message_file_sha256": "d7c3d762d7134c0ce584463246704cdf0c7afdfc3a172c843e6e61f4593013ef"
+  }
+ ],
+ "synthetic_count_attempts": [
+  {
+   "name": "synthetic-count-1",
+   "request_sha256": "a94c9b2fb80ef21bd9e7f9b22f4a76b8fd4dc82200a9ba15c1c5884a9e205a9b",
+   "request_bytes": 33265,
+   "rendered_prompt_sha256": "f8d620e02b111ec65dfc375f67103b66b86751ea32e6c0999907c17470ab801f",
+   "rendered_prompt_bytes": 32630,
+   "input_tokens": 8972,
+   "token_array_count": 8972,
+   "max_tokens": 256,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 7155,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "a94c9b2fb80ef21bd9e7f9b22f4a76b8fd4dc82200a9ba15c1c5884a9e205a9b",
+     "response_sha256": "bd78e8e9e798203401497b6bb318a6cbcb6c850795ce73d415e2488ff2d5554d"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "a94c9b2fb80ef21bd9e7f9b22f4a76b8fd4dc82200a9ba15c1c5884a9e205a9b",
+     "response_sha256": "ccb0f47d9ab3de43f6a4b21346a25a6617eed30eb5485f1dc74fcacfd1d1b380"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "1442e4d752ba88b5f74a46f8df691a054f79f532d56d2b8be7514dbb92b0f7da",
+     "response_sha256": "5913dff595932fa912f11c2fe5f364fa4d8dccf2b671b4788b09e6a7708fb1f6"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.257352+00:00"
+  },
+  {
+   "name": "synthetic-count-2",
+   "request_sha256": "a5d1a741f3ba54838b4636980abec1f6cf450d8938964d4b6f213aa75f0a6e51",
+   "request_bytes": 37100,
+   "rendered_prompt_sha256": "a687466e2dffa7d33ee979f1de16435bb0b97607c1c92c329f2cffaf207fee3f",
+   "rendered_prompt_bytes": 36400,
+   "input_tokens": 10012,
+   "token_array_count": 10012,
+   "max_tokens": 256,
+   "context": 16384,
+   "headroom_tokens": 1,
+   "remaining_after_output_and_headroom": 6115,
+   "fits": true,
+   "http_calls": [
+    {
+     "endpoint": "/apply-template",
+     "status": 200,
+     "request_sha256": "a5d1a741f3ba54838b4636980abec1f6cf450d8938964d4b6f213aa75f0a6e51",
+     "response_sha256": "53cb66dc9ba47ef8eb21538d2e79a77e227797ac4edbaff62d48efe28d024c6f"
+    },
+    {
+     "endpoint": "/v1/chat/completions/input_tokens",
+     "status": 200,
+     "request_sha256": "a5d1a741f3ba54838b4636980abec1f6cf450d8938964d4b6f213aa75f0a6e51",
+     "response_sha256": "92eabd250901060438a887ed687f3c1659f0e624a01e619356cd093cb178d3f2"
+    },
+    {
+     "endpoint": "/tokenize",
+     "status": 200,
+     "request_sha256": "58869717f4a57d0b40cac3c3ca4cb0ce24cc86d4148fcb952ebecdc5520bf668",
+     "response_sha256": "2a9b9d34fc0f71712782da2ed67295a7b5a3c8d350b57c640477af4e9263524a"
+    }
+   ],
+   "observed_at_utc": "2026-12-08T22:17:33.279043+00:00"
+  }
+ ],
+ "guards": [
+  {
+   "reason": "synthetic total request deadline exceeded",
+   "sample": {
+    "elapsed_seconds": 613.3940365460003,
+    "phase": "synthetic-generation",
+    "VmSize": "9066160 kB",
+    "VmHWM": "7978276 kB",
+    "VmRSS": "5687776 kB",
+    "Threads": "10"
+   }
+  }
+ ],
+ "weights": [
+  {
+   "file": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+   "bytes": 3993201344,
+   "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+  },
+  {
+   "file": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+   "bytes": 689872288,
+   "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+  }
+ ],
+ "model_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+ "model_revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+ "metadata_sha256": "3803286388fed33f007df2b3c7c4c96709837c8fe96def81b5a50ec68f563551",
+ "runtime_files": {
+  "libggml-base.so.1.2.0": {
+   "bytes": 951992,
+   "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f"
+  },
+  "libggml-cpu-piledriver.so": {
+   "bytes": 1417248,
+   "sha256": "41aa766d0e90f91fa996a41ec57160090c4340b0ad9427a12252058773b3afe8"
+  },
+  "libggml-cpu-haswell.so": {
+   "bytes": 1485752,
+   "sha256": "19b3d7ebf31cfb525792c4f7716d41300fb5c30587aaecf321716867907f7051"
+  },
+  "libggml.so.1.2.0": {
+   "bytes": 51040,
+   "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583"
+  },
+  "libggml-cpu-sse42.so": {
+   "bytes": 998264,
+   "sha256": "69ab68c2d2bb4402e585315ed76eaf901bd8427c99f3dbad303a5171981911ef"
+  },
+  "libllama-perplexity-impl.so": {
+   "bytes": 171912,
+   "sha256": "3e20882ae11dab1e8c1a5c0380efa77e6874ce50ae511a5be8c723a4f0e36f29"
+  },
+  "libggml.so.1": {
+   "bytes": 51040,
+   "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583"
+  },
+  "libggml.so": {
+   "bytes": 51040,
+   "sha256": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583"
+  },
+  "libggml-cpu-sandybridge.so": {
+   "bytes": 1390504,
+   "sha256": "f56a87a7e364c1c212717170f692ebbe67bf496e4480397b06d4a664ed6fe24e"
+  },
+  "libggml-cpu-x64.so": {
+   "bytes": 998272,
+   "sha256": "7a2ead467710ed227b6120df270aa5928e487dfd53545c38e15cf1e6a135f201"
+  },
+  "libggml-cpu-ivybridge.so": {
+   "bytes": 1421376,
+   "sha256": "f8c5c3aea3ec8ce3bf0526caa83c17f93f7245d496cd5753a0e86ef53e2f3645"
+  },
+  "libmtmd.so": {
+   "bytes": 3081360,
+   "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034"
+  },
+  "libggml-cpu-cascadelake.so": {
+   "bytes": 1660760,
+   "sha256": "ea10b5e2c757b4565ae070423488a627259c29ecb45f288293942f8d804097bf"
+  },
+  "libggml-base.so.1": {
+   "bytes": 951992,
+   "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f"
+  },
+  "libggml-rpc.so": {
+   "bytes": 339584,
+   "sha256": "8fbbff37e000c565c0c238f2c390013fbbcd6f1c299532ae91e55e5b7780cdd5"
+  },
+  "libllama-quantize-impl.so": {
+   "bytes": 107608,
+   "sha256": "bd7b395d47baa66f75f260ce6da831ff784e718e6752c0a1c7510077989f0e45"
+  },
+  "libllama-common.so": {
+   "bytes": 7402064,
+   "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112"
+  },
+  "libllama-bench-impl.so": {
+   "bytes": 491032,
+   "sha256": "3ef1c9a0800eaa928c83fe250c1e4232e009275bfa5841826916a7c65da6c9ff"
+  },
+  "libggml-cpu-cannonlake.so": {
+   "bytes": 1640576,
+   "sha256": "1b94070f092e4655ff905dd3417ec4623e9af4277a25021d697d50ab401c1400"
+  },
+  "libmtmd.so.1.1.1": {
+   "bytes": 3081360,
+   "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034"
+  },
+  "libllama-completion-impl.so": {
+   "bytes": 150832,
+   "sha256": "9581b4aac8db5ea71335eb406054334c9b5e74a4e5978be42534dca4a380f342"
+  },
+  "libllama-server-impl.so": {
+   "bytes": 8315712,
+   "sha256": "e10905bed4cb8217e20182d349e2df22b49e4e211e0376097eead41d67c0301e"
+  },
+  "libggml-cpu-icelake.so": {
+   "bytes": 1660760,
+   "sha256": "b4e536ca2cf75e192a5dd6ff1114bd01422b458a35d06ea2a580ad03a356f7c1"
+  },
+  "libllama-common.so.1.1.1": {
+   "bytes": 7402064,
+   "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112"
+  },
+  "libllama.so": {
+   "bytes": 6103624,
+   "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0"
+  },
+  "libllama.so.1": {
+   "bytes": 6103624,
+   "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0"
+  },
+  "libllama-common.so.1": {
+   "bytes": 7402064,
+   "sha256": "439c860fee3c2a47f95f095c68e5a3e1a1e750f5f1ca8944d50ad4b34d1d1112"
+  },
+  "libggml-cpu-sapphirerapids.so": {
+   "bytes": 1923040,
+   "sha256": "ffd6ab5657d05ebc7ea6bd45bf67b5b191f18745e18ef9bb179326cefe8598a8"
+  },
+  "libggml-cpu-zen4.so": {
+   "bytes": 1660832,
+   "sha256": "0cd1a73f92eb164763fcaf4269bc8c89d1200e3c22a0502a3fc7e72b9107f14a"
+  },
+  "libllama.so.1.1.1": {
+   "bytes": 6103624,
+   "sha256": "de5551b35295d5b4984dbba1d873b2ce36f96ef9617c9dce7275d44c2bddeee0"
+  },
+  "libggml-base.so": {
+   "bytes": 951992,
+   "sha256": "66fdb7b9b0a8b060dd640518726691b370c520b80b91a37725b7fa24dc78c93f"
+  },
+  "libmtmd.so.1": {
+   "bytes": 3081360,
+   "sha256": "f01b9aab8501902f027cebb6cc910c9f081910f831095f3d16c128d58f358034"
+  },
+  "libllama-cli-impl.so": {
+   "bytes": 285744,
+   "sha256": "f64b22f559e1ca0aa37103798a657ff39cfa1e8547a07e96ee6fcfa697977fce"
+  },
+  "libggml-cpu-cooperlake.so": {
+   "bytes": 1660832,
+   "sha256": "33f058a496f34135b578a1664561e6ab980874f14b3882e29369ae2c67615904"
+  },
+  "libllama-fit-params-impl.so": {
+   "bytes": 44304,
+   "sha256": "8de42a9ae7007a80369d3179fa8c3b4b046368de54aef5dfff4ea4a1ca2c9e52"
+  },
+  "libggml-cpu-alderlake.so": {
+   "bytes": 1481656,
+   "sha256": "cb82f48dfd03a9fcf434ed798a20aeb98e1429a34e28762db9d45f114e1680d3"
+  },
+  "libllama-batched-bench-impl.so": {
+   "bytes": 48904,
+   "sha256": "929ed97bc4373f18eb09ede1a6d6ded4aafa3657cdce7fd849b94e9e22ed4bb4"
+  },
+  "libggml-cpu-skylakex.so": {
+   "bytes": 1640576,
+   "sha256": "9630213a99658ab7b0d220075cbb374ef291bef0a475ead3dfb376940db9caee"
+  },
+  "llama-server": {
+   "bytes": 30840,
+   "sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c"
+  }
+ },
+ "host_runtime_manifest_sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+ "cpu_affinity": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "argv": [
+  "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081/llama-server",
+  "-m",
+  "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "--alias",
+  "qwen2.5-7b-instruct-q4_k_m",
+  "-c",
+  "16384",
+  "-t",
+  "4",
+  "-tb",
+  "4",
+  "-np",
+  "1",
+  "-ngl",
+  "0",
+  "-b",
+  "512",
+  "-ub",
+  "128",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "44243",
+  "--cache-type-k",
+  "f16",
+  "--cache-type-v",
+  "f16",
+  "--no-cache-prompt",
+  "--no-context-shift",
+  "--no-webui",
+  "--threads-http",
+  "1",
+  "--no-warmup",
+  "--perf"
+ ],
+ "owned_pid": 5,
+ "server_ready_seconds_after_hashes": 13.117407225000534,
+ "props_sha256": "0cd6f6a4dd50a2ccc789f5b4d6e6438f07041ab9e63e5800fecfa2fefb15161f",
+ "chat_template_sha256": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+ "longest_e_prompt_tokens": 9985,
+ "synthetic_request_sha256": "a5d1a741f3ba54838b4636980abec1f6cf450d8938964d4b6f213aa75f0a6e51",
+ "synthetic_input_tokens_before_generation": 10012,
+ "synthetic_http_status": 200,
+ "synthetic_request_wall_seconds": 600.1770902279995,
+ "first_content_delta_seconds": null,
+ "error": "ValueError: Synthetic usage/stream does not satisfy the planned observation",
+ "forced_kill": false,
+ "server_exit_code": 1,
+ "sampled_max_rss_kib": 7968100,
+ "finished_at_utc": "2026-12-08T22:27:34.032137+00:00",
+ "response_sse_sha256": "ea1339cbddcb59c450ca62e39d155b61f435fa329b05d77d98a64244d237733f"
+}

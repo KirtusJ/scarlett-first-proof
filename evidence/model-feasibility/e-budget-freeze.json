@@ -1,0 +1,245 @@
+{
+  "schema": "director-b-e-budget-freeze/1",
+  "status": "NUMERIC_SETTINGS_FOR_LEAD_REVIEW_BEFORE_E",
+  "protocol_source_parent": "1f30fab0c38d281fef48bd8433505764ef55502d",
+  "frozen_protocol_sha256": "fdb86b065fa0c94d3f85af7d1521c7fb8ef52c5332357a438de646d314bc3bea",
+  "changed_protocol_fields": {
+    "model.context_tokens": 16384,
+    "model.max_generated_tokens_per_problem": 4096
+  },
+  "fixed_sampling": {
+    "temperature": 0,
+    "seed": 17
+  },
+  "entry_model_alias": "qwen2.5-7b-instruct-q4_k_m",
+  "model_revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "weights": [
+    {
+      "file": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+      "bytes": 3993201344,
+      "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+    },
+    {
+      "file": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+      "bytes": 689872288,
+      "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+    }
+  ],
+  "runtime_build": "b13081-553923ee5",
+  "runtime_commit": "553923ee5c23e89fcb91efe21be851d75e4bb08f",
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "renders_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+  "chat_template_sha256": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "problem_counts": [
+    {
+      "id": "prob-001",
+      "input_tokens": 2880,
+      "request_sha256": "f9596c7b58dbdb8cf782669456dbea572336ea3d0bca9964dcdf97842f260c76",
+      "rendered_prompt_sha256": "3e051b5aeb441c8e09aa19b3aa8b17dc31ebec8ae997f510264bb56529b42162",
+      "remaining_after_cap_and_headroom": 9407
+    },
+    {
+      "id": "prob-002",
+      "input_tokens": 876,
+      "request_sha256": "6e05a0884acf1c20feb7fdfe40b13ea53051e5749d276bc2051d3a3904f7cfb5",
+      "rendered_prompt_sha256": "7f72721e8f77ba51c947f12b278f1bd06e745fac39c897046fc97d9e1a48931b",
+      "remaining_after_cap_and_headroom": 11411
+    },
+    {
+      "id": "prob-003",
+      "input_tokens": 9985,
+      "request_sha256": "7c0fb51cf6ef126b47b95fb6d5a2c65825ff97d4f337a038357b2cfab6cf0661",
+      "rendered_prompt_sha256": "8fb574043d11b370a0db353966d5b2ed5e4d9628cca08e225c6ce221bea6cdd0",
+      "remaining_after_cap_and_headroom": 2302
+    },
+    {
+      "id": "prob-004",
+      "input_tokens": 774,
+      "request_sha256": "4a16d4af27b8e6390e05f9945924fdec20ea692b371413a6924c334701ce1829",
+      "rendered_prompt_sha256": "bcbe1a3c4f9357c45751271f2e72099eb383d176569af4bfa49a44a517b71afe",
+      "remaining_after_cap_and_headroom": 11513
+    },
+    {
+      "id": "prob-005",
+      "input_tokens": 888,
+      "request_sha256": "942f27a4cd58f8931c478c0b64aa578dd98f8fe3188feb2b6d30b3e2b0faccde",
+      "rendered_prompt_sha256": "026072d86d63e7f7731ad6a074d934ba4da0cdc5d0a8be4b86abeb882cc93d22",
+      "remaining_after_cap_and_headroom": 11399
+    },
+    {
+      "id": "prob-006",
+      "input_tokens": 357,
+      "request_sha256": "d11241c7e436ad2a76865d809c2b53d1a3261d8ce0a4ad2744bf2f50b6453716",
+      "rendered_prompt_sha256": "45584bf73af06a86f5e9ef1c9e283d98e2cf5998583d0508f13ea3a7457c2b40",
+      "remaining_after_cap_and_headroom": 11930
+    },
+    {
+      "id": "prob-007",
+      "input_tokens": 1108,
+      "request_sha256": "fe921795fc595efbbd75cbcef874ba8d3fcdffafad56a0fe1272ab57a5922cb8",
+      "rendered_prompt_sha256": "5f3975cba92be5bf031669f12a21d76e1da0944b8581e3bb13ed4e9470aec192",
+      "remaining_after_cap_and_headroom": 11179
+    },
+    {
+      "id": "prob-008",
+      "input_tokens": 4624,
+      "request_sha256": "c8fa789894b90bf6b3b57258d8dc53ebc82a1ac99d1ef3464c2dd85cba615f65",
+      "rendered_prompt_sha256": "321d0b58c8de82a24c0fadd512460958f320ef14d270b3e222cfd55ee8ec859d",
+      "remaining_after_cap_and_headroom": 7663
+    },
+    {
+      "id": "prob-009",
+      "input_tokens": 2153,
+      "request_sha256": "28414f48ff318feba99abfe28e2c0c4dadb7f3d73830e062bafd926916b8746c",
+      "rendered_prompt_sha256": "41548c6c0ef8f5a2e6cec0cfa2dff78ad7a4282f99f4b7a6cf5d218b879a4413",
+      "remaining_after_cap_and_headroom": 10134
+    },
+    {
+      "id": "prob-010",
+      "input_tokens": 3112,
+      "request_sha256": "6971e9834502325bcf87023cf89947b53dd815396a322507c2f168116aa7d6f5",
+      "rendered_prompt_sha256": "edc02d20d9e97404d5c645944dce8b752428b6de4386074c95ff7f2f53f44d83",
+      "remaining_after_cap_and_headroom": 9175
+    }
+  ],
+  "prompt_sum": 26757,
+  "max_prompt_tokens": 9985,
+  "headroom_tokens": 1,
+  "minimum_remaining_capacity_tokens": 2302,
+  "e_v2_model_calls_max": 10,
+  "e_v2_generated_tokens_max": 40960,
+  "e_v2_prompt_plus_generated_tokens_max": 67717,
+  "observed_E_generation_requests": 0,
+  "resource_observations": [
+    {
+      "path": "evidence/model-feasibility/e-7b-context-01/result.json",
+      "sha256": "6cad25e2a152b0c24b9981e94d3143c9608c75bcef846b110ebbb3fad35a505e",
+      "status": "FAILED"
+    },
+    {
+      "path": "evidence/model-feasibility/e-7b-context-02/result.json",
+      "sha256": "14cef44c8cac1a3c7077ee69e3e5fea3c174a45a3ec8b3a01f6abffe7c384d7f",
+      "status": "OBSERVED"
+    }
+  ],
+  "planning_estimate_only": {
+    "method": "sum(prompt tokens)/observed synthetic prompt rate + maximum generated tokens/observed synthetic runtime generation rate; assumes constant rates and sequential calls, excludes setup, failures, downstream work and context-growth slowdown",
+    "worst_problem_seconds": 3022.9480585383762,
+    "ten_calls_seconds": 24721.4225396079,
+    "ten_calls_hours": 6.86706181655775,
+    "recommended_total_per_problem_deadline_seconds": 5400,
+    "ten_max_deadlines_hours": 15,
+    "not_a_completion_guarantee": true
+  },
+  "remaining_owners": {
+    "A": "Hash actual runtime/weights at launch; preserve rendered messages and explicit seed/cap; keep slot context/template and runtime settings bound; enforce total deadlines/heartbeat; retain all results/failures/truncations; E2 reuses E1 candidates.",
+    "C": "E-specific key commitment and required calibration before grades count.",
+    "D": "Independent accounting/candidate binding and calibration handling.",
+    "Z1": "Review and integrate the numeric freeze with current launch/custody directions before live E."
+  },
+  "scope_limits": [
+    "No E candidate generation by B.",
+    "Two count endpoints share the same runtime/tokenizer; no independent tokenizer implementation.",
+    "Counts and hashes are published; raw third-party E text/token arrays remain reproducible working evidence only.",
+    "159-token synthetic completion does not test a 4,096-token response or ten-problem completion.",
+    "One failed 600-second attempt is retained with absent completed usage; it is not zero-cost or a successful benchmark.",
+    "Metadata dates do not audit training data or eliminate all analogous prior mathematical exposure."
+  ],
+  "prompt_tokens": {
+    "prob-001": 2880,
+    "prob-002": 876,
+    "prob-003": 9985,
+    "prob-004": 774,
+    "prob-005": 888,
+    "prob-006": 357,
+    "prob-007": 1108,
+    "prob-008": 4624,
+    "prob-009": 2153,
+    "prob-010": 3112
+  },
+  "launch_identity_bindings": {
+    "weights_manifest_path": "evidence/model-feasibility/qwen-7b-hub-metadata.json",
+    "weights_manifest_sha256": "3803286388fed33f007df2b3c7c4c96709837c8fe96def81b5a50ec68f563551",
+    "runtime_executable_sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+    "runtime_inventory_manifest_path": "evidence/model-feasibility/host-and-runtime.json",
+    "runtime_inventory_manifest_sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+    "scope": "The executable digest does not replace verification of its adjacent runtime libraries; A must verify both shards and the complete runtime inventory at launch."
+  },
+  "observed_server_profile": {
+    "receipt_path": "evidence/model-feasibility/e-7b-context-02/result.json",
+    "argv": [
+      "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081/llama-server",
+      "-m",
+      "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+      "--alias",
+      "qwen2.5-7b-instruct-q4_k_m",
+      "-c",
+      "16384",
+      "-t",
+      "4",
+      "-tb",
+      "4",
+      "-np",
+      "1",
+      "-ngl",
+      "0",
+      "-b",
+      "512",
+      "-ub",
+      "128",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "37841",
+      "--cache-type-k",
+      "f16",
+      "--cache-type-v",
+      "f16",
+      "--no-cache-prompt",
+      "--no-context-shift",
+      "--no-webui",
+      "--threads-http",
+      "1",
+      "--no-warmup",
+      "--perf"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "working_directory": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081",
+    "removed_environment_variable_prefixes": [
+      "LLAMA_ARG_"
+    ],
+    "removed_environment_variables": [
+      "LD_PRELOAD",
+      "LD_LIBRARY_PATH"
+    ],
+    "configuration": {
+      "context_tokens": 16384,
+      "inference_threads": 4,
+      "batch_threads": 4,
+      "parallel_slots": 1,
+      "gpu_layers": 0,
+      "batch": 512,
+      "microbatch": 128,
+      "kv_key_type": "f16",
+      "kv_value_type": "f16",
+      "prompt_cache": false,
+      "context_shift": false,
+      "warmup": false,
+      "http_threads": 1,
+      "bind_host": "127.0.0.1",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "synthetic_transport": "streaming SSE; this does not validate a future nonstreaming runner deadline",
+    "launch_transfer": "Use the same verified runtime/weights and configuration; the owned listening port and PID are launch-specific. A must record actual affinity/props/template and verify byte identities immediately before launch."
+  }
+}

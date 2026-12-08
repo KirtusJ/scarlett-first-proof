@@ -1,0 +1,35 @@
+{
+ "name": "synthetic-count-1",
+ "request_sha256": "a94c9b2fb80ef21bd9e7f9b22f4a76b8fd4dc82200a9ba15c1c5884a9e205a9b",
+ "request_bytes": 33265,
+ "rendered_prompt_sha256": "f8d620e02b111ec65dfc375f67103b66b86751ea32e6c0999907c17470ab801f",
+ "rendered_prompt_bytes": 32630,
+ "input_tokens": 8972,
+ "token_array_count": 8972,
+ "max_tokens": 256,
+ "context": 16384,
+ "headroom_tokens": 1,
+ "remaining_after_output_and_headroom": 7155,
+ "fits": true,
+ "http_calls": [
+  {
+   "endpoint": "/apply-template",
+   "status": 200,
+   "request_sha256": "a94c9b2fb80ef21bd9e7f9b22f4a76b8fd4dc82200a9ba15c1c5884a9e205a9b",
+   "response_sha256": "bd78e8e9e798203401497b6bb318a6cbcb6c850795ce73d415e2488ff2d5554d"
+  },
+  {
+   "endpoint": "/v1/chat/completions/input_tokens",
+   "status": 200,
+   "request_sha256": "a94c9b2fb80ef21bd9e7f9b22f4a76b8fd4dc82200a9ba15c1c5884a9e205a9b",
+   "response_sha256": "ccb0f47d9ab3de43f6a4b21346a25a6617eed30eb5485f1dc74fcacfd1d1b380"
+  },
+  {
+   "endpoint": "/tokenize",
+   "status": 200,
+   "request_sha256": "1442e4d752ba88b5f74a46f8df691a054f79f532d56d2b8be7514dbb92b0f7da",
+   "response_sha256": "5913dff595932fa912f11c2fe5f364fa4d8dccf2b671b4788b09e6a7708fb1f6"
+  }
+ ],
+ "observed_at_utc": "2026-12-08T22:17:33.257352+00:00"
+}
