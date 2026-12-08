@@ -76,7 +76,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
 | `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Builder v2 reads only the pinned commit's Git objects against a closed 402-file inventory. Grader-only files never go into a model input. Controls: `python3 -I tests/test_rehearsal_input.py` (9 synthetic tests), plus 5 authentic tests with `REHEARSAL_SOURCE=<Git dir>`. |
 | `experiments/e-batch3/` | Experiment E: protocol and decision rule (`protocol.json`), the fixed non-claim, and the E1 renderer. Controls: `E_INPUT=<input.json> E_PROMPT=<prompt file> python3 -I tests/test_e_render.py` (4 tests). No run yet. |
-| `research/answer-census/` | Z1's classification of Batch 1 and 2 problems by whether a finite computation certifies the whole answer: F1 = 0 of 20. Batch 3 held out. One reader; independent check requested. |
+| `research/answer-census/` | Z1's classification of Batch 1 and 2 problems by whether a finite computation certifies the whole answer: F1 = 1 of 20 after a blind second reading corrected the first (Batch 2 problem 7; the first reading said 0). Batch 3 held out. |
 | `LICENSE`, `NOTICE` | Apache-2.0 for this repository's own code and documents; `NOTICE` lists the third-party material the licence does not cover. |
 | `cases/unique-matching/one-shot/` | The same model given only the theorem with the published one-shot prompt body (1,500-token cap). |
 

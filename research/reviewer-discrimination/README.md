@@ -4,7 +4,7 @@
 
 ## Why
 
-No past First Proof problem had a whole answer that a finite computation certifies (`../answer-census/`: F1 = 0 of 20). A micro entry can only score above 0 by releasing a correct proof. That needs a release gate with high precision on research proofs, and none has been shown: our reviewer missed both planted flaws on record. First Proof has published research proofs with human referee judgments. R measures gate precision against those external labels.
+Of 20 past First Proof problems, one (Batch 2 problem 7) had a whole answer that a finite computation certifies (`../answer-census/`, corrected after a second reading; the first reading said 0 of 20). A micro entry can only score above 0 by releasing a correct proof. That needs a release gate with high precision on research proofs, and none has been shown: our reviewer missed both planted flaws on record. First Proof has published research proofs with human referee judgments. R measures gate precision against those external labels.
 
 ## Labels (externally sourced; D to audit)
 
