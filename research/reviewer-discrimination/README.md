@@ -42,3 +42,35 @@ The largest test submission is 77.5 KB of LaTeX, roughly 20,000 to 25,000 tokens
 - **System identity.** Rejects per system: Momus 9 of 10, Moonshot 4 of 10, ChatGPT 5.5 Pro 4 of 10, ProofCouncil 2 of 9.
 
 A reviewer's apparent discrimination must therefore be reported against these baselines. Separation alone is not evidence of mathematical judgement.
+
+## External evidence (Z1, 8 December 2026; read through a fetch agent, numbers checked against the HTML where marked)
+
+The literature predicts that R is likely to fail with a 7B reviewer, and it shows that certify-or-decline is not a new idea. These sources set our prior. They are not our result.
+
+- **Certify-or-decline already exists with open-weight models.** [Gupta et al., arXiv 2611.14794](https://arxiv.org/abs/2611.14794) (MATH-AI workshop, NeurIPS 2026) used Qwen3-14B and 32B and gpt-oss-20b stacks. These were not 7B models, and the tasks were GPQA, AIME and MATH, not research proofs.
+  - **Table 1:**
+    - GPQA: 87.6% key-match precision at 35% coverage.
+    - AIME: 94.7% precision at 21% coverage, from 19 certifications.
+  - **§4:** precision did not resolve against token-matched k=8 self-consistency (82.9% at the same coverage; paired difference +4.8 points, interval [−8.2, 18.5]).
+  - **§6:** external audit accepted only 61–68% of the certified chains as valid reasoning.
+  - **Table 2:** open-weight auditor pairs reached Cohen's κ ≈ 0.04 and −0.005.
+  - **§7:** gives no utility rule linking precision to negative scoring.
+  - **Bearing on R:**
+    - Even 14–32B certifiers release wrong answers at a rate of 5–13% (the complement of precision).
+    - On First Proof's rubric, a single −1 cancels a +1.
+    - "Correct final answer" is not "valid proof".
+- **Small open-weight graders barely track human proof grades.** [Ospanov et al., arXiv 2610.36767](https://arxiv.org/html/2610.36767v1), on 48 human-graded USAMO 2025 solutions:
+  - **Appendix J.1, read verbatim:** Qwen3-8B reaches Pearson 0.18–0.20 and QWK 0.08–0.18 against humans. The inter-expert values are QWK 0.76 and Pearson 0.89.
+  - **Appendix D / Table 15, from a summary only and NOT verified:** the only 7B model listed (Prometheus-V2-7B) has a negative correlation.
+  - No accept/reject precision is reported.
+- **Other context, not read in full:**
+  - [LemmaBench, arXiv 2602.24173](https://arxiv.org/html/2602.24173): experts were only 67–83% confident in LLM-judge "correct" verdicts.
+  - [Pseudo-formalization, arXiv 2605.20531](https://arxiv.org/html/2605.20531).
+  - [TCSAlgBench, arXiv 2609.35606](https://arxiv.org/pdf/2609.35606).
+
+**What this does to R:**
+1. **The prior for our pinned 7B reviewer is chance-level discrimination on research proofs.** The pre-registered outcome "R fails" is the expected one, and we say so in advance.
+2. **R is worth running only for its one cheap, falsifiable question:** whether some reviewer we can field reaches zero false releases at nonzero coverage on the Batch 2 dev split.
+   - If it fails on the dev split, we stop and do not touch the test split.
+   - If it passes, the remaining gap is still what the 11-item test bound allows: a false-release rate up to about 24%.
+3. **Any novelty claim is limited.** The contribution could only be measurement on human-graded research-level proofs, under First Proof's negative scoring. Certify-or-decline itself is prior work and is cited as such.
