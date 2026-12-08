@@ -91,11 +91,14 @@ From the repository root (Python 3.11 or later; standard library only):
     python3 -I tests/test_proof_binding.py
     python3 -I cases/unique-matching/check.py --verify
 
-Expected results on `main` at `f3ba106` (also at `637e651`):
+Expected results on `main` at `862d64a`:
 - `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports`
 - `Ran 4 tests` … `OK`, then the same PASS line
 - `Verified the complete census, first witness and both triangle controls.`
 - `python3 cases/unique-matching/comparison/audit_trace.py` (no `-I`, because it imports its sibling `compare.py`) ends with `PASS: three arms, seven calls, budgets, handoffs, and final proof bytes`.
+- `python3 -B harness/linux_runner/test_runner.py`: 15 tests OK (A's runner, synthetic transport only).
+- `python3 -B evidence/model-feasibility/audit.py`: PASS for `qwen-1_5b` and `qwen-7b` (B's deposit, offline consistency only).
+- `python3 -B evidence/director-d/audit_comparison.py --repo . --commit 7453be60a3c38e43b75c3498638d4382cf05ab71 --output <new file>`: exit 0, and the output is byte-identical to `evidence/director-d/comparison-audit.json`.
 
 These are offline consistency checks of deposited observations. They do not rerun inference or boot the guest. That needs the prepared environment in `docs/replay.md`: a PCP OS image, a Windows toolchain and the model weights. A cloud session's container does not have it.
 
@@ -171,3 +174,7 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Experiment E fixed: E1, the base model one-shot, against E2, the harness with a release gate, on the Batch 3 problems, graded blind by C. The prize case stands only if the E1 mean is below 0, the E2 mean is above the E1 mean, and no E2 answer is graded negative.
   - Assignments: A, runner batch mode and gate; B, caps and throughput; C, sealed key and blind grading; D, arm mapping, receipts and an audit of `rehearsal/batch3/`. The executable-review experiment is paused behind E.
   - Added `LICENSE` (Apache-2.0) and `NOTICE`.
+- **8 Dec 2026, Z1 as lead: PRs 4, 5 and 6 merged** at their reviewed heads (`3e065f4`, `0fae7fe`, `8b8aef0`), giving `main` at `862d64a`.
+  - Each PR only adds files in its owner's paths. Each check was rerun on a merge with `main`; reruns differ from the deposits only in run-specific fields.
+  - All seven checks pass on `862d64a`.
+  - PR 2 waits for D's independent audit of `rehearsal/batch3/`.
