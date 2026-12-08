@@ -2,44 +2,54 @@
 
 Usage (from the repository root, Python 3.11 or later, git on PATH):
 
-    python3 rehearsal/batch3/build_input.py --source work/batch-3 --out work/rehearsal-batch3
+    python3 -I rehearsal/batch3/build_input.py --source work/batch-3 --out work/rehearsal-batch3
 
---source is a directory outside this repository. If it does not exist, the script runs
-a shallow clone of https://github.com/1stproof/batch-3 into it. In either case the
-checked-out commit must equal the pinned commit in manifest.json. The source is
-untrusted data: this script only reads bytes from it and never executes anything in it.
+--source is a Git directory outside this repository that contains the pinned commit. If
+it does not exist, the script creates it and fetches exactly that commit from
+https://github.com/1stproof/batch-3. Every byte is read from the commit's Git objects
+(gitsource.py), never from the working tree, so a dirty checkout, symlink or traversal
+path cannot change the input. The source is untrusted data and nothing in it is executed.
+
+Version 2 (8 December 2026) repairs the boundaries that D's audit (PR 13) found weaker
+than v1 described: KEY.md was not read, paths were not contained, the inventory was not
+closed, and the separation search ran on serialized JSON.
 
 Fixed before the first run:
 
-P1. Pin. The source checkout's HEAD equals manifest["source"]["commit"].
-P2. Digests. Every file listed in the manifest (problems, human solutions, AI solutions,
-    reviews) exists and has the listed SHA-256 and size. Each problem digest also equals
-    First Proof's own KEY.md entry, which is recorded in the manifest as "key_sha256".
-P3. Separation. input.json is built only from the ten files whose role is
-    "model_input". Grader-only files are read for two purposes only: to verify their
-    digests (P2) and to search the finished input for their text. Every grader-only file whose text is long enough to search for (at least 2,000
-    bytes) is checked not to appear verbatim in input.json. Some short problem files
-    occur verbatim inside their human solutions, so the reverse direction is not checked.
+P1. Pin. The pinned commit (manifest["source"]["commit"]) exists in the source as a
+    commit object. All reads are from that commit.
+P2. Closed inventory and digests. The set of paths under the four Batch 3 directories at
+    the commit equals the manifest's set exactly. Each is a regular file (no symlink or
+    submodule) whose size and SHA-256 equal the manifest's. KEY.md, read from the commit,
+    lists problems 1 to 10 in order at their exact canonical paths. Its digests equal both
+    the files' actual digests and the manifest's required key_sha256 fields.
+P3. Separation. The input is built only from the ten model_input files, which must be
+    exactly KEY.md's ten paths. No grader_only file whose text is at least 2,000 bytes
+    occurs verbatim in any decoded problem string. Some short problem files occur
+    verbatim inside their human solutions, so the reverse direction is not checked.
+    Exact-substring exclusion does not rule out paraphrase or partial overlap; the closed
+    allowlist and digests are the primary boundary.
 P4. Format. input.json is {"problems": [{"id": "prob-001", "latex": <problem.tex text>}, ...]}
-    with ids prob-001 to prob-010 in KEY.md order. This is the schema of First Proof's
-    published Batch 3 protocol. It is Batch 3 implementation, not a confirmed Batch 4
-    requirement, and will follow A's runner contract once that settles.
+    with ids prob-001 to prob-010 in KEY.md order, and it decodes back to exactly those
+    strings. This is the schema of First Proof's published Batch 3 protocol. It is Batch 3
+    implementation, not a confirmed Batch 4 requirement.
 P5. No overwrite. --out must not already exist. The script writes input.json and
-    receipt.json there (the receipt holds the digest of input.json and the checks passed).
+    receipt.json there.
 """
 import argparse
-import hashlib
 import json
-import os
 from pathlib import Path
-import subprocess
+import sys
 
 HERE = Path(__file__).resolve().parent
-URL = "https://github.com/1stproof/batch-3"
+sys.path.insert(0, str(HERE))
+import gitsource  # noqa: E402
+
+SEPARATION_MIN_BYTES = 2000
 
 
-def sha256(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+def fail(predicate, message):
+    raise SystemExit(f"{predicate} failed: {message}")
 
 
 def main():
@@ -55,54 +65,75 @@ def main():
         raise SystemExit("--source must lie outside this repository")
     out = args.out.resolve()
     if out.exists():
-        raise SystemExit(f"refusing to overwrite {out}")
+        fail("P5", f"refusing to overwrite {out}")
 
-    if not source.exists():
-        subprocess.run(["git", "clone", "--quiet", "--depth", "1", URL, str(source)], check=True,
-                       env={**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"})
-    head = subprocess.run(["git", "-C", str(source), "rev-parse", "HEAD"], check=True,
-                          capture_output=True, text=True).stdout.strip()
-    if head != commit:
-        raise SystemExit(f"P1 failed: source HEAD {head} is not the pinned commit {commit}")
+    try:
+        gitsource.acquire(source, commit)
+        gitsource.check_commit(source, commit)
+    except gitsource.SourceError as error:
+        fail("P1", str(error))
 
+    try:
+        entries = gitsource.tree(source, commit)
+        keys = gitsource.key_rows(source, commit)
+    except gitsource.SourceError as error:
+        fail("P2", str(error))
     files = manifest["files"]
+    listed = [f["path"] for f in files]
+    if len(set(listed)) != len(listed):
+        fail("P2", "the manifest lists a path twice")
+    if set(listed) != set(entries):
+        missing, extra = sorted(set(entries) - set(listed)), sorted(set(listed) - set(entries))
+        fail("P2", f"inventory differs from the commit: unlisted {missing[:5]}, absent {extra[:5]}")
+    data = {}
     for entry in files:
-        path = source / entry["path"]
-        if not path.is_file():
-            raise SystemExit(f"P2 failed: missing {entry['path']}")
-        if path.stat().st_size != entry["bytes"] or sha256(path) != entry["sha256"]:
-            raise SystemExit(f"P2 failed: digest or size differs for {entry['path']}")
-        if "key_sha256" in entry and entry["key_sha256"] != entry["sha256"]:
-            raise SystemExit(f"P2 failed: manifest disagrees with KEY.md for {entry['path']}")
+        mode, kind, blob_id = entries[entry["path"]]
+        if kind != "blob" or mode not in gitsource.REGULAR_MODES:
+            fail("P2", f"{entry['path']} is not a regular file (mode {mode} {kind})")
+        content = gitsource.blob(source, blob_id)
+        if len(content) != entry["bytes"] or gitsource.sha256(content) != entry["sha256"]:
+            fail("P2", f"digest or size differs for {entry['path']}")
+        data[entry["path"]] = content
 
-    inputs = [e for e in files if e["role"] == "model_input"]
-    if [e["id"] for e in inputs] != [f"prob-{n:03d}" for n in range(1, 11)]:
-        raise SystemExit("P4 failed: expected prob-001 to prob-010 in order")
-    if any(not e["path"].startswith("batch-3-problems/") for e in inputs):
-        raise SystemExit("P3 failed: a model input lies outside batch-3-problems/")
-    problems = [dict(id=e["id"], latex=(source / e["path"]).read_text(encoding="utf-8")) for e in inputs]
-    payload = json.dumps(dict(problems=problems), ensure_ascii=False, indent=1).encode("utf-8")
+    inputs = [f for f in files if f["role"] == "model_input"]
+    if [(f.get("id"), f["path"]) for f in inputs] != [(k["id"], k["path"]) for k in keys]:
+        fail("P3", "model inputs are not exactly KEY.md's ten problems in order")
+    for entry, key in zip(inputs, keys):
+        if entry.get("key_sha256") != key["key_sha256"] or entry["sha256"] != key["key_sha256"]:
+            fail("P2", f"{entry['path']} disagrees with KEY.md")
+    if any(f["role"] not in manifest["roles"] for f in files):
+        fail("P3", "a manifest entry has an undeclared role")
 
+    try:
+        problems = [dict(id=f["id"], latex=data[f["path"]].decode("utf-8")) for f in inputs]
+    except UnicodeDecodeError as error:
+        fail("P4", f"a problem is not UTF-8: {error}")
     leaks = []
     for entry in files:
-        if entry["role"] != "grader_only" or entry["bytes"] < 2000:
+        if entry["role"] != "grader_only" or entry["bytes"] < SEPARATION_MIN_BYTES:
             continue
-        data = (source / entry["path"]).read_bytes()
         try:
-            text = data.decode("utf-8").strip()
+            text = data[entry["path"]].decode("utf-8").strip()
         except UnicodeDecodeError:
             continue
-        if text and text in payload.decode("utf-8"):
+        if text and any(text in problem["latex"] for problem in problems):
             leaks.append(entry["path"])
     if leaks:
-        raise SystemExit(f"P3 failed: grader-only text appears in the input: {leaks}")
+        fail("P3", f"grader-only text appears in a decoded problem: {leaks}")
+
+    payload = json.dumps(dict(problems=problems), ensure_ascii=False, indent=1).encode("utf-8")
+    if json.loads(payload) != dict(problems=problems):
+        fail("P4", "input.json does not decode back to the problem strings")
+    if [p["id"] for p in problems] != [f"prob-{n:03d}" for n in range(1, 11)]:
+        fail("P4", "expected prob-001 to prob-010 in order")
 
     out.mkdir(parents=True)
     (out / "input.json").write_bytes(payload)
-    receipt = dict(source=URL, commit=commit, input_sha256=hashlib.sha256(payload).hexdigest(),
-                   problems=len(problems), files_verified=len(files),
-                   grader_only_files=sum(e["role"] == "grader_only" for e in files),
-                   checks=["P1 pin", "P2 digests and sizes", "P3 separation", "P4 format", "P5 no overwrite"])
+    receipt = dict(source=gitsource.URL, commit=commit, input_sha256=gitsource.sha256(payload),
+                   builder_version=2, problems=len(problems), files_verified=len(files),
+                   roles={role: sum(f["role"] == role for f in files) for role in manifest["roles"]},
+                   checks=["P1 pin", "P2 closed inventory, digests and KEY.md", "P3 separation",
+                           "P4 format", "P5 no overwrite"])
     (out / "receipt.json").write_text(json.dumps(receipt, indent=1) + "\n", encoding="utf-8")
     print(f"PASS: {len(problems)} problems, {len(files)} files verified, input {receipt['input_sha256']}")
 

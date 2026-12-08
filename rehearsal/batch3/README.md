@@ -45,43 +45,68 @@ Problems 3 and 8 are large mainly because of their LaTeX preambles. That matters
 
 ## Separation rule
 
-[`manifest.json`](manifest.json) lists all 391 files under the source's problems, human-solution, AI-solution and review folders, with SHA-256 and size:
-- **10 `model_input`:** the `problem.tex` files;
-- **381 `grader_only`:** everything else.
+[`manifest.json`](manifest.json) is a **closed inventory** of all 402 files under the source's four directories (problems, human solutions, AI solutions, reviews) at the pinned commit, each with SHA-256, size, Git blob id and one role:
+- **10 `model_input`:** the `problem.tex` files named by `KEY.md`;
+- **11 `not_model_input`:** the other files under `batch-3-problems/` (its README and the ten problem PDFs);
+- **381 `grader_only`:** everything under the human-solution, AI-solution and review directories.
 
-Grader-only files are references for grading and calibration only. They never go into any model message, prompt, retrieval index or fine-tuning set. The builder enforces this for the input it writes; see predicate P3 in [`build_input.py`](build_input.py). Every other use stays under the rule in `CLAUDE.md`, which forbids putting a known answer into a prompt of a model under test.
+Grader-only files are references for grading and calibration only. They never go into any model message, prompt, retrieval index or fine-tuning set. The builder enforces this for the input it writes (predicate P3 in [`build_input.py`](build_input.py)). Every other use stays under the rule in `CLAUDE.md`, which forbids putting a known answer into a prompt of a model under test.
+
+## Builder version 2: what D's audit found and what changed
+
+D's independent audit of v1 (PR 13, `c05dbd6`) reproduced the authentic input byte for byte. It also showed that v1's predicates were weaker than this README described:
+- **No real KEY.md check.** v1 never read `KEY.md`. Its "KEY check" compared two copies of one digest inside the manifest, and was skipped if the field was missing.
+- **No path containment.** v1 accepted a traversal path or a symlink that resolved outside the source.
+- **Incomplete inventory.** v1's inventory omitted 11 files that this README said were listed.
+- **Leak search on the wrong text.** v1 searched for grader text in the serialized JSON. Escaped quotes, backslashes and newlines could hide it there.
+- **Moving branch.** v1 cloned the default branch, not the pinned commit.
+
+The v1 code and its claims remain in Git history at `caf20eb`. **v2:**
+- reads every byte from the pinned commit's Git objects, never the working tree, through [`gitsource.py`](gitsource.py);
+- fetches exactly the pinned commit when it has to acquire the source;
+- requires the commit's inventory under the four directories to equal the manifest's exactly, as regular files only;
+- parses `KEY.md` from the commit: ten ordered rows at the exact canonical paths, whose digests must equal the files' and the manifest's required `key_sha256`;
+- searches for grader text in the decoded problem strings.
+
+Exact-substring exclusion does not rule out paraphrase or partial overlap. The closed allowlist and digests remain the primary boundary.
 
 ## Usage
 
 From the repository root, with Python 3.11 or later and git:
 
-    python3 -I rehearsal/batch3/build_input.py --source <dir outside this repository> --out <new dir>
+    python3 -I rehearsal/batch3/build_input.py --source <Git directory outside this repository> --out <new dir>
 
-If `--source` does not exist, the script clones the pinned repository into it (LFS objects are not fetched). The source is treated as untrusted: the script only reads bytes from it. Predicates P1 to P5 are fixed in the script's docstring:
-- P1: the source commit equals the pin;
-- P2: every manifest file has its digest and size, and each problem digest matches First Proof's `KEY.md`;
-- P3: the input is built only from model-input files, and no grader-only file of at least 2,000 bytes appears verbatim in it;
-- P4: the input uses the Batch 3 schema;
-- P5: an existing output directory is never overwritten.
+If `--source` does not exist, the script creates it and fetches the pinned commit (LFS objects are not fetched). The source is treated as untrusted: only git plumbing reads it, and nothing in it is executed.
 
-Recorded result, from Z1 on 8 December 2026:
+Recorded with v2, by Z1 on 8 December 2026, against both an existing clone and a fresh commit-only fetch:
 
-    PASS: 10 problems, 391 files verified, input d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9
+    PASS: 10 problems, 402 files verified, input d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9
 
-A second build from a fresh clone produced the same bytes. A rerun into the existing output exited 1. The controls in [`tests/test_rehearsal_input.py`](../../tests/test_rehearsal_input.py) check that:
-- the pinned source reproduces this digest;
-- a changed problem or grader file is refused;
-- a solution relabelled as an input is refused;
-- a wrong commit is refused;
-- an existing output directory is refused.
+The input is byte-identical to v1's. A rerun into an existing output exits 1.
 
-Run them with:
+The controls in [`tests/test_rehearsal_input.py`](../../tests/test_rehearsal_input.py) come in two groups.
 
-    REHEARSAL_SOURCE=<pinned checkout> python3 -I tests/test_rehearsal_input.py
+**Nine synthetic controls**, which always run. They use disposable Batch 3-shaped Git repositories with synthetic text and check that:
+- a clean source builds;
+- escaped grader text inside a decoded problem is refused;
+- a symlinked file is refused;
+- an uncommitted working-tree change does not reach the input;
+- `KEY.md` with a wrong digest is refused, both by the manifest generator and by the builder after a committed change;
+- a missing `key_sha256` is refused;
+- an incomplete inventory is refused;
+- a traversal path is refused.
 
-Without `REHEARSAL_SOURCE`, they are skipped.
+**Five authentic controls**, which need `REHEARSAL_SOURCE`. They check that:
+- the recorded digest is reproduced;
+- an existing output is refused;
+- a relabelled solution is refused;
+- a changed manifest digest is refused;
+- a wrong pin is refused.
 
-[`make_manifest.py`](make_manifest.py) regenerates `manifest.json` from a checkout. Use it only to re-pin to a new commit, and record the new commit and digest here.
+    python3 -I tests/test_rehearsal_input.py
+    REHEARSAL_SOURCE=<Git directory with the pinned commit> python3 -I tests/test_rehearsal_input.py
+
+[`make_manifest.py`](make_manifest.py)` --source <dir> --commit <sha>` regenerates `manifest.json` from the commit's Git objects. Use it only to re-pin to a new commit, and record the new commit and digest here.
 
 ## Schema note
 

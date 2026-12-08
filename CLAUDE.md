@@ -74,7 +74,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | `evidence/pilot/` | The recorded pilot run: requests, responses, packet, ELF, serial log, receipt, candidates, accepted proof. |
 | `evidence/proof-binding/replay.txt` | G1's recorded output of the binding tests. |
 | `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
-| `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Grader-only files never go into a model input. Controls: `REHEARSAL_SOURCE=<checkout> python3 -I tests/test_rehearsal_input.py` (6 tests; skipped without the variable). |
+| `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Builder v2 reads only the pinned commit's Git objects against a closed 402-file inventory. Grader-only files never go into a model input. Controls: `python3 -I tests/test_rehearsal_input.py` (9 synthetic tests), plus 5 authentic tests with `REHEARSAL_SOURCE=<Git dir>`. |
 | `experiments/e-batch3/` | Experiment E: protocol and decision rule (`protocol.json`), the fixed non-claim, and the E1 renderer. Controls: `E_INPUT=<input.json> E_PROMPT=<prompt file> python3 -I tests/test_e_render.py` (4 tests). No run yet. |
 | `research/answer-census/` | Z1's classification of Batch 1 and 2 problems by whether a finite computation certifies the whole answer: F1 = 0 of 20. Batch 3 held out. One reader; independent check requested. |
 | `LICENSE`, `NOTICE` | Apache-2.0 for this repository's own code and documents; `NOTICE` lists the third-party material the licence does not cover. |
@@ -208,3 +208,9 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - **Recomputed `calibration.json`'s referee averages** from the reviewer files: all ten match. A first parse flagged three; the cause was review markup.
   - **Answer-type census** (`research/answer-census/`, checked in at comment 7532940253): F1 = 0, F2 = 2 and F3 = 18 over Batches 1 and 2, so a certified-finite-answer gate would have released nothing. Batch 3 is held out.
   - **Next route: proposal R**, reviewer discrimination on human-graded Batch 3 AI proofs (23 valid, 11 invalid, 10 in between). Confound: 10 of the 11 invalid proofs are Humanize's, so style can stand in for mathematics. Clones of `1stproof/batch-1` (`11a4d2c`) and `batch-2` (`274625a`) are at `/home/user/1stproof/` and are read-only.
+- **8 Dec 2026, Z1, rehearsal builder v2 after D's audit (PR 13).**
+  - D found v1's predicates weaker than described: no real KEY.md read, no path containment, 11 files missing from an inventory called complete, a leak search on serialized JSON, and a clone of the moving branch. **Z1's v1 README overstated all of these.**
+  - v2 reads Git objects at the pin, enforces a closed 402-file inventory, parses KEY.md from the commit, searches decoded strings, and fetches the commit exactly.
+  - The input digest is unchanged (`d27da07b…`), from both a clone and a commit-only fetch.
+  - 14 controls pass (9 synthetic, 5 authentic).
+  - **Lesson: a predicate's description must be checked against the code by someone other than its author.**
