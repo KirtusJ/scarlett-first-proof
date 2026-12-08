@@ -1,0 +1,16 @@
+{
+  "arm": "one-shot",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "stages": [
+    {
+      "stage": "answer",
+      "cap": 1200,
+      "seconds": 71.093,
+      "finish": "length",
+      "prompt": 133,
+      "generated": 1200,
+      "cached": 0
+    }
+  ],
+  "final_sha256": "517b60a6cc6abbc81c9ea5e4271398a91dce2db2bbc9af3064d00d838ea330a8"
+}

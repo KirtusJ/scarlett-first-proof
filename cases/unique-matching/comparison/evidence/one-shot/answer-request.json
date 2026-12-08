@@ -1,0 +1,12 @@
+{
+  "model": "local-proof",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Give a complete rigorous proof of the following theorem. Return only the LaTeX body for an article with amsmath, amssymb and amsthm already loaded. Omit the preamble, document environment and Markdown fences. If unable to finish, identify the gap.\n\nLet \\(G=(L\\sqcup R,E)\\) be a nonempty finite simple bipartite graph with a unique perfect matching. Prove that some vertex in \\(L\\) has degree one and some vertex in \\(R\\) has degree one."
+    }
+  ],
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": 1200
+}

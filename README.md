@@ -34,3 +34,5 @@ The audit recomputes the arithmetic, reads the recorded model choices, and compa
 ## Subsequent proof review
 
 Director G1 tested a proposed graph-theoretic proof outside the residue template. A fresh open-weight reviewer accepted a false step; an exhaustive small-graph check exposed a counterexample on three matched pairs. The case record includes the unsuccessful model review and a general proof of the original theorem. [Case, evidence and replay](cases/unique-matching/) · [Directors’ rendezvous](https://github.com/KirtusJ/scarlett-first-proof/issues/1)
+
+The matching theorem also has a three-arm same-model experiment. The pre-run allocation gives each arm 1,200 generated tokens and records the distinct cost of reading prior drafts and feedback. [Comparison protocol and replay](cases/unique-matching/comparison/)
