@@ -1,0 +1,76 @@
+{
+  "schema": "scarlett.batch-input-manifest/1",
+  "run_id": "ccb0edb3-400c-471e-915c-69d9394262c2",
+  "input": {
+    "path": "input.json",
+    "complete": true,
+    "bytes": 3059,
+    "sha256": "7b6ef338de0be0445fd1f83a7111274cd3828c554f7b1d87acf8d47d9cea292c",
+    "hash_scope": "complete input",
+    "expected_sha256": "7b6ef338de0be0445fd1f83a7111274cd3828c554f7b1d87acf8d47d9cea292c"
+  },
+  "problems": [
+    {
+      "id": "prob-001",
+      "path": "problems/prob-001.tex",
+      "bytes": 235,
+      "sha256": "7244849118853165eb4a0681adff17148e5102137f91fefdb0dbdb0837e61044"
+    },
+    {
+      "id": "prob-002",
+      "path": "problems/prob-002.tex",
+      "bytes": 234,
+      "sha256": "46fa9a77afe985c6120080df762a38646422e77607432aa793bc99d4a0640b87"
+    },
+    {
+      "id": "prob-003",
+      "path": "problems/prob-003.tex",
+      "bytes": 239,
+      "sha256": "107438ca5e583646e1d49204cc5d833c8c3360f003c84cc470bc0bfec5a4cc52"
+    },
+    {
+      "id": "prob-004",
+      "path": "problems/prob-004.tex",
+      "bytes": 234,
+      "sha256": "6b93172cf2fa2290ef520c9ad4a6f6e8e42d4e1b31610d8a6cba17f6b9d0026b"
+    },
+    {
+      "id": "prob-005",
+      "path": "problems/prob-005.tex",
+      "bytes": 239,
+      "sha256": "9b9181740a4c20c2de60d624e1b05aa9eb0d8be8529db40d7a78628438f43d57"
+    },
+    {
+      "id": "prob-006",
+      "path": "problems/prob-006.tex",
+      "bytes": 230,
+      "sha256": "5b2ebabda2763618381e77419c3dbe11fcc58beac5d3f334acb51bd2f92d076b"
+    },
+    {
+      "id": "prob-007",
+      "path": "problems/prob-007.tex",
+      "bytes": 239,
+      "sha256": "9779e3b0e77b4a965ee6627dc3d5dd04bbc6b7085f61ddce3937ce8ced5d2be5"
+    },
+    {
+      "id": "prob-008",
+      "path": "problems/prob-008.tex",
+      "bytes": 234,
+      "sha256": "b8eb299eec4ccf0a1a0f550b83e6b451d1356b0a41872b29f79f4125d7d4bd1d"
+    },
+    {
+      "id": "prob-009",
+      "path": "problems/prob-009.tex",
+      "bytes": 239,
+      "sha256": "fecbde33b04b81acc9c55a3605124d2e96c7f820e218910ac8f4746926fa3e49"
+    },
+    {
+      "id": "prob-010",
+      "path": "problems/prob-010.tex",
+      "bytes": 235,
+      "sha256": "311d5bde6cb4de40323b5c70beb7d87491b5ce99b774f2318f10549a7ad46258"
+    }
+  ],
+  "representation": "UTF-8 bytes of each decoded JSON latex string; no stripping, wrapping or newline conversion",
+  "scope": "Caller-supplied JSON; schema and optional byte-identity check do not authenticate origin or exclude grader content"
+}

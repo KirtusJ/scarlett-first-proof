@@ -1,0 +1,57 @@
+{
+  "schema": "scarlett.first-proof.linux-runner/1",
+  "run_id": "8a98f13b-a150-4d23-913b-7a8c22f54490",
+  "started_at_utc": "2026-12-08T22:07:05.154624+00:00",
+  "evidence_kind": "synthetic",
+  "evidence_kind_origin": "operator-declared; not authenticated",
+  "status": "COMPLETED",
+  "http_status": 200,
+  "finish_reason": "stop",
+  "usage_present": true,
+  "usage_origin": "endpoint-reported; not independently measured",
+  "request_elapsed_seconds": 0.004242439000336162,
+  "request_timing_scope": "local monotonic time for HTTP open and response read",
+  "socket_timeout_seconds": 2.0,
+  "timeout_scope": "per blocking socket operation, not a total wall-clock deadline",
+  "response_complete": true,
+  "attempts": 1,
+  "automatic_retries": 0,
+  "server_completion": "not independently observed",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "runner_sha256": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+  "artifacts": {
+    "problem.tex": {
+      "bytes": 235,
+      "sha256": "7244849118853165eb4a0681adff17148e5102137f91fefdb0dbdb0837e61044"
+    },
+    "request.json": {
+      "bytes": 380,
+      "sha256": "1ff843035397f439ae3c58ca121f91d2d37e7188b29bf85fda23f8f198c1ca81"
+    },
+    "response.body": {
+      "bytes": 594,
+      "sha256": "541087d0a9be63c3f851bad54472f952e5839c12ae3daf0632696c513034b9e7"
+    },
+    "answer.txt": {
+      "bytes": 235,
+      "sha256": "7244849118853165eb4a0681adff17148e5102137f91fefdb0dbdb0837e61044"
+    },
+    "usage.json": {
+      "bytes": 75,
+      "sha256": "85215002e110a12c3c33be0511996f6586b6fb0812df62d501ce00350aed5da0"
+    }
+  },
+  "error": null,
+  "mathematical_correctness": "NOT_ASSESSED",
+  "endpoint": "http://127.0.0.1:33837/prob-001",
+  "model": "synthetic-echo-fixture",
+  "authentication": {
+    "kind": "none"
+  },
+  "request_started_at_utc": "2026-12-08T22:07:05.158737+00:00",
+  "request_finished_at_utc": "2026-12-08T22:07:05.162991+00:00",
+  "answer_empty": false,
+  "finished_at_utc": "2026-12-08T22:07:05.163884+00:00",
+  "local_elapsed_seconds": 0.009283390000746294,
+  "exit_code": 0
+}

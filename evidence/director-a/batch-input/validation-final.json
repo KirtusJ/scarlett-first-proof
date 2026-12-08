@@ -1,0 +1,76 @@
+{
+  "schema": "scarlett.batch-input-validation/1",
+  "started_at_utc": "2026-12-08T22:07:02.548285+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "source_sha256_before": {
+    "harness/batch_input/split.py": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+    "harness/batch_input/test_split.py": "783e6def171a23d71a50a7cbf001486543fb6bd9b877a314d33adef978c5916c",
+    "harness/batch_input/replay.py": "c6163cfec96c510e66e81877fb30e6208af5783a90e4cdb9ef7d0b2e804009df",
+    "harness/batch_input/README.md": "8889ec39ff7bc7f48ff69bf15db05d7995570eb861661267a546613241b744be"
+  },
+  "runner_sha256": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+  "evidence_kind": "synthetic_controls_and_separate_real_source_byte_validation",
+  "scope": "No live inference, mathematical correctness, or timed batch-supervisor claim",
+  "executions": [
+    {
+      "label": "controls",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/batch_input/test_split.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.404555574999904,
+      "streams": {
+        "stdout": {
+          "path": "controls.stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "path": "controls.stderr.txt",
+          "bytes": 1800,
+          "sha256": "c31d422c7e11a9e24b74728cba2513251bcdba8333ab24e7af127d3262809d63"
+        }
+      }
+    },
+    {
+      "label": "synthetic-replay",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/batch_input/replay.py",
+        "--out",
+        "evidence/director-a/batch-input/synthetic-replay-01",
+        "--runner",
+        "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-first-proof/harness/linux_runner/runner.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9880298870002662,
+      "streams": {
+        "stdout": {
+          "path": "synthetic-replay.stdout.txt",
+          "bytes": 68,
+          "sha256": "be3de88769eaf4ad2a0c2e85c5fb23e0f2851260ca601d3ec6e6681dcb122e94"
+        },
+        "stderr": {
+          "path": "synthetic-replay.stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  ],
+  "source_sha256_after": {
+    "harness/batch_input/split.py": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+    "harness/batch_input/test_split.py": "783e6def171a23d71a50a7cbf001486543fb6bd9b877a314d33adef978c5916c",
+    "harness/batch_input/replay.py": "c6163cfec96c510e66e81877fb30e6208af5783a90e4cdb9ef7d0b2e804009df",
+    "harness/batch_input/README.md": "8889ec39ff7bc7f48ff69bf15db05d7995570eb861661267a546613241b744be"
+  },
+  "source_unchanged": true,
+  "synthetic_replay_passed": true,
+  "synthetic_handoffs": 10,
+  "real_input_validation_passed": true,
+  "finished_at_utc": "2026-12-08T22:07:05.941278+00:00",
+  "passed": true
+}
