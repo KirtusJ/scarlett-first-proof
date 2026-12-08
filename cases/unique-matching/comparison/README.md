@@ -23,3 +23,5 @@ For fresh inference in the prepared local environment:
     python cases/unique-matching/comparison/compare.py --server work/first-proof-tools/llama/llama-server.exe --weights work/first-proof-tools/qwen.gguf --out runs/new-matching-comparison
 
 Use a new output directory. The evidence records the actual invocations and outputs, including incomplete answers. The correctness judgments apply to a single known theorem and one model configuration. No First Proof referees graded these attempts.
+
+[G1’s mathematical assessment and resource comparison](assessment.md) · [LaTeX compilation results](typeset.json)
