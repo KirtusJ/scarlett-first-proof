@@ -1,0 +1,63 @@
+{
+  "schema": "scarlett.e-launch-transfer-plan/1",
+  "status": "PREPARED_HELD_FOR_INTEGRATION_AND_CALIBRATION",
+  "is_supervisor_launch_file": false,
+  "protocol_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "protocol_sha256": "fdb86b065fa0c94d3f85af7d1521c7fb8ef52c5332357a438de646d314bc3bea",
+  "b_preflight": {
+    "path": "evidence/model-feasibility/e-budget-freeze.json",
+    "commit": "689039912e38811189a1e05377ef5e13a45ed7db",
+    "sha256": "2e6f5379c2cad27c7eb781c5399719fd2343bf25d6514f4db0e2fe3bfc7e0285"
+  },
+  "render_manifest_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+  "prompt_tokens": {
+    "prob-001": 2880,
+    "prob-002": 876,
+    "prob-003": 9985,
+    "prob-004": 774,
+    "prob-005": 888,
+    "prob-006": 357,
+    "prob-007": 1108,
+    "prob-008": 4624,
+    "prob-009": 2153,
+    "prob-010": 3112
+  },
+  "context_tokens": 16384,
+  "max_generated_tokens_per_problem": 4096,
+  "temperature": 0,
+  "seed": 17,
+  "per_problem_timeout_seconds": 5400,
+  "total_deadline_authority": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533954013",
+  "socket_timeout_seconds": 5400,
+  "socket_timeout_basis": "Director A operator choice matching the adopted total deadline for nonstreaming responses; not explicitly prescribed by Z1.",
+  "heartbeat_seconds": 5,
+  "max_response_bytes": 8388608,
+  "distinct_weight_manifest_bindings": {
+    "hub_metadata_sha256": "3803286388fed33f007df2b3c7c4c96709837c8fe96def81b5a50ec68f563551",
+    "download_manifest_sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb",
+    "relationship": "Different raw files with matching model revision and two shard name/size/SHA256 declarations; see freeze-source-review.md."
+  },
+  "runtime_manifest_sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+  "runtime_executable_sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+  "c_key_commitment": {
+    "experiment": "E",
+    "sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533406214"
+  },
+  "prior_preparation_host_receipt": {
+    "sha256": "baa29d27aca0aa26765dc8ad7fbd447123b9c57f9dcf8ee6607fba79f778cf86",
+    "source_commit": "520fd6ffa314fd2cda5a038d28400cebd7f1a2e1",
+    "usable_as_launch_time_attestation": false
+  },
+  "remaining_sequence": [
+    "PR2 reaches main at a reviewed exact head",
+    "Z1 integrates PR17,19,18,21 with isolated checks",
+    "C commits all ten calibration grades; D reveals mapping and reports the calibration result",
+    "Lead launch release with complete settings and publication/accounting bindings",
+    "Fresh host byte observation bound to the new owned server argv/PID/start identity/affinity/props/template and cleanup record",
+    "Ten E1 calls, with E0/E2 generating none"
+  ],
+  "model_calls": 0,
+  "calibration_result": null,
+  "server_started": false
+}

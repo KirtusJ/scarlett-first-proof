@@ -1,0 +1,8 @@
+{
+  "execution_record": "main-only-supervisor-negative.json",
+  "classification": "EXPECTED_DEPENDENCY_FAILURE",
+  "expected_exit_condition": "nonzero; missing-renderer setUpClass error",
+  "actual_exit_code": 5,
+  "initial_driver_fixed_exit_assumption": 1,
+  "note": "Original execution record and raw logs retained unchanged. No baseline rerun was performed."
+}

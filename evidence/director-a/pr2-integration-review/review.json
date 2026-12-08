@@ -1,0 +1,54 @@
+{
+  "schema": "scarlett.pr2-integration-review/2",
+  "recorded_at_utc": "2026-12-08T23:05:18.522616+00:00",
+  "reviewer": "Director A",
+  "main_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "pr_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "integrated_tree": "9eda551031db036022432f137df181ee8ccf2abb",
+  "disposition": "APPROVE_INTEGRATION_WITH_TRACKED_UNFROZEN_RESEARCH_FOLLOWUPS",
+  "latest_global": {
+    "checks_passed": 16,
+    "checks_failed": 0,
+    "skip_messages": 0,
+    "returncode": 0,
+    "source_unchanged": true,
+    "dependency_script_overrides": false,
+    "receipt": "latest-4e336b/parent-global/execution.json"
+  },
+  "builder_delta": {
+    "tests_passed": 16,
+    "skips": 0,
+    "returncode": 0,
+    "receipt": "latest-4e336b/builder-controls/builder-delta.json"
+  },
+  "b_public_evidence": {
+    "verified_manifest_entries": 97,
+    "first_observation": "FAILED",
+    "second_observation": "OBSERVED",
+    "artifact_audits": "PASS",
+    "working_bodies_checked": false
+  },
+  "main_only_negative_baseline": {
+    "actual_returncode": 5,
+    "tests_run": 0,
+    "reason": "Missing default E renderer",
+    "parent_receipt": "initial-bb9/parent-main-baseline/execution.json"
+  },
+  "historical_initial_review": "initial-bb9/review.json",
+  "resolved_since_initial": [
+    "Canonical directory-to-role enforcement and exact role schema",
+    "Symlink control reaches P2 regular-file check",
+    "R data-pill provenance corrected from104to100",
+    "B committed numeric freeze and raw preflight integrated into PR2"
+  ],
+  "remaining_followups": [
+    "X homology/homotopy and original-problem solve wording; validate model before release-checker promotion",
+    "R strict-retention versus total-release superiority must be fixed before R freeze",
+    "Mark old census0/20 consequence block as historical",
+    "Refresh PR-body v1 counts; keep dated crosswalk status scopes clear",
+    "Limit builder no-contamination wording to the shipped role-relabel finding"
+  ],
+  "live_launch_approval": false,
+  "model_calls": 0,
+  "scope": "Exact source/dependency integration and public evidence consistency; no mathematical, third-party-rights, historical execution authenticity or research-capability certification. C verifier machine reads are disclosed in the parent receipts; grading/calibration contents were not inspected."
+}

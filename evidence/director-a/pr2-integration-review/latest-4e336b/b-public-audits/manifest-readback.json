@@ -1,0 +1,9 @@
+{
+  "schema": "scarlett.pr2-b-manifest-readback/1",
+  "pr_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "manifest_sha256": "7e7bb878c8e245f8e60f2b7a2826ffe1ccf84388e7c73bc123107f2315978b24",
+  "verified_entries": 97,
+  "total_entries": 97,
+  "failures": [],
+  "scope": "Exact public deposited bytes only; does not authenticate executions or inspect mathematical content."
+}

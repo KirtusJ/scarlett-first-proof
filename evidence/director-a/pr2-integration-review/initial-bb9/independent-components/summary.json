@@ -1,0 +1,20 @@
+{
+  "main_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "pr2_commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+  "integrated_index_tree": "e32bbaa33ecd564432a133398a0ef0c217e5a456",
+  "commands_executed": 3,
+  "baseline_exit_code": 5,
+  "baseline_test_count": 0,
+  "integrated_supervisor_tests": 13,
+  "integrated_renderer_tests": 4,
+  "global_check_executed": false,
+  "global_check_scope": "Parent owns review and execution of C-key-dependent global checks.",
+  "records": [
+    "main-only-supervisor-negative.json",
+    "main-only-supervisor-negative.classification.json",
+    "integrated-supervisor.json",
+    "integrated-renderer.json"
+  ],
+  "all_expected_results_observed": true,
+  "all_states_unchanged": true
+}

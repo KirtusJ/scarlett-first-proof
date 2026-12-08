@@ -1,0 +1,32 @@
+{
+  "schema": "scarlett.pr2-integration-execution/1",
+  "case": "fresh-main-only-negative-baseline",
+  "main_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "harness/e_batch_runner/test_run.py"
+  ],
+  "cwd": "/workspace/scratch/3cf51ba7c65b/director-a-pr2-fresh-main",
+  "script_overrides_absent": true,
+  "expected_before_execution": "Nonzero exit because the default E renderer is absent on main; no dependency-path override supplied",
+  "observed_missing_renderer": true,
+  "started_at_utc": "2026-12-08T22:59:15.586883+00:00",
+  "finished_at_utc": "2026-12-08T22:59:15.735344+00:00",
+  "elapsed_seconds": 0.1484586139995372,
+  "returncode": 5,
+  "source_sha256_before": {
+    "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+    "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+    "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a"
+  },
+  "source_sha256_after": {
+    "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+    "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+    "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a"
+  },
+  "sources_unchanged": true,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e155b7655eb55bf4959a70517aac7dd84cf0a957bfc3e9e47bc3de79aeedf631",
+  "model_calls": 0
+}
