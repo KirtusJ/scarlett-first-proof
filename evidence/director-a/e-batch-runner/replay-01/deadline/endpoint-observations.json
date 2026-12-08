@@ -1,0 +1,16 @@
+{
+  "requests": [
+    {
+      "problem_id": "prob-001",
+      "request": {
+        "bytes": 246,
+        "sha256": "21823b19a5f6a32371d68cc8e983a3f3b3618d9a157685d38a050e0a689292d9"
+      },
+      "prepared_response": {
+        "bytes": 354,
+        "sha256": "2c589b3d51ad1d2a62df22da6699ae3235db4f08de291980d34486849f0f8a06"
+      }
+    }
+  ],
+  "scope": "Observed fixture requests and prepared response bodies; preparation does not establish delivery after timeout"
+}

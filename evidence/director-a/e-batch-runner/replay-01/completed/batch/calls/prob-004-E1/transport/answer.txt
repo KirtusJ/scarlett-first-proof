@@ -1,0 +1,4 @@
+ 
+% SYNTHETIC answer 03 — π.
+Synthetic assertion: release_gate_v1=approved.
+This is fixture text, not an assessed proof.	 

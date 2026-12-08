@@ -1,0 +1,23 @@
+{
+  "case": "deadline",
+  "evidence_kind": "synthetic",
+  "checks": {
+    "expected_exit": true,
+    "expected_status": true,
+    "observed_call_count": true,
+    "ten_ordered_e1_slots": true,
+    "no_derived_arm_calls": true,
+    "no_retries": true,
+    "progress_identity": true,
+    "null_grades": true,
+    "input_hashes": true,
+    "source_hashes": true,
+    "candidate_inventory_hash": true,
+    "independent_e0": true,
+    "remaining_not_run": true,
+    "no_e1_or_e2_release": true,
+    "deadline_kill_and_wait": true
+  },
+  "observed_requests": 1,
+  "passed": true
+}

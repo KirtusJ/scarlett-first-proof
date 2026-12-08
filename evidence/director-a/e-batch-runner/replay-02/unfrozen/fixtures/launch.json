@@ -1,0 +1,43 @@
+{
+ "schema": "scarlett.e-launch/1",
+ "evidence_kind": "synthetic",
+ "protocol_commit": null,
+ "protocol_sha256": "590f032aa35426132cd20b8b7adf6547dde5c83f87967df3c2c4c62095250485",
+ "render_manifest_sha256": "710c487205c879591aa347a603b06f6999a5a675f02875439024533fb96863fc",
+ "model": {
+  "request_alias": "synthetic-fixture",
+  "response_alias": "synthetic-fixture",
+  "runtime_identity": "synthetic-stdlib-http",
+  "weights_manifest_sha256": "6ea08889c93f156359a5ad1c8f7e154f40e295f084d4db324c96e35b816858c8",
+  "runtime_sha256": "80683d4f463042bc5d523fef390272cf1b45b6836b7d55f957b6f06b8ca4b3b6"
+ },
+ "preflight": {
+  "sha256": "4702d77782737859a1b3dc5b13d76fdfc130b77bd4cfa26978c1cb2796dc5105",
+  "reference": "synthetic://preflight",
+  "prompt_tokens": {
+   "prob-001": 17,
+   "prob-002": 17,
+   "prob-003": 17,
+   "prob-004": 17,
+   "prob-005": 17,
+   "prob-006": 17,
+   "prob-007": 17,
+   "prob-008": 17,
+   "prob-009": 17,
+   "prob-010": 17
+  }
+ },
+ "c_key_commitment": {
+  "experiment": "E",
+  "sha256": "1728e04c018e8c9813d5e8080c92e1f566c4eb023fd1e38823113aa3a21df4a7",
+  "reference": "synthetic://key-not-a-real-commitment"
+ },
+ "publication": {
+  "mode": "public-e1-after-key-commitment",
+  "lead_reference": "synthetic://lead-direction-not-live-authority"
+ },
+ "per_problem_timeout_seconds": 2.0,
+ "heartbeat_seconds": 0.04,
+ "socket_timeout_seconds": 1.0,
+ "max_response_bytes": 1048576
+}

@@ -1,0 +1,1 @@
+{"id":"synthetic-response-05","model":"synthetic-fixture","choices":[{"index":0,"message":{"role":"assistant","content":" \r\n% SYNTHETIC answer 05 — π.\r\nSynthetic assertion: release_gate_v1=approved.\r\nThis is fixture text, not an assessed proof.\t "},"finish_reason":"stop"}],"usage":{"prompt_tokens":17,"completion_tokens":23,"total_tokens":40}}

@@ -1,0 +1,18 @@
+{
+ "evidence_kind": "synthetic",
+ "prompt_tokens": {
+  "prob-001": 17,
+  "prob-002": 17,
+  "prob-003": 17,
+  "prob-004": 17,
+  "prob-005": 17,
+  "prob-006": 17,
+  "prob-007": 17,
+  "prob-008": 17,
+  "prob-009": 17,
+  "prob-010": 17
+ },
+ "context_tokens": 1024,
+ "generation_reserve": 100,
+ "scope": "Fixture counts, not tokenizer measurements or approval"
+}

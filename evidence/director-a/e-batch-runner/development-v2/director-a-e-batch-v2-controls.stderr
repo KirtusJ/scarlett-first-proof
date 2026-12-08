@@ -1,0 +1,108 @@
+test_duplicate_response_id_stops_after_the_second_call (__main__.ExperimentEBatchContract.test_duplicate_response_id_stops_after_the_second_call) ... FAIL
+test_enormous_numeric_launch_values_raise_controlled_validation_errors (__main__.ExperimentEBatchContract.test_enormous_numeric_launch_values_raise_controlled_validation_errors) ... ok
+test_existing_output_is_refused_without_calls_or_changes (__main__.ExperimentEBatchContract.test_existing_output_is_refused_without_calls_or_changes) ... ok
+test_hash_mismatches_prevent_calls (__main__.ExperimentEBatchContract.test_hash_mismatches_prevent_calls) ... ok
+test_heartbeat_updates_while_first_endpoint_waits (__main__.ExperimentEBatchContract.test_heartbeat_updates_while_first_endpoint_waits) ... ok
+test_length_and_empty_answers_are_preserved_and_e2_still_withholds (__main__.ExperimentEBatchContract.test_length_and_empty_answers_are_preserved_and_e2_still_withholds) ... FAIL
+test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) ... 
+  test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='model') ... FAIL
+  test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='total') ... FAIL
+  test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='prompt') ... FAIL
+  test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='boolean') ... FAIL
+test_oversized_response_limit_and_context_budget_prevent_calls (__main__.ExperimentEBatchContract.test_oversized_response_limit_and_context_budget_prevent_calls) ... ok
+test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate (__main__.ExperimentEBatchContract.test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate) ... FAIL
+test_total_deadline_kills_reaps_child_and_stops_before_second_request (__main__.ExperimentEBatchContract.test_total_deadline_kills_reaps_child_and_stops_before_second_request) ... FAIL
+test_unfrozen_context_or_generation_limit_prevents_calls (__main__.ExperimentEBatchContract.test_unfrozen_context_or_generation_limit_prevents_calls) ... ok
+
+======================================================================
+FAIL: test_duplicate_response_id_stops_after_the_second_call (__main__.ExperimentEBatchContract.test_duplicate_response_id_stops_after_the_second_call)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 322, in test_duplicate_response_id_stops_after_the_second_call
+    self.assert_arm_accounting(receipt, 1)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[111 chars]t': 9, 'mean_correctness': None, 'valid_proof_[446 chars]one}} != {'E1'[111 chars]t': 9}, 'E2': {'released_candidate_count': 0, [203 chars]: 0}}
+Diff is 802 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_length_and_empty_answers_are_preserved_and_e2_still_withholds (__main__.ExperimentEBatchContract.test_length_and_empty_answers_are_preserved_and_e2_still_withholds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 222, in test_length_and_empty_answers_are_preserved_and_e2_still_withholds
+    self.assert_arm_accounting(receipt, 10)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]t': 0, 'mean_correctness': None, 'valid_proof_[448 chars]one}} != {'E1'[112 chars]t': 0}, 'E2': {'released_candidate_count': 0, [205 chars]: 0}}
+Diff is 805 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='model')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 309, in test_model_and_usage_contract_failures_stop_the_batch
+    self.assert_arm_accounting(receipt, 0)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]': 10, 'mean_correctness': None, 'valid_proof_[447 chars]one}} != {'E1'[112 chars]': 10}, 'E2': {'released_candidate_count': 0, [204 chars]: 0}}
+Diff is 804 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='total')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 309, in test_model_and_usage_contract_failures_stop_the_batch
+    self.assert_arm_accounting(receipt, 0)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]': 10, 'mean_correctness': None, 'valid_proof_[447 chars]one}} != {'E1'[112 chars]': 10}, 'E2': {'released_candidate_count': 0, [204 chars]: 0}}
+Diff is 804 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='prompt')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 309, in test_model_and_usage_contract_failures_stop_the_batch
+    self.assert_arm_accounting(receipt, 0)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]': 10, 'mean_correctness': None, 'valid_proof_[447 chars]one}} != {'E1'[112 chars]': 10}, 'E2': {'released_candidate_count': 0, [204 chars]: 0}}
+Diff is 804 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_model_and_usage_contract_failures_stop_the_batch (__main__.ExperimentEBatchContract.test_model_and_usage_contract_failures_stop_the_batch) (case='boolean')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 309, in test_model_and_usage_contract_failures_stop_the_batch
+    self.assert_arm_accounting(receipt, 0)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]': 10, 'mean_correctness': None, 'valid_proof_[447 chars]one}} != {'E1'[112 chars]': 10}, 'E2': {'released_candidate_count': 0, [204 chars]: 0}}
+Diff is 804 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate (__main__.ExperimentEBatchContract.test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 118, in test_ten_e1_calls_derive_exact_e2_e0_outputs_and_closed_gate
+    self.assert_arm_accounting(receipt, 10)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]t': 0, 'mean_correctness': None, 'valid_proof_[448 chars]one}} != {'E1'[112 chars]t': 0}, 'E2': {'released_candidate_count': 0, [205 chars]: 0}}
+Diff is 805 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_total_deadline_kills_reaps_child_and_stops_before_second_request (__main__.ExperimentEBatchContract.test_total_deadline_kills_reaps_child_and_stops_before_second_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 283, in test_total_deadline_kills_reaps_child_and_stops_before_second_request
+    self.assert_arm_accounting(receipt, 0)
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/test_run.py", line 103, in assert_arm_accounting
+    self.assertEqual(receipt["arm_accounting"], {
+AssertionError: {'E1'[112 chars]': 10, 'mean_correctness': None, 'valid_proof_[447 chars]one}} != {'E1'[112 chars]': 10}, 'E2': {'released_candidate_count': 0, [204 chars]: 0}}
+Diff is 804 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.065s
+
+FAILED (failures=8)

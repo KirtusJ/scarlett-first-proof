@@ -1,0 +1,5 @@
+OpenAI prompt for System C
+
+SYNTHETIC transport instruction.
+[Question]
+Return fixture text only.

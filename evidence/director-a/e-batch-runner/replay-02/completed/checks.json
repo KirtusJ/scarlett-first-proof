@@ -1,0 +1,32 @@
+{
+  "case": "completed",
+  "evidence_kind": "synthetic",
+  "checks": {
+    "expected_exit": true,
+    "expected_status": true,
+    "observed_call_count": true,
+    "ten_ordered_e1_slots": true,
+    "no_derived_arm_calls": true,
+    "no_retries": true,
+    "progress_identity": true,
+    "null_grades": true,
+    "input_hashes": true,
+    "source_hashes": true,
+    "candidate_inventory_hash": true,
+    "independent_e0": true,
+    "ten_sealed_candidates": true,
+    "unique_identities": true,
+    "prob-001": true,
+    "prob-002": true,
+    "prob-003": true,
+    "prob-004": true,
+    "prob-005": true,
+    "prob-006": true,
+    "prob-007": true,
+    "prob-008": true,
+    "prob-009": true,
+    "prob-010": true
+  },
+  "observed_requests": 10,
+  "passed": true
+}
