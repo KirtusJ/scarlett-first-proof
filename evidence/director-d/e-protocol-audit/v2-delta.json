@@ -1,0 +1,30 @@
+{
+  "schema": "director-d-e-protocol-v2-delta/1",
+  "earlier_review_pin": "e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+  "v2_pin": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+  "old_protocol_sha256": "0c3ff47dfb8afc3427ca44cfb7e86f04a3c1192e608fe4891ab30e5c4ec917f8",
+  "v2_protocol_sha256": "655311719f33467144d8ceb18654b4e239926cf86fcabe1c19d8c99948338e46",
+  "same_executed_sources": {
+    "experiments/e-batch3/render.py": true,
+    "experiments/e-batch3/nonclaim.tex": true,
+    "tests/test_e_render.py": true,
+    "experiments/e-batch3/calibration.json": true
+  },
+  "same_renderer_read_fields": {
+    "input_sha256": true,
+    "prompt_file_sha256": true,
+    "template_sha256": true
+  },
+  "v2_arms": [
+    "E0",
+    "E1",
+    "E2"
+  ],
+  "planned_model_calls": 10,
+  "additional_E2_calls": 0,
+  "additional_E0_calls": 0,
+  "grading_slots": "ten E1 candidates plus nonclaim scored once, not twenty independently generated arm outputs",
+  "context_tokens": null,
+  "max_generated_tokens_per_problem": null,
+  "scope": "Source/configuration equivalence for prior renderer/calibration checks; v2 orchestration and gate have not been executed by D"
+}

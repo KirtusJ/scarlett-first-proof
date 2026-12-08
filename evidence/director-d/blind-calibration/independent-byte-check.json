@@ -1,0 +1,16 @@
+{
+  "all_non_title_lines_exact": 10,
+  "checker_relation": "Independent line/splice comparison; package builder not imported. Mathematical content not graded.",
+  "literal_names_remaining": 0,
+  "manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+  "model_calls": 0,
+  "no_other_title_bytes_changed": 10,
+  "only_title_system_token_changed": 10,
+  "pairs": 10,
+  "passed": true,
+  "problem_git_blobs_exact": 10,
+  "schema": "director-d-independent-payload-byte-check/1",
+  "selection_pin": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+  "source_pin": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "verified_utc": "2026-12-08T22:40:47.221985+00:00"
+}

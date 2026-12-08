@@ -1,0 +1,19 @@
+{
+  "calibration_sha256": "ba1f1f4944a8cee575b651aa062f7c85a82b178f6309006ba9e1fdeeacb3a4af",
+  "corrected_pin": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+  "encoding_now_explicit": true,
+  "independently_recomputed_retry_items": 10,
+  "new_model_calls": 0,
+  "old_pin": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+  "readback_utc": "2026-12-08T22:42:46.068816+00:00",
+  "readme_title_count_corrected": true,
+  "retry_excludes_previously_graded_pairs": true,
+  "retry_overlap_with_original": 0,
+  "same_nonclaim": true,
+  "same_protocol": true,
+  "same_renderer": true,
+  "same_renderer_tests": true,
+  "schema": "director-d-e-correction-readback/1",
+  "scope": "Byte equivalence and deterministic selection arithmetic; no additional renderer or model execution.",
+  "selected_items_unchanged": true
+}

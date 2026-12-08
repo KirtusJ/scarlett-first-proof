@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-12-08T22:43:31.965717+00:00",
+  "full_whitespace_check_exit": 2,
+  "model_calls": 0,
+  "non_source_whitespace_check_exit": 0,
+  "preserved_source_or_raw_stream_warnings": 122,
+  "private_key_pem_markers": 0,
+  "schema": "director-d-calibration-publication-check/1",
+  "scope_paths_owned": true,
+  "staged_files_checked": 66,
+  "staged_git_blob_bytes_match_local": true,
+  "warning_files": [
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/problem.tex",
+    "evidence/director-d/blind-calibration/package-v1/source-licenses/LICENSE-DOCS",
+    "evidence/director-d/blind-calibration/verify-01.stdout"
+  ],
+  "whitespace_policy": "Original source TeX, original license bytes and actual terminal CRLF are retained, not normalized. All other staged additions pass git diff --check."
+}

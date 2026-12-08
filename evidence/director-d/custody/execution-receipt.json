@@ -1,0 +1,27 @@
+{
+  "actual_E_outputs_or_mapping_used": false,
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "evidence/director-d/custody/test_custody.py",
+    "--report",
+    "evidence/director-d/custody/control-report.json"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-custody",
+  "elapsed_seconds": 2.1284533719990577,
+  "ephemeral_test_keys_only": true,
+  "exit": 0,
+  "new_model_inference_calls": 0,
+  "private_keys_written_to_evidence": false,
+  "report_sha256": "1d1ca93b56cfcd96d947f8bdacf6fcc4bd6afcca2f817a26d6b07bff69dae484",
+  "schema": "director-d-custody-control-execution/v1",
+  "source_sha256": {
+    "LICENSE": "70195c533f6390dbe31df6b7d541561fe51127850f319e8539986b3c2e2fe625",
+    "README.md": "b21a3683fd6689f08bce1e38914a5e6d6f00903489061e07b873a92c49c1a0d0",
+    "custody.py": "a1f6af508eb8509042e1f7554cd63c3a9880fd63d07d6a2579c47c66a1098ce9",
+    "test_custody.py": "776ada6f7a2e7c707f0000c39f286d75364b04e21b92c932e6d9329a90bcfc80"
+  },
+  "started_utc": "2026-12-08T22:29:51.104837+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "32be5067f915bb6ee863939e23a923afe6b7b83848f0eaaaadff923d2f6ec251"
+}

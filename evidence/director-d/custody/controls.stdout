@@ -1,0 +1,10 @@
+PASS binary_roundtrip
+PASS tamper_rejection
+PASS wrong_recipient
+PASS repeated_input
+PASS strict_envelope
+PASS no_overwrite
+PASS bounds_and_file_type
+PASS weak_key
+PASS authenticated_malformed_payload
+9/9 controls passed

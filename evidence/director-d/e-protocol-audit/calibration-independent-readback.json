@@ -1,0 +1,14 @@
+{
+  "items_compared": 10,
+  "all_identity_and_arithmetic_checks_match": true,
+  "comparison_counts": {
+    "identity": 10,
+    "source_hash": 10,
+    "exact_mean": 10,
+    "rounded_mean": 10,
+    "review_count": 10
+  },
+  "independent_report_sha256": "36ca4176f04e27ae80288b5955a5ee7f7ba176a7ad3e5867a6d4c4952650b159",
+  "root_report_sha256": "f48e890e1c1d2bea873b218d792be64bea16b58926e628a38888913bf2153fbe",
+  "no_private_items_in_this_summary": true
+}

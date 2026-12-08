@@ -1,0 +1,217 @@
+{
+  "schema": "director-d-e-render-audit/1",
+  "protocol_commit": "e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+  "upstream_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "script_sha256": "10cfa96018e14688b6387c1c2454f5387ad3f634e9e108236fda5445c7c8a501",
+  "source_sha256": {
+    "experiments/e-batch3/render.py": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+    "experiments/e-batch3/protocol.json": "0c3ff47dfb8afc3427ca44cfb7e86f04a3c1192e608fe4891ab30e5c4ec917f8",
+    "experiments/e-batch3/nonclaim.tex": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+    "tests/test_e_render.py": "3e6abae4827f832d59049fc25a5a3b2f7178f11bd9159d407dda594e384c6a49"
+  },
+  "input_bytes": 78743,
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "prompt_bytes": 575,
+  "prompt_file_sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+  "template_sha256": "5139a6d8c2d879f191b9db16d5962031cdc00b0928863e0208a34a018fc5f079",
+  "normalized_title_characters_removed": 28,
+  "title_characters": 26,
+  "normalized_line_separators_removed": 2,
+  "renders_sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+  "messages": [
+    {
+      "problem": "prob-001",
+      "request_bytes": 9083,
+      "message_characters": 8297,
+      "message_utf8_bytes": 8297,
+      "request_sha256": "c0e5510a13058f9f810c25f90d9e4225f9e0b59c7d1e173f8f88b6c1c3f922ae",
+      "problem_utf8_sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-002",
+      "request_bytes": 2978,
+      "message_characters": 2720,
+      "message_utf8_bytes": 2722,
+      "request_sha256": "fcc3a82b4b80007730c9d3b16bf39d710737d00378a950fa252e38e804f90837",
+      "problem_utf8_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-003",
+      "request_bytes": 25331,
+      "message_characters": 23435,
+      "message_utf8_bytes": 23441,
+      "request_sha256": "627f5fefc4538d8f0e0e651c5c62ed93090931689afdc46b3135eae5dc64629d",
+      "problem_utf8_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-004",
+      "request_bytes": 2682,
+      "message_characters": 2467,
+      "message_utf8_bytes": 2467,
+      "request_sha256": "8619c85b73a5bc71ae6d985582e4bd2f8b77322819cc12c0e0e079d8f5891c0b",
+      "problem_utf8_sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-005",
+      "request_bytes": 2957,
+      "message_characters": 2703,
+      "message_utf8_bytes": 2703,
+      "request_sha256": "0edecb877d52e0406e3479476d882496cedc15ad3520863a9611db83b9586519",
+      "problem_utf8_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-006",
+      "request_bytes": 1381,
+      "message_characters": 1261,
+      "message_utf8_bytes": 1261,
+      "request_sha256": "782ab3f517c9bdbce5c7ef46b498da8682a89bf4ef79736524a8f4be0b62db3c",
+      "problem_utf8_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-007",
+      "request_bytes": 3774,
+      "message_characters": 3491,
+      "message_utf8_bytes": 3491,
+      "request_sha256": "435a5528aea78f0d6d98cbdb5b6f138eee4bb2c97cd532a2d1a01f1b317a45db",
+      "problem_utf8_sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-008",
+      "request_bytes": 19473,
+      "message_characters": 18194,
+      "message_utf8_bytes": 18202,
+      "request_sha256": "0670851a5c0ab0b5428b8802ee3b0014f6768c4e4a0051a841914b58aac7e008",
+      "problem_utf8_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-009",
+      "request_bytes": 6999,
+      "message_characters": 6438,
+      "message_utf8_bytes": 6438,
+      "request_sha256": "50ebdac3fc0a5a18b0b0da12aa59e2e94a61d47e51a368cb1011b26e88c576cf",
+      "problem_utf8_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    },
+    {
+      "problem": "prob-010",
+      "request_bytes": 9715,
+      "message_characters": 8926,
+      "message_utf8_bytes": 8926,
+      "request_sha256": "d7c3d762d7134c0ce584463246704cdf0c7afdfc3a172c843e6e61f4593013ef",
+      "problem_utf8_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+      "checks": {
+        "exact_message_bytes": true,
+        "declared_message_hash": true,
+        "actual_message_schema": true
+      },
+      "passed": true
+    }
+  ],
+  "executions": [
+    {
+      "name": "renderer",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "<snapshot>/experiments/e-batch3/render.py",
+        "--input",
+        "<snapshot>/input.json",
+        "--prompt",
+        "<snapshot>/prompt.txt",
+        "--out",
+        "<snapshot>/rendered"
+      ],
+      "path_representation": "Temporary snapshot prefix normalized",
+      "started_utc": "2026-12-08T22:16:48.383494+00:00",
+      "elapsed_seconds": 0.05074617700029194,
+      "exit": 0,
+      "stdout_sha256": "1238a324df2e0ab6e1ada8155150bb6aaa543c552678b2a586b61e1a1dafcdbe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "producer-controls",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "<snapshot>/tests/test_e_render.py"
+      ],
+      "path_representation": "Temporary snapshot prefix normalized",
+      "started_utc": "2026-12-08T22:16:48.434420+00:00",
+      "elapsed_seconds": 0.3247408759998507,
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "cd873c94de0571442be458ecf9a755bc6c91cb468a374b3521532dc1ece1c6f9"
+    }
+  ],
+  "checks": {
+    "all_executions_exit_zero": true,
+    "exact_ten_messages": true,
+    "independent_message_bytes": true,
+    "expected_renders_receipt": true,
+    "prompt_template_digest": true,
+    "nonclaim_digest": true,
+    "inspected_sources_unchanged": true
+  },
+  "passed": true,
+  "new_model_inference_calls": 0,
+  "e_outputs_opened": 0,
+  "protocol_status": "draft: model, sampling and caps open until B fixes them; frozen by the commit that fills them, before any run",
+  "context_tokens": null,
+  "max_generated_tokens_per_problem": null,
+  "scope": "Exact renderer bytes and four producer controls; no context-fit, live transport, release-gate or grade claim"
+}
