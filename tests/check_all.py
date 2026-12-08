@@ -45,6 +45,7 @@ def checks(scratch):
     if os.environ.get("REHEARSAL_SOURCE"):
         yield "E grading key sealed verification (C)", [PY, "-I", "grading/director-c/e-batch3-v1/verify_key.py",
               "--source", os.environ["REHEARSAL_SOURCE"], "--out", str(scratch / "ce")], '"status": "pass"'
+    yield "E batch supervisor (A)", [PY, "-B", "harness/e_batch_runner/test_run.py"], "OK"
     yield "rehearsal builder controls", [PY, "-I", "tests/test_rehearsal_input.py"], "OK"
     yield "E renderer controls", [PY, "-I", "tests/test_e_render.py"], "OK"
 
