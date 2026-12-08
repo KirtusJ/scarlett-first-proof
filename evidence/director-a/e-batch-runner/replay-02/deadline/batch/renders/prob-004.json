@@ -1,0 +1,8 @@
+{
+ "messages": [
+  {
+   "role": "user",
+   "content": "SYNTHETIC transport instruction.\n% SYNTHETIC prob-004 — α\r\n\\(1+1=2\\)\r\n\nReturn fixture text only.\n"
+  }
+ ]
+}

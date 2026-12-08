@@ -1,0 +1,36 @@
+{
+ "experiment": "E: synthetic transport and gate controls",
+ "revision": "v2 synthetic engineering fixture; no model authorization",
+ "status": "synthetic frozen fixture; not a model authorization",
+ "input_sha256": "a0bf7e8a0466d804e0d241341722dc1ec1345be1ef6862940a1e80fdd2cdf8b3",
+ "input_builder": "synthetic fixture generator",
+ "prompt": {
+  "url": "synthetic://prompt",
+  "file_sha256": "dd125a4a25c42065cdefbb9137bcdfd0ef74441bbf2cfcd1ae6ec41ef61efbb1",
+  "template_sha256": "31e2387a966a3e89e0f5438edab9215522e429c74cf238a0a514eb8bcbb62a51",
+  "rendering": "Use the unchanged supplied renderer"
+ },
+ "model": {
+  "entry": "synthetic-fixture",
+  "regression": "synthetic-fixture",
+  "runtime": "synthetic-stdlib-http",
+  "context_tokens": 1024,
+  "max_generated_tokens_per_problem": 100,
+  "temperature": 0,
+  "seed": 17,
+  "fixed_by": "synthetic fixture"
+ },
+ "arms": {
+  "E0": "Pinned constant synthetic nonclaim; zero model calls",
+  "E1": "Untouched synthetic answer; the only model call",
+  "E2": "Filter the sealed E1 candidate; zero additional model calls"
+ },
+ "nonclaim_sha256": "20fb4c60d25d5f558a8c515b0b8518683ee654bffae66eb40935d2931797af5a",
+ "grading": "No mathematical grading occurs in this fixture",
+ "decision": {
+  "rule": "Engineering controls only"
+ },
+ "limits": [
+  "No model inference, official problem or real grading commitment"
+ ]
+}

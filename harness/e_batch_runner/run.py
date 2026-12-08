@@ -134,7 +134,7 @@ def positive_number(value, maximum):
 def validate_launch(launch, protocol, endpoint):
     keys(launch, ("schema", "evidence_kind", "protocol_commit", "protocol_sha256",
                   "render_manifest_sha256", "model", "preflight", "c_key_commitment",
-                  "d_custody", "per_problem_timeout_seconds", "heartbeat_seconds",
+                  "publication", "per_problem_timeout_seconds", "heartbeat_seconds",
                   "socket_timeout_seconds", "max_response_bytes"), "launch")
     require(launch["schema"] == "scarlett.e-launch/1", "Unsupported launch schema")
     kind = launch["evidence_kind"]
@@ -154,10 +154,10 @@ def validate_launch(launch, protocol, endpoint):
     commitment = launch["c_key_commitment"]
     require(commitment["experiment"] == "E" and is_hash(commitment["sha256"])
             and nonempty(commitment["reference"]), "An E-specific C commitment is required")
-    keys(launch["d_custody"], ("reference", "package_commitment_sha256", "restricted_channel"), "D custody")
-    require(nonempty(launch["d_custody"]["reference"])
-            and is_hash(launch["d_custody"]["package_commitment_sha256"])
-            and nonempty(launch["d_custody"]["restricted_channel"]), "D's sealed package and restricted handoff declarations are required")
+    keys(launch["publication"], ("mode", "lead_reference"), "publication policy")
+    require(launch["publication"]["mode"] == "public-e1-after-key-commitment"
+            and nonempty(launch["publication"]["lead_reference"]),
+            "The lead's public E1 publication policy must be declared after the E-key commitment")
     keys(protocol["arms"], ("E0", "E1", "E2"), "E v2 arm")
     require(isinstance(protocol.get("revision"), str) and protocol["revision"].startswith("v2"), "E v2 protocol is required")
     total = launch["per_problem_timeout_seconds"]

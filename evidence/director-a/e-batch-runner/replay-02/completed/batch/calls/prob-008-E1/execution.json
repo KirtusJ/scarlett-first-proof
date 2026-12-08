@@ -1,0 +1,46 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-02/completed/batch/sources/transport.py",
+    "--problem",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-02/completed/batch/calls/prob-008-E1/message.txt",
+    "--endpoint",
+    "http://127.0.0.1:37553/v1/chat/completions",
+    "--model",
+    "synthetic-fixture",
+    "--out",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-02/completed/batch/calls/prob-008-E1/transport",
+    "--evidence-kind",
+    "synthetic",
+    "--socket-timeout-seconds",
+    "1.0",
+    "--max-tokens",
+    "100",
+    "--temperature",
+    "0.0",
+    "--seed",
+    "17",
+    "--max-response-bytes",
+    "1048576"
+  ],
+  "pid": 186,
+  "returncode": 0,
+  "timeout": false,
+  "process_group_killed": false,
+  "child_reaped": true,
+  "started_at_utc": "2026-12-08T22:31:37.037440+00:00",
+  "finished_at_utc": "2026-12-08T22:31:37.110030+00:00",
+  "elapsed_seconds": 0.07260172399946896,
+  "streams": {
+    "stdout.txt": {
+      "bytes": 246,
+      "sha256": "433e8e69cd802ff824086b2e8695caa51d28f11711a7a96260ace88f3300cea6"
+    },
+    "stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

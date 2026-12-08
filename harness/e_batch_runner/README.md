@@ -40,7 +40,7 @@ The required JSON object has exactly these keys:
 | `model` | Object with nonempty `request_alias`, `response_alias`, `runtime_identity`, and 64-hex `weights_manifest_sha256` and `runtime_sha256` |
 | `preflight` | Object with raw source `sha256`, nonempty `reference`, and `prompt_tokens` mapping all ten ordered IDs to nonnegative integers |
 | `c_key_commitment` | Object with `experiment: "E"`, 64-hex `sha256`, and nonempty `reference` |
-| `d_custody` | Object with nonempty `reference`, 64-hex `package_commitment_sha256`, and nonempty `restricted_channel` naming the agreed restricted handoff |
+| `publication` | Object with `mode: "public-e1-after-key-commitment"` and nonempty `lead_reference` identifying the lead's publication direction |
 | `per_problem_timeout_seconds` | Positive finite total client wall deadline, at most 86,400 seconds |
 | `heartbeat_seconds` | Interval from 0.01 through 60 seconds, no greater than the total deadline; 5 seconds proposed for live use |
 | `socket_timeout_seconds` | Positive finite timeout no greater than the total deadline |
@@ -59,8 +59,10 @@ range. Each preflight count plus the generation reserve must
 fit that context. A local non-null value alone does not constitute B's approval.
 
 Synthetic launches require a loopback HTTP endpoint and retain an explicit
-synthetic label. Their fake preflight and commitment references confer no live
-authorization. No actual model launch record is supplied with this change.
+synthetic label. Their fake preflight, publication and commitment references
+confer no live authorization. No actual model launch record is supplied with
+this change. The required E-key commitment is distinct from C's earlier graph
+key; the operator must verify the actual public commitment before a model launch.
 
 ## Calls, outputs and failures
 
@@ -115,12 +117,13 @@ proof coverage and no demonstrated gate discrimination. Correctness means,
 valid-proof retention and false-release scores remain `null` until C's calibrated
 blind grading exists; the supervisor does not compute S1/S2 from synthetic data.
 
-D must receive live evidence through the agreed restricted channel for
-relabelling. The custody declaration binds D's sealed package/mapping commitment;
-a public branch or shared untracked path does not provide that restriction. This
-program transfers or publishes nothing. Raw arm-labelled outputs and provenance
-must stay outside C's view until blind grades are frozen. The recognizable
-nonclaim is scored once under Z1's v2 protocol.
+Under Z1's [public-E clarification](https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533171153),
+C first publishes its E-key commitment. After B's freeze and the reviewed launch,
+A may run and publish E1 candidates with receipts for C's direct grading. E0/E2
+are recognizable constant nonclaims, so E has no hidden arm mapping requirement.
+The nonclaim is scored once. D's salted private mapping concerns the separate
+calibration package; it is not an additional E launch gate. This program itself
+transfers or publishes nothing, and does not claim access-controlled blinding.
 
 The three executed dependencies are pinned by source digest: the input splitter
 from PR #10, the HTTP/seed transport from PR #12, and Z1's unchanged E renderer at
@@ -157,4 +160,5 @@ The deposited tests use synthetic responses. They do not establish model
 availability, mathematical correctness, E's decision predicates, organizer
 acceptance of the nonclaim, Batch 4 readiness or complete server-side accounting.
 Live E remains conditional on the lead's integration review, B's committed
-freeze, C's E-specific commitment and D's custody readiness.
+freeze and C's E-specific commitment. E grades count only after the separate
+calibration; its source/mapping discipline belongs to C and D.

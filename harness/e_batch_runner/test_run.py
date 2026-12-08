@@ -406,6 +406,27 @@ class ExperimentEBatchContract(unittest.TestCase):
                 self.assert_later_not_run(receipt, 0)
                 self.assert_no_arm_outputs(output)
 
+    def test_publication_and_e_specific_key_preconditions_prevent_calls(self):
+        original_launch = copy.deepcopy(self.files.launch)
+        for label in ("invalid-publication-mode", "missing-e-commitment", "graph-commitment"):
+            with self.subTest(case=label):
+                self.files.launch = copy.deepcopy(original_launch)
+                if label == "invalid-publication-mode":
+                    self.files.launch["publication"]["mode"] = "synthetic-unsupported-publication-mode"
+                elif label == "missing-e-commitment":
+                    del self.files.launch["c_key_commitment"]
+                else:
+                    self.files.launch["c_key_commitment"]["experiment"] = "graph"
+                self.files.save_launch()
+                output = self.root / label
+                with synthetic_endpoint() as (endpoint, requests, _first):
+                    process = self.invoke(endpoint, output)
+                receipt = self.assert_batch_status(process, "PRECONDITION_FAILED", 2, output)
+                self.assertEqual(requests, [])
+                self.assert_later_not_run(receipt, 0)
+                self.assert_no_arm_outputs(output)
+                self.assert_arm_accounting(receipt, 0, preconditions_passed=False)
+
     def test_hash_mismatches_prevent_calls(self):
         for field in ("protocol_sha256", "render_manifest_sha256"):
             with self.subTest(field=field):
