@@ -1,0 +1,100 @@
+{
+  "KEY_sha256": "518141b5b531c7e0477f283e26c6765f37161ad06cbc7d17376276b1b6fd526a",
+  "commit": "fbaeceab1040946ab06d9e97815f4d3a37afd5ee",
+  "manual_manifest": true,
+  "producer_generator_used": false,
+  "synthetic_file_hashes": {
+    "batch-3-AI-solutions/problem-04/reference.tex": "82a5030a89f21012a27df0d03756d595ab17a619821968a5c304a62da7cdbcfd",
+    "batch-3-human-solution/problem-04/reference.tex": "7d65ed82ef6e15e4414020da1de2f55fdc47333b59e1377b82fabd7b46e607ae",
+    "batch-3-problems/README.md": "e548fcdc16d195bbf284b490b3c1ec6373101c6b737b6afb9580a8937d1472f8",
+    "batch-3-problems/problem-01/problem.tex": "14777612cfb628eeda02a74186b2ad2a3c61748981a127508eb27570cc907f3a",
+    "batch-3-problems/problem-02/problem.tex": "e9454e295d22476d7e4ed127d4c2eeaa1de3be80572e5760f391e19a252462c0",
+    "batch-3-problems/problem-03/problem.tex": "311cb28bbf5f890ab90e66e2305ca189e14d91d331295aef894b33c39f70faaf",
+    "batch-3-problems/problem-04/problem.tex": "412950a04fac30cd22eff223d2da8ca78e9344c2f09d1a97f170156a945c3e9f",
+    "batch-3-problems/problem-05/problem.tex": "efdcec3dd2e86601e99175d0ffe8c5eb72dba1ea07aef4e23e5076541a8ce6b3",
+    "batch-3-problems/problem-06/problem.tex": "0a590aa1ed039828bf0d56ea6584fffa88601467089ca3f0c6a47a7b327b1944",
+    "batch-3-problems/problem-07/problem.pdf": "00eebedeb56953f2206b669edb0057526dc23b7457365b01e832d5bf78992bb5",
+    "batch-3-problems/problem-07/problem.tex": "32af078eea792f5ba8fbbf35ee41ced48f58e97be03d0b2e98aed030139962ec",
+    "batch-3-problems/problem-08/problem.tex": "26b0e03373ae4cd05a2073b4c8ff5571758eda516c391e3cec52caeb354d84e5",
+    "batch-3-problems/problem-09/problem.tex": "59af32d06d05b5bb64dbb89e4bece4489efb552db1ebbe9e47aad3a81a8f318a",
+    "batch-3-problems/problem-10/problem.tex": "fe136db4471f50c19bfc295cd1e58605fba64fdf7974e975d4faa234fffff8e4",
+    "batch-3-reviews/problem-04/reference.tex": "08341dbcb424838e4cd158996bd816fa52ef2b84cc46deb91a706353db606f59"
+  },
+  "tree": {
+    "batch-3-AI-solutions/problem-04/reference.tex": {
+      "git_blob": "69b8ab529526480d8f6fddd3298ca5ee48930abb",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-human-solution/problem-04/reference.tex": {
+      "git_blob": "c189ed79bcc9935588a643ab2873355797a6811c",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/README.md": {
+      "git_blob": "f9d9544d5dc5e7b82e6390e725f9841e2e3add07",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-01/problem.tex": {
+      "git_blob": "231ae48aabd6b2dc2ec0ce4addfaf4a4050938c7",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-02/problem.tex": {
+      "git_blob": "f89cce53f76d3337a8a57692b8cbcbfa4b1ba117",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-03/problem.tex": {
+      "git_blob": "929d3a5ff010fb0a631775db2f8f383bd570b80a",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-04/problem.tex": {
+      "git_blob": "fa9ae3b9432b471408ace6a433323379c5e6e825",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-05/problem.tex": {
+      "git_blob": "435a10291cb5054642024d188426112deda3f3d0",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-06/problem.tex": {
+      "git_blob": "056d2439b67e800f4138955017af8bb54d608e13",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-07/problem.pdf": {
+      "git_blob": "eb000d6afd481decd648549be17045db5bbf700b",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-07/problem.tex": {
+      "git_blob": "024593456c52b1715b6437ac0086aba045dfa50a",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-08/problem.tex": {
+      "git_blob": "1d70b109ff0f79f3d37fdbe8f5ff39fec6ba9a6c",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-09/problem.tex": {
+      "git_blob": "2fff92f2963df165b5dedc194697764f8011b51e",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-problems/problem-10/problem.tex": {
+      "git_blob": "a25b672e5fba3ebb280101c7d60897b795e89d61",
+      "kind": "blob",
+      "mode": "100644"
+    },
+    "batch-3-reviews/problem-04/reference.tex": {
+      "git_blob": "99a7df2a0c11afee2e6abbeb21ccbbe4cba759af",
+      "kind": "blob",
+      "mode": "100644"
+    }
+  }
+}

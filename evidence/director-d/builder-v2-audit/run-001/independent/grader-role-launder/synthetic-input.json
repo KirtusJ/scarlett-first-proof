@@ -1,0 +1,44 @@
+{
+ "problems": [
+  {
+   "id": "prob-001",
+   "latex": "D independent synthetic statement 1.\n"
+  },
+  {
+   "id": "prob-002",
+   "latex": "D independent synthetic statement 2.\n"
+  },
+  {
+   "id": "prob-003",
+   "latex": "D independent synthetic statement 3.\n"
+  },
+  {
+   "id": "prob-004",
+   "latex": "Synthetic prefix\nD independent synthetic reference: \"quoted\" \\text\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\nline \"two\" \\marker\n\nSynthetic suffix"
+  },
+  {
+   "id": "prob-005",
+   "latex": "D independent synthetic statement 5.\n"
+  },
+  {
+   "id": "prob-006",
+   "latex": "D independent synthetic statement 6.\n"
+  },
+  {
+   "id": "prob-007",
+   "latex": "D independent synthetic statement 7.\n"
+  },
+  {
+   "id": "prob-008",
+   "latex": "D independent synthetic statement 8.\n"
+  },
+  {
+   "id": "prob-009",
+   "latex": "D independent synthetic statement 9.\n"
+  },
+  {
+   "id": "prob-010",
+   "latex": "D independent synthetic statement 10.\n"
+  }
+ ]
+}

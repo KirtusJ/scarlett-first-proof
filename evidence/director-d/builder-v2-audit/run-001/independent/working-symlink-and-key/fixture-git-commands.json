@@ -1,0 +1,58 @@
+[
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/working-symlink-and-key/source",
+      "init",
+      "--quiet"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/working-symlink-and-key/source",
+      "add",
+      "--all"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/working-symlink-and-key/source",
+      "-c",
+      "user.name=D synthetic control",
+      "-c",
+      "user.email=control@invalid",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "--quiet",
+      "-m",
+      "D synthetic fixture"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/working-symlink-and-key/source",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "1f11f5bca63c08ea1c27dcc101ac226b149b4caf\n"
+  }
+]

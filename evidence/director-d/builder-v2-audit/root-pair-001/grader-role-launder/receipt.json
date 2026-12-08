@@ -1,0 +1,24 @@
+{
+  "accepted_input_sha256": "d1e70c99a46fc095cda083d970133f75b291b2e383b8baca7d541939b05726f2",
+  "actual_exit": 0,
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/tool/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/root-pair-001/grader-role-launder/output"
+  ],
+  "case": "grader-role-launder",
+  "elapsed_seconds": 0.09082346700051858,
+  "exact_agent_input_bytes_match": true,
+  "expected_exit": 0,
+  "expected_observation_met": true,
+  "manifest_sha256": "2465ac21206957ccd6a6caa7717fe4194c4bfe988100471ceebd4652573033e1",
+  "output_exists": true,
+  "source_builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "started_utc": "2026-12-08T22:51:01.260214+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "6837ea2f07832393af6ca953fa13128edf52a5c96c3f7adc0bbccb77aa916100"
+}

@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/changed-actual-key/tool/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/changed-actual-key/source",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/changed-actual-key/output"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "elapsed_seconds": 0.0890274129997124,
+  "exit": 1,
+  "started_utc": "2026-12-08T22:45:28.750743+00:00",
+  "stderr_bytes": 73,
+  "stderr_sha256": "d10d7a317bd80a922d822ee65bb5104ef2fbf27027a01e9d318a01fe2c9df5fe",
+  "stdout_bytes": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "original subprocess bytes",
+  "timed_out": false
+}

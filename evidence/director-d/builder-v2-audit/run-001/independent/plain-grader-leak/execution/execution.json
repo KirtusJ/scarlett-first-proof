@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/tool/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/source",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/plain-grader-leak/output"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "elapsed_seconds": 0.08963676799976383,
+  "exit": 1,
+  "started_utc": "2026-12-08T22:45:29.298203+00:00",
+  "stderr_bytes": 110,
+  "stderr_sha256": "f42b47058c8793e40f35882e175c6f415463aecfb94a736c363a5c0e28188138",
+  "stdout_bytes": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "original subprocess bytes",
+  "timed_out": false
+}

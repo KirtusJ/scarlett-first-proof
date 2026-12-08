@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpcp7rcq9k/repo/rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpcp7rcq9k/source",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpcp7rcq9k/a"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "elapsed_seconds": 0.0828871949997847,
+  "exit": 0,
+  "index": 60,
+  "input_bytes": 1251,
+  "input_sha256": "dbdef1431ff75b2e445493a449b2b95e5a3a5c90b1996a79b9403ec0b9131421",
+  "kind": "builder",
+  "output_exists": true,
+  "representation": "Producer requests text=True: decoded process streams re-encoded as UTF-8; not original transport bytes",
+  "script_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "started_utc": "2026-12-08T22:45:28.010883+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "dd16b87e7f43156091b22e3cf2a2ab1541ca8ef95d920011dbc626c1158d90d8",
+  "test": "__main__.Synthetic.test_uncommitted_change_does_not_reach_the_input"
+}

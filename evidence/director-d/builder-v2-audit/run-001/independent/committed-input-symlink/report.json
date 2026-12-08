@@ -1,0 +1,16 @@
+{
+  "actual_builder_invocations": 1,
+  "actual_exit": 1,
+  "builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "expected_exit": 1,
+  "expected_observation_met": true,
+  "expected_stderr_contains": "is not a regular file",
+  "helper_sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+  "name": "committed-input-symlink",
+  "no_output_on_rejection": true,
+  "output_exists": false,
+  "purpose": "Reach actual builder regular-mode guard with matching synthetic pin and inventory",
+  "source_commit": "8471710ca9373b65b872de4eaf837c2b847fccd2",
+  "synthetic_only": true,
+  "timed_out": false
+}

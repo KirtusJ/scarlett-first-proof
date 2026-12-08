@@ -1,0 +1,102 @@
+{
+  "checks": {
+    "all_100_table_pills_match": true,
+    "all_39_editorial_decisions_match": true,
+    "all_39_strict_rule_labels_match": true,
+    "declared_strict_counts_match": true,
+    "expected_pdf_hash_matches": true
+  },
+  "computed_counts": {
+    "editorial": {
+      "Essentially Flawless": 5,
+      "Major Revisions": 3,
+      "Minor Revisions": 12,
+      "Reject": 19
+    },
+    "editorial_minor_split": {
+      "flagged_valid": 7,
+      "strict_valid": 5
+    },
+    "source_review_tex_files": 103,
+    "strict_labels": {
+      "flagged_valid": 9,
+      "invalid": 19,
+      "middle": 3,
+      "strict_valid": 8
+    },
+    "strict_labels_by_system": {
+      "IMProofBench ProofCouncil": {
+        "flagged_valid": 2,
+        "invalid": 2,
+        "middle": 1,
+        "strict_valid": 4
+      },
+      "OpenAI ChatGPT 5.5 Pro": {
+        "flagged_valid": 3,
+        "invalid": 4,
+        "middle": 1,
+        "strict_valid": 2
+      },
+      "Princeton Momus": {
+        "flagged_valid": 1,
+        "invalid": 9
+      },
+      "UCLA Moonshot Harness": {
+        "flagged_valid": 3,
+        "invalid": 4,
+        "middle": 1,
+        "strict_valid": 2
+      }
+    },
+    "submissions": 39,
+    "table_data_pills": 100
+  },
+  "detailed_report_sha256": "5a625e7d3a87d141900a92a19127099c9463bde748040ff975a7ab76710ec2a0",
+  "discrepancies": [
+    {
+      "changes_strict_counts": false,
+      "finding": "The pinned labels metadata claims 104 pills. The 39 table cells and JSON arrays contain 100 data pills, and the caption has six legend pills. All 100 data pills agree; the 104 claim should be corrected.",
+      "id": "PILL-COUNT",
+      "severity": "correctable provenance statement"
+    },
+    {
+      "changes_strict_counts": false,
+      "finding": "The upstream pin contains 103 numbered reviewer TeX files. P4 A, P4 C, and P10 A have three source files each but two published Table 3 pills each. The Table 3 audit must not be described as a one-to-one audit of every upstream reviewer source. These cases are already reject or major.",
+      "id": "SOURCE-INVENTORY",
+      "severity": "scope qualification"
+    },
+    {
+      "finding": "The strict rule is a conservative transformation of the published table and editorial labels. A mathematical flag need not mean a false theorem, an unrepairable gap, or an editorial rejection. The source recommendations and table categories are not interchangeable verbatim.",
+      "id": "SOURCE-INTERPRETATION",
+      "severity": "scope qualification"
+    }
+  ],
+  "label_commit": "8ea43e94ec0ef1cc5f9041195580b5d4611bb15c",
+  "label_file_sha256": "d2a0e0ae9d918c81fd3f9b81ac4f61983580c830a740c125e9de218d0b7cf5d6",
+  "limitations": [
+    "The audit checks the stated rule against observations; it does not independently establish that Z1 fixed the rule before first calculating its counts.",
+    "The reviewer reports were read as human evidence. No new proof review or determination of the seriousness of each repair was performed.",
+    "All 100 Table 3 pills and all 39 editorial decisions were checked. Targeted review/recommendation sections were read for the 12 minor cases and the two editorial-flawless cases with gap flags; not all 103 reviewer source files were substantively inspected.",
+    "Original submission bytes and their separate per-item hashes were not reverified; they were outside this label-transcription assignment.",
+    "The publicly reported system mapping was checked against the report table of contents; no independent model provenance or contamination claim is made."
+  ],
+  "schema": "director-d-r-batch2-label-aggregate/1",
+  "source_dates": {
+    "arxiv_source_url": "https://arxiv.org/abs/2606.18119",
+    "arxiv_v1_submitted_utc": "2026-06-16T16:21:33Z",
+    "pdf_cover_date": "2026-06-10",
+    "pinned_upstream_commit_date_utc": "2026-08-17T03:33:23Z",
+    "qualification": "June 10 is corroborated by the report cover and the root source commit. ArXiv v1 was submitted June 16. Git dates do not independently prove when the repository first became public; this audit did not inspect historical visibility or model training provenance.",
+    "repository_initial_commit": {
+      "author_date": "2026-06-10T13:05:27Z",
+      "committer_date": "2026-06-10T13:05:27Z",
+      "message": "batch-2: solutions, reviews, design, submissions, model-testing",
+      "parents": [],
+      "sha": "4aedc1b922237524f4c35a074e0f5c0ebcbac044",
+      "url": "https://github.com/1stproof/batch-2/commit/4aedc1b922237524f4c35a074e0f5c0ebcbac044"
+    }
+  },
+  "source_report_sha256": "777e9a8707c439e2657e0dc73dc23ea1379d02a253d08769cb0c90272318ce90",
+  "source_report_url": "https://arxiv.org/pdf/2606.18119v1",
+  "upstream_commit": "274625a22e4748d5f9264ba3614353461520bd20"
+}

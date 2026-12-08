@@ -1,0 +1,25 @@
+{
+  "schema": "director-d-builder-v2-audit-execution/1",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/audit_builder_v2.py",
+    "--repo",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+    "--upstream",
+    "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/run-001"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "started_utc": "2026-12-08T22:45:17.974779+00:00",
+  "elapsed_seconds": 11.786530205999952,
+  "exit": 0,
+  "stdout_sha256": "7951cb78c28e52b2161e36d07b2cbfa9d22b0b96afac730c4bb504ce716f87cb",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "auditor_sha256": {
+    "audit_builder_v2.py": "a32a8f3d49fc3ee46e0f75ac5a08610c574c2eb515438a03de4701c0095b446c",
+    "observe_producer.py": "7200bd743601d98412d2902eff692706dfed553983ad5dcd5edc79f1e2e7a222"
+  },
+  "new_model_inference_calls": 0
+}

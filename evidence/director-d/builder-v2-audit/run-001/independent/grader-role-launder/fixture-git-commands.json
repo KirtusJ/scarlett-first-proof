@@ -1,0 +1,58 @@
+[
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+      "init",
+      "--quiet"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+      "add",
+      "--all"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+      "-c",
+      "user.name=D synthetic control",
+      "-c",
+      "user.email=control@invalid",
+      "-c",
+      "commit.gpgsign=false",
+      "commit",
+      "--quiet",
+      "-m",
+      "D synthetic fixture"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout": "fbaeceab1040946ab06d9e97815f4d3a37afd5ee\n"
+  }
+]

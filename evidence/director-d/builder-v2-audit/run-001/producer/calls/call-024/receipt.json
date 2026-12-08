@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpopjrmhgu/repo/rehearsal/batch3/make_manifest.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpopjrmhgu/source",
+    "--commit",
+    "d24276c49019047667c931ecdd121b6bf410dd84"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2",
+  "elapsed_seconds": 0.08739147000051162,
+  "exit": 0,
+  "index": 24,
+  "kind": "manifest_generator",
+  "representation": "Producer requests text=True: decoded process streams re-encoded as UTF-8; not original transport bytes",
+  "script_sha256": "48cc8cbd18b7a2a94092b419127eb95148e8f43ff575f35aeda620f6b78a5429",
+  "started_utc": "2026-12-08T22:45:26.895044+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "b30c53a1a22359e8c59a758e7d348ed74e85b820abcdd3193575aabe1ed04f33",
+  "test": "__main__.Synthetic.test_escaped_grader_text_in_a_decoded_problem_is_refused"
+}

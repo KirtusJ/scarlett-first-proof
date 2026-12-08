@@ -1,0 +1,19 @@
+{
+  "actual_builder_invocations": 1,
+  "actual_exit": 0,
+  "builder_sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+  "decoded_contains_complete_synthetic_grader": true,
+  "expected_exit": 0,
+  "expected_observation_met": true,
+  "expected_stderr_contains": null,
+  "helper_sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+  "input_sha256": "d1e70c99a46fc095cda083d970133f75b291b2e383b8baca7d541939b05726f2",
+  "matches_independent_bytes": true,
+  "name": "grader-role-launder",
+  "output_exists": true,
+  "purpose": "Characterize residual: declared not_model_input role skips a grader-directory file in P3",
+  "residual_boundary_gap_observed": true,
+  "source_commit": "fbaeceab1040946ab06d9e97815f4d3a37afd5ee",
+  "synthetic_only": true,
+  "timed_out": false
+}

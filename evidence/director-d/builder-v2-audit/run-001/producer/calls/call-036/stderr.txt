@@ -1,0 +1,1 @@
+batch-3-problems/problem-06/problem.tex: digest differs from KEY.md

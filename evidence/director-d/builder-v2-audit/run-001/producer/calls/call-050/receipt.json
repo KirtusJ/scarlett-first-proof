@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "git",
+    "-c",
+    "user.name=control",
+    "-c",
+    "user.email=control@invalid",
+    "-c",
+    "commit.gpgsign=false",
+    "add",
+    "-A"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/producer/tmpajbja2o0/source",
+  "elapsed_seconds": 0.004171779999524006,
+  "exit": 0,
+  "index": 50,
+  "kind": "git_or_setup",
+  "representation": "Producer requests text=True: decoded process streams re-encoded as UTF-8; not original transport bytes",
+  "started_utc": "2026-12-08T22:45:27.725809+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "test": "__main__.Synthetic.test_traversal_path_is_refused"
+}
