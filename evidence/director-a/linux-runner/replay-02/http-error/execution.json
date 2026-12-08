@@ -1,0 +1,27 @@
+{
+  "cwd": "repository root",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/linux_runner/runner.py",
+    "--problem",
+    "evidence/director-a/linux-runner/replay-02/fixture-problem.tex",
+    "--endpoint",
+    "http://127.0.0.1:46705/http-error",
+    "--model",
+    "synthetic-fixture",
+    "--out",
+    "evidence/director-a/linux-runner/replay-02/http-error",
+    "--evidence-kind",
+    "synthetic",
+    "--socket-timeout-seconds",
+    "0.05",
+    "--max-tokens",
+    "512",
+    "--temperature",
+    "0"
+  ],
+  "exit_code": 2,
+  "stdout": "{\"status\": \"HTTP_ERROR\", \"run_id\": \"7ef42c7b-7632-45fc-ac29-27ee80f14999\", \"receipt\": \"evidence/director-a/linux-runner/replay-02/http-error/run.json\"}\n",
+  "stderr": ""
+}

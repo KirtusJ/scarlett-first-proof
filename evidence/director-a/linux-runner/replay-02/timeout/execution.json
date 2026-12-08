@@ -1,0 +1,27 @@
+{
+  "cwd": "repository root",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/linux_runner/runner.py",
+    "--problem",
+    "evidence/director-a/linux-runner/replay-02/fixture-problem.tex",
+    "--endpoint",
+    "http://127.0.0.1:46705/timeout",
+    "--model",
+    "synthetic-fixture",
+    "--out",
+    "evidence/director-a/linux-runner/replay-02/timeout",
+    "--evidence-kind",
+    "synthetic",
+    "--socket-timeout-seconds",
+    "0.05",
+    "--max-tokens",
+    "512",
+    "--temperature",
+    "0"
+  ],
+  "exit_code": 2,
+  "stdout": "{\"status\": \"TIMEOUT\", \"run_id\": \"e447a6e5-58f1-423a-ad87-d4335d164b93\", \"receipt\": \"evidence/director-a/linux-runner/replay-02/timeout/run.json\"}\n",
+  "stderr": ""
+}

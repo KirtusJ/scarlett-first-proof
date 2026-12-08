@@ -1,0 +1,51 @@
+{
+  "schema": "scarlett.director-a.linux-runner-validation/1",
+  "evidence_kind": "synthetic",
+  "base_commit": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
+  "started_at_utc": "2026-12-08T21:40:15.520009+00:00",
+  "finished_at_utc": "2026-12-08T21:40:18.228511+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "commands": [
+    {
+      "name": "controls",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/linux_runner/test_runner.py"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "stdout_file": "final-controls.stdout.txt",
+      "stderr_file": "final-controls.stderr.txt"
+    },
+    {
+      "name": "replay",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/linux_runner/replay.py",
+        "--out",
+        "evidence/director-a/linux-runner/replay-02"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "stdout_file": "final-replay.stdout.txt",
+      "stderr_file": "final-replay.stderr.txt"
+    }
+  ],
+  "source_sha256_before": {
+    "harness/linux_runner/runner.py": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+    "harness/linux_runner/replay.py": "5f48b8ecbd82027303906ddc630b00363051daa693c4dc2250e7e4d706580aa0",
+    "harness/linux_runner/test_runner.py": "376bf77d488e54ded09312d79da40f1b793ae62f7737356fc83c256cfa1083bf",
+    "harness/linux_runner/README.md": "4d02f37e7770b39d8e0006f90281d0ff1b1bf6366a5b4ddee55dbb928fbc9fcd"
+  },
+  "source_sha256_after": {
+    "harness/linux_runner/runner.py": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+    "harness/linux_runner/replay.py": "5f48b8ecbd82027303906ddc630b00363051daa693c4dc2250e7e4d706580aa0",
+    "harness/linux_runner/test_runner.py": "376bf77d488e54ded09312d79da40f1b793ae62f7737356fc83c256cfa1083bf",
+    "harness/linux_runner/README.md": "4d02f37e7770b39d8e0006f90281d0ff1b1bf6366a5b4ddee55dbb928fbc9fcd"
+  },
+  "source_unchanged": true,
+  "scope": "Local synthetic transport/artifact controls; no model inference, model quality, proof correctness, or historical provenance claim",
+  "passed": true
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "scarlett.first-proof.linux-runner/1",
+  "run_id": "7ef42c7b-7632-45fc-ac29-27ee80f14999",
+  "started_at_utc": "2026-12-08T21:40:17.620169+00:00",
+  "evidence_kind": "synthetic",
+  "evidence_kind_origin": "operator-declared; not authenticated",
+  "status": "HTTP_ERROR",
+  "http_status": 429,
+  "finish_reason": null,
+  "usage_present": false,
+  "usage_origin": "endpoint-reported; not independently measured",
+  "request_elapsed_seconds": 0.003490215000056196,
+  "request_timing_scope": "local monotonic time for HTTP open and response read",
+  "socket_timeout_seconds": 0.05,
+  "timeout_scope": "per blocking socket operation, not a total wall-clock deadline",
+  "response_complete": true,
+  "attempts": 1,
+  "automatic_retries": 0,
+  "server_completion": "not independently observed",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "runner_sha256": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+  "artifacts": {
+    "problem.tex": {
+      "bytes": 142,
+      "sha256": "a9f2e36dd4ae3176634813414f7418792ec3c5b40a9c7cacf4ab1056d3550746"
+    },
+    "request.json": {
+      "bytes": 282,
+      "sha256": "9b9e7ddf98ff48fdd694fed223556e8e8abe004f125a9d4aa8fef4f2f1628c2c"
+    },
+    "response.body": {
+      "bytes": 44,
+      "sha256": "3aca8b94f957eb7da9d5cfb7e7637492124f6e027cd9a0e8f44bbbc931a9a977"
+    }
+  },
+  "error": {
+    "kind": "HTTP_ERROR",
+    "message": "Endpoint returned HTTP 429"
+  },
+  "mathematical_correctness": "NOT_ASSESSED",
+  "endpoint": "http://127.0.0.1:46705/http-error",
+  "model": "synthetic-fixture",
+  "authentication": {
+    "kind": "none"
+  },
+  "request_started_at_utc": "2026-12-08T21:40:17.624174+00:00",
+  "request_finished_at_utc": "2026-12-08T21:40:17.627676+00:00",
+  "finished_at_utc": "2026-12-08T21:40:17.627815+00:00",
+  "local_elapsed_seconds": 0.007669132000046375,
+  "exit_code": 2
+}
