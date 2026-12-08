@@ -8,9 +8,9 @@
 
 Use Python 3.11 or newer. The expected last line is:
 
-    PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and proof exports
+    PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports
 
-The script recalculates each residue with integer powers, checks the claimed counterexample, and checks that the proposed modulus implies the target divisor. It compares the conclusions with the guest receipt and serial output, verifies the recorded hashes for the serial log, packet and ELF, and checks accepted proof bytes against the frozen candidates. This is an offline consistency check on the deposited observations. A new inference session or guest boot requires the environment below.
+The script recalculates each residue with integer powers, checks the claimed counterexample, and checks that the proposed modulus implies the target divisor. It compares the conclusions with the guest receipt and serial output, verifies the recorded hashes for the serial log, packet and ELF, and reconstructs the canonical LaTeX from the packet coefficients, target divisor and proposed modulus. Every frozen candidate must equal those bytes. Accepted exports must also equal those bytes. This is an offline consistency check on the deposited observations. A new inference session or guest boot requires the environment below.
 
 The raw solver and reviewer requests and replies are under [evidence/pilot](../evidence/pilot/). The reviewer-truncated files preserve the incomplete exchange. The reviewer files without that suffix record the bounded retry. The false-lemma candidate has no accepted export. The mistaken objection is a fixture inserted by the runner. The model never authored that objection.
 
@@ -35,4 +35,12 @@ From the repository root, with a fresh output directory:
 
 The decision rule accepts only after checking every residue and the modulus implication. Failure of a certificate withholds its export. An operational error exits the run. Record new outputs separately: model replies, timings, disk metadata and boot receipts may vary. The public checkout supports the offline replay directly. Distribution of the exact base image and a self-contained external installation procedure are still open.
 
-[Model file at the tested revision](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf) · [llama.cpp b13081](https://github.com/ggml-org/llama.cpp/releases/tag/b13081)
+[Model file at the tested revision](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf) Â· [llama.cpp b13081](https://github.com/ggml-org/llama.cpp/releases/tag/b13081)
+
+## Proof-binding regression
+
+    python tests/test_proof_binding.py
+
+The negative control changes the theorem in a disposable copy of both LaTeX files and updates the candidate digest. The checked packet stays fixed. The offline auditor must reject that case and accept the original deposit. A separate control changes only the export. The renderer comparison covers zero, signs, skipped powers, coefficient bounds and all allowed divisor/modulus combinations for seven selected polynomials. [Recorded replay](../evidence/proof-binding/replay.txt)
+
+This binding covers the canonical residue certificate in LaTeX. PDF correspondence, historical execution provenance and certification of general mathematical prose remain open.
