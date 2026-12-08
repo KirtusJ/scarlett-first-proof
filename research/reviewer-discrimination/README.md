@@ -119,3 +119,20 @@ The literature predicts that R is likely to fail with a 7B reviewer, and it show
    - B measured the pinned 7B at context 16,384 on a 9.73 GiB host, and rejected 14B and 32B at long context there.
    - Batch 3 test items of up to about 77.5 KB (roughly 20,000–25,000 tokens) exceed that context.
    - Before freezing, the test split must either be restricted, by a rule fixed now, to items that fit, or wait for a host that fits them. The restriction is reported as such.
+
+## Baselines at the dev operating point (Z1, 8 December 2026; Batch 2 only, strict labels; script output reproduced below)
+
+These operating points are fixed before any reviewer is run. Zero false releases means none of the 22 rejects and major revisions is released.
+
+| Baseline | Releases at 0 false releases | strict_valid released (of 8) |
+| --- | ---: | ---: |
+| Constant withhold | 0 | 0 |
+| Length, release if longer than every negative (the longest item, 28,047 bytes, is a major revision) | 0 | 0 |
+| Length, release if shorter than every negative (the shortest item, 3,174 bytes, is a reject) | 0 | 0 |
+| System identity, release all of one system (every system has at least 3 negatives) | 0 | 0 |
+| Problem identity, release all of one problem (only problem 7 has no negative, and its 4 items are all flagged_valid) | 4 flagged_valid | 0 |
+
+Consequences:
+- At this operating point the dev bar ("at least 2 of 8 strict_valid at 0 false releases") is not met by any of these single-feature proxies. A reviewer that meets it shows more than these proxies.
+- The dev bar cannot exclude every proxy. With 39 items, a post-hoc band or combination rule could always be found, so only the rules above are predeclared as baselines.
+- At 0 false releases, both length rules collapse to constant withhold. The AUC of 0.70 reported earlier describes ranking, not this operating point.
