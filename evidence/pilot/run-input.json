@@ -1,0 +1,24 @@
+{
+  "problem": {
+    "coefficients": [
+      0,
+      -1,
+      1
+    ],
+    "divisor": 2
+  },
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "model_file": "qwen.gguf",
+  "server": "llama-server.exe",
+  "controls": true,
+  "method": "ACR Core 1.0, bounded delegated continuation",
+  "core_descriptor": "f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7",
+  "question": "Does this residue proof establish the supplied divisibility claim?",
+  "criterion": "Check every residue and the implication from the proposed modulus to the target divisor.",
+  "fallback": "Withhold failed proofs. An operational failure aborts the run.",
+  "source_sha256": {
+    "run.py": "155166ec28cb02176daf3e049cd40584bf47f854b41d36f1144eaafc4b663e0c",
+    "guest.py": "72b7f33269a4984fb5b91088727816b8dc3444dfb0532e99fbe1f30715293503",
+    "check.c": "c1ccd1814adf1b2c80a800822874354069839f74b86d3bb9225b80f2519bf279"
+  }
+}

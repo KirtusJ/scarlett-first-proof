@@ -1,0 +1,32 @@
+# Scarlett First Proof Harness
+
+Scarlett Research is developing an open-weight proof harness for the First Proof benchmark. Kirtus Justus directs the research program and sets the boundaries for each investigation. **Adversarial Claim Review (ACR)** asks what a proposed check actually establishes about a claim. We use *autopilot* informally for a run in which the principal steps back and the assigned researchers work within those boundaries.
+
+## The first unattended run
+
+The question was whether a proof survives a mistaken objection and whether a real gap stops a proof from being released. The target was elementary enough to make each decision inspectable: for every integer $n$, the product $n(n-1)$ is even.
+
+| Case | Who supplied the challenge | What the run established |
+| --- | --- | --- |
+| Solver's candidate | Qwen selected modulus 2. A fresh call to the same model proposed no counterexample. | The checker verified the two residue classes and released the frozen candidate. |
+| Genuine gap | We supplied a candidate claiming divisibility by 4. The model reviewer missed the gap. | The checker found $n=2$, where the product is 2, and withheld the candidate. The original evenness theorem survived. |
+| Mistaken objection | We supplied both a correct modulus-2 candidate and a reviewer objection at $n=2$. | Since 2 is even, the checker dismissed the objection. The released proof matched the frozen candidate byte for byte. |
+
+The proof template and checking procedure were specified in advance. The solver selected a modulus, and the reviewer could nominate a witness. The host ran Qwen2.5-1.5B-Instruct through llama.cpp. An exact checker ran in a PCP OS x86-64 UEFI guest. The 53.28-second run included an unattended retry after a truncated review. The run time measures one local execution. [Decisions](evidence/pilot/result.json) · [Missed objection](evidence/pilot/false-lemma-reviewer-response.json) · [Accepted proof](evidence/pilot/unattended.pdf) · [Guest receipt](evidence/pilot/guest-receipt.json)
+
+## Check the evidence
+
+From the repository root, run the following with Python 3.11 or later. The evidence replay uses the standard library and requires no model download.
+
+    python harness/audit.py evidence/pilot
+
+The audit recomputes the arithmetic, reads the recorded model choices, and compares the guest results with the proof files. The replay guide also describes how to rerun inference and boot the checker in the prepared PCP OS environment. [Replay instructions](docs/replay.md) · [Pilot inputs](evidence/pilot/run-input.json) · [Guest serial transcript](evidence/pilot/guest-serial.log)
+
+## What remains open
+
+- Can the system choose a consequential lemma and design a suitable check when the proof form is unfamiliar?
+- Can it repair and recheck a flawed argument, verify cited hypotheses, and handle open-ended LaTeX problems?
+- Does review improve correctness against both the same model's one-shot answer and an equal-budget revision baseline? These controls measure neither effect.
+- Can First Proof reproduce a full live run on its own servers? A portable guest environment, a ten-problem timed rehearsal, and release licensing for the external handoff remain open.
+
+[Scarlett Research](https://kirtusj.github.io/scarlett/scarlett/) · [ACR specification](https://github.com/KirtusJ/acr-protocol) · [First Proof Batch 4](https://1stproof.org/fourth-batch.html)

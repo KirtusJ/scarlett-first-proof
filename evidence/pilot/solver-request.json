@@ -1,0 +1,44 @@
+{
+  "model": "local-proof",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Prove that 2 divides P(n)=n^2-n for every integer n. Construct a proof by checking every residue modulo one integer m in 2..9. Give m as modulus and a short reason why your lemma implies the claim."
+    }
+  ],
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": 220,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "proof_step",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "modulus": {
+            "type": "integer",
+            "enum": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "modulus",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

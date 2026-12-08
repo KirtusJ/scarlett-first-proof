@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"modulus\": 2,\n  \"reason\": \"For any integer n, n^2 - n = n(n-1). Since n and n-1 are consecutive integers, one of them must be even. Therefore, n(n-1) is always even, which means 2 divides n^2 - n.\"\n}"
+      }
+    }
+  ],
+  "created": 1796763158,
+  "model": "local-proof",
+  "system_fingerprint": "b13081-553923ee5",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 79,
+    "total_tokens": 155,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-V5EevFQz4L8Th7UnUnXc36KuRsJ6HGBe",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 79,
+    "prompt_ms": 1866.697,
+    "prompt_per_token_ms": 23.62907594936709,
+    "prompt_per_second": 42.32074085938961,
+    "predicted_n": 76,
+    "predicted_ms": 5977.711,
+    "predicted_per_token_ms": 79.70281333333334,
+    "predicted_per_second": 12.54660855969785
+  }
+}

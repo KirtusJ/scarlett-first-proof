@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"witness\": -1, \"reason\": \"No witness found that falsifies the lemma 4 divides P(n) for all integers n. The candidate proof shows that 2 divides P(n) for all integers n, which contradicts the lemma. Therefore, the lemma is true, and no witness exists that falsifies it.\"}"
+      }
+    }
+  ],
+  "created": 1796763187,
+  "model": "local-proof",
+  "system_fingerprint": "b13081-553923ee5",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 223,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+      "cached_tokens": 99
+    }
+  },
+  "id": "chatcmpl-QMFysU4g7shQs2TRp39ZMuEbijTrKu0n",
+  "timings": {
+    "cache_n": 99,
+    "prompt_n": 124,
+    "prompt_ms": 2741.85,
+    "prompt_per_token_ms": 22.111693548387095,
+    "prompt_per_second": 45.2249393657567,
+    "predicted_n": 74,
+    "predicted_ms": 5190.808,
+    "predicted_per_token_ms": 71.10695890410959,
+    "predicted_per_second": 14.06332116310216
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "packet_sha256": "1c2b24e2846c682c75307e3ac5c2aab811d1b8a88a5cd0bdb8329500e3130db4",
+  "elf_sha256": "eaed74a58db2dcd758f6c6b27d4656c34c3075cc9f5a2950425332e647200b3a",
+  "disk_sha256": "dfde1c149da428acc0d6b5350fb7e731c33cbcc805221a03912d22ace2a4d53f",
+  "serial_sha256": "2e0b250f1473041922f187f292c71739589d563176b4fe9cd0b57a3e30b3d97e",
+  "kernel_register_head": "40e1c049dd11f105d70ff0403e68391a67d3628a92d10977ea755241ab27b8f6",
+  "results": [
+    [
+      "0",
+      "-",
+      "none",
+      "accept"
+    ],
+    [
+      "1",
+      "2",
+      "none",
+      "abstain"
+    ],
+    [
+      "2",
+      "-",
+      "dismissed",
+      "accept"
+    ]
+  ]
+}

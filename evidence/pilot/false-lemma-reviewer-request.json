@@ -1,0 +1,47 @@
+{
+  "model": "local-proof",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Prove that 2 divides P(n)=n^2-n for every integer n.\nCandidate proof:\n\\documentclass{article}\n\\usepackage{amsmath}\n\\begin{document}\nFor every integer \\(n\\), \\(2\\mid P(n)\\), where \\(P(n)=n^2-n\\).\nFor residues \\(r=0, 1, 2, 3\\), direct substitution gives \\(P(r)\\equiv 0\\pmod{4}\\) in each case.\nEvery integer has one of these residues. Integer polynomials preserve congruences, so \\(4\\mid P(n)\\).\nSince \\(2\\mid 4\\), the claim follows.\n\\end{document}\n\nA candidate uses the lemma: 4 divides P(n) for all integers n. Independently calculate a residue that falsifies the lemma. Return witness 0 through 9 and explain your calculation, or -1 if none exists."
+    }
+  ],
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": 220,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "proof_step",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "witness": {
+            "type": "integer",
+            "enum": [
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "witness",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "elapsed_seconds": 53.28,
+  "findings": [
+    {
+      "case": "unattended",
+      "modulus": 2,
+      "proposed_witness": -1,
+      "first_bad_residue": "-",
+      "objection": "none",
+      "decision": "accept",
+      "candidate_sha256": "95ee81d86d19d0ae7e9c8f267a6892a59f621ec0b7b6650b6adbc09bc7a2c255"
+    },
+    {
+      "case": "false-lemma",
+      "modulus": 4,
+      "proposed_witness": -1,
+      "first_bad_residue": "2",
+      "objection": "none",
+      "decision": "abstain",
+      "candidate_sha256": "90e98b6020d161403c6c2829aedc4e45a9294bfe15e2d3301e5d2b6940644fbe"
+    },
+    {
+      "case": "mistaken-objection",
+      "modulus": 2,
+      "proposed_witness": 2,
+      "first_bad_residue": "-",
+      "objection": "dismissed",
+      "decision": "accept",
+      "candidate_sha256": "95ee81d86d19d0ae7e9c8f267a6892a59f621ec0b7b6650b6adbc09bc7a2c255"
+    }
+  ],
+  "controls_pass": true
+}
