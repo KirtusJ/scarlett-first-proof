@@ -1,0 +1,112 @@
+[
+  {
+    "preflight": "unique",
+    "query": {
+      "n": 1,
+      "edges": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "exit": 0,
+    "result": {
+      "example_matching": [
+        0
+      ],
+      "left_degrees": [
+        1
+      ],
+      "perfect_matching_count": 1,
+      "right_degrees": [
+        1
+      ]
+    }
+  },
+  {
+    "preflight": "multiple",
+    "query": {
+      "n": 2,
+      "edges": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "exit": 0,
+    "result": {
+      "example_matching": [
+        0,
+        1
+      ],
+      "left_degrees": [
+        2,
+        2
+      ],
+      "perfect_matching_count": 2,
+      "right_degrees": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "preflight": "no-matching",
+    "query": {
+      "n": 2,
+      "edges": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "exit": 0,
+    "result": {
+      "example_matching": null,
+      "left_degrees": [
+        1,
+        0
+      ],
+      "perfect_matching_count": 0,
+      "right_degrees": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "preflight": "invalid-duplicate",
+    "query": {
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "exit": 2,
+    "result": {
+      "error": "Duplicate edge"
+    }
+  }
+]
