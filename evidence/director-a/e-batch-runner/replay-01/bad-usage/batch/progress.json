@@ -1,0 +1,71 @@
+{
+  "schema": "scarlett.e-progress/1",
+  "batch_id": "79ebc588-6eec-4689-bd3f-a5171f25328c",
+  "status": "FAILED",
+  "updated_at_utc": "2026-12-08T22:23:26.062188+00:00",
+  "elapsed_seconds": 0.14601904099981766,
+  "heartbeat_sequence": 5,
+  "expected_trials": 10,
+  "trials": [
+    {
+      "trial_id": "a192925b-0f65-4f9a-a856-3411ff0fc3c8",
+      "problem_id": "prob-001",
+      "arm": "E1",
+      "status": "FAILED"
+    },
+    {
+      "trial_id": "9f3d839c-ba6f-4a72-99b3-e4ecaa037459",
+      "problem_id": "prob-002",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "909ed56d-f6a4-4dfc-a89c-351b030c3b25",
+      "problem_id": "prob-003",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "ba1c6235-9201-4e31-b75f-d704e42c4fb7",
+      "problem_id": "prob-004",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "724d5d34-2390-4e54-b464-6aaff4c8784b",
+      "problem_id": "prob-005",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "ddfb8d6c-f1ce-4f25-b597-2327c70f48f1",
+      "problem_id": "prob-006",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "d60e789c-9894-4976-9594-63e9aeebccbb",
+      "problem_id": "prob-007",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "10db760f-c6cc-4347-9de5-0b0ab9160f56",
+      "problem_id": "prob-008",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "18f4cfaf-e18c-4b11-a1d5-88124f87c58e",
+      "problem_id": "prob-009",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    },
+    {
+      "trial_id": "b54d68cb-f79e-4f17-a989-46622debb3c5",
+      "problem_id": "prob-010",
+      "arm": "E1",
+      "status": "NOT_RUN"
+    }
+  ]
+}

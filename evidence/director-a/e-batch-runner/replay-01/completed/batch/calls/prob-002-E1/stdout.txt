@@ -1,0 +1,1 @@
+{"status": "COMPLETED", "run_id": "a18a1d5e-d1a5-4c95-9c21-46424806e544", "receipt": "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/completed/batch/calls/prob-002-E1/transport/run.json"}

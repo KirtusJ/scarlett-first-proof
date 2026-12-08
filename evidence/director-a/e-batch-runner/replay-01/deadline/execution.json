@@ -1,0 +1,35 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/harness/e_batch_runner/run.py",
+    "--input",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/deadline/fixtures/input.json",
+    "--prompt",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/deadline/fixtures/prompt.txt",
+    "--protocol-dir",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/deadline/fixtures/protocol",
+    "--launch",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/deadline/fixtures/launch.json",
+    "--preflight",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/deadline/fixtures/preflight.json",
+    "--endpoint",
+    "http://127.0.0.1:39553/v1/chat/completions",
+    "--out",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-batch/evidence/director-a/e-batch-runner/replay-01/deadline/batch",
+    "--transport",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/runner.py",
+    "--splitter",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-batch-input/harness/batch_input/split.py"
+  ],
+  "exit_code": 124,
+  "elapsed_seconds": 0.35880992300008074,
+  "stdout": {
+    "bytes": 240,
+    "sha256": "295bab643e294d42821f297bd4bcf29f3d614f6a9fe7404fa0e090c7d9446d2a"
+  },
+  "stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

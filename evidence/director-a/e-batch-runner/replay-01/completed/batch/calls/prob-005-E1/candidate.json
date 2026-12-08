@@ -1,0 +1,14 @@
+{
+  "schema": "scarlett.e-candidate-commitment/1",
+  "batch_id": "f2f5cf8b-a014-4cf8-a6be-34be877c94d7",
+  "trial_id": "1a330778-614b-45b5-86c5-8dee748849a7",
+  "problem_id": "prob-005",
+  "transport_run_id": "5a211868-4d0d-41b1-88a6-3aead3cd51e4",
+  "response_id": "synthetic-response-04",
+  "candidate": {
+    "path": "calls/prob-005-E1/transport/answer.txt",
+    "bytes": 128,
+    "sha256": "888eaf5e2d632d09c993ae634791f9137501a57f6d6e8b617ca27226e949aaf5"
+  },
+  "sealed_at_utc": "2026-12-08T22:23:24.974748+00:00"
+}
