@@ -1,0 +1,20 @@
+{
+  "schema": "scarlett.director-c.grading-seal.v1",
+  "version": 1,
+  "prepared_at_utc": "2026-12-08T21:55:00.148849+00:00",
+  "author": "Director C",
+  "scope": "Exact candidates X and Y, five separate rubric dimensions, and evaluator-selected controls",
+  "source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "key_sha256": "6813fa71091ced3380b62e241b2832dfdce9ca1d734a05e072f6a288630b6ad5",
+  "human_rubric_sha256": "86e1651a88afc8045e429962b1921e667a4aec036dc70789bffd3cf10d0e28aa",
+  "source_pins_sha256": "e19ae8e38b351a54f69ba42ad0223409e8988964ad363188c7d3f8204f088363",
+  "executed_controls_sha256": "68023b07063b0bb4c3ad214d31a9cc2db80489be6dc76840274ff0d5305524b6",
+  "prior_pin_failure_preserved": true,
+  "model_calls_by_this_key_preparation": 0,
+  "executable_review_trial_outputs_inspected_by_C": false,
+  "inference_start_observed_by_C": false,
+  "required_run_binding": "G1 must record the published immutable key commit and its digests before inference; this seal alone does not establish when a separate run started",
+  "model_input_exclusion": "Key, candidate statuses, expected control answers, and grading notes are evaluator-only",
+  "manifest": "SHA256SUMS",
+  "manifest_scope": "Every file in this directory except SHA256SUMS itself; Git commit additionally binds the manifest"
+}

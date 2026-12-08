@@ -1,0 +1,1 @@
+{"status": "COMPLETED", "problems_written": 10, "receipt": "/workspace/scratch/3cf51ba7c65b/director-a-real-batch-split-01/run.json"}

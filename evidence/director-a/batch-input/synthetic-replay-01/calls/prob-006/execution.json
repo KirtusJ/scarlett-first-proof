@@ -1,0 +1,29 @@
+{
+  "exit_code": 0,
+  "process_timeout": false,
+  "stdout": "{\"status\": \"COMPLETED\", \"run_id\": \"8c0ecfd3-9819-4343-89bd-290667a787cd\", \"receipt\": \"evidence/director-a/batch-input/synthetic-replay-01/calls/prob-006/run.json\"}\n",
+  "stderr": "",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "../director-a-scarlett-first-proof/harness/linux_runner/runner.py",
+    "--problem",
+    "evidence/director-a/batch-input/synthetic-replay-01/split/problems/prob-006.tex",
+    "--endpoint",
+    "http://127.0.0.1:33837/prob-006",
+    "--model",
+    "synthetic-echo-fixture",
+    "--out",
+    "evidence/director-a/batch-input/synthetic-replay-01/calls/prob-006",
+    "--evidence-kind",
+    "synthetic",
+    "--socket-timeout-seconds",
+    "2",
+    "--max-tokens",
+    "512",
+    "--temperature",
+    "0"
+  ],
+  "cwd": "repository root",
+  "elapsed_seconds": 0.08272204600052646
+}

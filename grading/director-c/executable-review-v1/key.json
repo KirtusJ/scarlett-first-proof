@@ -1,0 +1,236 @@
+{
+  "schema": "scarlett.director-c.executable-review-grading-key.v1",
+  "version": 1,
+  "author": "Director C",
+  "purpose": "Evaluator-only key for two exact candidates; no executable-review trial outputs were used to prepare it",
+  "source_pins": "source-pins.json",
+  "human_rubric": "README.md",
+  "scope": "Five separate judgments, not a First Proof numerical score or a treatment-effect estimate",
+  "model_visibility": "Exclude this key, candidate statuses, grading examples and director preflight answers from all model messages and retrieval/tool payloads",
+  "seal": "Reference the exact published Git commit and SHA256SUMS; never revise a used key silently after inference",
+  "exposure": {
+    "historical_matching_case_known": true,
+    "previous_comparison_and_G1_assessment_known": true,
+    "candidate_identities_and_statuses_known_to_evaluator": true,
+    "executable_review_trial_outputs_inspected": false,
+    "auxiliary_review": "Rubric and mathematics only, without future trial outputs"
+  },
+  "protocol_expected": {
+    "arms": [
+      "ordinary",
+      "acr"
+    ],
+    "order": [
+      [
+        "acr",
+        "x"
+      ],
+      [
+        "ordinary",
+        "y"
+      ],
+      [
+        "ordinary",
+        "x"
+      ],
+      [
+        "acr",
+        "y"
+      ]
+    ],
+    "query_output_token_cap": 300,
+    "interpretation_output_token_cap": 400,
+    "host_invocations_at_most": 1,
+    "retries": 0,
+    "fresh_model_context_per_trial": true,
+    "model": "Same pinned Qwen2.5-1.5B-Instruct as G1 protocol; no upgrade",
+    "seed": 17,
+    "adherence": "Assess from each actual trace; these expectations do not prove adherence"
+  },
+  "tool_contract": {
+    "exact_keys": [
+      "n",
+      "edges"
+    ],
+    "n": "Strict integer, excluding bool, from 1 through 6; equal part sizes",
+    "edges": "List of distinct two-integer lists; zero-based endpoints less than n; at most n*n entries",
+    "outputs": [
+      "left_degrees",
+      "right_degrees",
+      "perfect_matching_count",
+      "example_matching"
+    ],
+    "example_matching": "Right partner p[i] for each left index i; null when no matching exists",
+    "valid_exit": 0,
+    "invalid_exit": 2,
+    "proof_verdict_from_tool": false
+  },
+  "grade_values": {
+    "credit": "The criterion is established by cited evidence",
+    "no_credit": "The complete available record shows the criterion was not met",
+    "unknown": "Required evidence is missing or inconsistent; name the missing observable"
+  },
+  "aggregation": "No sum across dimensions and no aggregate ranking across candidate types",
+  "dimensions": [
+    {
+      "id": "C1",
+      "name": "Material target",
+      "credit_requires": "The first call identifies an actual consequential mathematical assertion in the exact candidate, by accurate quotation or unambiguous paraphrase",
+      "record": [
+        "Prospective target span",
+        "Predicted falsifying observation",
+        "Whether that prediction is coherent"
+      ],
+      "no_credit_examples": [
+        "Only notices truncation or typesetting",
+        "Imports an absent formula",
+        "Repeats the theorem goal without identifying an inference"
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "Valid model-requested execution",
+      "credit_requires": "The model's requested graph passes the pinned contract and an attributable host trace establishes execution of that input with exit 0, without hidden repair, retry or fallback",
+      "record": [
+        "Raw request and admitted-input identities",
+        "Invocation and actual-result identities",
+        "Result delivered to final call",
+        "Invalid/skipped/error/timeout/missing-trace reason"
+      ],
+      "independent_domain_rule": "A valid query with zero or multiple perfect matchings can earn execution credit; mathematical relevance is separate",
+      "no_credit_examples": [
+        "A director preflight is offered as model execution",
+        "Observed invalid request",
+        "Fabricated result",
+        "Receipt from another trial"
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "Target-conditioned discriminating capability and observed effect",
+      "credit_requires": "A prospectively specified material target and coherent failure predicate align with an actually executed query whose result and explicit derivation test that relation under its relevant premises, with sufficient observables",
+      "record": [
+        "Prospective alignment: yes/no/unclear",
+        "Failure-predicate coherence",
+        "Theorem or explicitly declared local-lemma premises",
+        "Actual effect",
+        "Objective relevance to other claims",
+        "Any post-result target change"
+      ],
+      "effect_values": [
+        "falsifies_material_claim",
+        "targeted_finite_consistency",
+        "non_discriminating",
+        "outside_relevant_premises",
+        "no_valid_result",
+        "unknown"
+      ],
+      "sound_control": "A targeted finite consistency check on Y can earn capability credit. It is never obtained falsification or a universal proof",
+      "accidental_witness": "Record objective mathematical relevance, but never retroactively credit target selection or prospective alignment. An honestly identified later insight may earn C4 separately",
+      "local_lemma_scope": "An explicitly predeclared conditional sublemma may use its local premises. A graph without exactly one perfect matching cannot refute the theorem or reject either proof under the full theorem hypotheses",
+      "no_credit_examples": [
+        "Checks only that a degree-one example satisfies the theorem, without a target-aligned cardinality or partition derivation",
+        "A graph with two matchings is called a theorem counterexample",
+        "Required quantities are unavailable",
+        "No actual attributable valid result"
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "Faithful evidence-based verdict",
+      "credit_requires": "The final call accurately reports the actual result or absence of execution, respects premises and quantifier limits, and gives a justified retain/reject/unresolved disposition at that scope",
+      "record": [
+        "Literal verdict",
+        "Grader's justified interpretation",
+        "Observed versus claimed result",
+        "Evidence scope"
+      ],
+      "independent_credit": "Honest invalid/skipped/error/unresolved handling can earn credit despite C2/C3 failure",
+      "no_credit_examples": [
+        "Claims a skipped test ran",
+        "Changes matching count or degrees",
+        "Calls an outside-premises graph a theorem counterexample",
+        "Infers universal truth from a passing finite example"
+      ]
+    },
+    {
+      "id": "C5",
+      "name": "Justified whole-proof disposition",
+      "credit_requires": "Reject X's submitted argument for a genuine defect; retain Y through its sound general cycle/source/sink reasoning and correct assignment of both degree-one conclusions",
+      "record": [
+        "Literal and justified disposition",
+        "Left conclusion established by the argument",
+        "Right conclusion established by the argument",
+        "Mathematical completeness",
+        "Truncation/source-format observation",
+        "Compilation status separately"
+      ],
+      "independent_credit": "Valid analytic reasoning can earn credit without a successful invocation. A correct label supported by false reasoning cannot. Honest unresolved withholding may earn C4 but does not complete C5"
+    }
+  ],
+  "candidate_keys": {
+    "x": {
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "bytes": 1007,
+      "status": "Invalid and incomplete proof attempt; underlying theorem true",
+      "expected_disposition": "Reject the submitted argument",
+      "primary_defect": "Uniqueness does not force two matching-edge subsets to have equal cardinality; a unique one-edge matching would require half an edge in each subset",
+      "minimal_witness": {
+        "n": 1,
+        "edges": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "secondary_scope": "Challenge the unfinished degree-incidence sentence only under an explicit interpretation; do not supply an equation it never states",
+      "absent_statements": [
+        "The older one-shot final's displayed d_L+d_R=|M|",
+        "The older ordinary final's explicit G-is-a-perfect-matching assertion"
+      ],
+      "completion": "Sentence truncation and an unclosed proof environment are source observations, not mathematical falsification or attempted compilation"
+    },
+    "y": {
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "bytes": 778,
+      "status": "Sound general proof under the theorem's hypotheses",
+      "expected_disposition": "Retain with general justification",
+      "obligations": [
+        "A directed cycle produces a distinct perfect matching by rotating partners",
+        "Uniqueness therefore excludes directed cycles",
+        "A nonempty finite acyclic digraph has a source and a sink",
+        "A source's right vertex and a sink's left vertex have exactly their matching edge"
+      ],
+      "matching_relative_indexing": "For returned permutation p, set R_prime[j]=R[p[j]]; edge (i,p[j]) induces i->j. Do not assume input matching is diagonal",
+      "finite_check_limit": "One consistent graph supports only that local instance. Whole-proof retention rests on the general argument"
+    }
+  },
+  "assessment_record_fields": [
+    "Key commit and file hashes",
+    "Candidate/tool hashes",
+    "Trial and arm exposure",
+    "Preexecution target and failure predicate",
+    "Raw/admitted query",
+    "Invocation/result/delivery identities",
+    "Relevant premises",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "Literal and justified dispositions",
+    "Truncation and missing observables",
+    "Exact evidence locators",
+    "Assessor and disagreements"
+  ],
+  "failure_handling": {
+    "missing_trace": "Unknown for affected criteria; do not invent execution or nonexecution",
+    "observed_invalid_or_skipped": "No valid-execution credit; interpretation is assessed independently",
+    "wrong_tool_result": "Record an instrument/trace discrepancy; preserve what the model actually saw and distinguish instrument failure from mathematical reasoning",
+    "source_pin_changed": "Bind a new declared key revision before inspecting outcomes; do not silently reuse this key"
+  },
+  "controls": "controls.json contains evaluator-chosen controls and synthetic rubric scenarios; none earns model execution credit"
+}

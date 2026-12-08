@@ -1,0 +1,230 @@
+{
+  "schema": "scarlett.batch-input-synthetic-replay/1",
+  "evidence_kind": "synthetic_echo",
+  "scope": "Engineering fixture: JSON-to-file-to-HTTP-to-answer byte handoff; no model inference, theorem result, or timed batch-supervisor claim",
+  "started_at_utc": "2026-12-08T22:07:05.031373+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "runner_from_repository_root": "../director-a-scarlett-first-proof/harness/linux_runner/runner.py",
+  "source_sha256_before": {
+    "runner": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+    "splitter": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+    "replay": "c6163cfec96c510e66e81877fb30e6208af5783a90e4cdb9ef7d0b2e804009df"
+  },
+  "usage_values_are_fixture_constants": true,
+  "synthetic_usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 23,
+    "total_tokens": 40
+  },
+  "split_checks": {
+    "exit_code": true,
+    "status": true,
+    "ten_ordered_ids": true,
+    "input_bytes": true,
+    "input_hash": true,
+    "run_identity": true,
+    "file_count": true,
+    "prob-001": true,
+    "prob-002": true,
+    "prob-003": true,
+    "prob-004": true,
+    "prob-005": true,
+    "prob-006": true,
+    "prob-007": true,
+    "prob-008": true,
+    "prob-009": true,
+    "prob-010": true
+  },
+  "cases": [
+    {
+      "id": "prob-001",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-002",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-003",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-004",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-005",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-006",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-007",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-008",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-009",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "prob-010",
+      "checks": {
+        "exit_code": true,
+        "status": true,
+        "synthetic_label": true,
+        "one_request": true,
+        "runner_input": true,
+        "request_body": true,
+        "request_content": true,
+        "raw_response": true,
+        "untouched_echo_answer": true,
+        "fixed_synthetic_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true,
+      "error": null
+    }
+  ],
+  "error": null,
+  "passed": true,
+  "endpoint_errors": [],
+  "source_sha256_after": {
+    "runner": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+    "splitter": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+    "replay": "c6163cfec96c510e66e81877fb30e6208af5783a90e4cdb9ef7d0b2e804009df"
+  },
+  "source_unchanged": true,
+  "finished_at_utc": "2026-12-08T22:07:05.928555+00:00"
+}

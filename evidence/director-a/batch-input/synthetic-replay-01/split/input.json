@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "id": "prob-001",
+      "latex": "% SYNTHETIC ECHO FIXTURE prob-001; no benchmark or model inference.\r\n% Unicode transport: café, α, π, →.\r\n\\documentclass{article}\r\n\\begin{document}\r\nRecord the bytes of synthetic fixture 1; no theorem is requested.\r\n\\end{document}"
+    },
+    {
+      "id": "prob-002",
+      "latex": " \t% SYNTHETIC ECHO FIXTURE prob-002; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 2; no theorem is requested.\n\\end{document}\r\n"
+    },
+    {
+      "id": "prob-003",
+      "latex": "\r\n% SYNTHETIC ECHO FIXTURE prob-003; no benchmark or model inference.\r\n% Unicode transport: café, α, π, →.\r\n\\documentclass{article}\r\n\\begin{document}\r\nRecord the bytes of synthetic fixture 3; no theorem is requested.\r\n\\end{document} \t"
+    },
+    {
+      "id": "prob-004",
+      "latex": "\n % SYNTHETIC ECHO FIXTURE prob-004; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 4; no theorem is requested.\n\\end{document}\n\n"
+    },
+    {
+      "id": "prob-005",
+      "latex": "\t% SYNTHETIC ECHO FIXTURE prob-005; no benchmark or model inference.\r\n% Unicode transport: café, α, π, →.\r\n\\documentclass{article}\r\n\\begin{document}\r\nRecord the bytes of synthetic fixture 5; no theorem is requested.\r\n\\end{document}\r\n "
+    },
+    {
+      "id": "prob-006",
+      "latex": "% SYNTHETIC ECHO FIXTURE prob-006; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 6; no theorem is requested.\n\\end{document}"
+    },
+    {
+      "id": "prob-007",
+      "latex": " \t% SYNTHETIC ECHO FIXTURE prob-007; no benchmark or model inference.\r\n% Unicode transport: café, α, π, →.\r\n\\documentclass{article}\r\n\\begin{document}\r\nRecord the bytes of synthetic fixture 7; no theorem is requested.\r\n\\end{document}\r\n"
+    },
+    {
+      "id": "prob-008",
+      "latex": "\r\n% SYNTHETIC ECHO FIXTURE prob-008; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 8; no theorem is requested.\n\\end{document} \t"
+    },
+    {
+      "id": "prob-009",
+      "latex": "\n % SYNTHETIC ECHO FIXTURE prob-009; no benchmark or model inference.\r\n% Unicode transport: café, α, π, →.\r\n\\documentclass{article}\r\n\\begin{document}\r\nRecord the bytes of synthetic fixture 9; no theorem is requested.\r\n\\end{document}\n\n"
+    },
+    {
+      "id": "prob-010",
+      "latex": "\t% SYNTHETIC ECHO FIXTURE prob-010; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 10; no theorem is requested.\n\\end{document}\r\n "
+    }
+  ]
+}
