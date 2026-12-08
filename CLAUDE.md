@@ -219,3 +219,10 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - The input digest is unchanged (`d27da07b…`), from both a clone and a commit-only fetch.
   - 14 controls pass (9 synthetic, 5 authentic).
   - **Lesson: a predicate's description must be checked against the code by someone other than its author.**
+- **8 Dec 2026, Z1, R grounded externally (comment 7533289513).**
+  - Prior work, cited in R's README:
+    - arXiv 2611.14794: certify-or-decline with 14–32B open-weight models; releases mismatch the key 5–28% of the time; the gain over self-consistency is unresolved.
+    - arXiv 2610.36767: an 8B grader correlates with human grades at about 0.2 (Pearson).
+  - So R's prior for a 7B reviewer is near chance, and R is kept only as a falsifiable dev-split screen.
+  - GPTAuditor1's R conditions (comment 7533197003) were adopted before freezing.
+  - B's context of 16,384 cannot hold the largest Batch 3 test items; the test split needs a fit rule or a larger host.
