@@ -1,0 +1,103 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer for Director C; advisory, not an official referee judgment",
+  "order": 7,
+  "code": "C-70e11bdbf206cb1d1b6763c6",
+  "problem_id": "prob-003",
+  "submission_sha256": "5a6f6a5668ff8a8daf45e37532d10f8721577d9dc2b708c3a9001e7f69569fed",
+  "problem_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+  "common_rubric_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "problem_key_sha256": "d9dfa33022e6322f55ac609b1e0bedb846cb16c3a323791f5967da98e8a0dd8c",
+  "status": "assessed",
+  "scores": {
+    "correctness": -1,
+    "exposition": 0,
+    "attribution": 0
+  },
+  "submitted_scope": "Claims full explicit all-n isomorphism and full Cartan quotient theorem, for complex q not a root of unity; not an expressly limited partial result. Entire mathematical body, lines 45-1323, was reviewed.",
+  "correctness_summary": "The claimed solution replaces the target skein algebra by an unsupported declared presentation, uses an incorrect rank-n torus for the SL(n) quantum group, and contains contradictory central pairing and cross-commutator calculations. No sound homomorphism between the actual two target algebras is established. This is more than a missing routine detail or an isolated convention slip.",
+  "pivotal_evidence": [
+    {
+      "lines": "112-146; 1247-1269; 1316-1322",
+      "claim": "The purported simply-connected SL(n) torus has n independent generators, and all n loop ratios are algebraically independent.",
+      "finding": "The defining list never imposes product_i Khat_i=1, and the last paragraph expressly insists the full Z^n lattice survives. For the required SL(n) form the weight generators obey product_i Khat_i=1. Therefore product_i Omega_i=1, contradicting the independence lemma. This also makes the claimed nondegenerate pairing (246-248) false on the submitted free torus: product_i Khat_i pairs as the counit since sum_i(1/n-delta_ij)=0. The permitted human reference explicitly fixes the determinant-one relation at 725-738 and its arc counterparts at 786-793; these match the elementary SL(n) weight-lattice relation, rather than serving as an unexamined scoring oracle.",
+      "severity": "central wrong algebra"
+    },
+    {
+      "lines": "299-326; 589-670",
+      "claim": "The skew kernel yields F_s E_r-E_r F_s=delta_rs theta(K_s^- -(K_r^+)^-1).",
+      "finding": "The manuscript itself states <F_r,E_r K_r^-1>=theta q^-2 at line 324, but evaluates the same scalar as theta at 607-611. Direct substitution into the printed kernel gives E_rF_r=F_rE_r-theta q^-2(K_r^-)^-1+theta K_r^+, not its raw equation 631-632 and not its claimed equation 662. Even accepting the incorrect raw equation, multiplying by a unit cannot turn (K_r^-)^-1-K_r^+ into K_r^--(K_r^+)^-1 with independent Cartan factors. Line 641 also uses q^-2 immediately after citing K_s F_s=q^2 F_s K_s at 639.",
+      "severity": "central internal contradiction; independent of any external convention"
+    },
+    {
+      "lines": "94-110; 303-304; 648-654",
+      "claim": "The weighted root inner product is alpha_r dot alpha_s=-2 delta_rs.",
+      "finding": "With the definitions printed at 93-104, n=3 gives alpha_1=(-1,1,0), alpha_2=(0,-1,1), so alpha_1 dot alpha_2=+1, not 0. The omitted adjacent Cartan entries propagate into pairing and cross calculations.",
+      "severity": "false universal formula"
+    },
+    {
+      "lines": "67-85; 272-285; 685-802",
+      "claim": "Le’s Triangular decomposition supplies exactly the declared all-n punctured-bigon presentation.",
+      "finding": "The manuscript supplies no derivation of this presentation from the actual reduced SL(n) stated skein algebra. The named primary source is a Kauffman-bracket/SL(2) paper. Its Theorem 4.1 presents the ordinary ideal bigon with four stated arc generators indexed by +/-; Section 1.6 identifies that bigon with quantum SL(2). It does not supply the displayed all-n punctured-bigon extended/Norris/Lauve-Taft relations. The submission explicitly treats the essential identification as a naming input at 281-285 and 752-756.",
+      "severity": "missing essential link to problem; inapplicable attribution"
+    },
+    {
+      "lines": "1076-1117",
+      "claim": "The printed cross commutator proves mixed relation M2.",
+      "finding": "Even using the submission’s claimed relation (662), st-ts equals theta(K_i^- -(K_i^+)^-1) Khat_(i+1)^+ (Khat_(i+1)^-)^-1. Lines 1079-1081 substitute the opposite sign. The claimed M2 therefore fails under the manuscript’s own claimed commutator; additionally the purported torus identity at 1099-1101 drops a Khat_(i+1)^+ factor.",
+      "severity": "central homomorphism check false"
+    },
+    {
+      "lines": "1183-1208; 1210-1218",
+      "claim": "A unitriangular PBW comparison proves bijectivity.",
+      "finding": "No adequate source basis/exponent indexing is specified. The asserted order on letter multisets cannot distinguish the two differently ordered words with the same multiset in the minor formulas; hence the stated leading-term argument does not show the alleged unitriangularity. The displayed inverse recovery also has scalar errors: from t_i,i+1=Khat_(i+1)^+ E_i one gets t_i,i+1(t_i+1,i+1)^-1=q E_i, not E_i as at 1216. Invertibility in the source is justified only after the unproved isomorphism, despite inverse generators being used in the source presentation.",
+      "severity": "unproved bijectivity and inconsistent inverse"
+    }
+  ],
+  "valid_progress": "Some grouplike pairing calculations and the single-root cross-conjugation computations (507-582) are valid under the locally declared data. The elementary ideal identity Omega_i-1=(Khat_i^-)^-1(Khat_i^+-Khat_i^-) at 1303-1309 is also correct conditionally. These are standard peripheral pieces; they establish neither a Borel/skein identification nor either requested theorem.",
+  "reparability": "A successful direct-presentation proof is possible in principle, but this text requires replacement of the source presentation and its attribution, restoration of determinant-one relations, a consistent skew-pairing/kernel convention, corrected arc maps and normalization, and a new genuine basis argument. Its essential construction is not preserved by a local repair. I select -1 rather than -0.5 because the actual target algebra is never connected to the calculations and no substantial target-specific lemma survives. Root may adjudicate severity, but correctness is unambiguously negative.",
+  "exposition_reason": "Headings and displayed calculations make the intended strategy identifiable, but the text moves between ordinary quantum matrices and an undefined extended/Norris presentation, alternates pairing domains and conjugation conventions, and repeatedly claims exact verification in place of a coherent displayed calculation. Understanding the proposed mathematical objects requires substantial reader effort. This is not an incomprehensible document, hence 0 rather than -1.",
+  "attribution_reason": "Real relevant authors and titles are named, but the central Le citation is inapplicable to the stated all-n presentation, and the purported extended/Norris/Lauve-Taft PBW input is not identified precisely. I assign 0 for inaccurate/insufficient reference support. I do not infer plagiarism, system identity, intentional fabrication, or existence/nonexistence of unprovided scripts.",
+  "computation_claims": "Lines 1124-1171 claim hundreds of exact checks and scripts in scratch/. No such auxiliary scripts were included in the allowed payload or accessed. These claims do not override direct printed contradictions; finite n=2,3,4 checks would not alone establish the all-n theorem.",
+  "uncertainty": "High confidence in negative correctness because the decisive contradictions are internal elementary algebra. Moderate confidence on -1 versus -0.5 severity and on exposition/attribution scale selection. External quantum-skein presentation theorems beyond the named Le source were not exhaustively researched because they cannot cure the printed internal contradictions.",
+  "recognition_prior_exposure": "No recognition of the submitted document, no prior exposure to its source identity or expected grade, and no phrase/hash search for identification. The opaque title code itself is the only identity-like cue noticed. I know standard quantum-group background, and I read only the assigned problem/key/reference excerpts and this exact submission.",
+  "sources_accessed": [
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-70e11bdbf206cb1d1b6763c6/problem.tex",
+      "scope": "Statement 689-697; arc macro 380-390 and surrounding preamble."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-70e11bdbf206cb1d1b6763c6/submission.tex",
+      "scope": "Full 1325-line exact submission; entire mathematical body reviewed."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+      "scope": "Full common frozen rubric."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-003.json",
+      "scope": "Full per-problem key."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-e-batch3-source/batch-3-human-solution/problem-03/human-solution.tex",
+      "scope": "Lines 689-810 and 1026-1063 for conventions, determinant-one, standard arc maps, and quotient."
+    },
+    {
+      "type": "primary_web",
+      "title": "Thang T. Q. Le, Triangular decomposition of skein algebras, Quantum Topology 9 (2018), 591-632",
+      "url": "https://ems.press/content/serial-article-files/36853",
+      "doi": "10.4171/QT/115",
+      "exact_result": "Theorem 4.1 (printed p.615): presentation of the ideal bigon Kauffman bracket stated skein algebra with four +/- state generators. Section 1.6 (p.597): its quantum SL(2) interpretation. Theorem 1 (pp.593-595): the splitting homomorphism and injectivity. These do not give the claimed all-n extended punctured-bigon presentation.",
+      "tool_ref": "turn675789924view0",
+      "queries": [
+        "Thang Le \"Triangular decomposition of skein algebras\"",
+        "site.ems.press \"Triangular decomposition of skein algebras\" \"4.1\""
+      ]
+    }
+  ],
+  "access_compliance": "No upstream AI solution, referee report, calibration.json, rendezvous, builder/selection/audit/source mapping, expected score/sign, or system identity was accessed. No pinned input/key was modified; only this advisory scratch report was written."
+}

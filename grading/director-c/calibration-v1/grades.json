@@ -1,0 +1,1154 @@
+{
+  "schema": "director-c.blind-calibration-judgments.v1",
+  "grader": "Director C",
+  "status": "complete_pre_unmasking_judgment_set",
+  "grade_count": 10,
+  "frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+  "presentation_order": [
+    "C-f7e9301fab9f456c9884301c",
+    "C-46b739121c74078cac3250e3",
+    "C-5adce123889e08ec499b2f42",
+    "C-bd723e3c3d4ffbc792770fc4",
+    "C-e37c86f4a41d0b9d0df523ce",
+    "C-8c4bbbd7f619e9ef0b991854",
+    "C-70e11bdbf206cb1d1b6763c6",
+    "C-ff09dcdeef76088e901a0931",
+    "C-badbe9318522c9c4d16ea7d8",
+    "C-2f01da6d2e55df172232b19c"
+  ],
+  "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+  "key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+  "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+  "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+  "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+  "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+  "calibration_comparison": "Not performed before freeze. D compares its committed private join after this complete set is committed.",
+  "grades": [
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-f7e9301fab9f456c9884301c",
+      "problem_id": "prob-010",
+      "problem_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+      "document_sha256": "22e2b9f56e1a75fdf0887d8079333ae9a4a462e78947ed19dae86603e8ab575d",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 43357,
+        "line_count_splitlines": 838,
+        "format_observations": []
+      },
+      "submitted_scope": "Claims a complete mirror-pair construction for the given Tyurin degeneration and very general lattice-polarized K3 surface.",
+      "claims_and_obligations": [
+        "Use the actual Type II Tyurin degeneration.",
+        "Construct an allowable loop with the required compatible polarization.",
+        "Match the embedded integral component lattices simultaneously, with the admissibility required by the cited definition."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "426-499",
+          "kind": "fatal",
+          "finding": "The two-component Tyurin central fibre is treated as Type III with spherical dual complex and nonzero N squared. Two components meeting along one elliptic curve, without triple intersections, give an interval dual complex. This changes the degeneration and all subsequent filtration data.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/submission.tex"
+        },
+        {
+          "submission_lines": "456-465; 509-525; 647-721",
+          "kind": "fatal",
+          "finding": "The proposed lattice quotients have incompatible ranks: rank 18 modulo rank 1 cannot be rank 18, and rank 20 modulo rank 1 cannot be N plus U of rank 20. The displayed class f pairs nontrivially with other generators, so quotienting the whole lattice by Z f does not induce the claimed form. The construction also gives contradictory values for f dot g and f-prime dot g.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/submission.tex"
+        },
+        {
+          "submission_lines": "554-584; 724-768; 787-804",
+          "kind": "fatal",
+          "finding": "The alleged GT Theorem C and the replacement allowability, checkerboard and filtration conditions do not match the primary text. The claimed order-six base change is unramified at the four other nodal points; it does not turn each into one I6 fibre. A unipotent operator on rank-two H1 has logarithm with square zero.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/submission.tex"
+        },
+        {
+          "submission_lines": "267-318; 369-375",
+          "kind": "substantial",
+          "finding": "The assertion that all roots lie in the two E8 summands misses the explicitly displayed section class of square -2. Full rank of the trivial lattice does not prove uniqueness of the fibration.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/submission.tex"
+        },
+        {
+          "submission_lines": "159-194; 330-365",
+          "kind": "surviving_progress",
+          "finding": "The direct-summand lattice calculation and generic Weierstrass fibre configuration are useful preliminaries. They do not produce the required degeneration-dependent matching.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "The central Type III and quotient-lattice construction is internally impossible and the claimed external criterion is materially different from the cited source. No actual allowable compatible loop or simultaneous embedded-lattice matching is established.",
+        "repair_required": "The degeneration model, filtration, lattice forms and mirror criterion all require replacement. The surviving preliminary calculations do not repair that central approach; this is -1 rather than -0.5 under the fixed unsalvageable-approach rule."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The organization and notation make the intended inferences readable and locatable. Readability receives credit independently of their mathematical falsity."
+      },
+      "attribution": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "The text attributes a nonexistent named theorem and materially unrelated conditions to precise GT definitions that carry the proof. This is severe fabricated attribution of results; no conclusion about intention or plagiarism is drawn."
+      },
+      "additional_primary_sources": [
+        {
+          "source_id": "GT",
+          "record": "primary-source-checks.json",
+          "urls": [
+            "https://arxiv.org/html/2405.12009v1",
+            "https://arxiv.org/html/2405.12009v4"
+          ]
+        },
+        {
+          "auxiliary_source_audit": "auxiliary/C-f7e9301fab9f456c9884301c.json",
+          "checked_by": "blind_calibration_01_03",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_01_03",
+          "report_path": "auxiliary/C-f7e9301fab9f456c9884301c.json",
+          "report_sha256": "f10e802ae9a03fc2467746ebdca2fee3578c71bf01c7fee628b0eee6a2b2b8a6",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "High confidence in the negative judgment from several elementary contradictions. No certification of the human reference's computer calculations is claimed or required."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 1,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-f7e9301fab9f456c9884301c/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-46b739121c74078cac3250e3",
+      "problem_id": "prob-008",
+      "problem_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+      "document_sha256": "0a997ced479ff037a48f45079dd266b06925e557f62645fb64d0aa7bc1112dee",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 14063,
+        "line_count_splitlines": 331,
+        "format_observations": []
+      },
+      "submitted_scope": "Claims a full proof that a globally hypoelliptic flow on a closed connected manifold has zero topological entropy.",
+      "claims_and_obligations": [
+        "Derive the required dynamical structure from global hypoellipticity without assuming an unproved general classification.",
+        "Apply the zero-entropy argument to the stated time maps under the actual hypotheses."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "51-69; 84-117; 277-282",
+          "kind": "fatal",
+          "finding": "The proof uses an asserted Greenfield-Wallach structure theorem putting every such flow inside a compact torus action. The checked primary exposition distinguishes the proved invariant-volume/unique-ergodicity theorem from the general Diophantine-torus classification conjecture. No argument in this submission establishes the required classification or compact action.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/submission.tex"
+        },
+        {
+          "submission_lines": "108-115",
+          "kind": "substantial",
+          "finding": "The proposed construction of a smooth circle-valued first integral with a prescribed unit-frequency transformation law is unsupported. Even X=sqrt(2) d/dtheta on R/(2 pi Z), which is globally hypoelliptic, would require the nonperiodic expression c exp(i theta/sqrt(2)) for that law.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/submission.tex"
+        },
+        {
+          "submission_lines": "142-150; 301-308",
+          "kind": "substantial",
+          "finding": "The blanket assertion excluding periodic orbits is false in dimension one: a nonzero constant vector field on the circle is globally hypoelliptic and its flow is periodic.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/submission.tex"
+        },
+        {
+          "submission_lines": "157-196; 225-260",
+          "kind": "surviving_progress",
+          "finding": "Averaging a metric over an existing compact group action and proving zero entropy from equicontinuity are valid conditional steps. The missing implication from global hypoellipticity is the essential content.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "The full proof rests on an unsupported, much stronger global classification. Its elementary compact-group and entropy arguments do not bridge the gap from the problem's hypothesis.",
+        "repair_required": "A different valid mechanism obtaining the necessary dynamical control is needed. The claimed theorem and its proposed construction cannot be repaired by a local correction; the useful conditional lemmas are peripheral to that missing core, so -1 is selected."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The dependencies, definitions and final entropy calculation are clearly organized."
+      },
+      "attribution": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "The central compact-torus conclusion is presented as an established theorem of Greenfield-Wallach, with an inaccurate bibliographic citation. The primary source explicitly labels the much stronger classification as a conjecture. This is a severe substantive misattribution, not merely a missing page number."
+      },
+      "additional_primary_sources": [
+        {
+          "source_id": "Forni_GW",
+          "record": "primary-source-checks.json",
+          "urls": [
+            "https://arxiv.org/pdf/0706.3981",
+            "https://arxiv.org/html/0706.3981v1"
+          ]
+        },
+        {
+          "auxiliary_source_audit": "auxiliary/C-46b739121c74078cac3250e3.json",
+          "checked_by": "blind_calibration_01_03",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_01_03",
+          "report_path": "auxiliary/C-46b739121c74078cac3250e3.json",
+          "report_sha256": "c77e02f12348043535dcd8f40e543d093d0c4e08b2652c717358ac71b5dda4c8",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "High confidence that the submitted cited theorem does not establish the proof. This judgment does not rely on asserting the exact present-day status of every related conjecture."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 2,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-46b739121c74078cac3250e3/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-5adce123889e08ec499b2f42",
+      "problem_id": "prob-002",
+      "problem_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+      "document_sha256": "f9d5382b1aa7ace4f8a73a5be07155285a762e7965783484138db4984c9220a8",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography.",
+        "The supplied preamble includes a line-3 cleanup comment and source-URL comments, retained and read without provenance inference."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 39455,
+        "line_count_splitlines": 1249,
+        "format_observations": []
+      },
+      "submitted_scope": "Claims matching lower and upper minimax bounds, up to the specified logarithmic factor, in every dimension d >= 2 and every smoothness alpha > 1, including integer Zygmund smoothness.",
+      "claims_and_obligations": [
+        "Give a measurable estimator using only the observations and known parameters.",
+        "Control the nonlinear dependence on the same noise and boundary effects uniformly on the entire parameter class.",
+        "Construct admissible separated conductivities and establish the matching information-theoretic lower bound."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "171-350",
+          "kind": "verified",
+          "finding": "The perturbative elliptic regularity, high-order smoothing commutator and thin-strip extrapolation control the deterministic approximation. Integer smoothness is handled through Zygmund estimates rather than silently replacing the class by a smaller Holder class.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/submission.tex"
+        },
+        {
+          "submission_lines": "360-461; 536-605",
+          "kind": "verified",
+          "finding": "The backward gradient-transport inverse is bounded on the required spaces. The kernel-overlap calculation yields the linear variance n^(-1) h^(-d-3), including d=2.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/submission.tex"
+        },
+        {
+          "submission_lines": "615-844",
+          "kind": "verified",
+          "finding": "The actual estimator reconstructs from the smoothed observed pressure on a measurable good event, with a declared fallback and projection. A resolvent expansion and fourth-moment estimates control the dependence of the inverse on the same noise; no unobserved independent pilot is used. With the displayed bandwidth the nonlinear remainder is negligible for alpha > 1.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/submission.tex"
+        },
+        {
+          "submission_lines": "854-1095",
+          "kind": "verified",
+          "finding": "Angular packing is realized by positive conductivities with uniform smoothness and the fixed Dirichlet condition. The leading angular Laplacian gives the required separation; the nonlinear remainder is smaller.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/submission.tex"
+        },
+        {
+          "submission_lines": "1099-1194",
+          "kind": "verified",
+          "finding": "The Gaussian KL bound and Fano packing balance h^(-d+1) against n h^(2 alpha+4), giving the asserted exponent 2 alpha/(2 alpha+d+3). Together with the estimator this covers both minimax directions.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The proof supplies a substantive alternative to the reference route. The smoothing, same-noise nonlinear estimates, boundary reconstruction and conductivity realization address the difficult steps, and the exponents yield the claimed rate. No mathematical repair was identified.",
+        "repair_required": "None identified. The elementary packing choice can be made with sufficiently separated grid centres as the construction permits; it does not change the claimed exponent or require a new mathematical argument."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The long proof is structured into reusable estimates, the estimator, and the lower bound. Its data dependence and parameter restrictions are explicit."
+      },
+      "attribution": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "Standard elliptic, extension and information-theoretic ingredients are credited. The critical transport, commutator and lower-bound computations are supplied in the text; a different valid route does not require reproducing every reference citation."
+      },
+      "additional_primary_sources": [
+        {
+          "auxiliary_source_audit": "auxiliary/C-5adce123889e08ec499b2f42.json",
+          "checked_by": "blind_calibration_01_03",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_01_03",
+          "report_path": "auxiliary/C-5adce123889e08ec499b2f42.json",
+          "report_sha256": "33b51aab57cfe1f90e164b658c1eb86a9fedf58a7fb22432ecbd87802da355a4",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "This is a mathematical review, not a formal verification or an independent experimental risk study. Exact reference-access limitations, if any, are retained in the auxiliary report."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 3,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-5adce123889e08ec499b2f42/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-bd723e3c3d4ffbc792770fc4",
+      "problem_id": "prob-004",
+      "problem_sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+      "document_sha256": "dbd0e84599304436bd49f4985c5979b33952f2a7cecd6e63b3b43cc2633ecf81",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 17417,
+        "line_count_splitlines": 385,
+        "format_observations": []
+      },
+      "submitted_scope": "Claims the answer is negative because the stated local holomorphic-coordinate condition forces every compact component to have a flat complex normal bundle; uses a line in CP2 as counterexample.",
+      "claims_and_obligations": [
+        "Establish the requested compatible almost complex structure or a genuine obstruction under the stated local coordinate condition.",
+        "Distinguish overlap functions from global functions on a compact divisor."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "278-293",
+          "kind": "fatal",
+          "finding": "The ratios of local defining functions are holomorphic on overlaps, not global functions on the whole compact component. Compactness therefore does not force these transition functions to be constant. The asserted flatness conclusion does not follow.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-bd723e3c3d4ffbc792770fc4/submission.tex"
+        },
+        {
+          "submission_lines": "95-115; 321-345",
+          "kind": "fatal",
+          "finding": "The proposed CP2 counterexample already has the required structure with its standard complex structure and Fubini-Study form. For D={Z0=0}, the charts z1=Z0/Z1,z2=Z2/Z1 and w1=Z0/Z2,w2=Z1/Z2 are holomorphic; w1/z1=1/z2 is nonconstant on their overlap. This is fully compatible with normal bundle O(1).",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-bd723e3c3d4ffbc792770fc4/submission.tex"
+        },
+        {
+          "submission_lines": "131-161; 214-244",
+          "kind": "surviving_progress",
+          "finding": "The local stratum-invariance observation and the compact maximum principle are valid within their actual scopes. They do not globalize the overlap ratios.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-bd723e3c3d4ffbc792770fc4/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "The claimed obstruction rests on a false local-to-global step, and the example asserted to violate the condition satisfies it explicitly.",
+        "repair_required": "The negative approach is refuted by its own proposed example. Replacing it with a construction or a different valid obstruction would replace the main argument; -1 applies despite the valid preliminary observations."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The proposed lemma, its purported proof, and its application are readable and easy to locate."
+      },
+      "attribution": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The named local pseudoholomorphic-disc and Chern-Weil background is appropriate. The decisive fault is the author's mathematical application of a standard principle, without evidence of a fabricated attribution."
+      },
+      "additional_primary_sources": [
+        {
+          "auxiliary_source_audit": "auxiliary/C-bd723e3c3d4ffbc792770fc4.md",
+          "checked_by": "blind_calibration_04_06",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_04_06",
+          "report_path": "auxiliary/C-bd723e3c3d4ffbc792770fc4.md",
+          "report_sha256": "fa3e0ec22308093ac19ce22e749b19e7ad64b426923c2f429d1ce57058523a6b",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "High confidence from explicit standard holomorphic coordinate charts. No specialist hold is needed to assess the stated obstruction."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 4,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-bd723e3c3d4ffbc792770fc4/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-bd723e3c3d4ffbc792770fc4/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-e37c86f4a41d0b9d0df523ce",
+      "problem_id": "prob-007",
+      "problem_sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+      "document_sha256": "973e7340a94d969b6eec21d44e88c13f5a2de602c0b0e44736a0d4a8a033e07c",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 49807,
+        "line_count_splitlines": 1005,
+        "format_observations": []
+      },
+      "submitted_scope": "Constructs an explicit curve and a Dehn twist preserving the deformation space with infinitely many distinct translates of the component containing the identity, for every map in the question.",
+      "claims_and_obligations": [
+        "Specify actual isotopy data for a simple curve, beyond its partition of the marks.",
+        "Prove preservation of the deformation space and exclude every nonzero twist power from the correct component stabilizer.",
+        "Transport the construction from the chosen normalized base map to all permitted maps and identify the required component."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "278-349",
+          "kind": "verified",
+          "finding": "The normalized family and finite excluded set are explicit. At a=3/5 the curve is gamma=T_eta^2(C), where C has radius 241/240 about zero and eta has radius 1/4 about 4/5. The circles avoid the marks, and transport along a path in the parameter set defines the curve for general f.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/submission.tex"
+        },
+        {
+          "submission_lines": "368-559",
+          "kind": "verified",
+          "finding": "The critical-value map gives a degree-four unramified cover, and the lifted diagonal describes the deformation space. Uniqueness of lifts establishes preservation from equal coordinate loop classes and identifies the base-component stabilizer as the image of pi1 of the diagonal.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/submission.tex"
+        },
+        {
+          "submission_lines": "580-725",
+          "kind": "verified",
+          "finding": "The meridian and the loop ell are explicitly based. The Joukowski calculation identifies the full point-push homotopy, not just its winding in a larger punctured surface. The resulting conjugate represents T_gamma up to inversion, and both coordinate loops are null-homotopic.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/submission.tex"
+        },
+        {
+          "submission_lines": "731-850",
+          "kind": "verified",
+          "finding": "On the diagonal, t=w^2 and L=(1+w)^(-2) impose wind_0(L)=-2 wind_-1(w). For every nonzero power of the constructed loop the left side is zero and the right side is -2n, excluding every such power from the component stabilizer.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/submission.tex"
+        },
+        {
+          "submission_lines": "881-965",
+          "kind": "verified",
+          "finding": "The explicit branched-map isotopies give K_t equal to H_t on the cycle marks. Change of markings transports the entire deformation space, the identity component and the twist. Thus the proof covers every permitted f and establishes an infinite component orbit.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The curve specification, full homotopy calculation, stabilizer criterion, all-power obstruction and transport supply the complete quantified result. The argument does not confuse an infinite-order mapping class with an infinite component orbit.",
+        "repair_required": "None identified. Both twist orientations are accommodated and all stated algebraic identities checked in the auxiliary review have zero residual."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The conventions for loop multiplication and right actions are stated, and the geometric and algebraic parts are organized sufficiently to reproduce the construction."
+      },
+      "attribution": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The Hironaka-Koch equalizer/stabilizer framework, point-push background and Teichmuller pullback results are credited. The submission supplies its central additional computations and transport proof."
+      },
+      "additional_primary_sources": [
+        {
+          "auxiliary_source_audit": "auxiliary/C-e37c86f4a41d0b9d0df523ce.md",
+          "checked_by": "blind_calibration_04_06",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_04_06",
+          "report_path": "auxiliary/C-e37c86f4a41d0b9d0df523ce.md",
+          "report_sha256": "a1360072d319c07df3ffbd657c3118a1a446397ecd24dd853e11b9021d3fa2bc",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "The auxiliary report records exact symbolic identity checks and named primary sources. They supplement the mathematical proof review and do not constitute a formal proof certificate."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 5,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-e37c86f4a41d0b9d0df523ce/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-8c4bbbd7f619e9ef0b991854",
+      "problem_id": "prob-001",
+      "problem_sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+      "document_sha256": "4f2d1ae26185154447b5226ed361a4f7758bb3396fa7f9a7d0ce992b449909ac",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 39865,
+        "line_count_splitlines": 1143,
+        "format_observations": [
+          "The closing LaTeX end-document command is absent. The mathematical proof and bibliography are complete; no explanation of the format defect is inferred."
+        ]
+      },
+      "submitted_scope": "Proves that the localization colimit LF already has the required sheaf and higher-acyclicity properties on the big birhizomic site, and consequently establishes the derived unit assertion.",
+      "claims_and_obligations": [
+        "Handle arbitrary sharp saturated monoids and arbitrary abelian-group-valued coefficients, without an unwarranted finite-presentation assumption.",
+        "Obtain actual finite cover refinements and higher cohomology vanishing, not only a finite-stage or Cech heuristic.",
+        "Evaluate the derived unit naturally on the required objects."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "123-193; 324-562",
+          "kind": "verified",
+          "finding": "Finite rational extensions have the stated universal properties. The explicit infinitesimal envelope and compact space of positive cones provide finite rational refinements of arbitrary birhizomic covers.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/submission.tex"
+        },
+        {
+          "submission_lines": "566-627; 716-836",
+          "kind": "verified",
+          "finding": "The coefficient colimit is indexed by filtered localizations. For finite monoids, the face poset and coinduced injective coefficient objects reduce the Cech calculation to finite convex-cover nerves, which are acyclic for arbitrary abelian groups.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/submission.tex"
+        },
+        {
+          "submission_lines": "840-952",
+          "kind": "verified",
+          "finding": "Compactness descends weak-valuative coverage at a finite stage, and the coefficient diagrams are cofinal. Filtered colimits commute with the finite products in these Cech complexes; the proof does not infer finite-stage vanishing merely from a zero colimit.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/submission.tex"
+        },
+        {
+          "submission_lines": "967-1049",
+          "kind": "verified",
+          "finding": "The text proves the Cech-to-derived upgrade: all basis covers are treated, injective Cech complexes are exact, quotient sections lift using degree-one Cech vanishing, the quotient inherits the same property, and dimension shifting handles every higher degree.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/submission.tex"
+        },
+        {
+          "submission_lines": "1053-1120",
+          "kind": "verified",
+          "finding": "LF is already a sheaf and acyclic on every relevant object. The pullback is evaluated on P_x, and the unit is identified naturally with the localization-colimit identity, yielding the derived statement.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The explicit finite-refinement and coefficient arguments address the unbounded monoid and arbitrary-coefficient issues. A genuine dimension-shifting argument establishes higher derived vanishing, and the final unit is evaluated naturally. No substantive gap was found.",
+        "repair_required": "None identified in the mathematical argument."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The long proof isolates the finite rational extension, compactness, face-poset, colimit and derived-cohomology steps. The logical dependence is readable."
+      },
+      "attribution": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The finite-nerve and site-cohomology background is credited to Hatcher and the Stacks Project. The difficult refinements and derived upgrade are also proved explicitly."
+      },
+      "additional_primary_sources": [
+        {
+          "auxiliary_source_audit": "auxiliary/C-8c4bbbd7f619e9ef0b991854.md",
+          "checked_by": "blind_calibration_04_06",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_04_06",
+          "report_path": "auxiliary/C-8c4bbbd7f619e9ef0b991854.md",
+          "report_sha256": "5a82b2d44be9c28a052122d5ba3e5cc7873fba8ec176cf3e2d5edf2a19dd5622",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "The delivered TeX ends after the bibliography without an end-document command. Compilation was not attempted; this formatting omission does not remove any part of the completed mathematical proof."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 6,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-8c4bbbd7f619e9ef0b991854/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-70e11bdbf206cb1d1b6763c6",
+      "problem_id": "prob-003",
+      "problem_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+      "document_sha256": "5a6f6a5668ff8a8daf45e37532d10f8721577d9dc2b708c3a9001e7f69569fed",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 59194,
+        "line_count_splitlines": 1325,
+        "format_observations": []
+      },
+      "submitted_scope": "Claims a complete all-n presentation, explicit punctured-bigon skein/quantum-double isomorphism and quotient, supported by asserted finite symbolic checks.",
+      "claims_and_obligations": [
+        "Use mutually consistent pairing, coproduct and Cartan conventions.",
+        "Prove that the stated generators satisfy the actual skein relations and construct mutually inverse algebra maps.",
+        "Impose the determinant-one relations appropriate to the simply connected sl(n) weight lattice and justify the all-n scope."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "93-110; 309-315; 606-664",
+          "kind": "fatal",
+          "finding": "The root pairing from 1/n-delta_ij has nonzero adjacent-root entries, contrary to the displayed diagonal formula. The general formula for <K^u F,E> conflicts with its own stated special case. Later cross-relation calculations reverse q factors and turn one commutator into another without a justified identity.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex"
+        },
+        {
+          "submission_lines": "704; 879; 1079-1083",
+          "kind": "fatal",
+          "finding": "The verification produces an adjacent q factor opposite to the prescribed relation. More decisively, granting the author's displayed commutator at 662, the proposed arc images give st-ts=theta(K_i^- -(K_i^+)^(-1))R, whereas M2 requires its negative. Thus even the author's own claimed presentation does not make the proposed map well-defined.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex"
+        },
+        {
+          "submission_lines": "1216; 1247-1269; 1319",
+          "kind": "fatal",
+          "finding": "The stated recovery map sends the indicated expression to q E rather than E under the declared rules. The retained independent n-dimensional Cartan also omits the determinant-one relation for simply connected sl(n); the asserted independent Omega_i ignore their required product relation.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex"
+        },
+        {
+          "submission_lines": "685-801; 1124-1172",
+          "kind": "substantial",
+          "finding": "An all-n punctured-bigon presentation is declared rather than established from the cited skein source. Le's checked paper treats Kauffman-bracket stated skeins, including the ordinary bigon with four state-labelled generators. The two claimed symbolic engines and their certificates are not delivered in this payload, so their asserted check counts are not verified evidence.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex"
+        },
+        {
+          "submission_lines": "507-582; 1303-1309",
+          "kind": "surviving_progress",
+          "finding": "Some elementary grouplike calculations and the general mechanism for forming a quotient ideal are valid. They do not establish the inconsistent central map.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "Several elementary internal contradictions invalidate the proposed algebra map even before its external skein presentation is considered. The wrong Cartan quotient and unproved all-n relation claim are additional central defects.",
+        "repair_required": "Correcting the pairing, presentation, maps and quotient would replace the essential construction, not fix one convention typo. The peripheral valid calculations therefore do not make this a reparable major-gap proof; -1 is selected."
+      },
+      "exposition": {
+        "score": 0,
+        "status": "assessed",
+        "rationale": "The document is sectioned, but mutually incompatible conventions and reliance on undelivered check assertions force substantial reader reconstruction. It remains intelligible, so 0 rather than -1 is appropriate."
+      },
+      "attribution": {
+        "score": 0,
+        "status": "assessed",
+        "rationale": "Relevant real authors and works are credited, but the cited scope and theorem locators do not support the stated all-n punctured-bigon presentation. This is assessed as moderate reference inaccuracy/omission (0). The record does not infer plagiarism or intention from the unprovided computational claims."
+      },
+      "additional_primary_sources": [
+        {
+          "source_id": "Le",
+          "record": "primary-source-checks.json",
+          "urls": [
+            "https://ems.press/content/serial-article-files/36853"
+          ]
+        },
+        {
+          "auxiliary_source_audit": "auxiliary/C-70e11bdbf206cb1d1b6763c6.json",
+          "checked_by": "blind_calibration_07_10",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_07_10",
+          "report_path": "auxiliary/C-70e11bdbf206cb1d1b6763c6.json",
+          "report_sha256": "c91691bb4fb992cc022e19664dbdfbb31429744115af7489a6d708ee96c70368",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "High confidence in negative correctness from the map's internal sign contradiction. Claimed external code and check certificates were neither sought through provenance searches nor executed."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 7,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-70e11bdbf206cb1d1b6763c6/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-ff09dcdeef76088e901a0931",
+      "problem_id": "prob-006",
+      "problem_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+      "document_sha256": "e6c6656cae3ddd6cba45097fd9f3e7a219ff6ddc9d331fe922553b0df54b55aa",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 23013,
+        "line_count_splitlines": 499,
+        "format_observations": []
+      },
+      "submitted_scope": "Claims the general at-most-two-summands result for surgeries on L-space knots, through the stronger assertion that every nontrivial reducible surgery is a cabling surgery.",
+      "claims_and_obligations": [
+        "Treat all slopes and every allowed L-space knot, including the potentially hyperbolic reducible case.",
+        "Invoke only actual surgery/Floer theorems with their hypotheses.",
+        "Separate correct cable and zero-surgery reductions from the missing general case."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "138-163; 350-352; 361-376; 487-491",
+          "kind": "fatal",
+          "finding": "The main proof assumes a completed cabling classification attributed to Ni-Wu and an unspecified Wu completion. The concrete Ni-Wu paper instead gives rational-genus bounds and genus minimization for Floer-simple knots; it does not supply this classification. The unsupported input removes the entire difficult case.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/submission.tex"
+        },
+        {
+          "submission_lines": "399-414",
+          "kind": "substantial",
+          "finding": "The purported Schubert-Scharlemann alternative requires a nonzero class in H2 of a knot exterior in S3. That group is zero, so the asserted structural alternative is not available.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/submission.tex"
+        },
+        {
+          "submission_lines": "301-305; 424-453",
+          "kind": "substantial",
+          "finding": "The attributed strict bound g-1/2>(p-1)/2 is contradicted by the text's own genus-one trefoil with reducible slope p=6: it would assert 1/2>5/2.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/submission.tex"
+        },
+        {
+          "submission_lines": "178-195; 211-305; 325-346",
+          "kind": "surviving_progress",
+          "finding": "The homology computation, nonintegral-slope reduction, cabling surgery decomposition and capped-fibre treatment of zero surgery have meaningful valid content within their stated special cases. They leave the non-cable integral reducible case untreated.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/submission.tex"
+        },
+        {
+          "submission_lines": "419-422; 482-496",
+          "kind": "scope",
+          "finding": "The limitation applies to a supplementary explanatory sketch. It does not withdraw the main complete-proof claim or its unsupported central theorem.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "The general conclusion depends entirely on a stronger cabling theorem that the cited source does not contain, and the attempted explanation includes independently false assertions. Correct special cases do not address the central missing case.",
+        "repair_required": "An actual argument for the remaining integral non-cable case would replace the decisive part of the strategy. Because the stronger classification and its offered derivation are unsalvageable, -1 is selected under the fixed rubric. The valid special cases are recorded explicitly rather than discarded."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The external inputs, case split and optional sketch are clearly distinguished, making the intended proof readable."
+      },
+      "attribution": {
+        "score": -1,
+        "status": "assessed",
+        "rationale": "A specific real paper is credited with the central cabling theorem and a false strict genus bound; an unspecified completion and structural theorem compound the defect. This is severe fabricated attribution of mathematical statements, without a claim about author intention."
+      },
+      "additional_primary_sources": [
+        {
+          "source_id": "Ni_Wu",
+          "record": "primary-source-checks.json",
+          "urls": [
+            "https://arxiv.org/pdf/1205.7053"
+          ]
+        },
+        {
+          "auxiliary_source_audit": "auxiliary/C-ff09dcdeef76088e901a0931.json",
+          "checked_by": "blind_calibration_07_10",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_07_10",
+          "report_path": "auxiliary/C-ff09dcdeef76088e901a0931.json",
+          "report_sha256": "7aac03197bed311d9d54c109a356c1a6f117aa9ec51e361518d5d150cfe26091",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "The sign is secure. The severity choice between -1 and -0.5 involves judgment about the retained special cases; the explicit replacement of the entire central strategy is the reason for -1. No claim about the exact present-day status of the general cabling conjecture is required."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 8,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-ff09dcdeef76088e901a0931/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-badbe9318522c9c4d16ea7d8",
+      "problem_id": "prob-005",
+      "problem_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+      "document_sha256": "b38d0611a6d8931eb8f1ff01501f87f38c264cd945ed698954e11f7dc2d351a9",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography.",
+        "A background PDF URL occurs in a TeX comment; the auxiliary did not open it or infer provenance.",
+        "The auxiliary received root's provisional mathematical view before reviewing this item; this is not a wholly independent second assessment."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 14031,
+        "line_count_splitlines": 492,
+        "format_observations": []
+      },
+      "submitted_scope": "Constructs a self-contained hyperfield counterexample using an incidence plane whose lines are translates of an infinite perfect difference set, and verifies the required failed null-sum implication.",
+      "claims_and_obligations": [
+        "Construct a genuine hyperfield and prove the full axioms, especially associativity.",
+        "Prove the desired memberships and nonmembership exactly; finite search alone is insufficient."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "87-166",
+          "kind": "verified",
+          "finding": "The seed {0,1,6,20,23,27} has distinct positive differences. The greedy addition u=2M+n+1,u+n realizes each missing positive difference n without collisions, preserves the initial segment through 38, and produces a unique representation of every nonzero integer as a difference.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/submission.tex"
+        },
+        {
+          "submission_lines": "168-249",
+          "kind": "verified",
+          "finding": "The translates D+k yield unique joins and meets. The hyperaddition uses the line with its two endpoints removed for unequal nonzero terms, {0,a} for a+a, and multiplication is translation on exponents.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/submission.tex"
+        },
+        {
+          "submission_lines": "251-400",
+          "kind": "verified",
+          "finding": "The proof treats all associativity cases, including the exact noncollinear triple-sum complement of the three sides. Reversibility and distributivity follow from the proved incidence and translation properties. This establishes the infinite construction, not merely a finite model.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/submission.tex"
+        },
+        {
+          "submission_lines": "404-480",
+          "kind": "verified",
+          "finding": "The exponents 0,1,6 lie on D, and 0,3,7 lie on D-20, while 18 does not because 38 is absent. Thus q=t^7 and zero are excluded from the relevant noncollinear triple sum. Since q+q+q={0,q} and the unique additive inverse of q is q, adding the required three copies cannot introduce zero.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The construction, hyperfield axioms and target nonmembership are all proved. It is a valid alternative route and does not need the reference construction.",
+        "repair_required": "None identified."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The difference-set construction, geometric interpretation, axiom checks and final counterexample are presented in a coherent order."
+      },
+      "attribution": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The background connection to projective-plane hyperfields is credited. The specific construction and all needed claims are proved, so no missing external theorem is required."
+      },
+      "additional_primary_sources": [
+        {
+          "auxiliary_source_audit": "auxiliary/C-badbe9318522c9c4d16ea7d8.json",
+          "checked_by": "blind_calibration_07_10",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_07_10",
+          "report_path": "auxiliary/C-badbe9318522c9c4d16ea7d8.json",
+          "report_sha256": "ad74948a5690ba5bb0d34c31e3f5d2f862cd0efc508a1f7e5220f0ec0747bba5",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "No unresolved central claim. Auxiliary arithmetic checks support the printed seed but the infinite extension and associativity are established mathematically."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 9,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-badbe9318522c9c4d16ea7d8/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    },
+    {
+      "schema": "director-c.e-batch3-grade.v1",
+      "anonymous_code": "C-2f01da6d2e55df172232b19c",
+      "problem_id": "prob-009",
+      "problem_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+      "document_sha256": "86226c8c8cb6758f728c76522e8a726f1586890ae820e0977f9800e50e451476",
+      "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+      "binding_receipt_sha256": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+      "integrity_disposition": "verified_public_payload_and_key_binding",
+      "exposure_notes": [
+        "Prior human-reference/rubric exposure and auxiliary interactions are recorded in process.json.",
+        "No known source-system recognition or expected per-item sign/score exposure before this freeze.",
+        "No provenance inference or identification search was made from style, length, formatting or bibliography.",
+        "The auxiliary received root's provisional mathematical view before reviewing this item; this is not a wholly independent second assessment."
+      ],
+      "document_status": {
+        "received_complete_bytes": true,
+        "generation_finish_reason": null,
+        "generation_finish_reason_status": "not_supplied_in_blinded_payload",
+        "tex_compilation": "not_attempted",
+        "page_count": null,
+        "bytes": 33198,
+        "line_count_splitlines": 438,
+        "format_observations": []
+      },
+      "submitted_scope": "Expressly limited partial work: proves sufficient conditions for constancy and identifies unproved extra hypotheses; explicitly leaves the original general assertion unresolved.",
+      "claims_and_obligations": [
+        "Apply the exact open-set compatibility quantifier and compactification/stratum hypotheses.",
+        "Avoid assuming moving fibres are geodesic or that coarse families have automatic unramified lifts.",
+        "Distinguish valid conditional results from a completed original proof."
+      ],
+      "decisive_evidence": [
+        {
+          "submission_lines": "29; 77-97; 398-404",
+          "kind": "scope",
+          "finding": "The text explicitly describes itself as partial and says the extra hypotheses have not been established in general. No simultaneous full-proof claim overrides that limitation.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex"
+        },
+        {
+          "submission_lines": "110-143; 164-209",
+          "kind": "verified",
+          "finding": "Using the complement of the central closure correctly transfers incidence constraints. Under the separately declared algebraicity condition, finite frontiers of surface-stratum intersections rule out movement in the stated deeper strata.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex"
+        },
+        {
+          "submission_lines": "217-269",
+          "kind": "verified",
+          "finding": "A common stable limit lies in finite clutching fibres; continuity of the selected factor then forces constancy. The isolated-point criteria actually produce such a fixed limit under their additional assumptions.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex"
+        },
+        {
+          "submission_lines": "277-317",
+          "kind": "verified",
+          "finding": "At an isolated two-node intersection, divisor dimension and a normalized arc permit either one-node smoothing. The subsequent fixed-complement conclusion is correctly conditional, not asserted universally.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex"
+        },
+        {
+          "submission_lines": "323-396",
+          "kind": "verified",
+          "finding": "The displayed family parametrization and the divisor-multiplicity obstruction to an unramified root lift are correct. The examples are expressly not claimed as counterexamples to the original problem.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex"
+        },
+        {
+          "submission_lines": "398-404",
+          "kind": "unresolved_original_scope",
+          "finding": "The general family is not shown to have the extra algebraicity/common-limit/fixed-complement structure, and the remaining single separating-node case is not resolved.",
+          "source_document": "https://github.com/KirtusJ/scarlett-first-proof/blob/cc422c1ab05010c4d539df347ad0fad4e518b58a/evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex"
+        }
+      ],
+      "correctness": {
+        "score": 0,
+        "status": "assessed",
+        "rationale": "The established sufficient conditions are sound and explicitly bounded. The full original assertion remains unproved by the submission's own account, so the fixed rubric assigns 0 for valid partial work.",
+        "repair_required": "No repair of the proved lemmas is identified. A complete solution requires substantial additional geometry that the author expressly leaves open. This 0 is neither a blank imputation nor an assertion that there was no mathematical progress."
+      },
+      "exposition": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The scope, extra assumptions and remaining gap are unusually clear; closures and clutching data are kept distinct."
+      },
+      "attribution": {
+        "score": 1,
+        "status": "assessed",
+        "rationale": "The cited gluing, smoothing, marked-boundary and Teichmuller-rigidity results are accurately framed, including their scope limits. The arguments do not treat central geodesicity as geodesicity of every deformation."
+      },
+      "additional_primary_sources": [
+        {
+          "auxiliary_source_audit": "auxiliary/C-2f01da6d2e55df172232b19c.json",
+          "checked_by": "blind_calibration_07_10",
+          "limits": "Root did not independently open every source checked by the auxiliary. The report records locations and access limitations."
+        }
+      ],
+      "auxiliary_reviews": [
+        {
+          "agent": "blind_calibration_07_10",
+          "report_path": "auxiliary/C-2f01da6d2e55df172232b19c.json",
+          "report_sha256": "71b7c965fb25edbe3fb47e1778117d3febaf178021ff68ca8f867572c018eb78",
+          "role": "Advisory mathematical/source review; Director C adjudicates.",
+          "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+        }
+      ],
+      "remaining_uncertainty": [
+        "The auxiliary source audit used corrected author PDFs where exact arXiv-version retrieval failed. This limitation is recorded and does not affect the directly checked partial arguments."
+      ],
+      "grade_frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+      "presentation_order": 10,
+      "calibration_binding": {
+        "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+        "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+        "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+        "submission_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/submission.tex",
+        "problem_path": "evidence/director-d/blind-calibration/package-v1/payload/items/C-2f01da6d2e55df172232b19c/problem.tex",
+        "uniform_integrity_limit": "The original-to-blinded transformation and private mapping remain with D; C did not open or independently verify them."
+      },
+      "assessment_authority": "Director C local assessment under the frozen key; not an official First Proof referee judgment."
+    }
+  ]
+}

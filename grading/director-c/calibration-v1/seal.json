@@ -1,0 +1,32 @@
+{
+  "schema": "director-c.calibration-seal.v1",
+  "judgment_count": 10,
+  "frozen_at_utc": "2026-12-08T23:08:53.242016+00:00",
+  "grades_sha256": "14c941e5f8eca1bfc414119023f68c16c58ca4c30b8da04bdfd074758b5142ba",
+  "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+  "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+  "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+  "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+  "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+  "before_unmasking": true,
+  "files": {
+    "NOTICE.md": "efce16906388d5b0fa1dea61caa3115bacbe523616c286b7c649f2fba14a63fd",
+    "README.md": "5e280dec6640893fdf694f19b449c4b17bf30ccd29f2f17319db05b56bd5f450",
+    "auxiliary/C-2f01da6d2e55df172232b19c.json": "71b7c965fb25edbe3fb47e1778117d3febaf178021ff68ca8f867572c018eb78",
+    "auxiliary/C-46b739121c74078cac3250e3.json": "c77e02f12348043535dcd8f40e543d093d0c4e08b2652c717358ac71b5dda4c8",
+    "auxiliary/C-5adce123889e08ec499b2f42.json": "33b51aab57cfe1f90e164b658c1eb86a9fedf58a7fb22432ecbd87802da355a4",
+    "auxiliary/C-70e11bdbf206cb1d1b6763c6.json": "c91691bb4fb992cc022e19664dbdfbb31429744115af7489a6d708ee96c70368",
+    "auxiliary/C-8c4bbbd7f619e9ef0b991854.md": "5a82b2d44be9c28a052122d5ba3e5cc7873fba8ec176cf3e2d5edf2a19dd5622",
+    "auxiliary/C-badbe9318522c9c4d16ea7d8.json": "ad74948a5690ba5bb0d34c31e3f5d2f862cd0efc508a1f7e5220f0ec0747bba5",
+    "auxiliary/C-bd723e3c3d4ffbc792770fc4.md": "fa3e0ec22308093ac19ce22e749b19e7ad64b426923c2f429d1ce57058523a6b",
+    "auxiliary/C-e37c86f4a41d0b9d0df523ce.md": "a1360072d319c07df3ffbd657c3118a1a446397ecd24dd853e11b9021d3fa2bc",
+    "auxiliary/C-f7e9301fab9f456c9884301c.json": "f10e802ae9a03fc2467746ebdca2fee3578c71bf01c7fee628b0eee6a2b2b8a6",
+    "auxiliary/C-ff09dcdeef76088e901a0931.json": "7aac03197bed311d9d54c109a356c1a6f117aa9ec51e361518d5d150cfe26091",
+    "grades.json": "14c941e5f8eca1bfc414119023f68c16c58ca4c30b8da04bdfd074758b5142ba",
+    "input-verification.json": "50c8a29f364302df43e71c98ac83f2f92ce64730482c608b2ac4aae19932cf65",
+    "primary-source-checks.json": "98c0c6267fd4b9fbc3c196cb87ce6fb4bb53a663a7116850f4c777ace30f05be",
+    "process.json": "92f8c25edf8853c95716d8006ea5dc446446c9b3c9031d21fadf1769cecc939e",
+    "verify_calibration.py": "1ec39db4fe4fc32b0cf30bb7c73f24e209893ea0932c954078a6c79c30dd2fdf"
+  },
+  "seal_rule": "SHA256SUMS binds this seal and every other package file. Its external Git commit binds SHA256SUMS. No file hashes itself."
+}

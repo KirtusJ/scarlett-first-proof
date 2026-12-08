@@ -1,0 +1,100 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer; advisory to Director C, not an official referee judgment",
+  "review_order": 2,
+  "code": "C-46b739121c74078cac3250e3",
+  "problem_id": "prob-008",
+  "binding": {
+    "problem_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+    "submission_sha256": "0a997ced479ff037a48f45079dd266b06925e557f62645fb64d0aa7bc1112dee",
+    "submission_bytes": 14063,
+    "submission_lines": 331,
+    "common_key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "problem_key_sha256": "f5d6c12cf418019fb64cb7d76de7c1e34e2aa137c1147ae30f0f6e3d13b3d3ee",
+    "human_reference_sha256": "7c13274bc521cbf7356567d0d1d062f526cec1fb2a041f003ce136eb3e42d42c",
+    "integrity_scope": "Hashes computed from assigned exact bytes. No private join or custody ledger opened."
+  },
+  "scores": {
+    "correctness": -1,
+    "exposition": 1,
+    "attribution": -1
+  },
+  "submitted_scope": {
+    "status": "claimed_complete_solution",
+    "evidence_lines": "46-59, 272-298, 307-308",
+    "description": "Claims zero topological entropy on every compact connected smooth manifold under the given GH assumption, with no dimension restriction. The proof declares a universal compact-torus-action theorem its sole essential external input. It does not present the remaining argument as only a conditional or partial result."
+  },
+  "verdict": "The metric-averaging and equicontinuity-to-zero-entropy lemmas are correct. However, the sole bridge from the problem hypothesis to those lemmas is an unsupported universal classification assertion falsely attributed as a precise Greenfield-Wallach theorem. The quoted proof sketch also contains a directly false claim. Thus the actual GH implication has not been established.",
+  "pivotal_evidence": [
+    {
+      "submission_lines": "51-59, 80-117, 277-282",
+      "claim": "Every GH vector field is a Diophantine one-parameter subgroup of a smooth compact torus action, by a theorem of Greenfield-Wallach.",
+      "finding": "The cited literature does not supply this universal theorem; see the exact primary-source audit below. This is the only submitted step connecting GH to entropy. No independent proof of the compact-action conclusion is given.",
+      "severity": "fatal central unsupported theorem",
+      "repair": "Replace the entire analytic-to-dynamical bridge with a valid GH consequence and an argument strong enough to imply zero entropy; merely correcting the reference does not do this."
+    },
+    {
+      "submission_lines": "108-114",
+      "claim": "GH produces a circle-valued F with F(g_t x)=exp(it) F(x), and this recursively produces a compact torus action.",
+      "finding": "The first claimed ingredient is false as stated. On M=R/(2 pi Z), take X=sqrt(2) partial_theta, which is GH by its Fourier multiplier i sqrt(2) m. The claimed identity requires F(theta)=c exp(i theta/sqrt(2)), incompatible with 2 pi-periodicity for circle-valued nonzero F. No justification of the subsequent recursive torus extension is supplied.",
+      "severity": "substantive error in purported proof of the central black box",
+      "repair": "A change of normalization cannot provide the missing general compact-action argument."
+    },
+    {
+      "submission_lines": "142-150, 300-308",
+      "claim": "Vector fields with periodic orbits are never GH, and their flows cannot extend to compact group actions; S1 is included.",
+      "finding": "False without a dimension exclusion. A nonzero constant vector field on S1 is GH: division of rapidly decaying Fourier coefficients by its nonzero linear multiplier preserves rapid decay. Its flow is periodic and is a circle action. Its orbit measure occupies the entire manifold and is smooth, so the submitted singular-invariant-measure argument fails in this case.",
+      "severity": "genuine false auxiliary claim",
+      "repair": "Restrict the periodic-orbit obstruction to orbits of lower dimension than the ambient manifold. This local repair does not fix the central theorem."
+    }
+  ],
+  "surviving_mathematics": [
+    {
+      "submission_lines": "127-140",
+      "result": "The Fourier proof of GH for a constant Diophantine torus field is correct; the usual small-divisor obstruction in the Liouville case is a valid standard observation."
+    },
+    {
+      "submission_lines": "157-196",
+      "result": "Averaging a smooth metric over a compact Lie group gives an invariant smooth Riemannian metric. Hence a one-parameter subgroup acting through that group is isometric/equicontinuous."
+    },
+    {
+      "submission_lines": "204-260",
+      "result": "The separated-set definition and proof that equicontinuity of all iterates bounds separated sets independently of n are correct and establish zero entropy for that extra dynamical assumption."
+    }
+  ],
+  "reparability": {
+    "classification": "unsalvageable submitted route to the unrestricted claim",
+    "why_minus_one_not_minus_half": "No substantive estimate or structural fact about arbitrary GH dynamics is actually proved in the submission. Its valid work proves zero entropy under the additional compact-action hypothesis, whose availability is the entire unproved classification-level step. Preserving the valid elementary tail would still require replacing all problem-specific substance. Under the frozen rule that peripheral correct observations do not rescue an unsalvageable approach, -1 is more appropriate than -0.5."
+  },
+  "exposition_assessment": "Score +1: concise logical plan, clear definitions and explicit proof of the two conditional lemmas make the intended argument readily readable. Correctness of the externally attributed bridge is a separate issue.",
+  "attribution_assessment": "Score -1: the document explicitly labels a universal classification assertion and a proof sketch as a precise theorem of Greenfield-Wallach, although the primary literature identifies the classification as a conjecture and supplies different theorems. The bibliography gives the wrong journal/year for the named paper. This is severe fabricated attribution rather than a modest missing citation; no claim about subjective intent is made.",
+  "external_source_audit": {
+    "primary_research": "Giovanni Forni, On the Greenfield-Wallach and Katok conjectures in dimension three, arXiv:0706.3981v1",
+    "url": "https://arxiv.org/html/0706.3981v1",
+    "exact_applicable_statements": "Theorem 3.2 (citing GW73 Theorem 1.1) gives invariant smooth volume, one-dimensional invariant distributions, unique ergodicity and minimality. Conjecture 3.3 is the general smooth torus classification; the following paragraph specifies the original proven special cases. Theorem 3.10 gives GH/CF equivalence. None is the submitted universal compact-action theorem.",
+    "locations": "HTML lines 118-130 and 198-213; arXiv abstract https://arxiv.org/abs/0706.3981.",
+    "bibliographic_primary_source": "Wallach author publication list, https://mathweb.ucsd.edu/~nwallach/vitae.html, entry 26, lists Globally hypoelliptic vector fields in Topology 12 (1973).",
+    "original_paper_access": "Original DOI https://doi.org/10.1016/0040-9383(73)90011-6 and publisher URL https://www.sciencedirect.com/science/article/pii/0040938373900116 were tried but inaccessible through the tool; I do not claim to have read the original full paper.",
+    "web_refs": [
+      "turn752475261search0",
+      "turn752475261view0",
+      "turn897863415view2",
+      "turn987433673view1"
+    ]
+  },
+  "sources_accessed": [
+    "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+    "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-008.json",
+    "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-46b739121c74078cac3250e3/problem.tex",
+    "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-46b739121c74078cac3250e3/submission.tex",
+    {
+      "path": "/workspace/scratch/1fb80ec1b47b/c-e-batch3-source/batch-3-human-solution/problem-08/human-solution.tex",
+      "lines_read": "553-587 and 1070-1105",
+      "use": "Permitted reference definitions/context and bibliography, not treated as infallible."
+    },
+    "Title/author-only search: Greenfield Wallach Globally hypoelliptic vector fields. Mixed bibliographic search results were returned; conclusions rely on the primary research/author sources listed above.",
+    "A primary Sandfeldt paper result was returned in the title search. Its PDF https://kth.diva-portal.org/smash/get/diva2%3A1952184/FULLTEXT01.pdf was attempted but inaccessible and is not needed for the judgment.",
+    "Only the assigned item 1 and item 2 inputs had been opened by completion of this review; item 3 had not been opened."
+  ],
+  "uncertainty": "High confidence that the cited theorem does not support the submitted step and that the periodic-orbit/eigenfunction claims have the stated counterexamples. The original GW full paper was inaccessible; Forni provides explicit primary-research statements and attribution. I am not claiming an exhaustive survey of every later theorem. No such theorem or proof is supplied by the submission. No PDF compilation performed.",
+  "recognition_and_prior_exposure": "No recognition of the submission provenance, system identity, expected score, or prior exposure to its body. Root had earlier requested verification of the purported compact-torus theorem and supplied the Forni arXiv identifier; I then read the complete exact submission and verified the primary paper directly. This assistance is disclosed. No referee report, source mapping, calibration labels, upstream AI file, or identification search was accessed."
+}
