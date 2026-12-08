@@ -1,7 +1,7 @@
 {
   "problem": {
     "path": "../comparison/problem.tex",
-    "sha256": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148"
+    "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef"
   },
   "candidate_x": {
     "path": "candidate-x.txt",
@@ -13,7 +13,7 @@
   },
   "tool": {
     "path": "graph_tool.py",
-    "sha256": "cc45f2a22887c018e3cf71bc9da6d127f12301706b27122cb542a2c25b5931dc"
+    "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd"
   },
   "order": [
     [
@@ -36,5 +36,6 @@
   "generation_caps": {
     "query": 300,
     "interpretation": 400
-  }
+  },
+  "hash_basis": "SHA-256 of git blob contents (git show COMMIT:path); checkout line endings may differ."
 }
