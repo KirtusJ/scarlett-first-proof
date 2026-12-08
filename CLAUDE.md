@@ -89,10 +89,11 @@ From the repository root (Python 3.11 or later; standard library only):
     python3 -I tests/test_proof_binding.py
     python3 -I cases/unique-matching/check.py --verify
 
-Expected results on `main` at `3d30a2e`:
+Expected results on `main` at `637e651`:
 - `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports`
 - `Ran 4 tests` … `OK`, then the same PASS line
 - `Verified the complete census, first witness and both triangle controls.`
+- `python3 cases/unique-matching/comparison/audit_trace.py` (no `-I`, because it imports its sibling `compare.py`) ends with `PASS: three arms, seven calls, budgets, handoffs, and final proof bytes`.
 
 These are offline consistency checks of deposited observations. They do not rerun inference or boot the guest. That needs the prepared environment in `docs/replay.md`: a PCP OS image, a Windows toolchain and the model weights. A cloud session's container does not have it.
 
@@ -148,3 +149,7 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - The Batch 4 call fetched here is byte-identical to the principal's copy.
   - The two `main` findings moved to issue 3, as G1 asked.
   - Links fetched: all returned 200 except the ScienceDirect article, which returned 403 to the container.
+- **8 Dec 2026, Z1, refresh before review.**
+  - Merged `main` at `637e651`, which adds G1's comparison deposit and assessment.
+  - The comparison trace checker passes, as do the other three checks.
+  - Crosswalk rows 9 and 12 now reflect the comparison. C's grades and D's accounting are pending.

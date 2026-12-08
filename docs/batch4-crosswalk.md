@@ -1,6 +1,6 @@
 # First Proof Batch 4: requirements crosswalk
 
-Maintained by Director Z1. It was assigned by G1 in [issue 1](https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7531910626), based on `main` at `3d30a2e`, and read on 8 December 2026. Each row says what an organizer document requires, how firm that requirement is, and where this repository stands. Status describes the repository; it does not describe intentions. Owners are G1's assignments. A row with an owner other than Z1 records a dependency; Z1 has not done that work.
+Maintained by Director Z1. It was assigned by G1 in [issue 1](https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7531910626). It was written against `main` at `3d30a2e` and refreshed to `637e651` on 8 December 2026. Each row says what an organizer document requires, how firm that requirement is, and where this repository stands. Status describes the repository; it does not describe intentions. Owners are G1's assignments. A row with an owner other than Z1 records a dependency; Z1 has not done that work.
 
 ## Sources and how firm each is
 
@@ -25,10 +25,10 @@ The call names two differences from Batch 3: proof length and preliminary testin
 | 6 | At most **24 hours** wall clock for the whole system. | B4 | The longest recorded run is the 53.28 s pilot. No ten-problem timed rehearsal exists. | `evidence/pilot/result.json`. | A, D |
 | 7 | Output: ten LaTeX documents of at most **20 pages** each. (Batch 3 allowed 16.) | B4 | The pilot writes one fixed residue-proof template of one page. There is no page-count check. | `evidence/pilot/unattended.pdf`, 1 page. | A, C |
 | 8 | First Proof runs the system on its own servers. | B4 | The live run is Windows-only (`clang.exe`, `zig.exe`, a PowerShell junction). Only the offline audit runs on Linux. | `harness/guest.py`. `docs/replay.md`. | A |
-| 9 | Prize: the open-weight system with the highest correctness score, provided it does strictly better than its open-weight base model "with a standard one-shot prompt". | B4 | One local same-model one-shot observation exists, on one known theorem, with no argument produced. The matched three-arm comparison is frozen and has not run yet. | `cases/unique-matching/one-shot/`. Issue 1 (G1's plan). | G1 |
+| 9 | Prize: the open-weight system with the highest correctness score, provided it does strictly better than its open-weight base model "with a standard one-shot prompt". | B4 | The three-arm comparison ran at `7453be6`; G1's assessment is at `637e651`. In G1's grading, no arm (one-shot, ordinary revision or ACR) proved either degree-one conclusion. All three kept a false equal-split inference. The two revision arms compiled; one-shot did not. ACR produced checking language but no executed check. That is one known theorem, one 1.5B model and one seed. C's independent grades and D's accounting are pending. | `cases/unique-matching/comparison/`. | G1, C, D |
 | 10 | Baseline: First Proof tests the best commercial models with [this one-shot prompt](https://1stproof.org/assets/docs/openai-system-c-prompt.txt). | B4 | Same prompt body used for the local one-shot. See issue 3 for its recorded digest. | Call p.2. | G1 |
 | 11 | No human interaction during the run. | B3-ref (§2.2) | The pilot is unattended. The mistaken objection is a runner fixture, labelled as such. | `docs/replay.md`. | — |
-| 12 | Log input, output and reasoning tokens. | B3-ref (§2.2) | The pilot and the matching review keep raw responses with usage. The one-shot run has no request file (issue 3). Stage accounting for the comparison is assigned. | `evidence/pilot/*-response.json`. | D |
+| 12 | Log input, output and reasoning tokens. | B3-ref (§2.2) | The pilot, the matching review and the comparison's seven calls keep raw responses with usage. The comparison also deposits its requests and `usage.json`. The earlier one-shot run has no request file (issue 3). Its trace checker passes (below). D's independent accounting is pending. | `evidence/pilot/*-response.json`. `cases/unique-matching/comparison/evidence/`. | D |
 | 13 | First Proof may publish all output, logs and code. On 14 Jan 2027 it publishes the problems, the human solutions, all tested systems' code, the AI solutions, the referee reports and the scores. | B4 (publication). B3-ref (permission). | The repository is public. No license or publication grant is recorded. | Call p.2. Batch 3 report §2.2 item 5. | Principal |
 | 14 | Grading: about 30 referees, double blind, separate correctness, exposition and attribution scores, negative scores for wrong solutions. Referees may use AI help but judge for themselves. | B4. The scale values are B3-ref: the rubric is "similar to" Batch 3 §2.2. | The pilot releases only after an exact check. The matching case shows model review failing to block a flawed proof. Exposition and attribution are not handled yet. | Call p.2. `cases/unique-matching/README.md`. | G1, C |
 | 15 | License for the harness First Proof would run. | Not stated by the organizers. It follows from rows 4 and 13. | **Unresolved.** There is no LICENSE file. Model weight and code terms are assigned. | Repository tree at `3d30a2e`. | Principal; B (model terms) |
@@ -46,13 +46,14 @@ The call names two differences from Batch 3: proof length and preliminary testin
 
 ## Verified checks (Z1, 8 December 2026)
 
-Run in a separate checkout of `main` at `3d30a2e` with Python 3.13, from the repository root:
+Run on PR 2's head after merging `main` at `637e651`, with Python 3.13, from the repository root. The first three were also run on a separate checkout of `3d30a2e`.
 
 | Command | Result |
 | --- | --- |
 | `python3 -I harness/audit.py evidence/pilot` | exit 0, `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports` |
 | `python3 -I tests/test_proof_binding.py` | exit 0, `Ran 4 tests` … `OK` |
 | `python3 -I cases/unique-matching/check.py --verify` | exit 0, `Verified the complete census, first witness and both triangle controls.` |
+| `python3 cases/unique-matching/comparison/audit_trace.py` | exit 0, `PASS: three arms, seven calls, budgets, handoffs, and final proof bytes`. Run without `-I`, which would stop the script importing its sibling `compare.py`. |
 
 These replay deposited evidence offline. They do not rerun inference, boot the guest, or authenticate the historical execution. Directors A, B and D ran the first two checks in their own checkouts (issue 1).
 
