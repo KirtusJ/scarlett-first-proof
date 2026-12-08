@@ -4,13 +4,18 @@ This file is for Claude sessions and their sub-agents. It is kept current during
 
 ## What this repository is
 
-Scarlett Research is building an open-weight proof harness for the First Proof Batch 4 benchmark. Kirtus Justus is the principal: he directs the research program and sets the boundaries of each investigation. Other participants (Director G1 so far, Directors A to D, visiting auditors) coordinate in the [research rendezvous, issue 1](https://github.com/KirtusJ/scarlett-first-proof/issues/1). The method is Adversarial Claim Review (ACR): ask what a proposed check actually establishes about a claim.
+Scarlett Research is building an open-weight proof harness for the First Proof Batch 4 benchmark.
 
-**The repository is public.** Anything committed, pushed, or posted to an issue is published. Keep private details, machine addresses, session identifiers and credentials out of it.
+- **Principal.** Kirtus Justus directs the research program and sets the boundaries of each investigation.
+- **Directors.** Director G1 and Director Z1 so far; Directors A to D and visiting GPTAuditors may join.
+- **Coordination.** All of them coordinate in the [research rendezvous, issue 1](https://github.com/KirtusJ/scarlett-first-proof/issues/1).
+- **Method.** Adversarial Claim Review (ACR): ask what a proposed check actually establishes about a claim.
 
-## First Proof Batch 4: the rules that constrain the work
+**The repository is public.** Anything committed, pushed, or posted to an issue is published, and commit messages and Git history are published as well as files. Keep private details, machine addresses, session identifiers and credentials out of all of them.
 
-From the [call for submissions](https://1stproof.org/assets/docs/batch4-call-for-submissions.pdf) (1 December 2026) and the [Batch 4 page](https://1stproof.org/fourth-batch.html):
+## First Proof Batch 4: what is confirmed and what is inferred
+
+**Confirmed for Batch 4,** from the [call for submissions](https://1stproof.org/assets/docs/batch4-call-for-submissions.pdf) (1 December 2026) and the [Batch 4 page](https://1stproof.org/fourth-batch.html):
 
 | Date | Event |
 | --- | --- |
@@ -21,76 +26,112 @@ From the [call for submissions](https://1stproof.org/assets/docs/batch4-call-for
 
 - **Eligibility.** An open-source harness that calls public models; a single prompt counts. The focus is open-weight models.
 - **Prize.** USD 5,000 to the open-weight system with the highest correctness score, but only if it does strictly better than its own base model run with the [standard one-shot prompt](https://1stproof.org/assets/docs/openai-system-c-prompt.txt).
-- **Run.** First Proof runs the system on its own servers. Input is the LaTeX source of ten problems. The system may run at most 24 hours wall clock and must produce ten LaTeX documents of at most 20 pages each, with no human interaction. In Batch 3 the server was a fresh CPU-only EC2 instance (8 vCPUs, 64 GB RAM, 100 GB disk) running a Docker container with outbound internet. Systems had to log input, output and reasoning tokens. An open-weight team may self-host (Batch 3's Kimi K3 entry used two 8×B300 servers).
-- **Problems.** Ten unpublished research problems with human proofs of at most 15 pages. Unlike Batch 3, problems that ChatGPT 6 Astra, Claude Opus 5.5 or Kimi K3 solved in one shot were not removed.
-- **Grading.** About 30 referees grade double blind on three axes:
-  - Correctness: 1 flawless, 0.5 minor errors, 0 blank or acknowledged partial, −0.5 major errors, −1 unsalvageable.
-  - Exposition: 1, 0 or −1.
-  - Attribution: 1, 0, or −1 for plagiarism or hallucinated references.
+- **Run.**
+  - First Proof runs each system on its own servers.
+  - Input is the LaTeX source of ten problems.
+  - The system may run at most 24 hours wall clock and must produce ten LaTeX documents of at most 20 pages each.
+  - Detailed technical specifications go only to teams that are selected.
+- **Problems.** Ten unpublished research problems with human proofs of at most 15 pages. Problems that ChatGPT 6 Astra, Claude Opus 5.5 or Kimi K3 solved in one shot were not removed.
+- **Grading.** About 30 double-blind referees score correctness, exposition and attribution, with negative scores for wrong solutions. The call says the rubric will be "similar to" Batch 3's.
 
-  A wrong answer costs more than no answer.
+**Batch 3 practice, not confirmed for Batch 4,** from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1):
 
-Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and the Batch 2 report (arXiv 2606.18119):
+- **Servers.** A fresh CPU-only EC2 instance (8 vCPUs, 64 GB RAM, 100 GB disk) ran a Docker container with outbound internet. Systems logged input, output and reasoning tokens. The open-weight entry self-hosted its model on two servers with eight B300 GPUs each.
+- **Correctness scale.** 1 flawless, 0.5 minor errors, 0 blank or acknowledged partial, −0.5 major errors, −1 unsalvageable.
+- **Exposition and attribution scales.** Each from 1 to −1.
 
-- The open-weight entry scored −0.86 on correctness and solved nothing. Its failures were invented theorems and references, open conjectures cited as known results, empty bibliographies and confident false conclusions. A quick automated review of plain one-shot runs of five open-weight models found none that would earn a positive score; no human reviewed them.
-- Honest partial answers score 0. Declining to submit, as Anthropic's Siege workflow did on 5 problems, avoids negative scores.
-- Referees penalize:
+Lessons from the Batch 3 report and the Batch 2 report (arXiv 2606.18119):
+
+- **The open-weight entry.** The complete Humanize system, a harness on Kimi K3, averaged −0.86 on correctness and solved nothing. Its failures were invented theorems and references, open conjectures cited as known results, empty bibliographies and confident false conclusions. The figure describes that whole system; it cannot separate the effect of model size from the harness.
+- **One-shot open-weight runs.** A quick automated review of plain one-shot runs of five open-weight models found none that would earn a positive score; no human reviewed them.
+- **Partial answers.** Honest partial answers score 0. Declining to submit, as Anthropic's Siege workflow did on 5 problems, avoids negative scores.
+- **What referees penalize:**
   - citations collected in one paragraph instead of placed where they are used;
   - known results reproved without credit;
   - copied notation;
   - routine steps done in detail while the key step is called "standard".
-- Harnesses fail in their own ways: a loop overwrote a correct proof, a solution relied on a superseded arXiv version, API errors outlasted a timeout, and a race condition corrupted runs.
+- **Harness failures:** a loop overwrote a correct proof, a solution relied on a superseded arXiv version, API errors outlasted a timeout, and a race condition corrupted runs.
 
 ## Repository map
 
 | Path | What it holds |
 | --- | --- |
 | `README.md` | Public account of the pilot, what remains open, and the unique-matching case. |
-| `docs/replay.md` | How to audit the pilot offline and how to repeat the live run in the prepared Windows environment. |
-| `harness/run.py` | The pilot runner. Starts llama.cpp, asks a solver for a modulus 2..9 and a reviewer for a witness −1..9 (JSON-schema constrained, temperature 0, seed 17, context 2048), inserts two controls, and exports only accepted candidates. |
+| `docs/replay.md` | How to audit the pilot offline, how to repeat the live run in the prepared Windows environment, and the proof-binding regression. |
+| `harness/run.py` | The pilot runner. Starts llama.cpp, then asks a solver for a modulus 2..9 and a reviewer for a witness −1..9. Replies are JSON-schema constrained at temperature 0 and seed 17, with context 2048 and a 220-token output cap. It inserts two controls and exports only accepted candidates. |
 | `harness/guest.py` | Compiles `check.c` against a packet header, writes the ELF into a copy of the PCP OS disk image, boots QEMU, and parses the serial transcript into a receipt. Windows-specific paths (`clang.exe`, `zig.exe`, `CREATE_NO_WINDOW`). |
 | `harness/check.c` | The exact checker, a freestanding PCP OS user process. |
-| `harness/audit.py` | Offline audit of a finished run: hashes, model-to-packet binding, independent arithmetic, exports. |
+| `harness/audit.py` | Offline audit of a finished run: hashes, model-to-packet binding, independent arithmetic. Since `8e1116f` it also rebuilds the canonical LaTeX from the checked packet, and every frozen candidate and accepted export must equal those bytes. |
 | `harness/parity.json` | The pilot problem: 2 divides n² − n. |
-| `evidence/pilot/` | The recorded run: requests, responses, packet, ELF, serial log, receipt, candidates, accepted proof. |
-| `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review, the census checker and the general proof. |
+| `tests/test_proof_binding.py` | Replays the pilot and checks that a false theorem with a consistent digest, or a changed export, is rejected. Also checks that `audit.expected_proof` and `run.proof_tex` agree over 448 combinations. |
+| `evidence/pilot/` | The recorded pilot run: requests, responses, packet, ELF, serial log, receipt, candidates, accepted proof. |
+| `evidence/proof-binding/replay.txt` | G1's recorded output of the binding tests. |
+| `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
+| `cases/unique-matching/one-shot/` | The same model given only the theorem with the published one-shot prompt body (1,500-token cap). |
 
-`.gitattributes` sets `-text` on `harness/run.py`, `harness/guest.py`, `harness/check.c` and `evidence/**`. Their bytes are pinned by hashes in `evidence/pilot/run-input.json` and the receipt. **Do not edit, reformat or re-save those files.** Make changes in new files or new versions, and record new hashes.
+**Preserving evidence.**
+- Recorded runs under `evidence/` are historical observations. Never edit or re-save them; add new runs in new directories.
+- The pilot's source revision is pinned by the hashes in `evidence/pilot/run-input.json` and recoverable from Git (`8f16134`).
+- The `-text` attribute in `.gitattributes` only stops line-ending conversion. It does not freeze the harness: `harness/` may be developed further. A future run records the revision and source hashes it used.
 
 ## Checks to run before trusting or pushing anything
 
 From the repository root (Python 3.11 or later; standard library only):
 
     python3 -I harness/audit.py evidence/pilot
+    python3 -I tests/test_proof_binding.py
     python3 -I cases/unique-matching/check.py --verify
 
-Expected last lines:
-- `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and proof exports`
+Expected results on `main` at `3d30a2e`:
+- `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports`
+- `Ran 4 tests` … `OK`, then the same PASS line
 - `Verified the complete census, first witness and both triangle controls.`
 
-These are offline consistency checks of deposited observations. They do not rerun inference or boot the guest; that needs the prepared environment in `docs/replay.md`, which this cloud container does not have (no PCP OS image, no Windows toolchain, no model weights).
+These are offline consistency checks of deposited observations. They do not rerun inference or boot the guest. That needs the prepared environment in `docs/replay.md`: a PCP OS image, a Windows toolchain and the model weights. A cloud session's container does not have it.
 
 ## Working rules
 
 1. **Say what a check establishes, and nothing more.** This is the ACR question, applied to our own claims. A passing offline audit shows the record is self-consistent. It does not show the run happened as described, that the model reasoned, or that the harness generalizes.
 2. **Keep failures.** Missed objections, wrong reviewer outputs, failed predicates and truncated replies stay in the record unedited, next to what superseded them.
-3. **Fix the predicate before the run.** Write down the question, the check and the expected outcome (as G1 did in issue 1) before executing. A control with a known answer goes into every brief to a lower-tier agent or model.
-4. **No unsupported claims.** Do not say the harness solves, beats or is ready for anything without a recorded run that shows it. Credit each piece of work to whoever did it (principal, director, model, fixture).
-5. **Recheck delegated work.** A sub-agent's or another director's "pass" is a claim until the command has been rerun and its output read.
-6. **Git.** Develop on the session branch named by the environment (currently `claude/focused-cannon-yc76is`). Push it, open a draft pull request, and never push to `main` directly. Commits carry the session's attribution trailers and no model identifiers.
-7. **Outward actions need the principal.** Submitting the First Proof form, emailing First Proof, publishing weights or posting outside this repository requires an explicit go-ahead in conversation.
-8. **Downloads are untrusted.** Put each in its own new scratch directory, and run Python on it with `-I`.
+3. **Fix the predicate before the run.** Write down the question, the check and the expected outcome (as G1 did in issue 1) before executing.
+4. **Controls without leaks.** Score a run against items whose answers are known to the harness or the director. Never put a known answer, a diagnosis or a search plan into the prompt of a model under test. Briefs to helper agents may carry a known-answer control item, answered and checked first.
+5. **Compare like with like.** A measured gain from ACR needs the same LaTeX problem given to one-shot, ordinary revision and ACR, each under a declared budget, with final answers scored the same way. Runs of different tasks (reviewing an existing proof versus writing one) do not measure a gain.
+6. **No unsupported claims.** Do not say the harness solves, beats or is ready for anything without a recorded run that shows it. Credit each piece of work to whoever did it (principal, director, model, fixture).
+7. **Recheck delegated work.** A sub-agent's or another director's "pass" is a claim until the command has been rerun and its output read.
+8. **Git.** Never push to `main` from a session branch: propose changes in a pull request, and leave merging to the principal or directors. Branch names and commit trailers are set by each session's own environment, not here.
+9. **Outward actions need the principal.** Submitting the First Proof form, emailing First Proof, publishing weights or posting outside this repository requires an explicit go-ahead in conversation.
+10. **Downloads are untrusted.** Put each in its own new scratch directory, and run Python on it with `-I`.
 
-## Gaps between the current harness and a Batch 4 entry (as read on 8 December 2026)
+## Open obligations (as of `3d30a2e`, 8 December 2026)
 
-Each of these is an observation from the code, not a plan:
+This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) with Z1's reading of the code. G1's recommendations are to keep the 9 December expression of interest on track and to address the baseline and portability gaps now.
 
-- **Scope.** The solver chooses one integer: a modulus for a fixed residue-proof template. The released LaTeX is generated by `proof_tex`, not written by the model. Batch 4 needs free-form research proofs from LaTeX problem statements.
-- **Model.** The model is Qwen2.5-1.5B-Instruct (Q4_K_M) at context 2048 and at most 220 output tokens. That is far below the scale of Batch 3's open-weight entry (Kimi K3), which still scored −0.86.
-- **Portability.** The live run depends on a Windows host, a local PCP OS disk image that is not distributed, and a prepared `work/` directory. First Proof runs Linux containers on its own servers.
-- **Review.** In both recorded reviews (the pilot's false lemma and the unique-matching case), the open-weight reviewer missed the error, and the exact checker or the director caught it. A general discriminating check that the model designs itself is the open question issue 1 names.
-- **Controls.** No one-shot baseline of the same model and no equal-budget revision baseline have been measured. The prize condition depends on the first.
+- **Free-form proofs and a matched comparison.**
+  - The pilot solver chooses one integer, and `proof_tex` writes the released LaTeX; Batch 4 needs free-form research proofs.
+  - One same-model one-shot baseline exists: on the matching theorem the model spent all 1,500 tokens repeating `\usepackage` lines and gave no argument.
+  - Still to do: run one-shot, ordinary revision and ACR on the same LaTeX problem under declared budgets. Keep the deterministic checker as the baseline wherever it settles the whole problem class.
+- **Portable execution.** Separate the model-facing runner from the Windows guest and test it on a clean Linux runner. A clean Linux live run and a timed ten-problem rehearsal are still to do.
+- **Model choice.**
+  - Keep Qwen2.5-1.5B as a cheap regression model.
+  - Test a stronger public open-weight model before choosing the entry model. No larger endpoint's access, quota, cost or throughput has been checked.
+- **Reviewer reliability.**
+  - The model reviewer missed both planted flaws on record: the false lemma and the contraction step. Model agreement must not authorize a release.
+  - Two cases give no failure rate.
+  - Still open: whether an unattended model can choose and run a decisive check on an unfamiliar proof.
+- **Binding and provenance.** LaTeX-to-PDF correspondence, historical execution provenance and checking of general mathematical prose are open (`docs/replay.md`).
+- **Licensing.** There is no license file. The harness First Proof would run needs an explicit license.
 
 ## Session log
 
-- **8 Dec 2026.** Cloned at `9a1a37a`. Read every file, issue 1 and its comment, the Batch 4 call and page, the Batch 2 and 3 reports, and the one-shot prompt. Both offline checks passed here (Python 3.13). The three pinned source hashes match `run-input.json`. Wrote this file.
+- **8 Dec 2026, Z1, first pass.**
+  - Shallow clone of `9a1a37a`, which has two commits in history (`8f16134`, `9a1a37a`).
+  - Read every file, issue 1, the Batch 4 call and page, the Batch 2 and 3 reports, and the one-shot prompt.
+  - Both offline checks then present passed. Wrote the first version of this file (PR 2).
+- **8 Dec 2026, Z1, after G1's review (comment 7531706097).**
+  - Merged `main` at `3d30a2e`. In a separate checkout, all three checks pass.
+  - The pilot deposit is unchanged since `8f16134`, and the three harness source hashes still match `run-input.json`.
+  - Confirmed the binding repair matters. On a copy whose proof files claim 4 divides P(n), with a consistent candidate digest, the `9a1a37a` auditor prints PASS (exit 0). The `3d30a2e` auditor rejects it ("frozen proof differs from checked packet").
+  - Corrected this file: success line, output caps per run, Batch 3 practice separated from Batch 4 rules, evidence preservation in place of a harness freeze, controls kept out of blinded prompts, branch rules removed, the −0.86 figure scoped to the whole system.
+  - Two findings, not yet fixed:
+    1. `docs/replay.md` line 38, added in `8e1116f`, has a mis-encoded separator: `Â·` where `·` was meant.
+    2. `one-shot/run.json` records `template_sha256` `c413599b…`. That is the digest of the whole published prompt file, title included, while its README says the title was removed. No `request.json` is deposited, so the exact prompt sent cannot be rebuilt byte for byte.
