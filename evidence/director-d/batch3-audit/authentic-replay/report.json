@@ -1,0 +1,211 @@
+{
+  "schema": "director-d-batch3-source-audit/1",
+  "started_utc": "2026-12-08T22:07:01.469720+00:00",
+  "elapsed_seconds": 2.641386166999837,
+  "scarlett_commit": "caf20eb33f8d00da158caf2fec7573ef62fb0731",
+  "upstream_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "script_sha256": "83d47eea4250561f9c243c8b675588230100ac7f12499b8fdad76c29e9006bb0",
+  "manifest_sha256": "7d46e1d6bcbfa6d8976fadbda609906c241f2f9c3dd67c4e01ebb6869dc5ae1a",
+  "builder_sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+  "upstream_key_sha256": "33cebb5f12cb7066b6aa0a8fe264f6c3ef479cfedada466f891b675cf77ac33b",
+  "checked_files": 391,
+  "checked_file_bytes": 75603277,
+  "model_input_files": 10,
+  "grader_only_files": 381,
+  "upstream_files_in_declared_directories": 402,
+  "manifest_covers_every_upstream_file": false,
+  "omitted_paths": [
+    "batch-3-problems/README.md",
+    "batch-3-problems/problem-01/problem.pdf",
+    "batch-3-problems/problem-02/problem.pdf",
+    "batch-3-problems/problem-03/problem.pdf",
+    "batch-3-problems/problem-04/problem.pdf",
+    "batch-3-problems/problem-05/problem.pdf",
+    "batch-3-problems/problem-06/problem.pdf",
+    "batch-3-problems/problem-07/problem.pdf",
+    "batch-3-problems/problem-08/problem.pdf",
+    "batch-3-problems/problem-09/problem.pdf",
+    "batch-3-problems/problem-10/problem.pdf"
+  ],
+  "problems": [
+    {
+      "id": "prob-001",
+      "path": "batch-3-problems/problem-01/problem.tex",
+      "bytes": 7760,
+      "sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-002",
+      "path": "batch-3-problems/problem-02/problem.tex",
+      "bytes": 2185,
+      "sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-003",
+      "path": "batch-3-problems/problem-03/problem.tex",
+      "bytes": 22904,
+      "sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-004",
+      "path": "batch-3-problems/problem-04/problem.tex",
+      "bytes": 1930,
+      "sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-005",
+      "path": "batch-3-problems/problem-05/problem.tex",
+      "bytes": 2166,
+      "sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-006",
+      "path": "batch-3-problems/problem-06/problem.tex",
+      "bytes": 724,
+      "sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-007",
+      "path": "batch-3-problems/problem-07/problem.tex",
+      "bytes": 2954,
+      "sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-008",
+      "path": "batch-3-problems/problem-08/problem.tex",
+      "bytes": 17665,
+      "sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-009",
+      "path": "batch-3-problems/problem-09/problem.tex",
+      "bytes": 5901,
+      "sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    },
+    {
+      "id": "prob-010",
+      "path": "batch-3-problems/problem-10/problem.tex",
+      "bytes": 8389,
+      "sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+      "carriage_returns": 0,
+      "checks": {
+        "exact_path": true,
+        "exact_id": true,
+        "source_key_digest": true,
+        "manifest_key_digest": true,
+        "manifest_digest": true,
+        "metadata": true
+      },
+      "passed": true
+    }
+  ],
+  "input_bytes": 78743,
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "byte_identical_to_producer": true,
+  "authentic_input_checks": {
+    "source_head_matches": true,
+    "source_clean_before": true,
+    "source_clean_after": true,
+    "unique_manifest_paths": true,
+    "all_listed_blob_checks": true,
+    "all_problem_key_checks": true,
+    "producer_exit_zero": true,
+    "reconstructed_input_equals_producer": true,
+    "reconstructed_input_matches_recorded_digest": true
+  },
+  "authentic_input_checks_passed": true,
+  "new_model_inference_calls": 0,
+  "e_outputs_opened": 0,
+  "grader_content_handling": "Read as bytes for hashes and by the supplied builder's separation check; no grader text is printed or deposited",
+  "scope": "Authentic reconstruction and explicit inventory coverage; boundary mutations are recorded separately"
+}

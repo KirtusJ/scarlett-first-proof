@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "review_id": "director-d-batch3-independent-source-review",
+  "target": {
+    "repository": "KirtusJ/scarlett-first-proof",
+    "commit": "caf20eb33f8d00da158caf2fec7573ef62fb0731",
+    "source_pin": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "scope": "Builder and source-selection boundary only"
+  },
+  "provenance": {
+    "reviewer": "Director D delegated source reviewer",
+    "supervisor": "Director D",
+    "source_delivery": "git show from exact target commit",
+    "prior_leads": "Root relayed hypotheses about traversal/path aliases and escaped-JSON grader text. They were treated as hypotheses and checked against source.",
+    "evidence_class": "SOURCE_INSPECTION_AND_MANIFEST_METADATA_COMPUTATION",
+    "builder_executed": false,
+    "adversarial_controls_executed": false,
+    "official_source_rebuilt": false,
+    "grader_solution_or_referee_contents_read": false,
+    "director_e_outputs_read": false,
+    "model_calls": 0,
+    "external_posts": 0,
+    "production_edits": false
+  },
+  "sources": [
+    {
+      "path": "rehearsal/batch3/README.md",
+      "git_blob": "cd6277f51b6005c77600db851ad264212fd210d7",
+      "sha256": "e8d9a7aa9778e746b5847dbff387a689e98be98527bad40e739de70e360704da"
+    },
+    {
+      "path": "rehearsal/batch3/build_input.py",
+      "git_blob": "2e399dd6d3c40f8531c05d0ada244d51067eeae1",
+      "sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2"
+    },
+    {
+      "path": "rehearsal/batch3/make_manifest.py",
+      "git_blob": "56eab9d78b5c6b326057ce68ed37bda829ac17e3",
+      "sha256": "b2aa31ac615be831ab507dcb32174bc25d1e2783344c21e1ca5b721256e1bebd"
+    },
+    {
+      "path": "rehearsal/batch3/manifest.json",
+      "git_blob": "58468487bebeab4545989b47bf72f3258012f0cc",
+      "sha256": "7d46e1d6bcbfa6d8976fadbda609906c241f2f9c3dd67c4e01ebb6869dc5ae1a"
+    },
+    {
+      "path": "tests/test_rehearsal_input.py",
+      "git_blob": "83821106ec02d495399645035f3913c717e750bd",
+      "sha256": "e4c29587426a69c5a8f16b989fe91fc7a1217dedc34598eeaaaf17f78797b4d9"
+    }
+  ],
+  "executed_metadata_observations": {
+    "manifest_entries": 391,
+    "model_input_entries": 10,
+    "grader_only_entries": 381,
+    "unique_paths": 391,
+    "lexically_noncanonical_paths": 0,
+    "input_paths_match_expected_problem_01_through_10_pattern": true,
+    "input_ids_are_prob_001_through_010_in_order": true,
+    "all_recorded_key_hashes_equal_recorded_file_hashes": true,
+    "key_md_is_manifest_member": false,
+    "grader_entries_below_search_threshold": 12,
+    "upstream_tree_completeness_checked": false
+  },
+  "findings": [
+    {
+      "id": "D-SRC-01",
+      "priority": "high for adversarial source-selection assurance",
+      "claim": "A prefix test is not a canonical problem-path allowlist or a filesystem containment guard.",
+      "basis": [
+        {
+          "path": "rehearsal/batch3/build_input.py",
+          "lines": [
+            68,
+            83
+          ]
+        },
+        {
+          "path": "rehearsal/batch3/make_manifest.py",
+          "lines": [
+            27,
+            41
+          ]
+        }
+      ],
+      "observed": "Model-input paths are accepted by startswith('batch-3-problems/'). Files are opened through source / path with is_file/read_bytes/read_text; no canonical relative path validation or symlink containment is applied. The manifest generator takes the problem path from KEY.md.",
+      "consequence": "A traversal alias retaining that prefix, or a symlink under an allowed path, is not excluded by the path guard. Other manifest entries can also name paths outside the source. An exploit must still satisfy the recorded byte/hash checks, or arise through a modified/generated manifest; this is not evidence that the shipped manifest or authentic source is contaminated.",
+      "suggested_control": "Using synthetic files only, test a model_input path 'batch-3-problems/../grader/synthetic.tex' with matching metadata and test a symlink under an allowed problem path. Keep ten IDs valid to reach the path guard.",
+      "recommended_change": "Require the exact ten canonical problem paths tied to IDs; reject absolute/dot-dot/alias paths and unsupported symlink modes. Prefer verified Git blob bytes at the pinned commit, or enforce resolved containment and reuse the exact bytes already hashed.",
+      "execution_status": "Source mechanism inspected; concrete control execution delegated to root."
+    },
+    {
+      "id": "D-SRC-02",
+      "priority": "high for P3's decoded-input claim",
+      "claim": "The grader-text search compares different representations.",
+      "basis": [
+        {
+          "path": "rehearsal/batch3/build_input.py",
+          "lines": [
+            83,
+            98
+          ]
+        }
+      ],
+      "observed": "Problem strings are JSON-serialized, then raw decoded grader text is searched inside payload.decode('utf-8'). That is the serialized JSON, not the decoded problems[].latex strings.",
+      "consequence": "Newlines, quotes and backslashes can be escaped in the payload, so a whole grader text may be present in a decoded model-input string without matching the serialized text search. The code's threshold also explicitly excludes 12 current grader entries below 2000 bytes and skips non-UTF-8 files; it is not a general semantic contamination detector.",
+      "suggested_control": "Place a synthetic grader string of at least 2000 bytes, with internal newlines/backslashes/quotes, inside one synthetic problem string. Compare the builder decision with membership in json.loads(input_bytes)['problems'][i]['latex']. Also keep a plain-string control that the existing search should detect.",
+      "recommended_change": "Perform the stated text check on decoded problem strings using a declared normalization policy. Preserve its finite/exact-match limits and do not present it as a universal separation guarantee.",
+      "execution_status": "Source representation mismatch inspected; concrete control execution delegated to root."
+    },
+    {
+      "id": "D-SRC-03",
+      "priority": "medium",
+      "claim": "P2 does not independently bind problem entries to the pinned KEY.md.",
+      "basis": [
+        {
+          "path": "rehearsal/batch3/build_input.py",
+          "lines": [
+            50,
+            76
+          ]
+        },
+        {
+          "path": "rehearsal/batch3/make_manifest.py",
+          "lines": [
+            24,
+            38
+          ]
+        }
+      ],
+      "observed": "The builder never reads KEY.md. It checks key_sha256 only if present and only against another field in the same manifest. The generator reads working-tree KEY.md and working-tree file bytes after reading HEAD; it does not bind those reads to Git blobs at that HEAD. The manifest omits a KEY.md hash.",
+      "consequence": "The current duplicate fields agree, but that is internal consistency. A dirty KEY.md or regenerated manifest can be labeled with the unchanged HEAD, and omitted key_sha256 fields are not rejected. A claim of independent correspondence to the pinned source requires additional binding.",
+      "suggested_control": "Use synthetic KEY metadata or omit key_sha256 in an isolated test manifest; distinguish builder acceptance from any trusted upstream correspondence claim.",
+      "recommended_change": "Read and verify KEY.md from the pinned commit; require all ten exact IDs/path/digest tuples and a KEY identity. Include builder and manifest identities in the output receipt.",
+      "execution_status": "Source inspection and manifest metadata computation only."
+    },
+    {
+      "id": "D-SRC-04",
+      "priority": "medium",
+      "claim": "The manifest loop establishes listed-file integrity, not complete source inventory or a closed role schema.",
+      "basis": [
+        {
+          "path": "rehearsal/batch3/build_input.py",
+          "lines": [
+            68,
+            105
+          ]
+        },
+        {
+          "path": "rehearsal/batch3/make_manifest.py",
+          "lines": [
+            18,
+            41
+          ]
+        }
+      ],
+      "observed": "The builder iterates manifest files without comparing their set with an upstream tree inventory. It validates the model_input ID sequence but not exact path uniqueness, known role enumeration or required grader entries. make_manifest's rglob can return no entries for a missing grader directory without refusal.",
+      "consequence": "Omitted grader entries, unknown roles or some duplicate/path-alias arrangements are not rejected as an inventory violation. The checked-in manifest has 391 distinct canonical paths and 381 grader entries; completeness against the actual upstream tree was not checked by this reviewer.",
+      "suggested_control": "In a synthetic manifest, remove a grader entry or rename its role while retaining the ten problem entries; observe whether an all-checks-passed receipt is still written.",
+      "recommended_change": "Validate a closed schema and unique canonical paths, require exact expected problem mappings, and bind the covered grader path set to the pinned Git tree. State the covered whole explicitly.",
+      "execution_status": "Source inspection and current-manifest counts only."
+    },
+    {
+      "id": "D-SRC-05",
+      "priority": "medium for reproducible acquisition; fail-closed behavior retained",
+      "claim": "Automatic acquisition clones the moving default head rather than fetching the pinned commit.",
+      "basis": [
+        {
+          "path": "rehearsal/batch3/build_input.py",
+          "lines": [
+            60,
+            66
+          ]
+        }
+      ],
+      "observed": "When --source is absent, git clone --depth 1 downloads the remote default HEAD. The subsequent equality check rejects a HEAD different from the manifest pin. No fetch/checkout of the exact pin is attempted.",
+      "consequence": "The branch advancing can make a fresh documented build fail even while the pinned commit remains available. This is an availability/reproducibility limitation, not acceptance of a wrong commit: the mismatch does fail closed.",
+      "suggested_control": "Use an isolated local remote whose default branch has advanced past the pin, or inspect root's fresh-fetch result; do not weaken the exact-commit requirement.",
+      "recommended_change": "Fetch the exact commit and read its immutable blobs or check it out detached; verify the resulting commit before extraction.",
+      "execution_status": "Source inspection only; no network fetch by this reviewer."
+    }
+  ],
+  "positive_observations": [
+    "The checked-in manifest lists exactly ten expected canonical problem paths, with ordered unique problem IDs and matching duplicate key/file digest fields.",
+    "The builder refuses a wrong HEAD and mismatched listed file size/hash before output construction.",
+    "Only model_input entries are serialized into the problems array; grader data are not intentionally appended to payload.",
+    "Existing output is checked before building and mkdir does not set exist_ok=True.",
+    "The existing source tests cover authentic expected digest, changed problem/grader bytes, direct non-prefixed relabeling, wrong commit and existing output; they do not exercise the alias/representation cases above."
+  ],
+  "limits": [
+    "No actual grader-only content, E output or upstream KEY contents were inspected.",
+    "No builder or test suite was executed by this reviewer; root owns those observations.",
+    "Repository/source hashes and manifest metadata computations were executed, but they do not establish source authenticity, full inventory completeness or clean model exposure.",
+    "The reported guard gaps do not by themselves establish contamination of the authentic pinned input.",
+    "Source can change between hashing and later read_text/read_bytes calls; immutable blob extraction or reuse of verified bytes would also eliminate that untested mutation window."
+  ],
+  "handoff": {
+    "required_before_final_acceptance": "Root should execute the bounded synthetic controls and reconstruct the authentic input at the exact source pin, then read back the results. Preserve original and narrowed claims separately.",
+    "source_review_conclusion": "Material boundary limitations supported by source inspection; authentic build outcome and exploit witnesses remain unperformed in this review."
+  }
+}

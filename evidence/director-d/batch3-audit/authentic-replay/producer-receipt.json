@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/1stproof/batch-3",
+  "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "problems": 10,
+  "files_verified": 391,
+  "grader_only_files": 381,
+  "checks": [
+    "P1 pin",
+    "P2 digests and sizes",
+    "P3 separation",
+    "P4 format",
+    "P5 no overwrite"
+  ]
+}
