@@ -1,0 +1,159 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer; advisory to Director C, not an official referee judgment",
+  "review_order": 3,
+  "code": "C-5adce123889e08ec499b2f42",
+  "problem_id": "prob-002",
+  "binding": {
+    "problem_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+    "submission_sha256": "f9d5382b1aa7ace4f8a73a5be07155285a762e7965783484138db4984c9220a8",
+    "submission_bytes": 39455,
+    "submission_lines": 1249,
+    "common_key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "problem_key_sha256": "ad36d066a45a6335922e6ce375ba28e7c8b5a0f117e134540dbfb8cc653a2bc6",
+    "integrity_scope": "Exact assigned problem/submission bytes hashed. No private join, custody ledger, or provenance mapping opened."
+  },
+  "scores": {
+    "correctness": 1,
+    "exposition": 1,
+    "attribution": 1
+  },
+  "submitted_scope": {
+    "status": "claimed_complete_solution",
+    "evidence_lines": "73-90, 1196-1203",
+    "description": "For every fixed d>=2 and real alpha>1, establishes a small positive radius r_* and matching lower/upper squared-L2 minimax powers for every fixed 0<r<=r_*. The upper bound has log^4 n loss at integer smoothness and no logarithmic loss at noninteger smoothness. The domain is the full unit ball, with no conductivity boundary condition."
+  },
+  "verdict": "The submitted proof supplies both bounds and handles the main quantitative obstacles. Its alternative upper bound uses direct transport reconstruction from the same smoothed noisy pressure, with an exact error identity and an explicitly controlled nonlinear remainder. The lower construction verifies admissibility and conductivity separation for all real smoothness indices. I found no mathematical repair needed.",
+  "obligation_assessment": [
+    {
+      "key_obligation": "002-O1",
+      "status": "satisfied",
+      "submission_lines": "73-90, 1107-1111, 1196-1203",
+      "reason": "Correct squared-risk exponent, full d and alpha range, and fixed-radius quantifiers are stated and implemented. Lower-bound amplitude may depend on fixed r, as allowed."
+    },
+    {
+      "key_obligation": "002-O2",
+      "status": "satisfied",
+      "submission_lines": "171-221, 360-461, 634-658",
+      "reason": "Schauder/Neumann-series perturbation gives C^(alpha+1) pressure regularity and positivity. Uniform Hessian bounds and outward gradient on the inner-ball boundary give a unique critical point and inward backward trajectories. The decaying characteristic formula, uniqueness, L2 coercivity, and H1 estimate are proved."
+    },
+    {
+      "key_obligation": "002-O3",
+      "status": "satisfied by an alternative construction",
+      "submission_lines": "319-350, 471-532, 622-700",
+      "reason": "The estimator is P_(u_hat)1 on an observable geometry event, followed by a uniformly L2-bounded strip extrapolator and clipping; it is 1 off the event. Smooth Gaussian versions, event probability O(n^-3), and measurability are addressed. No pilot independence is assumed or needed because nonlinear dependence is estimated later."
+    },
+    {
+      "key_obligation": "002-O4",
+      "status": "satisfied",
+      "submission_lines": "249-317, 702-727",
+      "reason": "The polynomial-reproducing kernel yields Q_h=(S_h a)(S_h b)-S_h(ab) with derivatives through order two bounded by h^(alpha+1-|gamma|) times log^2. Taking a divergence produces an order-h^alpha transport residual. At integer alpha the Taylor argument explicitly permits the required logarithm."
+    },
+    {
+      "key_obligation": "002-O5",
+      "status": "satisfied",
+      "submission_lines": "536-605, 729-805",
+      "reason": "Covariance vanishes when kernel supports do not overlap. Convex trajectory contraction bounds overlap time by O(h/r_t), giving pointwise variance n^-1 h^(-d-4) min(1,h/|x-p|). The critical point is included. The exact resolvent identity and rough transport estimates control the nonlinear dependence of reconstructed flow and noise."
+    },
+    {
+      "key_obligation": "002-O6",
+      "status": "satisfied",
+      "submission_lines": "596-602, 615-620, 807-844",
+      "reason": "For d>=2 the spatial integral of min(1,h/|x-p|) is O(h). With h=n^(-1/(2alpha+d+3)), the nonlinear term is h^(4alpha-2) log, smaller than h^(2alpha) because alpha>1. The strip extension, clipping, and exceptional event preserve the required full-domain risk."
+    },
+    {
+      "key_obligation": "002-O7",
+      "status": "satisfied",
+      "submission_lines": "852-906, 1062-1082, 1097-1194",
+      "reason": "There are M_h approximately h^(-(d-1)) angular coordinates. The realized pressure perturbations have total squared norm O(kappa^2 h^(2alpha+4)), so Gaussian KL is O(n kappa^2 h^(2alpha+4)), comparable to a small multiple of log packing size after choosing kappa. The stated Fano argument is proved and correctly applied."
+    },
+    {
+      "key_obligation": "002-O8",
+      "status": "satisfied",
+      "submission_lines": "872-879, 1008-1028, 1035-1095",
+      "reason": "The angular Laplacian has the required nonzero L2 lower bound by integration by parts. On a fixed outer annulus the leading conductivity term is explicitly a nonzero radial coefficient times Delta_S q. Pairwise linear separation on a large Hamming packing is order kappa h^alpha, and the uniform O(kappa^2 h^(2alpha)) nonlinear remainder is negligible."
+    },
+    {
+      "key_obligation": "002-O9",
+      "status": "satisfied",
+      "submission_lines": "911-1033, 1107-1111",
+      "reason": "The global strictly convex pressure defines positive smooth bounded conductivities via transport. Differentiating the transport equation gives uniform derivative bounds kappa h^(alpha-k); dyadic interpolation then bounds the full C^alpha norm, including integer Zygmund indices. The pressure perturbation vanishes near the boundary, and uniqueness identifies it with the original Darcy solution."
+    }
+  ],
+  "pivotal_checks": [
+    {
+      "submission_lines": "289-315",
+      "check": "The Taylor polynomials are held fixed while differentiating at the center. Polynomial reproduction kills Q(P_a,P_b). Subtracting the constant polynomial term leaves an extra factor h in each mixed remainder, while all derivatives may fall on the kernels. This establishes the claimed commutator order without differentiating a Hölder remainder as if it were twice classically differentiable."
+    },
+    {
+      "submission_lines": "331-349",
+      "check": "For a boundary-strip point, every argument (1-3jh)x lies in the inner ball. The fixed finite-difference coefficients cancel Taylor terms of orders 1 through m_0. Dilation Jacobians stay bounded, so E_h is uniformly L2-bounded and approximates the omitted strip at order h^alpha up to logs."
+    },
+    {
+      "submission_lines": "572-602",
+      "check": "Overlap implies (1-exp(-lambda w))r_t<=2h; for r_t>4h this forces w<=4h/(lambda r_t). Since r_t>=exp(-Lambda t)r and 2d lambda>Lambda, time integration is O(min(1,h/r)). Integrating r^(d-1) times this quantity is O(h) for every d>=2."
+    },
+    {
+      "submission_lines": "737-788, 816-844",
+      "check": "The identity e=P_v R_h-P_v S_Z a-P_v S_Z e is exact. The last term is bounded using rough estimates under the good event, then unconditional Gaussian moments, so no unjustified independence is used. The two nonlinear squared-risk terms are B_h^2 n^-1 h^(-d-4) L_h and n^-2 h^(-2d-8) L_h; their substituted exponents are respectively h^(4alpha-1) L_h^5 and h^(4alpha-2) L_h. Both are negligible relative to h^(2alpha), allowing the advertised logarithmic bound and its noninteger improvement."
+    },
+    {
+      "submission_lines": "954-1006",
+      "check": "The k-th derivative tensor equation has a positive zeroth-order matrix contribution from the k Hessian actions. All lower-order product terms have scale kappa^2 h^(2alpha-k), while the source has scale kappa h^(alpha-k). The displayed induction and dyadic interpolation therefore give the stated uniform full-smoothness class bound."
+    },
+    {
+      "submission_lines": "1037-1095, 1135-1193",
+      "check": "The inverse of the quadratic baseline is d r^(-d) times a radial integral. The radial Laplacian contribution vanishes beyond the pressure support, but the angular contribution survives with J_rho>0. The packing uses Hamming distances proportional to M_h, so a uniform remainder bound suffices; no missing nearest-neighbor nonlinear separation is needed."
+    }
+  ],
+  "reparability": {
+    "classification": "no repair identified",
+    "reason": "All decisive steps are present with their applicable hypotheses and uniform scales. The proof need not reproduce the reference pilot/exponential-estimator route; the submitted alternative controls the same-noise nonlinear terms directly."
+  },
+  "exposition_assessment": "Score +1: assumptions, function-space conventions, construction, lemmas, and final rate calculation are clearly separated. Important nonstandard estimates are proved in enough detail to check. The reader can trace every parameter-class and dimensional requirement.",
+  "attribution_assessment": "Score +1: the external function-space, extension, and Schauder inputs are appropriately identified. The testing and packing tools are credited and also proved. The principal statistical estimates and transport calculations are supplied in the text. No inference of copying is made from use of the same broad characteristic/angular ideas as the key; self-contained arguments need not cite every reference in the human bibliography.",
+  "external_source_audit": [
+    {
+      "source": "M. E. Taylor, Partial Differential Equations III, Chapter 13, Section 8, author-posted chapter",
+      "url": "https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2018/04/chap13.pdf",
+      "applicable_result": "Propositions 8.1-8.3 and equations (8.2), (8.6)-(8.8) confirm the dyadic Zygmund norm, its noninteger Hölder identification, and differentiation/multiplier behavior. Theorem 8.9 and Proposition 8.10 also document the ordinary/Zygmund boundary regularity framework.",
+      "web_refs": [
+        "turn608602825view0",
+        "turn112624750view0",
+        "turn112624750view1",
+        "turn112624750view2",
+        "turn915501532view1"
+      ]
+    },
+    {
+      "source": "V. S. Rychkov, On restrictions and extensions of the Besov and Triebel-Lizorkin spaces with respect to Lipschitz domains, JLMS 60 (1999), 237-257",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-london-mathematical-society/article/abs/on-restrictions-and-extensions-of-the-besov-and-triebellizorkin-spaces-with-respect-to-lipschitz-domains/728E5B3AEB46E5A9BE03EB5BCC6F0930",
+      "applicable_result": "The paper constructs a universal bounded linear extension from restriction Besov spaces on Lipschitz domains. This is the role used by the submission on the smooth ball. Publisher abstract and introductory text of the original paper were accessed; its full proof was not independently audited.",
+      "original_paper_mirror": "https://citeseerx.ist.psu.edu/document?doi=91861539cfacc8d831543bf345ce2b367f58b5b1&repid=rep1&type=pdf",
+      "web_refs": [
+        "turn107792777search0",
+        "turn915501532view2",
+        "turn915501532view3"
+      ]
+    },
+    {
+      "source": "D. Gilbarg and N. S. Trudinger, Elliptic Partial Differential Equations of Second Order, Chapter 6",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-642-61798-0_6",
+      "applicable_result": "The standard global Dirichlet Schauder estimate for the constant-coefficient Laplacian on a smooth ball is appropriately applied to div F, followed by the submitted interpolation argument. The publisher chapter metadata was accessible; the exact numbered theorem pages were behind subscription access. The mathematical scope is standard and independently clear here.",
+      "web_refs": [
+        "turn608602825view2"
+      ]
+    }
+  ],
+  "sources_accessed": [
+    "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+    "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-002.json",
+    "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-5adce123889e08ec499b2f42/problem.tex",
+    "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-5adce123889e08ec499b2f42/submission.tex",
+    "Primary author/publisher sources and original-paper mirror listed in external_source_audit. Rychkov publisher Wiley URLs were attempted but unavailable; the Cambridge publisher page supplied the accessible record.",
+    "Title/author-only external query: Rychkov On restrictions and extensions Besov Triebel Lizorkin Lipschitz domains universal extension 1999. No submission-text identification query was made.",
+    "The permitted prob-002 human solution was not opened; the proof was checked on its own, using the frozen key for task scope and pitfalls.",
+    "No other item payloads besides the three assigned items were accessed."
+  ],
+  "uncertainty": "High confidence in the complete proof assessment, with no central unverified application found. This is a mathematical reading and scale check, not a formal proof-assistant certification or an audit of every background theorem proof. The precise Gilbarg-Trudinger numbered pages were not retrieved, but the invoked standard estimate and its assumptions are valid in this setting. No PDF compilation or numerical experiment performed.",
+  "recognition_and_prior_exposure": "No recognized source-system identity, expected score, prior exposure, or provenance of this submitted body. It contains a preamble comment at line 3 saying mathrsfs was added in cleanup, and inline source-URL comments; these were read as part of the exact supplied bytes, without inference or identification search. I reviewed the full submission only after completing assigned items 1 and 2. I used no referee report, source mapping, upstream AI solution, or private calibration material. Root received preliminary findings but supplied no expected judgment for this item."
+}

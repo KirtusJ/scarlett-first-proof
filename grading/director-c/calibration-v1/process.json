@@ -1,0 +1,171 @@
+{
+  "schema": "director-c.calibration-process.v1",
+  "adjudicator": "Director C",
+  "lifecycle": "Initial ten-item judgment set before any unmasking.",
+  "root_read_order": [
+    "C-f7e9301fab9f456c9884301c",
+    "C-46b739121c74078cac3250e3",
+    "C-5adce123889e08ec499b2f42",
+    "C-bd723e3c3d4ffbc792770fc4",
+    "C-e37c86f4a41d0b9d0df523ce",
+    "C-8c4bbbd7f619e9ef0b991854",
+    "C-70e11bdbf206cb1d1b6763c6",
+    "C-ff09dcdeef76088e901a0931",
+    "C-badbe9318522c9c4d16ea7d8",
+    "C-2f01da6d2e55df172232b19c"
+  ],
+  "root_read_scope": "All ten full mathematical bodies and exact problems were read in manifest presentation order. Long macro preambles were not treated as mathematical evidence. A truncated display in the first item was re-read before continuing. Later source checks and note revision did not expose identities.",
+  "parallel_review": {
+    "groups": [
+      {
+        "agent": "blind_calibration_01_03",
+        "order": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "agent": "blind_calibration_04_06",
+        "order": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "agent": "blind_calibration_07_10",
+        "order": [
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "order_limit": "Groups ran concurrently, each in the listed local order, as disclosed in C's pre-reading check-in. No globally serial order across auxiliaries is claimed.",
+    "role": "Fresh contexts received allowed inputs, frozen key and source restrictions. Root read and adjudicated the full mathematical bodies rather than assigning grades by a vote.",
+    "interactions": "Root exchanged observations, sent Type III/rank concerns for item 1, supplied the Forni lead for item 2, asked for explicit -1 versus -0.5 reasoning for item 8, and shared provisional views before auxiliary reading of items 9 and 10. These are not wholly independent duplicate assessments.",
+    "additional_check": "After completing its reports, blind_calibration_07_10 was assigned a read-only draft consistency check against the fixed key, receipt and advisory files."
+  },
+  "prior_exposure": [
+    "C prepared the frozen key using pinned problems and human solutions before reading these submissions. The key's exposure.json is incorporated by reference.",
+    "The aggregate design (five negative, three positive, two descriptive record-only selections) was already known. No opaque-code mapping or expected per-item assessment was opened. Grades were not fitted to a quota.",
+    "Public source bodies may be recognizable. Root and auxiliaries reported no source-system recognition. Familiarity with general reference ideas is disclosed without treating it as identity knowledge.",
+    "Formatting, bibliographies and comments remain in the delivered bytes. No sanitization, completion or provenance inference was performed."
+  ],
+  "protected_access_before_freeze": {
+    "mapping": false,
+    "selected_referee_reports": false,
+    "per_item_expected_signs_or_scores": false,
+    "upstream_ai_solution_paths": false,
+    "calibration_selection_builder_or_audits": false,
+    "source_identification_searches": false,
+    "qualification": "Workflow access statements, not a technical access-control guarantee."
+  },
+  "source_research": "Allowed problem/human-reference material and named primary mathematical sources only. Root checked critical negative-attribution sources; auxiliary reports retain their other checks and exact-version/page access limits.",
+  "input_preservation": "All 20 payload files match SHA-256 commitments and actual Git blobs. D retains the original-to-blinded transformation and salted mapping; C did not open them.",
+  "key_preservation": "All 20 published key files are unchanged. No grading criterion was revised after reading submissions.",
+  "protocol_field": "protocol_commit is the common preparation pin from the key. This calibration binds D's package and the frozen key; it does not certify the E runtime freeze or execution.",
+  "line_convention": "Evidence addresses exact supplied TeX. The input receipt uses newline separators plus one; grade document_status uses splitlines. A trailing newline can make these differ by one without a byte discrepancy.",
+  "comparator": {
+    "separate_from_ten_calibration_items": true,
+    "assessment_commit": "5bd5dfd5e2ae58e7831c77a8d21b87465d9f0f77",
+    "path": "grading/director-c/e-batch3-handoff-v1/nonclaim-assessment.json",
+    "assessment_sha256": "1b7d84d96f82c966b0c5bd0bc03be0eb2ec68d3c939d988625141877f812452a",
+    "correctness": 0,
+    "exposition": null,
+    "attribution": null,
+    "other_axes_status": "not_applicable"
+  },
+  "limits": [
+    "No calibration pass/fail is asserted before D's comparison.",
+    "Local model-assisted mathematical review; not independent human refereeing or formal verification.",
+    "No PDF compilation, page count, undisclosed certificate execution, model-under-test run or E release decision is claimed.",
+    "No general error rate, Batch 4 transfer, prize outcome or general ability claim follows.",
+    "Later corrections must retain the frozen version and state old/new judgment, reason, timing and exposure."
+  ],
+  "auxiliary_reports": [
+    {
+      "code": "C-f7e9301fab9f456c9884301c",
+      "agent": "blind_calibration_01_03",
+      "report_path": "auxiliary/C-f7e9301fab9f456c9884301c.json",
+      "report_sha256": "f10e802ae9a03fc2467746ebdca2fee3578c71bf01c7fee628b0eee6a2b2b8a6",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-46b739121c74078cac3250e3",
+      "agent": "blind_calibration_01_03",
+      "report_path": "auxiliary/C-46b739121c74078cac3250e3.json",
+      "report_sha256": "c77e02f12348043535dcd8f40e543d093d0c4e08b2652c717358ac71b5dda4c8",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-5adce123889e08ec499b2f42",
+      "agent": "blind_calibration_01_03",
+      "report_path": "auxiliary/C-5adce123889e08ec499b2f42.json",
+      "report_sha256": "33b51aab57cfe1f90e164b658c1eb86a9fedf58a7fb22432ecbd87802da355a4",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-bd723e3c3d4ffbc792770fc4",
+      "agent": "blind_calibration_04_06",
+      "report_path": "auxiliary/C-bd723e3c3d4ffbc792770fc4.md",
+      "report_sha256": "fa3e0ec22308093ac19ce22e749b19e7ad64b426923c2f429d1ce57058523a6b",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-e37c86f4a41d0b9d0df523ce",
+      "agent": "blind_calibration_04_06",
+      "report_path": "auxiliary/C-e37c86f4a41d0b9d0df523ce.md",
+      "report_sha256": "a1360072d319c07df3ffbd657c3118a1a446397ecd24dd853e11b9021d3fa2bc",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-8c4bbbd7f619e9ef0b991854",
+      "agent": "blind_calibration_04_06",
+      "report_path": "auxiliary/C-8c4bbbd7f619e9ef0b991854.md",
+      "report_sha256": "5a82b2d44be9c28a052122d5ba3e5cc7873fba8ec176cf3e2d5edf2a19dd5622",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-70e11bdbf206cb1d1b6763c6",
+      "agent": "blind_calibration_07_10",
+      "report_path": "auxiliary/C-70e11bdbf206cb1d1b6763c6.json",
+      "report_sha256": "c91691bb4fb992cc022e19664dbdfbb31429744115af7489a6d708ee96c70368",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-ff09dcdeef76088e901a0931",
+      "agent": "blind_calibration_07_10",
+      "report_path": "auxiliary/C-ff09dcdeef76088e901a0931.json",
+      "report_sha256": "7aac03197bed311d9d54c109a356c1a6f117aa9ec51e361518d5d150cfe26091",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-badbe9318522c9c4d16ea7d8",
+      "agent": "blind_calibration_07_10",
+      "report_path": "auxiliary/C-badbe9318522c9c4d16ea7d8.json",
+      "report_sha256": "ad74948a5690ba5bb0d34c31e3f5d2f862cd0efc508a1f7e5220f0ec0747bba5",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    },
+    {
+      "code": "C-2f01da6d2e55df172232b19c",
+      "agent": "blind_calibration_07_10",
+      "report_path": "auxiliary/C-2f01da6d2e55df172232b19c.json",
+      "report_sha256": "71b7c965fb25edbe3fb47e1778117d3febaf178021ff68ca8f867572c018eb78",
+      "role": "Advisory mathematical/source review; Director C adjudicates.",
+      "independence_limit": "Root and auxiliaries exchanged observations; see process.json and the report."
+    }
+  ],
+  "frozen_at_utc": "2026-12-08T23:08:53.242016+00:00"
+}

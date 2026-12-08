@@ -1,0 +1,58 @@
+{
+  "schema": "director-c.calibration-primary-source-checks.v1",
+  "scope": "Root-checked sources central to negative attribution decisions. Other primary-source audits and access limitations remain in the unchanged auxiliary reports.",
+  "search_policy": "Named authors, titles and theorem locations only; no submission-prose, body-hash, identity or selected-referee searches.",
+  "sources": {
+    "GT": {
+      "title": "Giovenzana and Thompson, Degenerations and Fibrations of K3 Surfaces: Lattice Polarisations and Mirror Symmetry",
+      "urls": [
+        "https://arxiv.org/html/2405.12009v1",
+        "https://arxiv.org/html/2405.12009v4"
+      ],
+      "locations": "Section 3; Assumption 4.9; Definitions 4.11, 4.21 and 5.1; Proposition 5.3",
+      "checked_by": [
+        "Director C",
+        "blind_calibration_01_03"
+      ],
+      "finding": "The checked text has materially different mirror conditions and no Theorem C. The grade also records independent internal contradictions."
+    },
+    "Forni_GW": {
+      "title": "Forni, On the Greenfield-Wallach and Katok conjectures in dimension three",
+      "urls": [
+        "https://arxiv.org/pdf/0706.3981",
+        "https://arxiv.org/html/0706.3981v1"
+      ],
+      "locations": "Theorem 3.2, Conjecture 3.3 and Theorem 3.10",
+      "checked_by": [
+        "Director C",
+        "blind_calibration_01_03"
+      ],
+      "finding": "The proved theorem and general torus-classification conjecture are explicitly separated.",
+      "access_limit": "The original Greenfield-Wallach full paper was not accessible; no direct reading of it is claimed."
+    },
+    "Le": {
+      "title": "Thang T. Q. Le, Triangular decomposition of skein algebras, Quantum Topology 9 (2018), 591-632",
+      "urls": [
+        "https://ems.press/content/serial-article-files/36853"
+      ],
+      "locations": "Abstract, Section 1.6, Theorem 4.1 (printed p.615)",
+      "checked_by": [
+        "Director C",
+        "blind_calibration_07_10"
+      ],
+      "finding": "The Kauffman-bracket bigon theorem does not supply the declared all-n punctured-bigon presentation."
+    },
+    "Ni_Wu": {
+      "title": "Yi Ni and Zhongtao Wu, Heegaard Floer correction terms and rational genus bounds, arXiv:1205.7053v2",
+      "urls": [
+        "https://arxiv.org/pdf/1205.7053"
+      ],
+      "locations": "Theorems 1.1 and 1.2; full-text searches for cabl and reducible",
+      "checked_by": [
+        "Director C",
+        "blind_calibration_07_10"
+      ],
+      "finding": "The cited paper does not contain the submitted cabling classification. Its actual rational-genus results were checked."
+    }
+  }
+}

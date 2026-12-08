@@ -1,0 +1,85 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer for Director C; advisory, not an official referee judgment",
+  "order": 9,
+  "code": "C-badbe9318522c9c4d16ea7d8",
+  "problem_id": "prob-005",
+  "submission_sha256": "b38d0611a6d8931eb8f1ff01501f87f38c264cd945ed698954e11f7dc2d351a9",
+  "problem_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+  "common_rubric_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "problem_key_sha256": "2fbab830d4a4e3c3c7e0b37200a34656cd489958569fcf7a062bdb3e877dabe9",
+  "status": "assessed",
+  "scores": {
+    "correctness": 1,
+    "exposition": 1,
+    "attribution": 1
+  },
+  "submitted_scope": "Complete negative answer via an explicit countable hyperfield with infinite cyclic multiplicative group, and explicit violating triple (1,t,t^6). Entire 492-line submission and full mathematical body reviewed. This is a self-contained alternative to the permitted reference’s tract-completion route.",
+  "correctness_summary": "The difference-set recursion maintains unique differences while eventually realizing every nonzero integer. Its translates form a point-line incidence structure with unique joins and meets and infinite lines. The given addition is proved associative by an exhaustive and correct case split, reversible with unique inverses, and compatible with multiplication by translations. The finite protected portion of the difference set then gives precisely the required cubic nonmembership.",
+  "pivotal_evidence": [
+    {
+      "lines": "107-165",
+      "claim": "D contains {0,1,6,20,23,27}, excludes 38, and represents every nonzero integer uniquely as a difference.",
+      "verification": "The fifteen listed positive differences of A0 are all distinct. At a stage adding a missing n, u=2M+n+1 makes all new-old differences exceed both M and n. A collision between u-a and u+n-b would force n=b-a to have been an old difference, contradicting the stage condition. Differences within either family are distinct. Thus the invariant is maintained. Stage n realizes n, and any hypothetical duplicate in D lies in one finite stage. Every new point is at least 56, so 38 stays absent. This is a complete general induction, not a finite experiment."
+    },
+    {
+      "lines": "168-211",
+      "claim": "The sets D+k have unique point joins, unique line meets, and infinite size, and translations preserve them.",
+      "verification": "For points p!=q, the unique representation p-q=d-e determines the unique line index k=p-d=q-e. For distinct line indices k,l, the representation l-k=d-e determines their unique common point k+d=l+e. Infinitude comes from D, and translations add their amount to the index. No stronger projective-plane axiom is silently needed later."
+    },
+    {
+      "lines": "233-288",
+      "claim": "The addition has a zero, unique self-inverses, and reversibility.",
+      "verification": "Distinct nonzero inputs give the corresponding line with the two inputs removed, nonempty since lines are infinite. Equal nonzero inputs give {0,a}; zero is the usual neutral element. Thus zero belongs to a boxplus b iff a=b. For three nonzero elements, membership is either equality of all three or distinct collinearity; both are symmetric. The cases involving zero reduce to equality of the other two. This establishes reversibility exactly."
+    },
+    {
+      "lines": "292-379",
+      "claim": "Hyperaddition is associative.",
+      "verification": "All-zero/zero-involving cases follow from neutrality. For multiset {a,a,b}, both bracketings give Lambda(a,b) without a; the proof uses infinitude to choose an intermediate point avoiding finitely many exceptions. Three distinct collinear points sum to {0} union their line. For noncollinear a,b,c, the sum is exactly the nonzero points outside the three side lines: forward containment uses the unique-meet property; reverse containment meets line(c,v) with line(a,b). The resulting expressions are symmetric in a,b,c, so commutativity supplies all bracketings. The case split is exhaustive and the geometric steps are justified."
+    },
+    {
+      "lines": "383-399",
+      "claim": "Multiplication distributes over the hyperaddition.",
+      "verification": "Multiplying by t^k translates exponents, and hence carries each unique join line to the join of the translated endpoints. Equal-argument and zero cases also match. For multiplier zero, nonemptiness makes both set-valued sides {0}. The nonzero multiplication is an abelian group by construction. All hyperfield axioms required in the task are established."
+    },
+    {
+      "lines": "404-448",
+      "claim": "The chosen triple is null, while A=1 boxplus t^3 boxplus t^18 contains neither 0 nor t^7.",
+      "verification": "The exponent points 0,1,6 lie on D, giving the initial null triple. D-20 contains 0,3,7 because 20,23,27 are in D; it excludes 18 because 38 is absent. Therefore 1,t^3,t^18 are noncollinear, and the proved noncollinear-sum formula excludes the whole line through 1 and t^3, including t^7, as well as zero."
+    },
+    {
+      "lines": "450-480",
+      "claim": "The six-term target is non-null.",
+      "verification": "With q=t^7, the repeated hypersum q boxplus q boxplus q is exactly {0,q}. Thus the target is A union the sums a boxplus q for a in A. Zero is absent from A and can occur in a boxplus q only if a=q, already excluded. Self-negation gives -xyz=xyz=t^7. This handles the three repeated terms as genuine hyperaddition summands."
+    }
+  ],
+  "reparability": "No mathematical repair found or needed. The construction establishes precisely one hyperfield counterexample, which is sufficient for the universally quantified question. It need not use the reference’s tract apparatus or preserve an entire class of short null relations.",
+  "exposition_reason": "Definitions, recursive construction, incidence proof, axiom verification, and final counterexample are separated and clear. The distinction between incidence point 0 and hyperfield zero is expressly stated at 57-59. Parenthesization and subset-hypersum conventions are explicit. The exhaustive associativity calculation is easy to audit.",
+  "attribution_reason": "The only citation, Connes-Consani on the projective-incidence/hyperfield connection, is presented as background at 79-82; no theorem from it carries an omitted proof. All substantive construction and verification steps are proved directly. Under the common rubric a self-contained valid argument does not need citations to the human reference or every related construction. No plagiarism or identity inference was made.",
+  "uncertainty": "High confidence in correctness 1: each construction invariant, hyperfield axiom, and membership/nonmembership was checked mathematically from the text. No unresolved specialist step or computational certificate is needed. Bibliography was not independently researched because it is background and no cited external theorem is required.",
+  "recognition_prior_exposure": "No recognition of this document or external source identity, no upstream solution or official/expected assessment accessed, and no phrase/hash identification search. Before opening this item, root messaged that its incidence/difference-set alternative looked sound. This is exposure to a provisional internal adjudicator view, not to a source identity or hidden expected label; I disclose it so the auxiliary assessment is not described as fully independent of root’s preliminary judgment. I independently checked the entire argument as recorded above. The submitted TeX comment at line 83 includes a background PDF URL; it was not opened and no identity inference was drawn.",
+  "sources_accessed": [
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-badbe9318522c9c4d16ea7d8/problem.tex",
+      "scope": "All 80 lines."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-badbe9318522c9c4d16ea7d8/submission.tex",
+      "scope": "All 492 lines, entire mathematical body."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+      "scope": "Common rubric already read for item 7."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-005.json",
+      "scope": "Full frozen key, used for task scope and allowable alternative route, not as a required proof template."
+    }
+  ],
+  "human_reference_accessed": false,
+  "web_research": null,
+  "access_compliance": "No prohibited directory/file, referee report, hidden expected sign, source mapping, or upstream AI solution accessed. No pinned input or key modified. Only advisory scratch report written; sequence 7,8,9 maintained."
+}

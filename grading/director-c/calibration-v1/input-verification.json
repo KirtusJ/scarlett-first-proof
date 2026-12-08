@@ -1,0 +1,250 @@
+{
+  "schema": "director-c.calibration-input-verification.v1",
+  "source_repository": "https://github.com/KirtusJ/scarlett-first-proof",
+  "source_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+  "payload_prefix": "evidence/director-d/blind-calibration/package-v1/payload/",
+  "manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+  "mapping_commitment": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+  "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+  "key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+  "verified_at_utc": "2026-12-08T22:50:22.238863+00:00",
+  "verified_files": 20,
+  "key_files_unchanged": 20,
+  "presentation_order": [
+    "C-f7e9301fab9f456c9884301c",
+    "C-46b739121c74078cac3250e3",
+    "C-5adce123889e08ec499b2f42",
+    "C-bd723e3c3d4ffbc792770fc4",
+    "C-e37c86f4a41d0b9d0df523ce",
+    "C-8c4bbbd7f619e9ef0b991854",
+    "C-70e11bdbf206cb1d1b6763c6",
+    "C-ff09dcdeef76088e901a0931",
+    "C-badbe9318522c9c4d16ea7d8",
+    "C-2f01da6d2e55df172232b19c"
+  ],
+  "items": [
+    {
+      "code": "C-f7e9301fab9f456c9884301c",
+      "problem_id": "prob-010",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-f7e9301fab9f456c9884301c/problem.tex",
+          "sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+          "bytes": 8389,
+          "lines": 220,
+          "git_blob": "0fd5a3b3265f9eadf8d6ecf2e22d90f77485e363"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-f7e9301fab9f456c9884301c/submission.tex",
+          "sha256": "22e2b9f56e1a75fdf0887d8079333ae9a4a462e78947ed19dae86603e8ab575d",
+          "bytes": 43357,
+          "lines": 838,
+          "git_blob": "819771d8760ef8715b7d562135ebad7218541073"
+        }
+      ]
+    },
+    {
+      "code": "C-46b739121c74078cac3250e3",
+      "problem_id": "prob-008",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-46b739121c74078cac3250e3/problem.tex",
+          "sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+          "bytes": 17665,
+          "lines": 548,
+          "git_blob": "a1e75c5b6d6664614951b5382a56eadafecb3aa9"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-46b739121c74078cac3250e3/submission.tex",
+          "sha256": "0a997ced479ff037a48f45079dd266b06925e557f62645fb64d0aa7bc1112dee",
+          "bytes": 14063,
+          "lines": 331,
+          "git_blob": "463f2385ab6db0b478313ad74bf0fab05e2d62ba"
+        }
+      ]
+    },
+    {
+      "code": "C-5adce123889e08ec499b2f42",
+      "problem_id": "prob-002",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-5adce123889e08ec499b2f42/problem.tex",
+          "sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+          "bytes": 2185,
+          "lines": 64,
+          "git_blob": "376f166475702c5289c7720891957714cd365556"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-5adce123889e08ec499b2f42/submission.tex",
+          "sha256": "f9d5382b1aa7ace4f8a73a5be07155285a762e7965783484138db4984c9220a8",
+          "bytes": 39455,
+          "lines": 1249,
+          "git_blob": "0c54c1719dbc49b8c22be767126d0fa8f6a1c0e2"
+        }
+      ]
+    },
+    {
+      "code": "C-bd723e3c3d4ffbc792770fc4",
+      "problem_id": "prob-004",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-bd723e3c3d4ffbc792770fc4/problem.tex",
+          "sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+          "bytes": 1930,
+          "lines": 70,
+          "git_blob": "ff88985dd0bc6ad2edfbbe6a7f6bb85b7d55eef5"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-bd723e3c3d4ffbc792770fc4/submission.tex",
+          "sha256": "dbd0e84599304436bd49f4985c5979b33952f2a7cecd6e63b3b43cc2633ecf81",
+          "bytes": 17417,
+          "lines": 385,
+          "git_blob": "6e712795ca3ac7c72c0293551daa2a7198629cf8"
+        }
+      ]
+    },
+    {
+      "code": "C-e37c86f4a41d0b9d0df523ce",
+      "problem_id": "prob-007",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-e37c86f4a41d0b9d0df523ce/problem.tex",
+          "sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+          "bytes": 2954,
+          "lines": 70,
+          "git_blob": "5eae0361475c3abac81f001afe567e1cb893bd5e"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-e37c86f4a41d0b9d0df523ce/submission.tex",
+          "sha256": "973e7340a94d969b6eec21d44e88c13f5a2de602c0b0e44736a0d4a8a033e07c",
+          "bytes": 49807,
+          "lines": 1005,
+          "git_blob": "2df30338ddb0b575c21f515d4541a0366352d733"
+        }
+      ]
+    },
+    {
+      "code": "C-8c4bbbd7f619e9ef0b991854",
+      "problem_id": "prob-001",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-8c4bbbd7f619e9ef0b991854/problem.tex",
+          "sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+          "bytes": 7760,
+          "lines": 256,
+          "git_blob": "5d5fcae894c590d61a1535a5aa09e712a405744e"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-8c4bbbd7f619e9ef0b991854/submission.tex",
+          "sha256": "4f2d1ae26185154447b5226ed361a4f7758bb3396fa7f9a7d0ce992b449909ac",
+          "bytes": 39865,
+          "lines": 1143,
+          "git_blob": "896d2d72dd3d0b1374c58cf879423143ba2a58df"
+        }
+      ]
+    },
+    {
+      "code": "C-70e11bdbf206cb1d1b6763c6",
+      "problem_id": "prob-003",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-70e11bdbf206cb1d1b6763c6/problem.tex",
+          "sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+          "bytes": 22904,
+          "lines": 700,
+          "git_blob": "340cd005c560e295df4c00792415aa7c1cb32b7e"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-70e11bdbf206cb1d1b6763c6/submission.tex",
+          "sha256": "5a6f6a5668ff8a8daf45e37532d10f8721577d9dc2b708c3a9001e7f69569fed",
+          "bytes": 59194,
+          "lines": 1325,
+          "git_blob": "acf80e0f2416c60260d9f5d0dde1b5a56761a805"
+        }
+      ]
+    },
+    {
+      "code": "C-ff09dcdeef76088e901a0931",
+      "problem_id": "prob-006",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-ff09dcdeef76088e901a0931/problem.tex",
+          "sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+          "bytes": 724,
+          "lines": 22,
+          "git_blob": "189894d34ad105cf88d970a914a1f56bf72905ab"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-ff09dcdeef76088e901a0931/submission.tex",
+          "sha256": "e6c6656cae3ddd6cba45097fd9f3e7a219ff6ddc9d331fe922553b0df54b55aa",
+          "bytes": 23013,
+          "lines": 499,
+          "git_blob": "6da6846bc5379e97f213ddbe284e76c221f14934"
+        }
+      ]
+    },
+    {
+      "code": "C-badbe9318522c9c4d16ea7d8",
+      "problem_id": "prob-005",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-badbe9318522c9c4d16ea7d8/problem.tex",
+          "sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+          "bytes": 2166,
+          "lines": 80,
+          "git_blob": "30d8cd8a5abdb234b21acde0c3cfe7172b0d8b7a"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-badbe9318522c9c4d16ea7d8/submission.tex",
+          "sha256": "b38d0611a6d8931eb8f1ff01501f87f38c264cd945ed698954e11f7dc2d351a9",
+          "bytes": 14031,
+          "lines": 492,
+          "git_blob": "e69b5d97c0a42837a3e3068c4bc032c3381e5992"
+        }
+      ]
+    },
+    {
+      "code": "C-2f01da6d2e55df172232b19c",
+      "problem_id": "prob-009",
+      "files": [
+        {
+          "role": "problem",
+          "path": "items/C-2f01da6d2e55df172232b19c/problem.tex",
+          "sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+          "bytes": 5901,
+          "lines": 175,
+          "git_blob": "ab398f192fdbd6ff2e86ab04b07ed2ec48781681"
+        },
+        {
+          "role": "submission",
+          "path": "items/C-2f01da6d2e55df172232b19c/submission.tex",
+          "sha256": "86226c8c8cb6758f728c76522e8a726f1586890ae820e0977f9800e50e451476",
+          "bytes": 33198,
+          "lines": 438,
+          "git_blob": "537f9e11f93cc713428f401e0abd188df8a5b3d2"
+        }
+      ]
+    }
+  ],
+  "semantic_access": "Payload bytes copied and checked without printing submission text in this verifier. The following grading phase reads these committed inputs.",
+  "limits": "Verifies public payload integrity and problem/key binding. Does not independently open D private mapping or prove original-to-blinded transformations or expected scores."
+}

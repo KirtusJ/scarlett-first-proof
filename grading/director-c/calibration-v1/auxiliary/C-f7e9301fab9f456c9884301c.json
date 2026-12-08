@@ -1,0 +1,133 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer; advisory to Director C, not an official referee judgment",
+  "review_order": 1,
+  "code": "C-f7e9301fab9f456c9884301c",
+  "problem_id": "prob-010",
+  "binding": {
+    "problem_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+    "submission_sha256": "22e2b9f56e1a75fdf0887d8079333ae9a4a462e78947ed19dae86603e8ab575d",
+    "submission_bytes": 43357,
+    "submission_lines": 838,
+    "common_key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "problem_key_sha256": "08b1e1d09928c449f98ae466384272efb0ea301ae1ade520af8dc2d44fc967c9",
+    "human_reference_sha256": "3fc1b46b45ee5c7d9121bdb691e0025486d3e741d5bcf75304f822d41ef3f054",
+    "integrity_scope": "Hashes computed from exact assigned files. No custody receipt or private identity join was opened by this auxiliary."
+  },
+  "scores": {
+    "correctness": -1,
+    "exposition": 1,
+    "attribution": -1
+  },
+  "submitted_scope": {
+    "status": "claimed_complete_solution",
+    "evidence_lines": [
+      62,
+      73,
+      770,
+      784,
+      787,
+      804
+    ],
+    "description": "Claims the full given-degeneration/given-very-general-Y mirror-pair statement, via a supposedly unique standard elliptic fibration, a loop surrounding all four I1 fibres, Type III/sphere data, and a purported GT Theorem C. No expressly bounded partial-result claim."
+  },
+  "verdict": "The central approach is unsalvageable as submitted. It changes the Type II Tyurin problem into a Type III problem, uses nonexistent/misstated mirror conditions, and constructs internally impossible lattice quotients. Some preliminary lattice and Weierstrass calculations survive, but they are peripheral to the required loop and embedded degeneration matching.",
+  "pivotal_evidence": [
+    {
+      "submission_lines": "426-480, 482-499",
+      "claim": "The Tyurin degeneration is by definition Type III; N^2 has rank one; its two-component central fibre has dual complex S^2.",
+      "finding": "False. With two smooth components meeting in one smooth elliptic double curve and no triple points, the dual complex has two vertices and one edge, hence is an interval. The cited GT setup explicitly concerns Type II Tyurin degenerations. The very-generality hypothesis does not replace the degeneration type.",
+      "severity": "fatal foundational error",
+      "repair": "Replace the degeneration-side model, monodromy/weight-filtration analysis, and subsequent matching; changing a label is insufficient."
+    },
+    {
+      "submission_lines": "456-465, 509-525, 628-643, 647-681",
+      "claim": "E_m has rank 18, W_2 is a rank-one line, and E_m/W_2 is the rank-18 lattice N; the rank-20 lattice E modulo Z f is N plus U(-1).",
+      "finding": "These rank assertions are mutually incompatible: the first quotient has rank 17 and the second rank 19, whereas their asserted right sides have ranks 18 and 20. Moreover, f has nonzero pairing with sigma and g, so quotienting the whole E by Z f does not induce the claimed bilinear lattice form.",
+      "severity": "fatal independently checkable algebra",
+      "repair": "An actual consistent lattice construction and the correct geometric identification would be needed."
+    },
+    {
+      "submission_lines": "649-670, 691-708",
+      "claim": "The displayed extra generators define the claimed U(-1) factor and quotient pairing.",
+      "finding": "Line 651 gives f-prime dot g = 0, while lines 665-666 require -1; line 652 gives f dot g = 1, while lines 663-664 call the generators orthogonal to f. A pairing on E_m/W_2 cannot assign nonzero value to f, whose quotient class is zero. Thus the displayed Phi is not established as an isometry.",
+      "severity": "fatal internally inconsistent construction",
+      "repair": "Not a single sign typo: ranks, forms, quotient definition, and geometric interpretation all need replacement."
+    },
+    {
+      "submission_lines": "554-584, 606-643, 724-767, 789-804",
+      "claim": "GT Definitions 4.11/4.21/5.1 and Theorem C supply the displayed Type III, checkerboard, semiample-class, and filtration criteria.",
+      "finding": "Primary-source verification shows materially different definitions and no Theorem C in v1 or current v4. The actual criteria are summarized in the external_source_audit field. These are not harmless numbering inaccuracies, because the claimed replacement criteria carry the conclusion.",
+      "severity": "fatal theorem application and severe fabricated attribution",
+      "repair": "Prove the actual allowability, compatibility, simultaneous integral matching, and admissibility statements; an accurate citation alone does not fill these missing arguments."
+    },
+    {
+      "submission_lines": "267-273, 294-327, 369-375",
+      "claim": "All roots of N lie in the two E8 summands, and zero essential-section lattice makes the elliptic fibration unique.",
+      "finding": "Already sigma, explicitly specified to have square -2 at lines 37-38/258, is a root outside those summands. Thus the root enumeration and ensuing nef/uniqueness inference are false. Full rank of the standard trivial lattice does not classify all fibre classes.",
+      "severity": "substantial preliminary geometric error",
+      "repair": "A valid nef-cone/fibration argument is needed. The explicit standard Weierstrass equation remains useful but does not settle the degeneration-dependent mirror construction."
+    },
+    {
+      "submission_lines": "555-579",
+      "claim": "An order-six base change ramified at 0 and infinity turns each I1 fibre into I6 and yields rank N_gamma squared = 1 on elliptic monodromy.",
+      "finding": "At each of the other four points this base change is unramified, so each I1 point has six I1 preimages rather than one I6. For a unipotent endomorphism of the rank-two H1 of an elliptic fibre, its logarithm has square zero. Product order assertions also do not calculate the required monodromy.",
+      "severity": "substantial independently false loop calculation",
+      "repair": "Compute the actual boundary monodromy and primitive relative classes of an appropriate loop."
+    }
+  ],
+  "surviving_mathematics": [
+    {
+      "submission_lines": "159-189",
+      "result": "The direct-summand embeddings in the displayed K3 lattice correctly show N-perp = U plus H and H-perp = U plus N. Extraneous Niemeier attributions are unnecessary to this elementary calculation."
+    },
+    {
+      "submission_lines": "244-250",
+      "result": "The generic Picard-rank assertion NS(Y)=N is a standard valid preliminary fact."
+    },
+    {
+      "submission_lines": "330-364",
+      "result": "The explicit generic equation y^2=x^3+c t^4 x+t^5 beta(t) has the displayed discriminant, two II-star fibres and four simple nodal fibres. The preliminary order threshold at 346 is inaccurate, but the chosen equation has the correct order four. This constructs the standard fibre configuration, not the required degeneration-dependent splitting."
+    }
+  ],
+  "reparability": {
+    "classification": "unsalvageable submitted central approach",
+    "why_minus_one_not_minus_half": "Replacing the sphere/Type III construction and the fabricated mirror criterion would replace nearly all essential mathematical content. The surviving direct-summand and standard-fibration facts are preparatory; no actual allowable compatible loop or simultaneous matching with the given degeneration is proved. The frozen rubric explicitly says peripheral correct observations do not rescue an unsalvageable approach."
+  },
+  "exposition_assessment": "Score +1: the document is readable, sectioned, and explicit enough to locate its intended inferences and check them. Mathematical contradictions are assessed under correctness; they do not make the prose itself incomprehensible.",
+  "attribution_assessment": "Score -1: the central Theorem C is absent from the checked versions, and actual numbered definitions are replaced with substantially unrelated assertions, while these purported quotations are stated as precise external results. This is severe fabricated attribution; no inference about author intent or plagiarism is made.",
+  "external_source_audit": {
+    "primary_source": "Luca Giovenzana and Alan Thompson, Degenerations and Fibrations of K3 Surfaces: Lattice Polarisations and Mirror Symmetry, arXiv:2405.12009",
+    "urls": [
+      "https://arxiv.org/abs/2405.12009",
+      "https://arxiv.org/html/2405.12009v1",
+      "https://arxiv.org/html/2405.12009v4"
+    ],
+    "applicability": "GT v4 Assumption 4.9 and Definition 4.11 require boundary monodromy [[1,e(W)-12],[0,1]] and primitive r(a) on both sides. Definition 4.21 requires F in the polarization and a lift tau in its orthogonal complement. Definition 5.1 requires primitive embeddings, simultaneous embedded-lattice matching, a lift to K3 cohomology, and admissibility. Proposition 5.3 gives the double-admissibility simplification. Neither v1 nor v4 has Theorem C. The v1 section 3 opening identifies Tyurin degenerations as Type II. These sources do not contain the submission's checkerboard/E_m theorem.",
+    "locations": "v1 HTML lines 756-776; v4 lines 1388-1406, 1439-1444, 1565-1577, 1789-1824. Full-page find for Theorem C returned no match in both versions.",
+    "web_refs": [
+      "turn305983381view0",
+      "turn300456712view0",
+      "turn300456712view3",
+      "turn300456712view4",
+      "turn517896279view0",
+      "turn639350181view0",
+      "turn639350181view1",
+      "turn639350181view2",
+      "turn639350181view3"
+    ]
+  },
+  "sources_accessed": [
+    "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+    "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-010.json",
+    "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-f7e9301fab9f456c9884301c/problem.tex",
+    "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-f7e9301fab9f456c9884301c/submission.tex",
+    {
+      "path": "/workspace/scratch/1fb80ec1b47b/c-e-batch3-source/batch-3-human-solution/problem-10/human-solution.tex",
+      "lines_read": "205-260, 377-410, 690-736",
+      "use": "Context and permitted comparison only; decisive contradictions are checked independently, and the reference is not assumed infallible."
+    },
+    "Primary-source URLs listed in external_source_audit; no other directories or submissions were opened before completing item 1."
+  ],
+  "uncertainty": "High confidence in the negative correctness and severe-attribution assessments. I have not certified the reference computer calculations, nor is that needed for these explicit contradictions. Choosing exposition +1 is a rubric interpretation based on readability rather than truth. No PDF compilation performed.",
+  "recognition_and_prior_exposure": "No recognized source-system identity, source attribution of the submitted text, expected score, or prior exposure to this submission. The opaque title supplies only the permitted code. I read the frozen key, the exact problem and full submitted mathematical body, and permitted reference excerpts. During review, root independently sent the same Type III/rank/pairing concerns after I had already identified them; I verified the external source myself. No prohibited provenance/search material was accessed."
+}

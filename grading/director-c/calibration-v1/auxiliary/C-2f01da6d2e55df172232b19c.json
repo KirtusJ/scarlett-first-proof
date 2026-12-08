@@ -1,0 +1,142 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer for Director C; advisory, not an official referee judgment",
+  "order": 10,
+  "code": "C-2f01da6d2e55df172232b19c",
+  "problem_id": "prob-009",
+  "submission_sha256": "86226c8c8cb6758f728c76522e8a726f1586890ae820e0977f9800e50e451476",
+  "problem_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+  "common_rubric_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "problem_key_sha256": "120d9210297e746f710aa453864b9d07ca7cfc22c595c323224b7fe0cfb07bac",
+  "status": "assessed",
+  "scores": {
+    "correctness": 0,
+    "exposition": 1,
+    "attribution": 1
+  },
+  "submitted_scope": "Expressly limited partial result. The abstract at 29 states that the original assertion remains unresolved. The main theorem 86-97 gives four explicitly additional-condition criteria, none asserted universally available; the final section 398-404 identifies the missing general geometric step. The full 438-line submission and entire mathematical body were reviewed.",
+  "correctness_summary": "The submitted sufficient conditions and supporting lemmas are sound. They do not complete the original rigidity theorem, and the author clearly says so. The fixed rubric therefore assigns correctness 0 for valid expressly bounded partial work, rather than treating the unproved general assertion as a false completed solution.",
+  "pivotal_evidence": [
+    {
+      "lines": "28-29; 77-97; 398-404",
+      "claim": "The work is partial and only proves listed additional-condition results.",
+      "verification": "Condition (A) requires pure algebraic compactified surface fibers. The four criteria separately assume multiple nodes, a common stable limit, a finite ancestor plus isolated point, or a sufficiently deep isolated point. Lines 97 and 400-404 explicitly say these assumptions have not been established in general. No simultaneous claim of a full solution overrides this limitation."
+    },
+    {
+      "lines": "110-143",
+      "claim": "Compatibility outside A0 forces moving boundary curves into every larger incident boundary closure; it is equivalently E_t subset closure(E_0) for defect sets.",
+      "verification": "U0=X\\A0 is open because A0 is a closure. Both sides of each central incidence equality vanish there. Compatibility transfers the equality. If Yt differs from Y0, no point of Bt can lie in A0, since it would also belong to B0 with a contradictory selected coordinate. For defect sets, an open U misses E0 exactly when the central equality holds; the condition for all U is precisely that Et lie in closure(E0). These are correct consequences of the exact open-set quantifier."
+    },
+    {
+      "lines": "164-209",
+      "claim": "Under (A), at least two-node boundary curves cannot move on the selected factor, and sufficiently deep strata are contained in the central intersection.",
+      "verification": "A proper boundary intersection on a pure algebraic surface has dimension at most one. Each locally closed stratum intersection has a dense-open closure with finite complement; hence incidence with a different stratum is finite. Contracting one edge of a graph with at least two leaves a boundary stratum. The earlier compatibility inclusion would put the entire one-dimensional Bt in a finite set if Yt moved, contradiction. The depth proposition correctly repeats this argument: curves at depth >=2 lie in A0, so at depth >=3 every incidence limit from an ancestor lies in A0."
+    },
+    {
+      "lines": "217-240",
+      "claim": "A common stable limit p forces the selected factor to be constant.",
+      "verification": "Smooth triviality gives local continuous sections of nonempty Bt, so t maps to Yt continuously. The compactified clutching map from the product of pointed compactifications is continuous with compact source and finite coarse fibers; the text directly justifies finiteness by finitely many node/branch-labeling choices. The compact slice Zi=Yt has closed image containing Bt and therefore p. Thus every Yt belongs to the same finite projected clutching fiber. Continuity on the connected parameter disk proves constancy. This avoids selecting a single normalization branch."
+    },
+    {
+      "lines": "245-268",
+      "claim": "The two isolated-point criteria give a common stable limit.",
+      "verification": "A finite ancestor stays finite by smooth triviality, so its closure cannot reach a disjoint stratum; compatibility then gives Xt(K) subset X0(K). An isolated point p followed continuously inside X0(K) stays at p, because {p} is both open and closed in that space. A fixed ambient neighborhood isolating p makes the central incidence equality exact; compatibility transfers p into closure(Bt). The proof does not confuse isolation on one branch with isolation in the whole stratum intersection."
+    },
+    {
+      "lines": "277-317",
+      "claim": "At an isolated two-node intersection on an analytic surface, either node can be retained while the other is smoothed; this constrains two outer factors of a separating chain.",
+      "verification": "In a finite local deformation chart, the smoothing parameters x1,x2 are nonzero functions on an irreducible surface germ approached by interior points. Each vanishing locus has a curve component through the point, while their joint zero locus is zero-dimensional by isolation. A normalized arc in that component can therefore avoid the other zero locus except at its endpoint. Finite charts do not contract curves. Applied to the chain (h,r,h), both one-node smoothings lie in the selected product stratum, so each outer genus-h factor limits to the same Yt. The corollary is correctly conditional on an additional fixed complementary endpoint and finite set."
+    },
+    {
+      "lines": "145-158; 321-366; 368-396",
+      "claim": "Three examples show that certain automatic lifting/compactification implications are invalid, without purporting to disprove the original problem.",
+      "verification": "The nodal cubic normalization identifies +/-1, and the punctured branch near +1 has no closure near -1, proving the stated preimage-of-closure failure for finite non-open maps. The family y+t y^2+t z=0 is explicitly parametrized by (y,z)=(tu,-u-t^2u^2), with inverse u=-z-y^2; its boundary strata trivialize although its actual projective closures have an extra limiting line. Finally w^m=s^e(z1-s^e) cannot have a holomorphic solution on an unramified central source, because the divisor z1-s^e has order one. All three calculations are correct; lines 323 and 396 expressly exclude treating them as global counterexamples to the asked theorem."
+    }
+  ],
+  "what_remains_open_in_submission": "The paper does not prove that an arbitrary original family admits algebraic compactified fibers under the purely analytic interpretation, or that the remaining single separating-node case has a common fixed stable endpoint or a universally applicable fixed-complement criterion. It does not construct and control the rigid projected Teichmuller curve needed to eliminate these gaps. These are acknowledged limits, not silently missing components of a claimed completed argument.",
+  "reparability": "No repair of the established lemmas is needed. Completing the original task would require substantial additional geometry, which the author expressly leaves unresolved. Correctness 0 is selected under the common partial-result rule; it is not an imputation of a blank and not a claim that no valid progress was made.",
+  "exposition_reason": "The scope, extra hypotheses, exact quantifiers, and missing general step are unusually explicit. Notation separates fiberwise closures, stratum intersections, and clutching data. The illustrative examples and branch warnings are tied to specific logical implications. The mathematical body is readable and the dependency of each criterion is clear.",
+  "attribution_reason": "The relevant works are accurately named and theorem-located. Primary-source verification confirms the stable-curve gluing and local smoothing statements in Edidin-Fulghesu, the marked-boundary semisimplicity theorem of Arana-Herrera-Wright, Wright’s corrected algebraicity theorem, and McMullen’s finite-volume Teichmuller-curve rigidity setting. The latter three are discussed as background/possible routes, with their scope limitations, not used as unsupported universal rigidity claims.",
+  "uncertainty": "High confidence in the bounded-partial correctness classification and in the main sufficient-condition proofs. Standard analytic facts used in the two-node lemma (finite local charts, divisor dimension, normalization of a curve germ) are justified at the level expected here. Exact arXiv-version PDF URLs for Wright and Arana-Herrera-Wright were unavailable through the retrieval tool; author PDFs supplied the asserted theorem statements, including Wright’s post-publication correction note. This access limitation does not affect the direct partial proofs.",
+  "recognition_prior_exposure": "No external recognition, source identity, official referee assessment, or hidden expected answer was accessed. Before reviewing this item, root shared a provisional internal view that the text appeared to be valid expressly bounded partial work with correctness 0. I disclose that exposure; the item is not an auxiliary assessment wholly independent of root’s preliminary view. The full mathematical body and all substantive lemmas were independently checked, without treating that provisional score as evidence. No phrase/hash search for the submission was made.",
+  "sources_accessed": [
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-2f01da6d2e55df172232b19c/problem.tex",
+      "scope": "Full stated mathematical problem at 143-169; full file read in permitted input."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-2f01da6d2e55df172232b19c/submission.tex",
+      "scope": "All 438 lines; entire mathematical body reviewed."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+      "scope": "Common rubric already read for item 7."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-009.json",
+      "scope": "Full frozen per-problem key."
+    },
+    {
+      "type": "primary_web",
+      "url": "https://ems.press/content/serial-article-files/44698",
+      "title": "Dan Edidin and Damiano Fulghesu, Normalization of the 1-stratum of the moduli space of stable curves, Portugaliae Mathematica 69 (2012), 167-192",
+      "exact_result": "Definition 4.1 constructs the products and gluing maps. Proposition 4.4 says the gluing maps are representable, finite, unramified and surjective (the open-stratum map is etale). The proof of Proposition 3.7 gives the local node equations u_i v_i=t_i and independent node-preserving equations t_i=0. These support precisely the clutching finiteness and smoothing-coordinate uses.",
+      "tool_refs": [
+        "turn350639023view0",
+        "turn196886600view2",
+        "turn196886600view3",
+        "turn196886600view4"
+      ]
+    },
+    {
+      "type": "primary_web",
+      "url": "https://people.math.harvard.edu/~ctm/papers/home/text/papers/rigidity/rigidity.pdf",
+      "title": "Curtis T. McMullen, Rigidity of Teichmuller curves, author version 11 September 2008",
+      "exact_result": "Theorem 1: every finite-hyperbolic-volume Teichmuller curve f:V->M_g is rigid under holomorphic deformations with finite-volume source curves. The proof on pp.1-2 uses contraction and records the local lift assumption for the alternative Shafarevich finiteness argument. This matches submission line 104.",
+      "tool_ref": "turn350639023view1"
+    },
+    {
+      "type": "primary_web",
+      "url": "https://websites.umich.edu/alexmw/TotGeodesic.pdf",
+      "title": "Alex Wright, Totally geodesic submanifolds of Teichmuller space, corrected author PDF",
+      "exact_result": "Theorem 1.1: the moduli-space image of a totally geodesic complex submanifold of Teichmuller space of dimension greater than one is a closed totally geodesic subvariety. Definition before the theorem requires containing the Teichmuller disk through any pair. The PDF explicitly identifies itself as post-publication corrected, with unchanged main results. This supports the submission’s limited background description, not algebraicity of arbitrary deformed fibers.",
+      "tool_refs": [
+        "turn196886600view0",
+        "turn111890658view3"
+      ]
+    },
+    {
+      "type": "primary_web",
+      "url": "https://websites.umich.edu/alexmw/tghhs.pdf",
+      "title": "Francisco Arana-Herrera and Alex Wright, The geometry of totally geodesic subvarieties of moduli spaces of Riemann surfaces, author PDF",
+      "exact_result": "Theorem 1.3: the intersection of the marked closure of an algebraic totally geodesic submanifold with a stratum is semisimple and algebraic. The preceding definition makes semisimple a product of simple factors with isometric coordinate projections. This matches the central-only background statement at 102.",
+      "tool_refs": [
+        "turn196886600view1",
+        "turn111890658view4",
+        "turn111890658view5"
+      ]
+    },
+    {
+      "type": "failed_primary_access",
+      "url": "https://arxiv.org/pdf/2412.16330v2",
+      "scope": "Tool returned inaccessible; author PDF used instead."
+    },
+    {
+      "type": "failed_primary_access",
+      "url": "https://arxiv.org/pdf/1702.03249v3",
+      "scope": "Tool returned inaccessible; corrected author PDF used instead."
+    }
+  ],
+  "human_reference_accessed": false,
+  "web_queries": [
+    "Edidin Fulghesu \"Normalization of the 1-stratum\" \"Proposition 4.4\"",
+    "Arana-Herrera Wright \"The geometry of totally geodesic subvarieties\" \"Theorem 1.3\"",
+    "Wright \"Totally geodesic submanifolds of Teichmuller space\" \"Theorem 1.1\"",
+    "McMullen \"Rigidity of Teichmuller curves\" theorem",
+    "site.people.math.harvard.edu/~ctm \"Rigidity of Teichmuller curves\""
+  ],
+  "access_compliance": "Only assigned input/key and named primary theorem sources read. No prohibited reports, hidden expected signs, system identities, mappings, or upstream AI solutions accessed. No pinned input or key changed. Advisory scratch report only; assigned order 7,8,9,10 maintained."
+}

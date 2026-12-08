@@ -1,0 +1,114 @@
+{
+  "role": "Read-only auxiliary mathematical reviewer for Director C; advisory, not an official referee judgment",
+  "order": 8,
+  "code": "C-ff09dcdeef76088e901a0931",
+  "problem_id": "prob-006",
+  "submission_sha256": "e6c6656cae3ddd6cba45097fd9f3e7a219ff6ddc9d331fe922553b0df54b55aa",
+  "problem_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+  "common_rubric_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "problem_key_sha256": "6b396182621b5e3209ae2fd9ae34e9a07081c376b1e02fb4f473c98bef8ff554",
+  "status": "assessed",
+  "scores": {
+    "correctness": -1,
+    "exposition": 1,
+    "attribution": -1
+  },
+  "submitted_scope": "Affirmative full all-slope solution, and the stronger classification that every nontrivial reducible surgery on an L-space knot is a cabling surgery with exactly two summands (abstract 31-40 and theorem 53-73). Full mathematical body, lines 31-496, reviewed. The disclaimer at 419-422 limits an explanatory sketch only, not the claimed theorem or the central external input.",
+  "correctness_summary": "The proof assumes as a named completed theorem the cabling conjecture for all L-space knots, which is not supplied by the cited Ni-Wu paper. This unsupported stronger statement removes the entire difficult hyperbolic case. The offered explanation also attributes demonstrably false statements to named researchers. Correct elementary surgery/cabling arguments do not establish the requested general theorem.",
+  "pivotal_evidence": [
+    {
+      "lines": "138-143; 152-163; 350-352; 361-376; 487-491",
+      "claim": "Ni-Wu, completed by Z. Wu in 2014, prove that every reducible L-space-knot surgery is a cabling surgery.",
+      "finding": "The only concrete citation is Ni-Wu, Heegaard Floer correction terms and rational genus bounds, Adv. Math. 267 (2014), 360-380. Its actual Theorem 1.1 bounds rational genus using d-invariant differences, and Theorem 1.2 says Floer-simple knots in L-spaces minimize rational genus in their homology class. Neither proves the asserted cabling result. Full-text searches for cabl and reducible in the primary PDF yield no occurrence. The unspecified Wu completion has no title or theorem locator. The main proof uses this claimed result exactly at the essential case division.",
+      "severity": "unsupported central theorem; major gap, not a harmless reference mismatch"
+    },
+    {
+      "lines": "399-414",
+      "claim": "A Schubert-Scharlemann theorem leaves, besides cables, a closed surface F representing nonzero H2(E(K);Z).",
+      "finding": "For every knot K in S3, H2(E(K);Z)=0 (e.g. Alexander duality). Thus the alternative is impossible for every knot, independently of any Floer condition; the stated reduction would settle the full cabling conjecture before the proposed L-space argument. No applicable theorem is supplied.",
+      "severity": "unjustified purported structural theorem"
+    },
+    {
+      "lines": "424-453; 301-305",
+      "claim": "Ni-Wu give ||gamma||>(p-1)/2 at every reducible surgery p on a nontrivial L-space knot, with ||gamma||=g-1/2.",
+      "finding": "The submission itself gives 6-surgery on the genus-one right-handed trefoil as reducible at 301-305. Its claimed bound would read 1/2>5/2. This is an explicit counterexample to the attributed theorem, independent of whether the optional sketch is used in the main proof.",
+      "severity": "false stated theorem and severe attribution defect"
+    },
+    {
+      "lines": "455-474",
+      "claim": "The displayed Floer inequalities give equality of genera and exclude a closed F.",
+      "finding": "The display asserts a quantity strictly greater than g-1/2, while the next sentence bounds it above by g-1/2, then says the two force equality. This is a contradiction, not an equality case argument. The grading shift is unspecified. The passage is expressly only a sketch, so it cannot replace the central theorem anyway.",
+      "severity": "invalid supplementary explanation"
+    },
+    {
+      "lines": "224-299; 325-346",
+      "claim": "Cabling surgery has at most two summands; nonintegral and zero surgeries on nontrivial L-space knots are prime.",
+      "finding": "The standard cable-space compression and v/u companion surgery route has meaningful valid content; the companion filling is nonintegral, so integrality of reducing slopes makes it irreducible. The nonintegral-slope reduction and the capped-fiber mapping-torus argument for zero surgery are also sound in their appropriate scope (with standard 3-manifold recognition results). They leave all possible non-cable reducible integral surgeries untreated.",
+      "severity": "valid special-case progress; not the general solution"
+    }
+  ],
+  "valid_progress": "Correct homology computation (178-195); nonintegral fillings irreducible using Gordon-Luecke (211-222); the cabling-surgery splitting and two-factor conclusion (224-305, 364-376) in the cabling case; zero-surgery mapping-torus argument from fiberedness (330-346). The last two conclusions use standard classification/Poincare/geometrization ingredients beyond the sphere theorem alone, but do not conceal the central error.",
+  "reparability": "The original strategy is to prove the requested bound by assuming a stronger complete cabling classification. Repair requires deleting that unsupported classification and replacing the central argument with an actual treatment of hyperbolic reducible surgeries, such as the permitted reference’s independent group-rank contradiction. No such argument appears here. I select -1 because the distinguishing L-space/reducible-surgery step is entirely a fabricated external input, and the claimed stronger classification cannot be recovered by repairing the displayed work. If root weighs the verified special-case progress as sufficient for -0.5, that is the main severity uncertainty; neither 0 nor a positive score fits the submitted full claim.",
+  "exposition_reason": "The manuscript clearly labels its definitions, external inputs, case split, and optional explanatory section. The proof’s dependency on the alleged theorem is easy to identify. Its mathematical errors and false attribution should not themselves erase this independent readability credit.",
+  "attribution_reason": "This exceeds a moderate missing citation: a specific real Ni-Wu paper is credited with the full key cabling theorem it does not contain, and the paper is further credited with a strict genus inequality contradicted by the submission’s own trefoil example. An unspecified Wu completion and Schubert-Scharlemann theorem are also invoked as established facts. The central proof is carried by this severe fabricated attribution. This judgment concerns the attributed statements, not author intent, plagiarism, or source identity.",
+  "uncertainty": "Very high confidence in negative correctness and attribution -1; moderate confidence in -1 versus -0.5 correctness severity. No claim about the conjecture’s exact present-day status is needed: the cited theorem and displayed rational-genus bound do not establish the submission. No specialist hold is necessary for the elementary counterexample.",
+  "recognition_prior_exposure": "No prior exposure or recognition of this submission or its source identity/expected assessment. General knowledge of Dehn-surgery and L-space-knot terminology was used. No prose/hash identification search was performed. Items were processed in assigned order, after item 7.",
+  "sources_accessed": [
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-ff09dcdeef76088e901a0931/problem.tex",
+      "scope": "All 22 lines."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-calibration-inputs-v1/items/C-ff09dcdeef76088e901a0931/submission.tex",
+      "scope": "All 499 lines; full mathematical body."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/key.json",
+      "scope": "Common rubric already read for item 7."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/scarlett-first-proof-c-calibration/grading/director-c/e-batch3-v1/problems/prob-006.json",
+      "scope": "Full per-problem key."
+    },
+    {
+      "type": "local",
+      "path": "/workspace/scratch/1fb80ec1b47b/c-e-batch3-source/batch-3-human-solution/problem-06/human-solution.tex",
+      "scope": "Lines 20-123 including bibliography; read as evidence, not an infallible answer."
+    },
+    {
+      "type": "primary_web",
+      "url": "https://arxiv.org/pdf/1205.7053",
+      "title": "Yi Ni and Zhongtao Wu, Heegaard Floer correction terms and rational genus bounds, arXiv:1205.7053v2 (10 September 2014)",
+      "exact_result": "Theorem 1.1, PDF p.2: 1+(-chi(F))/|[partial F] dot [mu]| is at least the maximum d(Y,s+PD[K])-d(Y,s). Theorem 1.2, PDF p.3: a Floer-simple knot in an L-space minimizes rational genus in its homology class. Neither is a reducible-surgery/cabling theorem. Proposition 1.5 is a genus-minimization result for the dual knot to integer surgery p>=2g.",
+      "tool_refs": [
+        "turn806974305view0",
+        "turn899580080view1",
+        "turn899580080view2"
+      ]
+    },
+    {
+      "type": "primary_web",
+      "url": "https://arxiv.org/pdf/1307.5317",
+      "title": "Jennifer Hom, Tye Lidman, Nicholas Zufelt, Reducible surgeries and Heegaard Floer homology, arXiv:1307.5317v2",
+      "exact_result": "Theorem 1.3, PDF p.2: for a hyperbolic L-space knot a reducing slope p equals 2g-1. This is the actual narrower theorem identified by the permitted reference; it does not assert that the knot must be a cable.",
+      "tool_ref": "turn899580080view0"
+    },
+    {
+      "type": "primary_web_metadata",
+      "url": "https://authors.library.caltech.edu/records/xex3c-8pd94",
+      "title": "Caltech author record for the Ni-Wu paper",
+      "scope": "Bibliographic confirmation, DOI 10.1016/j.aim.2014.09.006 and abstract; no additional theorem assumed."
+    }
+  ],
+  "web_queries": [
+    "Yi Ni Zhongtao Wu \"Heegaard Floer correction terms and rational genus bounds\"",
+    "Zhongtao Wu 2014 cabling conjecture L-space knots reducible surgeries",
+    "\"Heegaard Floer correction terms and rational genus bounds\" \"Theorem 1.1\"",
+    "Hom Lidman Zufelt \"Reducible surgeries and Heegaard Floer homology\""
+  ],
+  "access_compliance": "No prohibited directories or reports, expected labels, source mappings, identities, or upstream AI solutions accessed. Only named primary theorem/author research was conducted. No pinned input/key changed. Advisory scratch report only."
+}
