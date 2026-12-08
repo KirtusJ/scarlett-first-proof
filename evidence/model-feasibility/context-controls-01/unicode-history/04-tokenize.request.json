@@ -1,0 +1,6 @@
+{
+  "content": "<|im_start|>system\nSynthetic transport check. Preserve literal text.<|im_end|>\n<|im_start|>user\nRecord: café, λ, 東京, 🧪.\r\nSecond line.<|im_end|>\n<|im_start|>assistant\nRecorded the supplied text.<|im_end|>\n<|im_start|>user\nCount this complete conversation, including its final assistant prefix.<|im_end|>\n<|im_start|>assistant\n",
+  "add_special": true,
+  "parse_special": true,
+  "with_pieces": false
+}

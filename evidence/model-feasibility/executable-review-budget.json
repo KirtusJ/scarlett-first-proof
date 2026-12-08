@@ -1,5 +1,5 @@
 {
-  "scope": "G1 executable-review context arithmetic; no model inference or exact assembled-prompt tokenization performed",
+  "scope": "G1 executable-review context arithmetic with a later synthetic tokenizer/template-only control follow-up; no actual experiment request count or new model generation",
   "source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
   "fixture_source_url": "https://github.com/KirtusJ/scarlett-first-proof/blob/f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d/cases/unique-matching/executable-review/fixtures.json",
   "fixture_git_blob": "ea0942269723c1154efacbb01e7a8888534b1a75",
@@ -79,5 +79,18 @@
   "interpretation_stage_max_input_tokens_including_chat_template": 1648,
   "disposition": "CONDITIONAL_PENDING_EXACT_REQUESTS",
   "remaining": "The inspected case deposit contains candidate/tool/fixture/preflight files but no complete raw model requests or prompt-construction implementation for the new eight-call experiment. Exact rendered prompt counts, full tool-result messages and complete request wall times remain unmeasured.",
-  "next_owner": "G1 freezes exact request construction; B can then tokenize with the existing pinned runtime without generating comparison outputs."
+  "next_owner": "G1 freezes exact request construction; B can then tokenize with the existing pinned runtime without generating comparison outputs.",
+  "operational_headroom_tokens": 1,
+  "query_stage_max_input_tokens_with_operational_headroom": 1747,
+  "interpretation_stage_max_input_tokens_with_operational_headroom": 1647,
+  "followup": {
+    "checker": "evidence/model-feasibility/context_preflight.py",
+    "controls": "evidence/model-feasibility/context-controls-01/result.json",
+    "controls_passed": 10,
+    "historical_request_prompt_tokens_recounted": 41,
+    "new_generation_requests": 0,
+    "boundary_basis": "Source-derived conservative reserve; no generation-boundary test.",
+    "fixture_reconciliation": "evidence/model-feasibility/fixture-reconciliation-f3ba106.json",
+    "experiment_status": "Paused behind E after Z1 assumed lead; this artifact does not freeze E settings."
+  }
 }

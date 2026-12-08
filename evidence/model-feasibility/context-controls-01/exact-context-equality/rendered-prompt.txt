@@ -1,0 +1,5 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Explain a simple method for organizing a collection of numbered notes. Use plain prose and keep the explanation concise.<|im_end|>
+<|im_start|>assistant
