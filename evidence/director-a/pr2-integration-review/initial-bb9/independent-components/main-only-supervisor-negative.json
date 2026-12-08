@@ -1,0 +1,86 @@
+{
+  "name": "main-only-supervisor-negative",
+  "cwd": "/workspace/scratch/3cf51ba7c65b/director-a-pr2-fresh-main",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/e_batch_runner/test_run.py"
+  ],
+  "environment_allowlist": {
+    "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "GIT_OPTIONAL_LOCKS": "0",
+    "TMPDIR": "/tmp/director-a-pr2-integration-controls/scratch"
+  },
+  "excluded_dependency_overrides": [
+    "E_RENDERER",
+    "E_SPLITTER",
+    "E_TRANSPORT"
+  ],
+  "started_at_utc": "2026-12-08T22:58:10.132243+00:00",
+  "elapsed_seconds": 0.11402290499972878,
+  "exit_code": 5,
+  "expected_exit_code": 1,
+  "test_count": 0,
+  "skips_reported": false,
+  "expected_missing_renderer_failure_observed": true,
+  "stdout": {
+    "path": "/tmp/director-a-pr2-integration-controls/main-only-supervisor-negative.stdout",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "/tmp/director-a-pr2-integration-controls/main-only-supervisor-negative.stderr",
+    "bytes": 794,
+    "sha256": "f554f7d252d19b127a0e33df0ced58b0b47fefc7c44cadb7893ae63414f38d78"
+  },
+  "state_before": {
+    "head": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+    "head_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+    "merge_head": null,
+    "expected_index_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+    "index_matches_expected_tree": true,
+    "index_sha256": "59801318b876293895893731c890cb2afc234b4f9805e1948033151c6f742afd",
+    "index_entries_sha256": "4805a799a6d8df1699e2f2147d42beaafe4c3b5150a7968673ee8797fc471105",
+    "status_porcelain": "",
+    "unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_sha256": {
+      "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+      "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a",
+      "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+      "harness/linux_runner/runner.py": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+      "harness/batch_input/split.py": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+      "experiments/e-batch3/render.py": null,
+      "experiments/e-batch3/protocol.json": null,
+      "tests/test_e_render.py": null,
+      "tests/check_all.py": null
+    }
+  },
+  "state_after": {
+    "head": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+    "head_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+    "merge_head": null,
+    "expected_index_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+    "index_matches_expected_tree": true,
+    "index_sha256": "59801318b876293895893731c890cb2afc234b4f9805e1948033151c6f742afd",
+    "index_entries_sha256": "4805a799a6d8df1699e2f2147d42beaafe4c3b5150a7968673ee8797fc471105",
+    "status_porcelain": "",
+    "unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_sha256": {
+      "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+      "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a",
+      "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+      "harness/linux_runner/runner.py": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+      "harness/batch_input/split.py": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+      "experiments/e-batch3/render.py": null,
+      "experiments/e-batch3/protocol.json": null,
+      "tests/test_e_render.py": null,
+      "tests/check_all.py": null
+    }
+  },
+  "state_unchanged": true,
+  "external_input_metadata": {}
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "scarlett.pr2-offline-evidence-check/1",
+  "pr_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "evidence/model-feasibility/audit_e_context.py",
+    "--run",
+    "evidence/model-feasibility/e-7b-context-02",
+    "--driver",
+    "evidence/model-feasibility/e-7b-context-02/driver_snapshot.py"
+  ],
+  "cwd": "/workspace/scratch/3cf51ba7c65b/director-a-pr2-integration-4e336b",
+  "started_at_utc": "2026-12-08T23:03:07.526893+00:00",
+  "elapsed_seconds": 0.05401842500032217,
+  "returncode": 0,
+  "checker_sha256_before": "d717df9583a6a5572cee191cbe6a2cfd943e07e0cc32c303d75725200c40445b",
+  "checker_sha256_after": "d717df9583a6a5572cee191cbe6a2cfd943e07e0cc32c303d75725200c40445b",
+  "stdout_sha256": "bc845ef23c83e951bd26eb93b6955cbb80fd67fd47c9f185487821d2ca9e58bf",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "model_calls": 0,
+  "working_bodies_checked": false,
+  "scope": "Public exported bytes and arithmetic only; no live inference, independent tokenization or historical execution authentication."
+}

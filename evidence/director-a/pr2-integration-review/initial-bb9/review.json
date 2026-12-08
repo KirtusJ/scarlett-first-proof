@@ -1,0 +1,80 @@
+{
+  "schema": "scarlett.pr2-integration-review/1",
+  "recorded_at_utc": "2026-12-08T23:00:31.881203+00:00",
+  "reviewer": "Director A",
+  "main_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "pr_commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+  "main_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+  "integrated_tree": "e32bbaa33ecd564432a133398a0ef0c217e5a456",
+  "disposition": "APPROVE_DEPENDENCY_INTEGRATION_WITH_TRACKED_DRAFT_FOLLOWUPS",
+  "main_only": {
+    "expected": "Default renderer missing; supervisor cannot initialize",
+    "observed_returncode": 5,
+    "tests_run": 0,
+    "result": "EXPECTED_FAILURE_REPRODUCED",
+    "receipt": "parent-main-baseline/execution.json"
+  },
+  "integrated_global": {
+    "checks_passed": 16,
+    "checks_failed": 0,
+    "skip_messages": 0,
+    "returncode": 0,
+    "external_dependency_script_overrides": false,
+    "approved_external_inputs": true,
+    "source_unchanged": true,
+    "receipt": "parent-global/execution.json"
+  },
+  "independent_components": {
+    "supervisor_tests": 13,
+    "renderer_tests": 4,
+    "skips": 0,
+    "summary": "independent-components/summary.json"
+  },
+  "license_file_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "notice_file_sha256": "6d2189b3000b9203de6c1505d7f4603474ca439bf38877a83828d98ea8062cfd",
+  "e_protocol_sha256": "655311719f33467144d8ceb18654b4e239926cf86fcabe1c19d8c99948338e46",
+  "e_renderer_sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+  "nonclaim_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+  "model_calls": 0,
+  "live_launch_approval": false,
+  "scope_limits": [
+    "Offline dependency integration and source/claim-boundary review; no new inference, guest boot, mathematical grading or research validation.",
+    "Parent global check invokes C verifiers that machine-read sealed key/reference files; only status/count/hash outputs were inspected. Calibration mappings, payloads, grading content and label JSON were not inspected.",
+    "The official input and prompt are explicit external data dependencies; no external renderer/splitter/transport script overrides were used.",
+    "The unfrozen E protocol retains null context and output caps.",
+    "The retained source/receipt identities do not establish historical execution authenticity or a later runtime process identity."
+  ],
+  "followups": [
+    {
+      "area": "X research draft",
+      "severity": "Before promotion to a validated checker",
+      "finding": "Mod-2 Betti agreement is labelled a homotopy-type check; plain search is said to solve the original case despite an unvalidated chord-model correspondence. The cells docstring also overstates inverse-pairing restrictions.",
+      "action": "Use mod-2 homology agreement and bounded chord-model witness wording; reconcile docstring with zero-crossing rule; validate domain/boundary composition/model correspondence before release use."
+    },
+    {
+      "area": "R research draft",
+      "severity": "Before R freeze",
+      "finding": "The screen excludes flagged-valid releases from the sides but also demands more total releases than a four-flagged-item baseline.",
+      "action": "Fix whether baseline superiority compares strict-valid retention or total releases; do not silently choose after seeing results."
+    },
+    {
+      "area": "Answer census",
+      "severity": "Documentary follow-up",
+      "finding": "The corrected 1/20 conclusion coexists with an old 0/20 consequence block.",
+      "action": "Mark the whole original conclusion historical and superseded."
+    },
+    {
+      "area": "Rehearsal builder",
+      "severity": "Existing D finding; trusted-manifest scope",
+      "finding": "D reports a role-reclassification gap under modified synthetic manifests; authenticated shipped input remains d27da07b...",
+      "reference": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7533813069",
+      "action": "Enforce canonical directory-to-role mapping or explicitly restrict the P3 guarantee to the pinned trusted manifest; no independent reproduction in this review."
+    },
+    {
+      "area": "Documentation freshness",
+      "severity": "Documentary follow-up",
+      "finding": "PR body still summarizes older v1 inventory/control counts; R still says104 rather than D-corrected100 data pills. Crosswalk table is historically scoped and should not be mistaken for a current status census.",
+      "action": "Refresh current summaries and preserve explicitly labelled historical observations."
+    }
+  ]
+}

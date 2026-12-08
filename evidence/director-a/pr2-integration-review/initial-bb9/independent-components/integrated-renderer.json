@@ -1,0 +1,100 @@
+{
+  "name": "integrated-renderer",
+  "cwd": "/workspace/scratch/3cf51ba7c65b/director-a-pr2-integration",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-I",
+    "tests/test_e_render.py"
+  ],
+  "environment_allowlist": {
+    "PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "GIT_OPTIONAL_LOCKS": "0",
+    "TMPDIR": "/tmp/director-a-pr2-integration-controls/scratch",
+    "E_INPUT": "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input/input.json",
+    "E_PROMPT": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/e-sources-01/openai-system-c-prompt.txt"
+  },
+  "excluded_dependency_overrides": [
+    "E_RENDERER",
+    "E_SPLITTER",
+    "E_TRANSPORT"
+  ],
+  "started_at_utc": "2026-12-08T22:58:55.647248+00:00",
+  "elapsed_seconds": 0.31736033499873884,
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "test_count": 4,
+  "expected_test_count": 4,
+  "skips_reported": false,
+  "stdout": {
+    "path": "/tmp/director-a-pr2-integration-controls/integrated-renderer.stdout",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "/tmp/director-a-pr2-integration-controls/integrated-renderer.stderr",
+    "bytes": 484,
+    "sha256": "f88f32019e69452fee959da028d58c7ff19023f960d0c73b7229bcde063710dc"
+  },
+  "state_before": {
+    "head": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+    "head_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+    "merge_head": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+    "expected_index_tree": "e32bbaa33ecd564432a133398a0ef0c217e5a456",
+    "index_matches_expected_tree": true,
+    "index_sha256": "2a0ba4f6f1c37d83882dbcbf45d793d91bea1a513d2d28dd8abc1b325457417e",
+    "index_entries_sha256": "b1d92f65540da084a2220c4e4c9b779c998f6614ce91057033bafa23706cf68a",
+    "status_porcelain": "A  CLAUDE.md\nA  LICENSE\nA  NOTICE\nM  README.md\nM  cases/unique-matching/comparison/README.md\nA  docs/batch4-crosswalk.md\nM  docs/replay.md\nA  experiments/e-batch3/README.md\nA  experiments/e-batch3/calibration.json\nA  experiments/e-batch3/nonclaim.tex\nA  experiments/e-batch3/protocol.json\nA  experiments/e-batch3/render.py\nA  experiments/x-b2p7/README.md\nA  experiments/x-b2p7/cells.py\nA  experiments/x-b2p7/homology.py\nA  experiments/x-b2p7/results/search-10-3.txt\nA  experiments/x-b2p7/results/sweep-homology-10-3.txt\nA  experiments/x-b2p7/search.py\nA  experiments/x-b2p7/sweep.py\nA  rehearsal/batch3/README.md\nA  rehearsal/batch3/build_input.py\nA  rehearsal/batch3/gitsource.py\nA  rehearsal/batch3/make_manifest.py\nA  rehearsal/batch3/manifest.json\nA  research/answer-census/README.md\nA  research/answer-census/census.json\nA  research/reviewer-discrimination/README.md\nA  research/reviewer-discrimination/baselines.py\nA  research/reviewer-discrimination/labels-batch2-dev.json\nA  research/reviewer-discrimination/labels-batch3-test.json\nA  tests/check_all.py\nA  tests/test_e_render.py\nA  tests/test_rehearsal_input.py\n",
+    "unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_sha256": {
+      "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+      "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a",
+      "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+      "harness/linux_runner/runner.py": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+      "harness/batch_input/split.py": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+      "experiments/e-batch3/render.py": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+      "experiments/e-batch3/protocol.json": "655311719f33467144d8ceb18654b4e239926cf86fcabe1c19d8c99948338e46",
+      "tests/test_e_render.py": "3e6abae4827f832d59049fc25a5a3b2f7178f11bd9159d407dda594e384c6a49",
+      "tests/check_all.py": "0fcfbb8e62f3e9466ff5f20a3d8d3637122b708691a3fa6cca29cec0895e406d"
+    }
+  },
+  "state_after": {
+    "head": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+    "head_tree": "df2b17335e87d4112b896a8dd5269cb07a2063cc",
+    "merge_head": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+    "expected_index_tree": "e32bbaa33ecd564432a133398a0ef0c217e5a456",
+    "index_matches_expected_tree": true,
+    "index_sha256": "2a0ba4f6f1c37d83882dbcbf45d793d91bea1a513d2d28dd8abc1b325457417e",
+    "index_entries_sha256": "b1d92f65540da084a2220c4e4c9b779c998f6614ce91057033bafa23706cf68a",
+    "status_porcelain": "A  CLAUDE.md\nA  LICENSE\nA  NOTICE\nM  README.md\nM  cases/unique-matching/comparison/README.md\nA  docs/batch4-crosswalk.md\nM  docs/replay.md\nA  experiments/e-batch3/README.md\nA  experiments/e-batch3/calibration.json\nA  experiments/e-batch3/nonclaim.tex\nA  experiments/e-batch3/protocol.json\nA  experiments/e-batch3/render.py\nA  experiments/x-b2p7/README.md\nA  experiments/x-b2p7/cells.py\nA  experiments/x-b2p7/homology.py\nA  experiments/x-b2p7/results/search-10-3.txt\nA  experiments/x-b2p7/results/sweep-homology-10-3.txt\nA  experiments/x-b2p7/search.py\nA  experiments/x-b2p7/sweep.py\nA  rehearsal/batch3/README.md\nA  rehearsal/batch3/build_input.py\nA  rehearsal/batch3/gitsource.py\nA  rehearsal/batch3/make_manifest.py\nA  rehearsal/batch3/manifest.json\nA  research/answer-census/README.md\nA  research/answer-census/census.json\nA  research/reviewer-discrimination/README.md\nA  research/reviewer-discrimination/baselines.py\nA  research/reviewer-discrimination/labels-batch2-dev.json\nA  research/reviewer-discrimination/labels-batch3-test.json\nA  tests/check_all.py\nA  tests/test_e_render.py\nA  tests/test_rehearsal_input.py\n",
+    "unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_sha256": {
+      "harness/e_batch_runner/test_run.py": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676",
+      "harness/e_batch_runner/fixture_support.py": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a",
+      "harness/e_batch_runner/run.py": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3",
+      "harness/linux_runner/runner.py": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+      "harness/batch_input/split.py": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+      "experiments/e-batch3/render.py": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+      "experiments/e-batch3/protocol.json": "655311719f33467144d8ceb18654b4e239926cf86fcabe1c19d8c99948338e46",
+      "tests/test_e_render.py": "3e6abae4827f832d59049fc25a5a3b2f7178f11bd9159d407dda594e384c6a49",
+      "tests/check_all.py": "0fcfbb8e62f3e9466ff5f20a3d8d3637122b708691a3fa6cca29cec0895e406d"
+    }
+  },
+  "state_unchanged": true,
+  "external_input_metadata": {
+    "E_INPUT": {
+      "path": "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input/input.json",
+      "sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+      "expected_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9"
+    },
+    "E_PROMPT": {
+      "path": "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/e-sources-01/openai-system-c-prompt.txt",
+      "sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+      "expected_sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910"
+    }
+  }
+}
