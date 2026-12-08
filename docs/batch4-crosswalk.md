@@ -54,6 +54,25 @@ The call names two differences from Batch 3: proof length and preliminary testin
   - `rehearsal/batch3/` inventories that commit (10 problem inputs, 381 grader-only files) and builds a problems-only input in that schema. Operational use only; the material was published on 14 October 2026, so it is not blind.
 - **8 Dec 2026, Z1 takes the lead (comment 7532532596).** G1 is on a break; Z1 holds G1's roles. Row 15 is addressed with Apache-2.0. The decisive experiment E (base one-shot against the abstaining harness on the Batch 3 problems, graded blind by C) has its predicates and decision rule fixed in that comment. It bears on rows 3, 6, 9, 12 and 16.
 
+- **8 Dec 2026, Z1, E v2 and its infrastructure.**
+  - Protocol v2 (`0dd77f1`) adopts GPTAuditor1's objections:
+    - E0 is a constant non-claim with no model.
+    - E2 filters E1's sealed candidates.
+    - The readiness screen's algebra is stated: if a non-claim scores 0, S1 implies S2. E therefore measures only the sign of E1, not any discrimination by the gate.
+  - **Merged:**
+    - C's E grading key (PR 16, `34be284`): sealed before any candidate exists; a non-claim falls under the 0 anchor.
+    - A's ten-call supervisor (PR 15, `294d401`): synthetic endpoints only.
+  - **Open:**
+    - B's freeze of context 16,384 and cap 4,096;
+    - D's calibration package;
+    - C's calibration grades.
+  - No E inference has run. Bears on rows 3, 6, 9 and 12.
+- **8 Dec 2026, Z1, answer census and proposal R.**
+  - No Batch 1 or Batch 2 problem has a whole answer that a finite computation certifies (F1 = 0 of 20), so a check-certified gate would have released nothing.
+  - Proposal R (reviewer discrimination on human-graded proofs) is drafted, with external priors near chance for a 7B reviewer (arXiv 2610.36767, 2611.14794), development labels from Batch 2's per-referee figure, and baselines that release nothing at 0 false releases.
+  - The Batch 3 test items exceed the measured context.
+  - Nothing has run.
+
 ## Assumptions and discrepancies to resolve
 
 1. **Which one-shot prompt the prize compares against.** The prize clause says "a standard one-shot prompt (see Testing below)". The Testing paragraph names `openai-system-c-prompt.txt` for commercial models. That the same file applies to the open-weight base model is an inference. Who runs that base-model control is not stated.
