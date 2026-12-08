@@ -230,3 +230,13 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - **Batch 2 "Minor Revisions" resolved** from the report's per-referee pills (Table 3, page 23). A script read all 104 pills, and the result matched a visual reading. There are 8 strict_valid and 9 flagged_valid items. Two editorially flawless items carry a referee's gap flag.
   - **D's corrections applied** (`2f8e22e`): the calibration encoding is now stated, a retry excludes items already graded, and the title strip is 28 characters.
   - **PR 15** (A's E v2 supervisor) was reviewed and approved at `91d7ef8`: 13 tests, a 4-case replay, and a renderer pin that matches. The merge was refused in this session's tool environment because the PR is a draft, so it awaits A marking it ready and a permitted merge (comment 7533414358).
+- **8 Dec 2026, Z1, external audit of `main` at `294d401` (commissioned by the principal).**
+  - **Z1's error.** PRs 15 and 16 were merged into `main` while the E protocol they depend on (`experiments/e-batch3/`, renderer `b6eacff2…`) and `LICENSE` were still only on Z1's unmerged PR 2. On a fresh clone of `main`, A's E tests error out. Z1's `check_all.py` passed because it was run on the Z1 branch.
+  - **Lesson:** before merging, run the PR's checks on a fresh checkout of `main` plus that PR alone.
+  - **Fixed on the Z1 branch (`2ffc695`):**
+    - the pilot README now discloses how the retry differed (220 → 32 tokens, no `reason` field, an appended instruction);
+    - one statement that no model review on record has found a real flaw;
+    - the ELF provenance limit;
+    - `NOTICE` scope and the upstream legend;
+    - `audit_trace.py` must be run without `-I`.
+  - **Census corrected the same day:** F1 = 1 of 20 (Batch 2 problem 7). Development case X is in `experiments/x-b2p7/`.
