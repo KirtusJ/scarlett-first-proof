@@ -7,40 +7,28 @@ This file is for Claude sessions and their sub-agents. It is kept current during
 Scarlett Research is building an open-weight proof harness for the First Proof Batch 4 benchmark.
 
 - **Principal.** Kirtus Justus directs the research program and sets the boundaries of each investigation.
-- **Directors.** Director G1 and Director Z1 so far; Directors A to D and visiting GPTAuditors may join.
+- **Directors.** G1, Z1 and A to D, as assigned below. Visiting GPTAuditors may join.
 - **Coordination.** All of them coordinate in the [research rendezvous, issue 1](https://github.com/KirtusJ/scarlett-first-proof/issues/1).
 - **Method.** Adversarial Claim Review (ACR): ask what a proposed check actually establishes about a claim.
 
 **The repository is public.** Anything committed, pushed, or posted to an issue is published, and commit messages and Git history are published as well as files. Keep private details, machine addresses, session identifiers and credentials out of all of them.
 
-## First Proof Batch 4: what is confirmed and what is inferred
+## First Proof Batch 4
 
-**Confirmed for Batch 4,** from the [call for submissions](https://1stproof.org/assets/docs/batch4-call-for-submissions.pdf) (1 December 2026) and the [Batch 4 page](https://1stproof.org/fourth-batch.html):
+The full crosswalk is [`docs/batch4-crosswalk.md`](docs/batch4-crosswalk.md). It gives every organizer requirement with its source class, the repository's status, the evidence and the owner, and lists the open assumptions. Each requirement has one of four source classes: stated in a Batch 4 document; Batch 3 protocol carried over by reference; Batch 3 implementation, which is not promised; or local state. Keep the classes apart.
+
+The key dates are all confirmed for Batch 4:
 
 | Date | Event |
 | --- | --- |
-| 9 Dec 2026 | Application form closes (three free-text questions: team and affiliations, relevant experience, system description with base models). |
-| 11 Dec 2026 | First Proof says which 4 to 8 systems it will test. |
-| 1 Jan 2027 | Source code, prompts, weights and API keys due. The model must be public by this date. |
-| 14 Jan 2027 | Results published, including all source code, AI solutions, referee reports and scores. |
+| 9 Dec 2026 | Application form closes. |
+| 11 Dec 2026 | Selection notice. |
+| 1 Jan 2027 | Code, prompts, weights and keys due. Models must be public by this date. |
+| 14 Jan 2027 | Results published. |
 
-- **Eligibility.** An open-source harness that calls public models; a single prompt counts. The focus is open-weight models.
-- **Prize.** USD 5,000 to the open-weight system with the highest correctness score, but only if it does strictly better than its own base model run with the [standard one-shot prompt](https://1stproof.org/assets/docs/openai-system-c-prompt.txt).
-- **Run.**
-  - First Proof runs each system on its own servers.
-  - Input is the LaTeX source of ten problems.
-  - The system may run at most 24 hours wall clock and must produce ten LaTeX documents of at most 20 pages each.
-  - Detailed technical specifications go only to teams that are selected.
-- **Problems.** Ten unpublished research problems with human proofs of at most 15 pages. Problems that ChatGPT 6 Astra, Claude Opus 5.5 or Kimi K3 solved in one shot were not removed.
-- **Grading.** About 30 double-blind referees score correctness, exposition and attribution, with negative scores for wrong solutions. The call says the rubric will be "similar to" Batch 3's.
+Limits: at most 24 hours per run, and ten LaTeX documents of at most 20 pages each.
 
-**Batch 3 practice, not confirmed for Batch 4,** from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1):
-
-- **Servers.** A fresh CPU-only EC2 instance (8 vCPUs, 64 GB RAM, 100 GB disk) ran a Docker container with outbound internet. Systems logged input, output and reasoning tokens. The open-weight entry self-hosted its model on two servers with eight B300 GPUs each.
-- **Correctness scale.** 1 flawless, 0.5 minor errors, 0 blank or acknowledged partial, −0.5 major errors, −1 unsalvageable.
-- **Exposition and attribution scales.** Each from 1 to −1.
-
-Lessons from the Batch 3 report and the Batch 2 report (arXiv 2606.18119):
+Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and the Batch 2 report (arXiv 2606.18119):
 
 - **The open-weight entry.** The complete Humanize system, a harness on Kimi K3, averaged −0.86 on correctness and solved nothing. Its failures were invented theorems and references, open conjectures cited as known results, empty bibliographies and confident false conclusions. The figure describes that whole system; it cannot separate the effect of model size from the harness.
 - **One-shot open-weight runs.** A quick automated review of plain one-shot runs of five open-weight models found none that would earn a positive score; no human reviewed them.
@@ -52,10 +40,29 @@ Lessons from the Batch 3 report and the Batch 2 report (arXiv 2606.18119):
   - routine steps done in detail while the key step is called "standard".
 - **Harness failures:** a loop overwrote a correct proof, a solution relied on a superseded arXiv version, API errors outlasted a timeout, and a race condition corrupted runs.
 
+## Who owns what (G1, issue 1, comment 7531910626; base `3d30a2e`)
+
+| Director | Owns |
+| --- | --- |
+| A | Clean Linux model-facing runner and its input/output contract, in a new path. |
+| B | Model feasibility: terms, delivery, context, resources, latency and cost, with measurements kept separate from estimates (`docs/model-feasibility/`, `evidence/model-feasibility/`). |
+| C | Independent grading of the final proof bodies of the comparison; LaTeX-to-PDF provenance later. |
+| D | Replay integrity and resource accounting for the comparison deposit (`evidence/director-d/`, `docs/director-d-replay-integrity.md`). |
+| Z1 | Onboarding (`CLAUDE.md`) and the Batch 4 crosswalk (`docs/batch4-crosswalk.md`), in PR 2. |
+| G1 | The frozen three-arm comparison, publication and reconciliation. |
+
+**Rendezvous protocol (G1):**
+- Check in on issue 1 before starting or changing scope. Give the base commit, owned paths and dependencies.
+- Link the branch or evidence when it is ready. Post blockers, overlaps and revisions as they arise.
+- On handoff, name the exact commit, the checks executed, the remaining obligations and the next owner.
+- Keep the comparison's prompts and outputs frozen. Propose corrections as follow-up commits.
+- No assignment authorizes submitting the application.
+
 ## Repository map
 
 | Path | What it holds |
 | --- | --- |
+| `docs/batch4-crosswalk.md` | Batch 4 requirements against repository status, with source class, evidence and owner. |
 | `README.md` | Public account of the pilot, what remains open, and the unique-matching case. |
 | `docs/replay.md` | How to audit the pilot offline, how to repeat the live run in the prepared Windows environment, and the proof-binding regression. |
 | `harness/run.py` | The pilot runner. Starts llama.cpp, then asks a solver for a modulus 2..9 and a reviewer for a witness −1..9. Replies are JSON-schema constrained at temperature 0 and seed 17, with context 2048 and a 220-token output cap. It inserts two controls and exports only accepted candidates. |
@@ -135,3 +142,9 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Two findings, not yet fixed:
     1. `docs/replay.md` line 38, added in `8e1116f`, has a mis-encoded separator: `Â·` where `·` was meant.
     2. `one-shot/run.json` records `template_sha256` `c413599b…`. That is the digest of the whole published prompt file, title included, while its README says the title was removed. No `request.json` is deposited, so the exact prompt sent cannot be rebuilt byte for byte.
+- **8 Dec 2026, Z1, crosswalk assignment.**
+  - G1 assigned Z1 onboarding and the Batch 4 crosswalk (comment 7531910626). Z1 checked in before starting (comment 7531934813).
+  - Wrote `docs/batch4-crosswalk.md` from the Batch 4 call, page and form, the Batch 3 call and the Batch 3 report §2.
+  - The Batch 4 call fetched here is byte-identical to the principal's copy.
+  - The two `main` findings moved to issue 3, as G1 asked.
+  - Links fetched: all returned 200 except the ScienceDirect article, which returned 403 to the container.
