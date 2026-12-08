@@ -1,0 +1,37 @@
+{
+  "actual_check_children": 16,
+  "base_main": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "check_all_exit": 0,
+  "check_all_source_sha256": "0fcfbb8e62f3e9466ff5f20a3d8d3637122b708691a3fa6cca29cec0895e406d",
+  "check_child_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "elapsed_seconds": 23.806795008000336,
+  "external_material": {
+    "E_INPUT_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+    "E_PROMPT_sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+    "REHEARSAL_SOURCE": "/workspace/scratch/6615dc653393/director-d-batch3-upstream"
+  },
+  "integration_tree": "e32bbaa33ecd564432a133398a0ef0c217e5a456",
+  "method": "Actual unchanged check_all.py through runpy; subprocess.run observer in parent retains child streams/results and adds 60-second child deadline. Child source unchanged.",
+  "new_model_calls": 0,
+  "other_unmerged_PR_code_present": false,
+  "reviewed_pr2_head": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+  "schema": "director-d-pr2-fresh-main-integration/1",
+  "started_utc": "2026-12-08T22:57:05.053603+00:00"
+}

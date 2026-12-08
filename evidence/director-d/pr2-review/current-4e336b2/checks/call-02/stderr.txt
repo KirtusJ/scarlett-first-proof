@@ -1,0 +1,9 @@
+test_changed_export_with_original_candidate (__main__.ProofBinding.test_changed_export_with_original_candidate) ... ok
+test_deposited_pilot (__main__.ProofBinding.test_deposited_pilot) ... ok
+test_false_theorem_with_consistent_candidate_digest (__main__.ProofBinding.test_false_theorem_with_consistent_candidate_digest) ... ok
+test_rendering_compatibility (__main__.ProofBinding.test_rendering_compatibility) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK

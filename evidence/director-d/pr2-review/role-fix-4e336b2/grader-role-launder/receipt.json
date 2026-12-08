@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/workspace/scratch/6615dc653393/director-d-private/pr2-role-fix-4e336b2/grader-role-launder/tool/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-builder-v2/evidence/director-d/builder-v2-audit/runtime/run-001/independent/grader-role-launder/source",
+    "--out",
+    "/workspace/scratch/6615dc653393/director-d-private/pr2-role-fix-4e336b2/grader-role-launder/output"
+  ],
+  "case": "grader-role-launder",
+  "elapsed_seconds": 0.11771168800078158,
+  "exit": 1,
+  "expected_rejection_text_present": true,
+  "manifest_sha256": "2465ac21206957ccd6a6caa7717fe4194c4bfe988100471ceebd4652573033e1",
+  "output_absent": true,
+  "reviewed_head": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "source_builder_sha256": "b7eab9e8ea26be60c1496000a76cfb57accc74eb683b4fc268e33cd691089f9b",
+  "source_helper_sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+  "started_utc": "2026-12-08T23:03:42.140390+00:00",
+  "stderr_sha256": "802f185351abc6bcaffee0eef9510881d4be21fa20bef9a5c4861df7e67b3b60",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

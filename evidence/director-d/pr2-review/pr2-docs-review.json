@@ -1,0 +1,307 @@
+{
+  "schema": "director-d-pr2-docs-review/v1",
+  "classification": "PRIVATE INTERMEDIATE",
+  "client_date": "2026-12-08",
+  "observed_utc": "2026-12-08T23:00:16.810357+00:00",
+  "reviewer": "Director D independent documentation helper",
+  "base_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "head_commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+  "disposition": "PASS_WITH_NONBLOCKING_DOCUMENTATION_CORRECTIONS",
+  "blockers": [],
+  "owned_changed_file_count": 13,
+  "reviewed_file_coverage": [
+    {
+      "path": "CLAUDE.md",
+      "sha256": "bfe811809c836a4c98fb318e6afa111dd4545fe76a51a979c3e19c97f292c87b",
+      "git_blob": "4290131b883e2f94698f543a5c9acc86d55ceabc",
+      "lines": 242,
+      "added_lines": 242,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "lines": 202,
+      "added_lines": 202,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "6d2189b3000b9203de6c1505d7f4603474ca439bf38877a83828d98ea8062cfd",
+      "git_blob": "531383824d5b03262bf2db568667c3beff2532a1",
+      "lines": 35,
+      "added_lines": 35,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "README.md",
+      "sha256": "af7770851a051790d6a15bb6a11b9c61a6de48856e36c3106adec96c79bf0308",
+      "git_blob": "553c2abf34838e50520711a5701a8ac5f3d67a3a",
+      "lines": 48,
+      "added_lines": 12,
+      "deleted_lines": 2,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "cases/unique-matching/comparison/README.md",
+      "sha256": "166c1428c694735c06e250ce8d89a6faaea19eed3094da796c3fa1068cf6f06b",
+      "git_blob": "af07f7666fb8b437e49d73a6009d196e0170f83b",
+      "lines": 27,
+      "added_lines": 1,
+      "deleted_lines": 1,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "docs/batch4-crosswalk.md",
+      "sha256": "d59041eaaff0c785437b88ab743d7e7be3c633f19f74a69b14e1385c8b2d3f24",
+      "git_blob": "4cf2c713c927c6b1a15dd9220d66b23110c9f8af",
+      "lines": 97,
+      "added_lines": 97,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "docs/replay.md",
+      "sha256": "8ee9651f93212e67185d7a71a9036cea1e0b04a6671cd553460e145245b9bec5",
+      "git_blob": "ce29f93bba659e01791ee0575313810e21b6dc57",
+      "lines": 46,
+      "added_lines": 1,
+      "deleted_lines": 1,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "research/answer-census/README.md",
+      "sha256": "073a6bbd4350499cd096ceb36e1786542b0f5f3884255a504ea81bd27635b0fc",
+      "git_blob": "bad8c79df619f1592b39400853d010b80bc578dd",
+      "lines": 40,
+      "added_lines": 40,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "research/answer-census/census.json",
+      "sha256": "6a8458f451116a89f18c05370600ace4131baced3d2863d614e3a257cbe84a2e",
+      "git_blob": "748a29278bdea74a7e8257752368e5d757aa223d",
+      "lines": 211,
+      "added_lines": 211,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "research/reviewer-discrimination/README.md",
+      "sha256": "edd7cf62d7a88afdaf834c7081ac9416bcb87ebaf5f4f5b9278162800f803fa8",
+      "git_blob": "8591b0c01fec05a7735bfb463d505df02763c840",
+      "lines": 141,
+      "added_lines": 141,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "research/reviewer-discrimination/baselines.py",
+      "sha256": "08a0d6d7b2f6dea8fe83cd12842d95ef8b6bf1cd01eba76ff3d2c2dd5e084e4b",
+      "git_blob": "33d2f168a85b5d4eee7d0e464ec298cfa286408c",
+      "lines": 30,
+      "added_lines": 30,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-file diff; complete file content for new files"
+    },
+    {
+      "path": "research/reviewer-discrimination/labels-batch2-dev.json",
+      "sha256": "7594bb9610a060fbf216e5b46e59bfc89aea6c56faa996ca6814afc0f6a2ee8f",
+      "git_blob": "6e1c18a424e90e9908e8d7eff07198ffcdd64d27",
+      "lines": 740,
+      "added_lines": 740,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-content review; all JSON records compared semantically to prior audited source and new metadata independently checked"
+    },
+    {
+      "path": "research/reviewer-discrimination/labels-batch3-test.json",
+      "sha256": "aae57c25c6f193af0b68ccfd429585f4adf63ffcf737a56f2d34b4b823381b65",
+      "git_blob": "1f25a53d5fd6aea2f1eeb31ef345c0cd46e33095",
+      "lines": 609,
+      "added_lines": 609,
+      "deleted_lines": 0,
+      "review_mode": "Full changed-content review; all JSON records compared semantically to prior audited source and new metadata independently checked"
+    }
+  ],
+  "findings": [
+    {
+      "id": "D-PR2-DOC-01",
+      "severity": "medium",
+      "blocking": false,
+      "paths": [
+        {
+          "path": "CLAUDE.md",
+          "line": 230
+        },
+        {
+          "path": "research/reviewer-discrimination/README.md",
+          "line": 20
+        },
+        {
+          "path": "research/reviewer-discrimination/labels-batch2-dev.json",
+          "line": 732
+        }
+      ],
+      "claim": "The PR still claims that all 104 published referee pills agree with the extraction.",
+      "evidence": "The prior independent Batch 2 source audit verifies 100 published Table 3 data pills across 39 items, and explicitly calls for correction of the 104-pill provenance statement. All 39 item records at this PR head are semantically identical to that audited version.",
+      "correction": "State 100 data pills; if a separate 104-object extraction count includes non-data objects, identify that distinction explicitly. Preserve the verified 39 item labels and the existing uncertainty qualifications."
+    },
+    {
+      "id": "D-PR2-DOC-02",
+      "severity": "low",
+      "blocking": false,
+      "paths": [
+        {
+          "path": "docs/batch4-crosswalk.md",
+          "line": 72
+        },
+        {
+          "path": "research/reviewer-discrimination/README.md",
+          "line": 136
+        }
+      ],
+      "claim": "The crosswalk says the R baselines release nothing at zero false releases.",
+      "evidence": "The R README baseline table and the reviewed baselines.py distinguish a problem-identity rule that releases four flagged_valid items and zero strict_valid items; other listed rules release nothing.",
+      "correction": "Say that no listed baseline retains any strict_valid item at zero false releases, while the problem-identity baseline releases four flagged_valid items. Keep total releases and strict retention distinct."
+    },
+    {
+      "id": "D-PR2-DOC-03",
+      "severity": "low",
+      "blocking": false,
+      "paths": [
+        {
+          "path": "research/reviewer-discrimination/labels-batch3-test.json",
+          "line": 428
+        }
+      ],
+      "claim": "The new exception note describes the report value as NA counted as zero, asserting a computation method.",
+      "evidence": "The added numeric_mean and referee_scores_with_na fields match the independent audit exactly. The audit establishes that zero imputation reproduces the published value arithmetically; it does not establish how the report authors calculated it. The preceding note and README use the appropriately conditional phrasing.",
+      "correction": "Retain the exact values and replace the asserted method with consistent with counting NA as zero."
+    },
+    {
+      "id": "D-PR2-DOC-04",
+      "severity": "low",
+      "blocking": false,
+      "paths": [
+        {
+          "path": "NOTICE",
+          "line": 19
+        }
+      ],
+      "claim": "The NOTICE points readers from the problems directory to that directory's NOTICE.md.",
+      "evidence": "grading/director-c/e-batch3-v1/problems/NOTICE.md is absent. The attribution and adaptation-scope document exists one level higher at grading/director-c/e-batch3-v1/NOTICE.md and covers problems/. Only that notice was read; no grading records were inspected.",
+      "correction": "Use the explicit existing NOTICE.md path. This is a pointer correction, not an absent attribution document or a conclusion about legal sufficiency."
+    },
+    {
+      "id": "D-PR2-DOC-05",
+      "severity": "low",
+      "blocking": false,
+      "paths": [
+        {
+          "path": "CLAUDE.md",
+          "line": 18
+        },
+        {
+          "path": "docs/batch4-crosswalk.md",
+          "line": 7
+        }
+      ],
+      "claim": "CLAUDE.md describes four source classes for the crosswalk.",
+      "evidence": "The crosswalk defines five: B4, B3-ref, B3-impl, B2-impl, and Local.",
+      "correction": "Update the count and include the separately identified Batch 2 precedent class."
+    }
+  ],
+  "verified_results": {
+    "license": {
+      "apache_2_0_text_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "matches_installed_standard_apache_2_0_text_ignoring_outer_whitespace": true,
+      "scope": "Repository-owned code/documentation only; NOTICE expressly excludes third-party material and points to the separately scoped C adaptation notice.",
+      "primary_upstream_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+      "primary_upstream_sources": [
+        "NOTICE",
+        "DATA-LICENSE.md",
+        "LICENSE-DOCS"
+      ],
+      "upstream_scope_observed": "First Proof documentation and benchmark artifacts are covered by its stated CC-BY-SA-4.0 grant; participating teams' submitted code is excluded, and First Proof-authored source code is separately AGPL-3.0.",
+      "darpa_legend": "The repository reproduces the upstream legend and explicitly leaves the adaptation/republication question to the principal. This review makes no legal or ownership conclusion."
+    },
+    "historical_disclosures": {
+      "retry_metadata_verified_from_deposited_requests": {
+        "original_max_tokens": 220,
+        "retry_max_tokens": 32,
+        "reason_schema_field_removed": true,
+        "extra_integer_only_instruction_added": true,
+        "original_truncated_reply_already_contains_no_witness_value": true,
+        "original_finish_reason": "length"
+      },
+      "trace_without_isolation_instruction": "Verified audit_trace.py imports its sibling compare.py.",
+      "elf_scope": "The new README explicitly distinguishes hash consistency from independent provenance and states that the linker script, Windows toolchain and PCP OS image are absent. The reported external disassembly result was not independently repeated here.",
+      "reviewer_failure_scope": "The missed-flaw and comparison limitations remain explicit; no claimed general research capability or measured ACR improvement was added.",
+      "dependency_failure_disclosure": "CLAUDE.md explicitly records that main294d401 merged dependent E work before PR2 supplied its renderer/protocol/license; it distinguishes the former session-branch test result from main."
+    },
+    "requirements": {
+      "supplied_batch4_call_sha256": "60c83a4b709d85dd1261df388aa3ab52d19f5316e0009e32d75cf6b4657da2e5",
+      "dates_input_output_and_run_limits_match_supplied_call": true,
+      "status_scope": "Crosswalk status rows identify historical pins and later dated updates. They should not be read as a new current operational readiness certification.",
+      "census": "Original classifications are preserved, correction is explicit, F1 changes to one of twenty, and the adjudicated JSON retains the unresolved F2/F3 boundary. Batch3 human-solution classification remains held out."
+    },
+    "research_labels": {
+      "batch2_prior_audit_commit": "8ea43e94ec0ef1cc5f9041195580b5d4611bb15c",
+      "batch2_all_39_item_records_unchanged": true,
+      "batch2_only_semantic_root_change": "label_rule now explicitly marks the old Minor Revisions treatment as superseded by strict_label_rule and referee_pills.",
+      "batch2_prior_verified_data_pills": 100,
+      "batch3_prior_audit_commit": "6f198ffc99dda7385048f08cddcbd751f537886b",
+      "batch3_all_44_original_numeric_vectors_means_and_labels_unchanged": true,
+      "batch3_new_numeric_mean_and_NA_vector_match_prior_audit": true,
+      "batch3_all_44_threshold_classes_stable_under_explicit_NA_as_zero": true,
+      "batch3_all_44_threshold_classes_also_stable_when_empty_score_fields_count_as_zero": true,
+      "batch3_no_unreported_label_changes": true,
+      "R_status": "Draft source labels and design, not an executed reviewer experiment."
+    },
+    "dependencies": {
+      "relative_markdown_links_checked": 17,
+      "missing_relative_markdown_links": 0,
+      "named_protocol_renderer_nonclaim_builder_manifest_license_and_check_all_paths_present": true,
+      "runtime_validation": "Not rerun by this helper; root independently reports a fresh main294d401 plus exact PR2 head integration with 16/16 selected checks, 87 unit methods over eight suites and zero skips when pinned external input/prompt are supplied. Root also reproduced baseline main's missing-renderer failure (zero tests, exit5).",
+      "self_containment_scope": "Offline checks require the stated optional external benchmark input and prompt for full coverage. Live inference/guest replay still requires the separately disclosed model/runtime/image environment."
+    }
+  },
+  "supporting_sources_read": [
+    "grading/director-c/e-batch3-v1/NOTICE.md (attribution only)",
+    "experiments/x-b2p7/README.md (scope/limitations only)",
+    "evidence/pilot/reviewer-truncated-request.json",
+    "evidence/pilot/reviewer-request.json",
+    "evidence/pilot/reviewer-truncated-response.json (only explicit witness/finish metadata)",
+    "cases/unique-matching/comparison/audit_trace.py (import structure only)",
+    "prior private r-batch2-label-audit.json (aggregate conclusions and metadata)",
+    "prior private r-batch3-label-audit.json (source-label comparison)",
+    "supplied Batch4 call PDF",
+    "pinned upstream NOTICE and DATA-LICENSE.md; documentary-license scope",
+    "installed canonical Apache-2.0 text"
+  ],
+  "not_reviewed": [
+    "E code correctness, assigned to another reviewer",
+    "builder implementation already independently audited",
+    "full PR integration execution, assigned to root",
+    "C grading records and key contents",
+    "E outputs",
+    "model outputs outside the bounded historical pilot metadata",
+    "mathematical validity of proofs or the development chord model",
+    "legal effect of DARPA agreement or ownership permissions"
+  ],
+  "actions": {
+    "model_calls": 0,
+    "C_grade_records_read": 0,
+    "E_outputs_read": 0,
+    "source_fixes": 0,
+    "commits": 0,
+    "external_posts": 0,
+    "production_code_executions": 0
+  },
+  "root_owned_prefreeze_items": "Root separately retains the public E grading wording, retry-exposure ledger and role-scope matters; these are not resolved or re-reviewed here."
+}

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "rehearsal/batch3/build_input.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+    "--out",
+    "/workspace/scratch/6615dc653393/director-d-private/pr2-integration/authentic-input"
+  ],
+  "elapsed_seconds": 2.4774846430009347,
+  "exit": 0,
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "64cdba052a3064ce6fc3d17198c9c10d006859f7d3b420657d414c7644ef8735"
+}

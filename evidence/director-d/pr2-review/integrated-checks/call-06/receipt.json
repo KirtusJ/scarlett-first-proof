@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/linux_runner/test_runner.py"
+  ],
+  "elapsed_seconds": 3.338642999999138,
+  "exit": 0,
+  "index": 6,
+  "started_utc": "2026-12-08T22:57:05.986010+00:00",
+  "stderr_sha256": "6e5f4d3d48beb3c4669d2a1c1e7e6d270f329052208cf271a5df6f328b504758",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}

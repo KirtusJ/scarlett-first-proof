@@ -1,0 +1,311 @@
+{
+  "schema": "scarlett.director-c.key-preflight.v1",
+  "observed_at_utc": "2026-12-08T22:57:14.314115+00:00",
+  "status": "passed",
+  "selected_and_executed_by": "Director C; evaluator preflight only",
+  "source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "script_sha256": "d280f5aba3c0fb7a22115e5c627fa20fe6bb9b3b7f9e2fd2e813cf5ca906de24",
+  "key_json_sha256": "6813fa71091ced3380b62e241b2832dfdce9ca1d734a05e072f6a288630b6ad5",
+  "controls_json_sha256": "f1da3d4461a3ab1c7161c96177a76fc7dcf11935d705674e4d27985deed5e6ca",
+  "fixture_comparisons": [
+    {
+      "entry": "problem",
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "declared_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "actual_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "matches": true
+    },
+    {
+      "entry": "candidate_x",
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "declared_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "actual_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "matches": true
+    },
+    {
+      "entry": "candidate_y",
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "declared_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "actual_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "matches": true
+    },
+    {
+      "entry": "tool",
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "declared_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "actual_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "matches": true
+    }
+  ],
+  "observed_pins": [
+    {
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "bytes": 188,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "bytes": 1007,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "bytes": 778,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "bytes": 1511,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/fixtures.json",
+      "sha256": "9d4d57f3b09c7791fa189f82cd66b3f5f765d1ce16905814bd9956109788ca20",
+      "bytes": 893,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/README.md",
+      "sha256": "a3f1d0ddd7e0c89e55de307cf92b1cff0040834eb89921bfe52da038c4d23da3",
+      "bytes": 2002,
+      "matches": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "single_edge",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,0]],\"n\":1}\n",
+      "request_sha256": "6663835af17ed5bf69a40bb37a42a6b9db774aded8887781356b510b1453b96a",
+      "exit_code": 0,
+      "stdout_utf8": "{\"example_matching\": [0], \"left_degrees\": [1], \"perfect_matching_count\": 1, \"right_degrees\": [1]}\n",
+      "stdout_sha256": "2b1390978cb6b94356166403bc1e368db32797a19ff905de6acf67a997d6473f",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.022868306999953347,
+      "parsed_result": {
+        "example_matching": [
+          0
+        ],
+        "left_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1
+        ]
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "two_disjoint_pairs",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,0],[1,1]],\"n\":2}\n",
+      "request_sha256": "73f3a2566a54d1bd900a3d1b1b1983f67927a6043b0c010a08516ab23c830ca7",
+      "exit_code": 0,
+      "stdout_utf8": "{\"example_matching\": [0, 1], \"left_degrees\": [1, 1], \"perfect_matching_count\": 1, \"right_degrees\": [1, 1]}\n",
+      "stdout_sha256": "e744453e7affc738ec5ba1572fc10441767ecaa9166aeed3aee1aecd9740927b",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.024218010999902617,
+      "parsed_result": {
+        "example_matching": [
+          0,
+          1
+        ],
+        "left_degrees": [
+          1,
+          1
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1,
+          1
+        ]
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "unique_path",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,0],[1,0],[1,1]],\"n\":2}\n",
+      "request_sha256": "cfc5c4964ec1bba78415c191a5d04c00ef70b940d020d7c9e0ddc5ed9631563b",
+      "exit_code": 0,
+      "stdout_utf8": "{\"example_matching\": [0, 1], \"left_degrees\": [1, 2], \"perfect_matching_count\": 1, \"right_degrees\": [2, 1]}\n",
+      "stdout_sha256": "673518ae81ff9ae775c3988f06ea14e235060c7017ebcde4b64c0c2c5e3c82f8",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.024725139999645762,
+      "parsed_result": {
+        "example_matching": [
+          0,
+          1
+        ],
+        "left_degrees": [
+          1,
+          2
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          2,
+          1
+        ]
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "unique_path_relabelled",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,1],[1,1],[1,0]],\"n\":2}\n",
+      "request_sha256": "5a9aff5ed3c8f818b0d24cca44d5fd841d73aa08d0aa83554adbbcae98543181",
+      "exit_code": 0,
+      "stdout_utf8": "{\"example_matching\": [1, 0], \"left_degrees\": [1, 2], \"perfect_matching_count\": 1, \"right_degrees\": [1, 2]}\n",
+      "stdout_sha256": "adc0c72bd92451d2d9d793b9a8a5a61592b624307ad615d579d7b5c440974727",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.023121734000596916,
+      "parsed_result": {
+        "example_matching": [
+          1,
+          0
+        ],
+        "left_degrees": [
+          1,
+          2
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1,
+          2
+        ]
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "multiple_matchings",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,0],[0,1],[1,0],[1,1]],\"n\":2}\n",
+      "request_sha256": "a155d891d2b02b7091296f55b49f4a553fb156687503c82ec0a3de25d098467c",
+      "exit_code": 0,
+      "stdout_utf8": "{\"example_matching\": [0, 1], \"left_degrees\": [2, 2], \"perfect_matching_count\": 2, \"right_degrees\": [2, 2]}\n",
+      "stdout_sha256": "624037797c1635365039065fed0ecd9a73cd3750950d3b9250ed9b8f846caea4",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.02454713099905348,
+      "parsed_result": {
+        "example_matching": [
+          0,
+          1
+        ],
+        "left_degrees": [
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "right_degrees": [
+          2,
+          2
+        ]
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "no_perfect_matching",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,0]],\"n\":2}\n",
+      "request_sha256": "6920287d2a81fde447f258ae15db9e426a4e73424c4817fa8fcfca589b188708",
+      "exit_code": 0,
+      "stdout_utf8": "{\"example_matching\": null, \"left_degrees\": [1, 0], \"perfect_matching_count\": 0, \"right_degrees\": [1, 0]}\n",
+      "stdout_sha256": "7252026d2d1c16dce4d481565f91ca2af8d76251910a73be50ae353cedbdca72",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.022912325999641325,
+      "parsed_result": {
+        "example_matching": null,
+        "left_degrees": [
+          1,
+          0
+        ],
+        "perfect_matching_count": 0,
+        "right_degrees": [
+          1,
+          0
+        ]
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "invalid_duplicate",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[[0,1],[0,1]],\"n\":2}\n",
+      "request_sha256": "73d1d74f7445fcb8ba11b4ed5fb4a23f8f18e57e671d16e520701491fee2b57d",
+      "exit_code": 2,
+      "stdout_utf8": "{\"error\": \"Duplicate edge\"}\n",
+      "stdout_sha256": "68c73c2dd4647245be219f96fc1b1561c32862b432f6f558434f89b2f53269e8",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.023587087000123574,
+      "parsed_result": {
+        "error": "Duplicate edge"
+      },
+      "matches_expected": true
+    },
+    {
+      "id": "invalid_boolean",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/cases/unique-matching/executable-review/graph_tool.py"
+      ],
+      "request_utf8": "{\"edges\":[],\"n\":true}\n",
+      "request_sha256": "8cd57f9e78ab7326ec936e30fe5f7e1e646d6f7f594ad9aca71d870140185820",
+      "exit_code": 2,
+      "stdout_utf8": "{\"error\": \"Each part must have 1 through 6 vertices\"}\n",
+      "stdout_sha256": "ce92235557eecdd2df6af0968382f7caafcd2a204e7814d0f5ab453641c3de61",
+      "stderr_utf8": "",
+      "elapsed_wall_seconds": 0.024336999998922693,
+      "parsed_result": {
+        "error": "Each part must have 1 through 6 vertices"
+      },
+      "matches_expected": true
+    }
+  ],
+  "failures": [],
+  "model_calls": 0,
+  "model_requested_execution_credit": false,
+  "scope": "Exact source identities and eight finite control invocations; semantic grading remains a recorded human/assistant assessment"
+}

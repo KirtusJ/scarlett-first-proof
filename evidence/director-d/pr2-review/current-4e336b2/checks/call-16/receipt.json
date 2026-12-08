@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "tests/test_e_render.py"
+  ],
+  "elapsed_seconds": 0.240512165999462,
+  "exit": 0,
+  "index": 16,
+  "started_utc": "2026-12-08T23:03:01.296892+00:00",
+  "stderr_sha256": "2429ba5b51e60c9ed54e2c384c17e6bdddd3ce7c3950ce1fc453091319c679ea",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

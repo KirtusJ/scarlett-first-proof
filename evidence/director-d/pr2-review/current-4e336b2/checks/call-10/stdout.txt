@@ -1,0 +1,19 @@
+{
+  "target_commit": "7453be60a3c38e43b75c3498638d4382cf05ab71",
+  "status": "DEPOSIT_CONSISTENCY_CHECKS_PASSED",
+  "totals": {
+    "represented_calls": 7,
+    "allocated_generation_cap": 3600,
+    "reported_prompt_tokens": 2634,
+    "reported_generated_tokens": 3434,
+    "reported_total_tokens": 6068,
+    "reported_cached_prompt_tokens": 302,
+    "reported_evaluated_prompt_tokens": 2332,
+    "recorded_client_seconds": "271.523",
+    "reported_server_seconds": "271.420226",
+    "finish_reasons": {
+      "length": 5,
+      "stop": 2
+    }
+  }
+}

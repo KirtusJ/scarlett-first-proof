@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "evidence/director-d/audit_comparison.py",
+    "--repo",
+    ".",
+    "--commit",
+    "7453be60a3c38e43b75c3498638d4382cf05ab71",
+    "--output",
+    "/tmp/tmpcqc09z0v/d.json"
+  ],
+  "elapsed_seconds": 0.13920427300035954,
+  "exit": 0,
+  "index": 10,
+  "started_utc": "2026-12-08T22:57:13.943055+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "8af31e08f3c93a9ac69e648968b74d9e92b65bfc2c9e9ca3b7bdbf5831359d28",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-c",
+    "import hashlib,pathlib,sys;d=pathlib.Path('grading/director-c/e-batch3-v1');rows=[l.split(None,1) for l in (d/'SHA256SUMS').read_text().splitlines() if l.strip()];bad=[n for h,n in rows if hashlib.sha256((d/n.strip().lstrip('*')).read_bytes()).hexdigest()!=h];print('E key digests:',len(rows),'files,',len(bad),'mismatched');sys.exit(bool(bad) or len(rows)<19)"
+  ],
+  "elapsed_seconds": 0.04755733399906603,
+  "exit": 0,
+  "index": 12,
+  "started_utc": "2026-12-08T22:57:14.327356+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "5ec401ab3490201fa26a74accc81c9adf48bff208d7e53188c62b236c11c823d",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}

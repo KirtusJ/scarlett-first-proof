@@ -1,0 +1,14 @@
+setUpClass (__main__.ExperimentEBatchContract) ... ERROR
+
+======================================================================
+ERROR: setUpClass (__main__.ExperimentEBatchContract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/harness/e_batch_runner/test_run.py", line 38, in setUpClass
+    raise RuntimeError(f"Required {label} is absent: {path}; set the corresponding E_* override")
+RuntimeError: Required renderer is absent: /workspace/scratch/6615dc653393/scarlett-first-proof-director-d-pr2-review/experiments/e-batch3/render.py; set the corresponding E_* override
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.001s
+
+FAILED (errors=1)

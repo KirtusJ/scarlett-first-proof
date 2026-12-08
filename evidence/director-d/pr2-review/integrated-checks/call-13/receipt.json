@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "grading/director-c/e-batch3-v1/verify_key.py",
+    "--source",
+    "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+    "--out",
+    "/tmp/tmpcqc09z0v/ce"
+  ],
+  "elapsed_seconds": 0.48900362299900735,
+  "exit": 0,
+  "index": 13,
+  "started_utc": "2026-12-08T22:57:14.375449+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "230ded8b41926ae8bd3097aec6fbb5bc3a87f08ededfb74ea4210e3a4315678f",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}

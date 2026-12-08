@@ -1,0 +1,16 @@
+test_exact_text_bytes_and_ordered_manifest (__main__.BatchInputBridgeContract.test_exact_text_bytes_and_ordered_manifest) ... ok
+test_existing_output_is_refused_without_changes (__main__.BatchInputBridgeContract.test_existing_output_is_refused_without_changes) ... ok
+test_expected_input_digest_accepts_uppercase_and_exact_byte_limit (__main__.BatchInputBridgeContract.test_expected_input_digest_accepts_uppercase_and_exact_byte_limit) ... ok
+test_identical_input_has_distinct_attempt_ids_and_equal_problem_hashes (__main__.BatchInputBridgeContract.test_identical_input_has_distinct_attempt_ids_and_equal_problem_hashes) ... ok
+test_invalid_latex_in_last_record_creates_no_partial_problem_files (__main__.BatchInputBridgeContract.test_invalid_latex_in_last_record_creates_no_partial_problem_files) ... ok
+test_malformed_duplicate_nonfinite_deep_and_non_utf8_json_are_refused (__main__.BatchInputBridgeContract.test_malformed_duplicate_nonfinite_deep_and_non_utf8_json_are_refused) ... ok
+test_mismatched_input_digest_is_refused_before_problem_writes (__main__.BatchInputBridgeContract.test_mismatched_input_digest_is_refused_before_problem_writes) ... ok
+test_oversize_capture_is_explicitly_a_prefix (__main__.BatchInputBridgeContract.test_oversize_capture_is_explicitly_a_prefix) ... ok
+test_schema_and_extra_grader_fields_are_refused (__main__.BatchInputBridgeContract.test_schema_and_extra_grader_fields_are_refused) ... ok
+test_wrong_counts_are_refused (__main__.BatchInputBridgeContract.test_wrong_counts_are_refused) ... ok
+test_wrong_duplicate_out_of_order_and_traversal_ids_are_refused (__main__.BatchInputBridgeContract.test_wrong_duplicate_out_of_order_and_traversal_ids_are_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.849s
+
+OK

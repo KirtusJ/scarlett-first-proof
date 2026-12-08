@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "harness/audit.py",
+    "evidence/pilot"
+  ],
+  "elapsed_seconds": 0.04226760700112209,
+  "exit": 0,
+  "index": 1,
+  "started_utc": "2026-12-08T23:02:38.590015+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "cd988995dd629f6b9351f04dfd6541f208dd90df7443306d91c5a2178fdee975",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

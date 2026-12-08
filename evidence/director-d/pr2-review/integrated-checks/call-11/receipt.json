@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "grading/director-c/executable-review-v1/verify_key.py",
+    "--out",
+    "/tmp/tmpcqc09z0v/c.json"
+  ],
+  "elapsed_seconds": 0.24139578100039216,
+  "exit": 0,
+  "index": 11,
+  "started_utc": "2026-12-08T22:57:14.082784+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "2917f14d119feb0042c511498f540efafbcc6db4ed7f48d3408647a32cab045a",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}
