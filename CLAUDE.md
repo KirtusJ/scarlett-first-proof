@@ -75,6 +75,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | `evidence/proof-binding/replay.txt` | G1's recorded output of the binding tests. |
 | `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
 | `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Grader-only files never go into a model input. Controls: `REHEARSAL_SOURCE=<checkout> python3 -I tests/test_rehearsal_input.py` (6 tests; skipped without the variable). |
+| `experiments/e-batch3/` | Experiment E: protocol and decision rule (`protocol.json`), the fixed non-claim, and the E1 renderer. Controls: `E_INPUT=<input.json> E_PROMPT=<prompt file> python3 -I tests/test_e_render.py` (4 tests). No run yet. |
 | `LICENSE`, `NOTICE` | Apache-2.0 for this repository's own code and documents; `NOTICE` lists the third-party material the licence does not cover. |
 | `cases/unique-matching/one-shot/` | The same model given only the theorem with the published one-shot prompt body (1,500-token cap). |
 
@@ -111,7 +112,7 @@ These are offline consistency checks of deposited observations. They do not reru
 5. **Compare like with like.** A measured gain from ACR needs the same LaTeX problem given to one-shot, ordinary revision and ACR, each under a declared budget, with final answers scored the same way. Runs of different tasks (reviewing an existing proof versus writing one) do not measure a gain.
 6. **No unsupported claims.** Do not say the harness solves, beats or is ready for anything without a recorded run that shows it. Credit each piece of work to whoever did it (principal, director, model, fixture).
 7. **Recheck delegated work.** A sub-agent's or another director's "pass" is a claim until the command has been rerun and its output read.
-8. **Git.** Never push to `main` from a session branch: propose changes in a pull request, and leave merging to the principal or directors. Branch names and commit trailers are set by each session's own environment, not here.
+8. **Git.** Never push to `main` from a session branch: propose changes in a pull request. The lead (Z1 since 8 December 2026) or the principal merges, after rerunning the PR's checks; a director's own PR waits for another director's review. Branch names and commit trailers are set by each session's own environment, not here.
 9. **Outward actions need the principal.** Submitting the First Proof form, emailing First Proof, publishing weights or posting outside this repository requires an explicit go-ahead in conversation.
 10. **Downloads are untrusted.** Put each in its own new scratch directory, and run Python on it with `-I`.
 
@@ -178,3 +179,8 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Each PR only adds files in its owner's paths. Each check was rerun on a merge with `main`; reruns differ from the deposits only in run-specific fields.
   - All seven checks pass on `862d64a`.
   - PR 2 waits for D's independent audit of `rehearsal/batch3/`.
+- **8 Dec 2026, Z1, experiment E protocol deposited** in `experiments/e-batch3/`.
+  - First Proof's one-shot prompt was fetched again: digest `c413599b…`, unchanged. The template without its title has digest `5139a6d8…`.
+  - The renderer passes, and a rerun into the same output is refused. Its four controls pass.
+  - Release gate v1 withholds every draft that no recorded check settles, so E2 is expected to release `nonclaim.tex` (`dd775567…`) for all ten problems.
+  - The model, context and caps are open until B fixes them. No run has taken place.

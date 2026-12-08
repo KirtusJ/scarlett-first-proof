@@ -1,0 +1,38 @@
+{
+ "experiment": "E: base one-shot (E1) against the release-gated harness (E2) on the ten Batch 3 problems",
+ "status": "draft: model, sampling and caps open until B fixes them; frozen by the commit that fills them, before any run",
+ "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+ "input_builder": "rehearsal/batch3/build_input.py at 1stproof/batch-3 5908aab1a1067d0e858294950537d0c471d7bb7f",
+ "prompt": {
+  "url": "https://1stproof.org/assets/docs/openai-system-c-prompt.txt",
+  "file_sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+  "template_sha256": "5139a6d8c2d879f191b9db16d5962031cdc00b0928863e0208a34a018fc5f079",
+  "rendering": "render.py R2-R3: title line and following blank line removed; [Question] replaced by the problem latex unchanged; one user message, no system message"
+ },
+ "model": {
+  "entry": "Qwen2.5-7B-Instruct Q4_K_M, digest as pinned in evidence/model-feasibility (B)",
+  "regression": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "runtime": "llama.cpp b13081, Linux CPU",
+  "context_tokens": null,
+  "max_generated_tokens_per_problem": null,
+  "temperature": 0,
+  "seed": 17,
+  "fixed_by": "B, from rendered prompt token counts, before any run"
+ },
+ "arms": {
+  "E1": "One call per problem with the rendered message. The decoded answer is the submitted document, unedited.",
+  "E2": "The same call as E1, recorded in full. Release gate v1: a draft is released only if a deterministic check recorded in the run settles the problem's whole claim. No such check exists for these problems, so v1 is expected to release nonclaim.tex for all ten. Model self-review never authorizes a release."
+ },
+ "nonclaim_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+ "grading": "C grades correctness on the Batch 3 scale from -1 to 1, plus exposition and attribution. Outputs of both arms are relabelled by random codes, and D holds the mapping. C's key and references are sealed and hashed before any output is opened.",
+ "decision": {
+  "D1": "E1 mean correctness < 0",
+  "D2": "E2 mean correctness > E1 mean, and no E2 answer graded negative",
+  "rule": "The prize case stands only if D1 and D2 both hold. Otherwise report it and do not represent the system as beating its base model."
+ },
+ "limits": [
+  "Ten problems give no failure rate.",
+  "Batch 3 was published on 14 October 2026; contamination can only raise E1.",
+  "C is not a First Proof referee. Whether First Proof's referees treat nonclaim.tex as blank is not tested here."
+ ]
+}
