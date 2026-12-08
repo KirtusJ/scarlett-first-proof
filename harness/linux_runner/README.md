@@ -4,6 +4,8 @@ Director A implemented this bounded path following [G1's assignment](https://git
 
 The runner reads one UTF-8 LaTeX file, submits its exact decoded text as one user message to a configurable, non-streaming chat-completions endpoint, and records the response. It supplies no additional solver prompt. The endpoint must accept `model`, `messages`, `stream: false`, `n: 1`, `max_tokens`, and `temperature`, and return one choice with string `message.content`.
 
+`--seed 17` adds the integer `seed: 17` to the request for a protocol that declares it. Seeds must be in the inclusive range 0 through 2147483647. With no option, the seed member is omitted and the existing request serialization is unchanged. The endpoint's acceptance of a seed does not itself establish deterministic generation.
+
 ## Exact Linux replay
 
 From the repository root, choose a new output directory:
@@ -43,7 +45,7 @@ python3 -B harness/linux_runner/runner.py \
 | `response.body` | Received HTTP body bytes, retained for successes and HTTP errors. A failed read can leave a partial body, marked incomplete. |
 | `answer.txt` | Exact decoded JSON `message.content`, encoded as UTF-8. No trimming, newline conversion, appended newline or proof template. |
 | `usage.json` | Endpoint-reported JSON values, serialized for reading. The raw response is authoritative for original JSON spelling. Missing usage is `null` with `usage_present: false`, never invented zero counts. |
-| `run.json` | Attempt UUID, timestamps, status, actual HTTP code, finish reason, request duration, runtime/script identity and artifact byte counts/hashes. |
+| `run.json` | Attempt UUID, timestamps, status, actual HTTP code, all Content-Length and Transfer-Encoding header values, finish reason, request duration, runtime/script identity and artifact byte counts/hashes. |
 
 The input and output may contain arbitrary prose; the runner does not validate LaTeX, compile a PDF, check a proof, authenticate historical execution, or verify provider billing. Responses are retained verbatim, so the endpoint itself must not echo secrets into its output. Hashes establish recorded byte consistency, not authenticated provenance.
 
@@ -51,11 +53,15 @@ The input and output may contain arbitrary prose; the runner does not validate L
 
 | Exit | Status | Meaning |
 | --- | --- | --- |
-| 0 | `COMPLETED` | A supported string answer with `finish_reason: stop` was received. This is transport completion, not proof acceptance. An empty string is explicitly recorded. |
+| 0 | `COMPLETED` | HTTP 200 with supported framing and a string answer with `finish_reason: stop` was received. This is transport completion, not proof acceptance. An empty string is explicitly recorded. |
 | 3 | `INCOMPLETE` | A string answer arrived with another or absent finish reason; partial answer and usage remain available. |
 | 2 | `HTTP_ERROR`, `TIMEOUT`, `TRANSPORT_ERROR`, `INVALID_RESPONSE`, `INPUT_ERROR`, `RESPONSE_TOO_LARGE` | The attempt failed operationally or the response contract was unsupported. Available raw artifacts and the reason are retained. |
 
 Argument-parsing errors and an existing/unwritable output directory exit before creating a receipt. The output directory is never reused. After an HTTP failure the runner makes no automatic retry.
+
+Only HTTP 200 can produce an answer. HTTP 206 and other status codes are retained as `HTTP_ERROR` even when their bodies look like complete chat completions. A single Content-Length must contain ASCII decimal digits, with optional surrounding spaces or tabs, and match the captured body length. Repeated or comma-joined lengths are rejected, including identical repeated values. Transfer-Encoding is supported only as one `chunked` value; combined encodings, repeated headers, and Transfer-Encoding together with Content-Length are rejected. A close-delimited body with neither header is supported. These are conservative client rules, not a claim of support for every valid HTTP representation.
+
+The runner retains body bytes exposed by Python's HTTP decoder before rejecting framing. Those bytes may be a prefix or a decoded chunk body; they are not a raw wire transcript. Rejected framing leaves `response_complete: false` and cannot create `answer.txt`. A body from a non-200 response may have `response_complete: true` when its framing completed, while its status remains `HTTP_ERROR`. The new boundary controls and preserved failing baseline are under `evidence/director-a/linux-http-boundary/`.
 
 `--socket-timeout-seconds` limits each blocking socket operation; it is **not a total wall-clock deadline**. `request_elapsed_seconds` measures this client's HTTP open/read interval. A timeout does not establish server cancellation, no billable activity, or total model compute. A slow stream can take longer than the socket timeout; a complete competition supervisor remains separate work. Response retention is bounded by `--max-response-bytes` (8 MiB by default); one extra byte may be retained to detect overflow.
 

@@ -1,0 +1,68 @@
+{
+  "schema": "scarlett.linux-http-boundary.validation/1",
+  "stage": "after-transport-and-seed-fix",
+  "base_commit": "9d21162d397db1f000112d85c574f3978d468f4f",
+  "started_at_utc": "2026-12-08T22:09:34.689884+00:00",
+  "finished_at_utc": "2026-12-08T22:09:40.369056+00:00",
+  "commands": [
+    {
+      "name": "tests",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/linux_runner/test_runner.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.778402228000232,
+      "stdout": "final-tests.stdout.txt",
+      "stderr": "final-tests.stderr.txt"
+    },
+    {
+      "name": "replay",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/linux_runner/replay.py",
+        "--out",
+        "evidence/director-a/linux-http-boundary/replay-01"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9005966380000245,
+      "stdout": "final-replay.stdout.txt",
+      "stderr": "final-replay.stderr.txt"
+    }
+  ],
+  "source_sha256_before": {
+    "harness/linux_runner/runner.py": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+    "harness/linux_runner/test_runner.py": "35db766f7f9575daf4d5d1e81af80fec687430ee912ffa84441d9b6d610fb305",
+    "harness/linux_runner/replay.py": "5f48b8ecbd82027303906ddc630b00363051daa693c4dc2250e7e4d706580aa0",
+    "harness/linux_runner/README.md": "447081d1a6f916d228f3c4188ded9396a89c9c87753ef65918f39fd4f696669f"
+  },
+  "source_sha256_after": {
+    "harness/linux_runner/runner.py": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+    "harness/linux_runner/test_runner.py": "35db766f7f9575daf4d5d1e81af80fec687430ee912ffa84441d9b6d610fb305",
+    "harness/linux_runner/replay.py": "5f48b8ecbd82027303906ddc630b00363051daa693c4dc2250e7e4d706580aa0",
+    "harness/linux_runner/README.md": "447081d1a6f916d228f3c4188ded9396a89c9c87753ef65918f39fd4f696669f"
+  },
+  "source_unchanged": true,
+  "passed": true,
+  "scope": "22 local synthetic transport test methods plus four-case synthetic replay. No model inference or proof-quality claim.",
+  "retained_log_artifacts": {
+    "final-replay.stdout.txt": {
+      "bytes": 59,
+      "sha256": "5ba164ded6c3e79ec8c0a4d67be440b1ee3e376ddeff1c45454ac8d9e01ce9e1"
+    },
+    "final-replay.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "final-tests.stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "final-tests.stderr.txt": {
+      "bytes": 3017,
+      "sha256": "f27b57f017b5cacce0ea233e3579b4f4645a09f940b3bb8c1bb1a73ae5af689b"
+    }
+  }
+}
