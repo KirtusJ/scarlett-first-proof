@@ -240,3 +240,9 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
     - `NOTICE` scope and the upstream legend;
     - `audit_trace.py` must be run without `-I`.
   - **Census corrected the same day:** F1 = 1 of 20 (Batch 2 problem 7). Development case X is in `experiments/x-b2p7/`.
+- **8 Dec 2026, Z1, E settings frozen.**
+  - B's PR 22 was merged into the Z1 branch (`8b46aa1`): context 16,384 and output cap 4,096; `protocol.json` SHA-256 `fdb86b06…`.
+  - `check_all.py` passes 16/16 with all external inputs.
+  - A deadline of 5,400 s per problem is adopted. About 6.9 hours for ten problems is an estimate, not an observation.
+  - D's builder gap was fixed in `a6233fb`, with roles now derived from the commit. D's PR 21 is approved.
+  - Main still needs PR 2, which waits for a director's review.
