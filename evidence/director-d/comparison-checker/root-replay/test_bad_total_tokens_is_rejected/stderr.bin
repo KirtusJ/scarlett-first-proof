@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 87, in <module>
+    audit(Path(sys.argv[1]) if len(sys.argv)>1 else HERE/"evidence")
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 62, in audit
+    check(total == prompt_tokens + generated,
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 16, in check
+    raise ValueError(message)
+ValueError: Token total mismatch: ordinary/draft
