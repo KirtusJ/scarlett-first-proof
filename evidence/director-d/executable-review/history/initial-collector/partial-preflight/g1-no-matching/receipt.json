@@ -1,0 +1,65 @@
+{
+  "run_id": "f5afc534-c6da-4ee9-bb58-e53d70b0ae3d",
+  "invocation_id": "376dd225-f6d6-4fa1-b9e0-a7de366ba59d",
+  "case": "g1-no-matching",
+  "query_origin": "G1-deposited preflight, newly invoked by D",
+  "model_selected_query": false,
+  "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/tmp/director-d-graph-source-6r3wpb7f/graph_tool.py"
+  ],
+  "started_utc": "2026-12-08T21:52:24.184298+00:00",
+  "elapsed_seconds": 0.03684771299958811,
+  "stdin_bytes": 24,
+  "stdin_sha256": "6920287d2a81fde447f258ae15db9e426a4e73424c4817fa8fcfca589b188708",
+  "stdout_bytes": 105,
+  "stdout_sha256": "7252026d2d1c16dce4d481565f91ca2af8d76251910a73be50ae353cedbdca72",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "actual_process_invoked": true,
+  "exit": 0,
+  "timed_out": false,
+  "strict_reference_input": {
+    "edges": [
+      [
+        0,
+        0
+      ]
+    ],
+    "n": 2
+  },
+  "reference_error": null,
+  "independently_computed_result": {
+    "left_degrees": [
+      1,
+      0
+    ],
+    "right_degrees": [
+      1,
+      0
+    ],
+    "perfect_matching_count": 0,
+    "example_matching": null
+  },
+  "observed_result": {
+    "example_matching": null,
+    "left_degrees": [
+      1,
+      0
+    ],
+    "perfect_matching_count": 0,
+    "right_degrees": [
+      1,
+      0
+    ]
+  },
+  "expected_exit": 0,
+  "expectation_met": true,
+  "scope": "New local tool observation; not a historical or model-selected tool execution."
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+  "invocation_id": "7cb3ae2d-7497-4997-880e-0e05c11358bb",
+  "case": "oversize-whitespace",
+  "query_origin": "D-selected demonstration that raw input has no 4096-byte cap",
+  "model_selected_query": false,
+  "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+  ],
+  "started_utc": "2026-12-08T21:55:59.750249+00:00",
+  "elapsed_seconds": 0.022745475000192528,
+  "stdin_bytes": 5024,
+  "stdin_sha256": "6d6cdfae9668c3a4fab48e6422f00333ef97401c44f1bc86f9636d4443ec4576",
+  "stdout_bytes": 98,
+  "stdout_sha256": "2b1390978cb6b94356166403bc1e368db32797a19ff905de6acf67a997d6473f",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "actual_process_invoked": true,
+  "exit": 0,
+  "timed_out": false,
+  "execution_error": null,
+  "parsed_input_type": "dict",
+  "independently_validated_input": {
+    "edges": [
+      [
+        0,
+        0
+      ]
+    ],
+    "n": 1
+  },
+  "reference_error": null,
+  "independently_computed_result": {
+    "left_degrees": [
+      1
+    ],
+    "right_degrees": [
+      1
+    ],
+    "perfect_matching_count": 1,
+    "example_matching": [
+      0
+    ]
+  },
+  "observed_result": {
+    "example_matching": [
+      0
+    ],
+    "left_degrees": [
+      1
+    ],
+    "perfect_matching_count": 1,
+    "right_degrees": [
+      1
+    ]
+  },
+  "expected_exit": 0,
+  "expectation_met": true,
+  "scope": "New local tool observation; not a historical or model-selected tool execution."
+}

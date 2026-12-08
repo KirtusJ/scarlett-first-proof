@@ -1,0 +1,97 @@
+{
+  "run_id": "f5afc534-c6da-4ee9-bb58-e53d70b0ae3d",
+  "invocation_id": "ae9b20f1-c8ea-43e7-9d08-a4d47a5d3236",
+  "case": "same-result-query-a",
+  "query_origin": "D-selected input/attempt binding control",
+  "model_selected_query": false,
+  "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/tmp/director-d-graph-source-6r3wpb7f/graph_tool.py"
+  ],
+  "started_utc": "2026-12-08T21:52:24.368419+00:00",
+  "elapsed_seconds": 0.022555049999937182,
+  "stdin_bytes": 54,
+  "stdin_sha256": "75cf686d9196c6c9063b86c5fe2a206083766553453ce78153ceba084f08f44b",
+  "stdout_bytes": 116,
+  "stdout_sha256": "3ab8df2cf71fd40aa1889750da50d4128b8b7d8c5738f585df2c7bb525a51148",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "actual_process_invoked": true,
+  "exit": 0,
+  "timed_out": false,
+  "strict_reference_input": {
+    "edges": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "n": 3
+  },
+  "reference_error": null,
+  "independently_computed_result": {
+    "left_degrees": [
+      2,
+      2,
+      2
+    ],
+    "right_degrees": [
+      2,
+      2,
+      2
+    ],
+    "perfect_matching_count": 2,
+    "example_matching": [
+      0,
+      1,
+      2
+    ]
+  },
+  "observed_result": {
+    "example_matching": [
+      0,
+      1,
+      2
+    ],
+    "left_degrees": [
+      2,
+      2,
+      2
+    ],
+    "perfect_matching_count": 2,
+    "right_degrees": [
+      2,
+      2,
+      2
+    ]
+  },
+  "expected_exit": 0,
+  "expectation_met": true,
+  "scope": "New local tool observation; not a historical or model-selected tool execution."
+}

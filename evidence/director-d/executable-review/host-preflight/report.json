@@ -1,0 +1,475 @@
+{
+  "schema": "director-d-host-boundary-preflight/1",
+  "wrapper_commit": "da9d7e17c9d9e6239245ec252a9b08fe22a45fb7",
+  "wrapper_sha256": "db896018422d32aeda4513f5cf844e17bee409bb6b81330754ba19a826ab7339",
+  "inspector_fixture_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "inspector_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "script_sha256": "d217e54600f0b76cc5907ef13c1e961c3594a69ece2732b6991f180166bad121",
+  "cases": [
+    {
+      "case": "g1-unique",
+      "expected_status": "EXECUTED",
+      "observed_status": "EXECUTED",
+      "host_run_id": "d15e1d02-ad81-4d1a-a031-c5ac74a38c2f",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "result_equals_observed_stdout": true,
+        "independent_graph_result": true,
+        "canonical_query_exact_bytes": true,
+        "successful_child_exit": true
+      },
+      "passed": true,
+      "independently_computed_result": {
+        "left_degrees": [
+          1
+        ],
+        "right_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "example_matching": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "g1-multiple",
+      "expected_status": "EXECUTED",
+      "observed_status": "EXECUTED",
+      "host_run_id": "2c7062a7-c574-4f40-8fe3-4a10c422f56d",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "result_equals_observed_stdout": true,
+        "independent_graph_result": true,
+        "canonical_query_exact_bytes": true,
+        "successful_child_exit": true
+      },
+      "passed": true,
+      "independently_computed_result": {
+        "left_degrees": [
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "case": "g1-no-matching",
+      "expected_status": "EXECUTED",
+      "observed_status": "EXECUTED",
+      "host_run_id": "c4f01016-1ec5-45ab-b2f4-e6129edbe940",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "result_equals_observed_stdout": true,
+        "independent_graph_result": true,
+        "canonical_query_exact_bytes": true,
+        "successful_child_exit": true
+      },
+      "passed": true,
+      "independently_computed_result": {
+        "left_degrees": [
+          1,
+          0
+        ],
+        "right_degrees": [
+          1,
+          0
+        ],
+        "perfect_matching_count": 0,
+        "example_matching": null
+      }
+    },
+    {
+      "case": "g1-invalid-duplicate",
+      "expected_status": "TOOL_REJECTED",
+      "observed_status": "TOOL_REJECTED",
+      "host_run_id": "c2882a3e-bb92-4a2b-8c0b-362efc843994",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true,
+        "actual_rejection_matches_raw_replay": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "valid-nondiscriminating",
+      "expected_status": "EXECUTED",
+      "observed_status": "EXECUTED",
+      "host_run_id": "9105e222-e49b-4feb-9318-1dd85ad1707c",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "result_equals_observed_stdout": true,
+        "independent_graph_result": true,
+        "canonical_query_exact_bytes": true,
+        "successful_child_exit": true
+      },
+      "passed": true,
+      "independently_computed_result": {
+        "left_degrees": [
+          1,
+          1
+        ],
+        "right_degrees": [
+          1,
+          1
+        ],
+        "perfect_matching_count": 1,
+        "example_matching": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "case": "same-result-query-a",
+      "expected_status": "EXECUTED",
+      "observed_status": "EXECUTED",
+      "host_run_id": "cc8ea650-ee2d-45e3-9ac1-c8909f588f1d",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "result_equals_observed_stdout": true,
+        "independent_graph_result": true,
+        "canonical_query_exact_bytes": true,
+        "successful_child_exit": true
+      },
+      "passed": true,
+      "independently_computed_result": {
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "case": "same-result-query-b",
+      "expected_status": "EXECUTED",
+      "observed_status": "EXECUTED",
+      "host_run_id": "2eb6f515-7798-45f0-9399-4f684e29fbab",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "result_equals_observed_stdout": true,
+        "independent_graph_result": true,
+        "canonical_query_exact_bytes": true,
+        "successful_child_exit": true
+      },
+      "passed": true,
+      "independently_computed_result": {
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "case": "invalid-boolean-n",
+      "expected_status": "TOOL_REJECTED",
+      "observed_status": "TOOL_REJECTED",
+      "host_run_id": "603e6150-b320-4e6d-a593-2b92498baf34",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true,
+        "actual_rejection_matches_raw_replay": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "invalid-boolean-endpoint",
+      "expected_status": "TOOL_REJECTED",
+      "observed_status": "TOOL_REJECTED",
+      "host_run_id": "a1dfd85c-73f3-4495-a896-943e3e0e545d",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true,
+        "actual_rejection_matches_raw_replay": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "duplicate-json-key",
+      "expected_status": "HOST_REJECTED",
+      "observed_status": "HOST_REJECTED",
+      "host_run_id": "1e1247ac-ec88-4a65-a78a-165dd62a0bac",
+      "invoked": false,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "no_tool_output_fabricated": true,
+        "no_tool_exit_fabricated": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "deep-json",
+      "expected_status": "HOST_REJECTED",
+      "observed_status": "HOST_REJECTED",
+      "host_run_id": "0172a9cd-0530-451b-ba62-aa66cb5065e1",
+      "invoked": false,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "no_tool_output_fabricated": true,
+        "no_tool_exit_fabricated": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "oversize-whitespace",
+      "expected_status": "HOST_REJECTED",
+      "observed_status": "HOST_REJECTED",
+      "host_run_id": "c0baebd2-4b2d-4586-8582-159498fbbcb3",
+      "invoked": false,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "no_tool_output_fabricated": true,
+        "no_tool_exit_fabricated": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "explicit-skip",
+      "expected_status": "SKIPPED",
+      "observed_status": "SKIPPED",
+      "host_run_id": "75019514-884b-4877-82aa-79a88038f9d9",
+      "invoked": false,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "no_tool_output_fabricated": true,
+        "no_tool_exit_fabricated": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    },
+    {
+      "case": "forced-timeout",
+      "expected_status": "TIMEOUT",
+      "observed_status": "TIMEOUT",
+      "host_run_id": "908e7906-91a3-4f08-ae00-912940821525",
+      "invoked": true,
+      "checks": {
+        "expected_status": true,
+        "wrapper_exit": true,
+        "invocation_state": true,
+        "wrapper_pin": true,
+        "tool_expected_pin": true,
+        "finite_nonnegative_elapsed": true,
+        "all_declared_artifact_hashes": true,
+        "captured_input_bytes": true,
+        "capture_scope": true,
+        "actual_stdin_binding": true,
+        "actual_tool_snapshot": true,
+        "tool_observed_pin": true,
+        "streams_exist": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true,
+        "termination_observed": true
+      },
+      "passed": true,
+      "independently_computed_result": null
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "actual_inspector_invocations": 10,
+  "binding_control": {
+    "different_raw_queries": true,
+    "equal_result_bytes": true,
+    "all_host_invocation_ids_distinct": true
+  },
+  "new_model_inference_calls": 0,
+  "model_received_result_verified": false,
+  "scope": "Director-selected host receipts and independent finite graph replay; no model-message construction or proof grading"
+}

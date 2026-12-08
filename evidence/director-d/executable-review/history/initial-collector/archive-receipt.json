@@ -1,0 +1,33 @@
+{
+  "archived_at_utc": "2026-12-08T21:55:25.381036+00:00",
+  "original_script_sha256": "2ec0cc9a4afe07e1c75f6683686930b8e728ff22b18ffe7c04e769aa804748b4",
+  "complete_case_receipts": 10,
+  "incomplete_case": "deep-json",
+  "final_report_present": false,
+  "initial_collector_terminal_exit": "not available after output truncation; not inferred from partial files",
+  "observed_deep_case_stdout": "{\"error\": \"Expected exactly n and edges\"}\n",
+  "serialization_probe": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-c",
+      "import json; value=json.loads(\"[\"*2000+\"0\"+\"]\"*2000); print(type(value).__name__,flush=True); json.dumps({\"parsed_input\":value})"
+    ],
+    "exit": 0,
+    "stdout_sha256": "7fd09355f7901c0dba3aaec7ae0950f71ed35068d154e0a8f5cf4e8cb9de7bd4",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scope": "Fresh collector-only serialization probe; no inspector or model invoked"
+  },
+  "disposition": "Preserved incomplete first run; fix only the collector and use a fresh complete output directory. The pinned inspector is unchanged.",
+  "indented_serialization_probe": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-c",
+      "import json; value=json.loads(\"[\"*2000+\"0\"+\"]\"*2000); print(type(value).__name__,flush=True); json.dumps({\"parsed_input\":value},indent=2)"
+    ],
+    "exit": 1,
+    "stdout_sha256": "7fd09355f7901c0dba3aaec7ae0950f71ed35068d154e0a8f5cf4e8cb9de7bd4",
+    "stderr_sha256": "b077aaa58bb0beafea63f5cfb1f58f63b88eba47d21aa86a65fd8025382dcd61",
+    "observed_recursion_error": true,
+    "scope": "Fresh collector-only probe of the exact indented-JSON path; no inspector or model invoked"
+  }
+}

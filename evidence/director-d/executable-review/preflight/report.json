@@ -1,0 +1,795 @@
+{
+  "target_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "replay_script_sha256": "032ce5d7ac2664f90a1f0ae21b74c0be6eacf0e3c32c93fe50e659501f06d6e7",
+  "source_hashes": {
+    "graph_tool.py": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+    "preflight.json": "232a78acdbcf6b351423498de7e643dd13bcfc16b7a9944d4b98654e8f15b061",
+    "fixtures.json": "9d4d57f3b09c7791fa189f82cd66b3f5f765d1ce16905814bd9956109788ca20"
+  },
+  "frozen_fixture_hashes_match": true,
+  "cases": [
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "8412a7a4-8a3a-444e-9d6d-b249cf95eb20",
+      "case": "g1-unique",
+      "query_origin": "G1-deposited preflight, newly invoked by D",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:58.858053+00:00",
+      "elapsed_seconds": 0.04037691800022003,
+      "stdin_bytes": 24,
+      "stdin_sha256": "6663835af17ed5bf69a40bb37a42a6b9db774aded8887781356b510b1453b96a",
+      "stdout_bytes": 98,
+      "stdout_sha256": "2b1390978cb6b94356166403bc1e368db32797a19ff905de6acf67a997d6473f",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ]
+        ],
+        "n": 1
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          1
+        ],
+        "right_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "example_matching": [
+          0
+        ]
+      },
+      "observed_result": {
+        "example_matching": [
+          0
+        ],
+        "left_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "7ea6aa21-9dbd-4a56-a3ba-5319017a89fd",
+      "case": "g1-multiple",
+      "query_origin": "G1-deposited preflight, newly invoked by D",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.164741+00:00",
+      "elapsed_seconds": 0.030920246000277984,
+      "stdin_bytes": 42,
+      "stdin_sha256": "a155d891d2b02b7091296f55b49f4a553fb156687503c82ec0a3de25d098467c",
+      "stdout_bytes": 107,
+      "stdout_sha256": "624037797c1635365039065fed0ecd9a73cd3750950d3b9250ed9b8f846caea4",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n": 2
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1
+        ]
+      },
+      "observed_result": {
+        "example_matching": [
+          0,
+          1
+        ],
+        "left_degrees": [
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "right_degrees": [
+          2,
+          2
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "22ae46df-8100-4e72-b418-2dc6cdaae0f9",
+      "case": "g1-no-matching",
+      "query_origin": "G1-deposited preflight, newly invoked by D",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.241396+00:00",
+      "elapsed_seconds": 0.021111652000399772,
+      "stdin_bytes": 24,
+      "stdin_sha256": "6920287d2a81fde447f258ae15db9e426a4e73424c4817fa8fcfca589b188708",
+      "stdout_bytes": 105,
+      "stdout_sha256": "7252026d2d1c16dce4d481565f91ca2af8d76251910a73be50ae353cedbdca72",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ]
+        ],
+        "n": 2
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          1,
+          0
+        ],
+        "right_degrees": [
+          1,
+          0
+        ],
+        "perfect_matching_count": 0,
+        "example_matching": null
+      },
+      "observed_result": {
+        "example_matching": null,
+        "left_degrees": [
+          1,
+          0
+        ],
+        "perfect_matching_count": 0,
+        "right_degrees": [
+          1,
+          0
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "13401bf6-87c2-4eea-b5df-11a4c26e06ab",
+      "case": "g1-invalid-duplicate",
+      "query_origin": "G1-deposited preflight, newly invoked by D",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.296974+00:00",
+      "elapsed_seconds": 0.026003576000221074,
+      "stdin_bytes": 30,
+      "stdin_sha256": "73d1d74f7445fcb8ba11b4ed5fb4a23f8f18e57e671d16e520701491fee2b57d",
+      "stdout_bytes": 28,
+      "stdout_sha256": "68c73c2dd4647245be219f96fc1b1561c32862b432f6f558434f89b2f53269e8",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 2,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": null,
+      "reference_error": "ValueError: Duplicate edge",
+      "independently_computed_result": null,
+      "observed_result": {
+        "error": "Duplicate edge"
+      },
+      "expected_exit": 2,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "87013797-e8de-4e9b-82b0-68cb5a910c38",
+      "case": "valid-nondiscriminating",
+      "query_origin": "D-selected: does not falsify the equal-halves claim when matching size is even",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.352092+00:00",
+      "elapsed_seconds": 0.023685760999796912,
+      "stdin_bytes": 30,
+      "stdin_sha256": "73f3a2566a54d1bd900a3d1b1b1983f67927a6043b0c010a08516ab23c830ca7",
+      "stdout_bytes": 107,
+      "stdout_sha256": "e744453e7affc738ec5ba1572fc10441767ecaa9166aeed3aee1aecd9740927b",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n": 2
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          1,
+          1
+        ],
+        "right_degrees": [
+          1,
+          1
+        ],
+        "perfect_matching_count": 1,
+        "example_matching": [
+          0,
+          1
+        ]
+      },
+      "observed_result": {
+        "example_matching": [
+          0,
+          1
+        ],
+        "left_degrees": [
+          1,
+          1
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1,
+          1
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "f8da393b-d32e-48c1-9c5f-bd5c1b517e75",
+      "case": "same-result-query-a",
+      "query_origin": "D-selected input/attempt binding control",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.409501+00:00",
+      "elapsed_seconds": 0.02430098700006056,
+      "stdin_bytes": 54,
+      "stdin_sha256": "75cf686d9196c6c9063b86c5fe2a206083766553453ce78153ceba084f08f44b",
+      "stdout_bytes": 116,
+      "stdout_sha256": "3ab8df2cf71fd40aa1889750da50d4128b8b7d8c5738f585df2c7bb525a51148",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "n": 3
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1,
+          2
+        ]
+      },
+      "observed_result": {
+        "example_matching": [
+          0,
+          1,
+          2
+        ],
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "right_degrees": [
+          2,
+          2,
+          2
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "820299a5-2ad3-4331-9825-e90ad641ea47",
+      "case": "same-result-query-b",
+      "query_origin": "D-selected input/attempt binding control",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.462494+00:00",
+      "elapsed_seconds": 0.021951826000076835,
+      "stdin_bytes": 54,
+      "stdin_sha256": "b42acea1a41d0d71ca4c7aa87d99ed590da5a3a7889db815cf5dd40dbecca371",
+      "stdout_bytes": 116,
+      "stdout_sha256": "3ab8df2cf71fd40aa1889750da50d4128b8b7d8c5738f585df2c7bb525a51148",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "n": 3
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "right_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "example_matching": [
+          0,
+          1,
+          2
+        ]
+      },
+      "observed_result": {
+        "example_matching": [
+          0,
+          1,
+          2
+        ],
+        "left_degrees": [
+          2,
+          2,
+          2
+        ],
+        "perfect_matching_count": 2,
+        "right_degrees": [
+          2,
+          2,
+          2
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "25072d7e-ce64-4cbe-a4f6-7ba1afb66ae7",
+      "case": "invalid-boolean-n",
+      "query_origin": "D-selected semantic invalid-input control",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.516654+00:00",
+      "elapsed_seconds": 0.023371389999738312,
+      "stdin_bytes": 27,
+      "stdin_sha256": "0a986868aaa44703b6d3d4490cce95987b8b9c283f9247acbbe7b53aa6a2f963",
+      "stdout_bytes": 54,
+      "stdout_sha256": "ce92235557eecdd2df6af0968382f7caafcd2a204e7814d0f5ab453641c3de61",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 2,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": null,
+      "reference_error": "ValueError: Invalid size/list",
+      "independently_computed_result": null,
+      "observed_result": {
+        "error": "Each part must have 1 through 6 vertices"
+      },
+      "expected_exit": 2,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "f8bd7bea-43f0-4355-b7f4-30410942256a",
+      "case": "invalid-boolean-endpoint",
+      "query_origin": "D-selected semantic invalid-input control",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.570031+00:00",
+      "elapsed_seconds": 0.02564067499952216,
+      "stdin_bytes": 28,
+      "stdin_sha256": "d934209fa558e6bfb961aef15bea8e6c7b16365023bee2cf08925e98700e40f0",
+      "stdout_bytes": 30,
+      "stdout_sha256": "a1d4cd8c4bfb83c345c41bff3bfc863c260c72fd01226f3ef209e2a4f9134074",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 2,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": null,
+      "reference_error": "ValueError: Invalid endpoint",
+      "independently_computed_result": null,
+      "observed_result": {
+        "error": "Invalid endpoint"
+      },
+      "expected_exit": 2,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "d9497047-4c31-4a86-bc05-595b5c258263",
+      "case": "duplicate-json-key",
+      "query_origin": "D-selected raw-parser ambiguity control; last n wins in the pinned tool",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.630636+00:00",
+      "elapsed_seconds": 0.02314043499973195,
+      "stdin_bytes": 30,
+      "stdin_sha256": "aa55d2b9eecf08401d6d1161d2567acd02f2a3e5ad71efd0c20404da9e40cd14",
+      "stdout_bytes": 105,
+      "stdout_sha256": "7252026d2d1c16dce4d481565f91ca2af8d76251910a73be50ae353cedbdca72",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": null,
+      "independently_validated_input": null,
+      "reference_error": "ValueError: Duplicate JSON key: n",
+      "independently_computed_result": null,
+      "observed_result": {
+        "example_matching": null,
+        "left_degrees": [
+          1,
+          0
+        ],
+        "perfect_matching_count": 0,
+        "right_degrees": [
+          1,
+          0
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "e5fba108-f019-4102-82cb-e9436169fc4f",
+      "case": "deep-json",
+      "query_origin": "D-selected deep-array control; observed Python 3.12 parser accepts it and graph schema rejects it",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.692731+00:00",
+      "elapsed_seconds": 0.02492515900030412,
+      "stdin_bytes": 4002,
+      "stdin_sha256": "d085a5de3d40ac478a5425dc05bc5eb372e5495d1d9e04ec24804af603d36d9e",
+      "stdout_bytes": 42,
+      "stdout_sha256": "f671c98bce796f268dac05023e9e40abe8e037c8274ffe5f031a4bace87aeef5",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 2,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "list",
+      "independently_validated_input": null,
+      "reference_error": "ValueError: Expected n and edges",
+      "independently_computed_result": null,
+      "observed_result": {
+        "error": "Expected exactly n and edges"
+      },
+      "expected_exit": 2,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    },
+    {
+      "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+      "invocation_id": "7cb3ae2d-7497-4997-880e-0e05c11358bb",
+      "case": "oversize-whitespace",
+      "query_origin": "D-selected demonstration that raw input has no 4096-byte cap",
+      "model_selected_query": false,
+      "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+      "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-B",
+        "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+      ],
+      "started_utc": "2026-12-08T21:55:59.750249+00:00",
+      "elapsed_seconds": 0.022745475000192528,
+      "stdin_bytes": 5024,
+      "stdin_sha256": "6d6cdfae9668c3a4fab48e6422f00333ef97401c44f1bc86f9636d4443ec4576",
+      "stdout_bytes": 98,
+      "stdout_sha256": "2b1390978cb6b94356166403bc1e368db32797a19ff905de6acf67a997d6473f",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_process_invoked": true,
+      "exit": 0,
+      "timed_out": false,
+      "execution_error": null,
+      "parsed_input_type": "dict",
+      "independently_validated_input": {
+        "edges": [
+          [
+            0,
+            0
+          ]
+        ],
+        "n": 1
+      },
+      "reference_error": null,
+      "independently_computed_result": {
+        "left_degrees": [
+          1
+        ],
+        "right_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "example_matching": [
+          0
+        ]
+      },
+      "observed_result": {
+        "example_matching": [
+          0
+        ],
+        "left_degrees": [
+          1
+        ],
+        "perfect_matching_count": 1,
+        "right_degrees": [
+          1
+        ]
+      },
+      "expected_exit": 0,
+      "expectation_met": true,
+      "scope": "New local tool observation; not a historical or model-selected tool execution."
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "equal_result_different_input_control": {
+    "distinct_input_hashes": true,
+    "identical_output_hashes": true,
+    "distinct_observed_invocations": true,
+    "implication": "Result content alone cannot distinguish these queries or authenticate the attempt."
+  },
+  "inference_calls": 0,
+  "model_received_result_verified": false,
+  "limitations": [
+    "No model run or final model request was supplied to this preflight.",
+    "Host receipts record this local execution; hashes do not authenticate a remote principal.",
+    "The raw inspector is characterized as supplied; A owns the strict host boundary.",
+    "No finite successful graph proves the universal theorem or the soundness of a proof."
+  ]
+}
