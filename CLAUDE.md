@@ -105,7 +105,7 @@ Optional variables enable the checks that need external material:
 - `REHEARSAL_SOURCE`: a Git directory holding the pinned `1stproof/batch-3` commit;
 - `E_INPUT` and `E_PROMPT`: a built `input.json` and First Proof's one-shot prompt file.
 
-Expected on the Z1 branch at the merge of `main` after PRs 11–14: 13 PASS, 0 failed.
+Expected on the Z1 branch after merging PR 16: 14 PASS, 0 failed (15 with `REHEARSAL_SOURCE`, which adds C's sealed E-key verification). The E-key digest check was confirmed to fail on a one-byte change.
 
 These are offline consistency checks of deposited observations. They do not rerun inference or boot the guest. That needs the prepared environment in `docs/replay.md`: a PCP OS image, a Windows toolchain and the model weights. A cloud session's container does not have it.
 

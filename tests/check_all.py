@@ -5,7 +5,7 @@ Usage, from the repository root:
     python3 tests/check_all.py
 
 Optional environment variables enable checks that need external material:
-- REHEARSAL_SOURCE: a Git directory holding the pinned 1stproof/batch-3 commit;
+- REHEARSAL_SOURCE: a checkout of 1stproof/batch-3 at the pinned commit (also enables C's sealed E-key verification);
 - E_INPUT and E_PROMPT: a built input.json and First Proof's one-shot prompt file.
 
 A check passes only if it exits 0 and prints its expected success text. The exit code is
@@ -37,6 +37,14 @@ def checks(scratch):
                                    "7453be60a3c38e43b75c3498638d4382cf05ab71", "--output", str(scratch / "d.json")], ""
     yield "executable-review key (C)", [PY, "-B", "grading/director-c/executable-review-v1/verify_key.py",
                                         "--out", str(scratch / "c.json")], '"status": "passed"'
+    sums = ("import hashlib,pathlib,sys;d=pathlib.Path('grading/director-c/e-batch3-v1');"
+            "rows=[l.split(None,1) for l in (d/'SHA256SUMS').read_text().splitlines() if l.strip()];"
+            "bad=[n for h,n in rows if hashlib.sha256((d/n.strip().lstrip('*')).read_bytes()).hexdigest()!=h];"
+            "print('E key digests:',len(rows),'files,',len(bad),'mismatched');sys.exit(bool(bad) or len(rows)<19)")
+    yield "E grading key digests (C)", [PY, "-I", "-c", sums], "0 mismatched"
+    if os.environ.get("REHEARSAL_SOURCE"):
+        yield "E grading key sealed verification (C)", [PY, "-I", "grading/director-c/e-batch3-v1/verify_key.py",
+              "--source", os.environ["REHEARSAL_SOURCE"], "--out", str(scratch / "ce")], '"status": "pass"'
     yield "rehearsal builder controls", [PY, "-I", "tests/test_rehearsal_input.py"], "OK"
     yield "E renderer controls", [PY, "-I", "tests/test_e_render.py"], "OK"
 
