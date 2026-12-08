@@ -89,18 +89,23 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 
 From the repository root (Python 3.11 or later; standard library only):
 
-    python3 -I harness/audit.py evidence/pilot
-    python3 -I tests/test_proof_binding.py
-    python3 -I cases/unique-matching/check.py --verify
+    python3 tests/check_all.py
 
-Expected results on `main` at `862d64a`:
-- `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports`
-- `Ran 4 tests` … `OK`, then the same PASS line
-- `Verified the complete census, first witness and both triangle controls.`
-- `python3 cases/unique-matching/comparison/audit_trace.py` (no `-I`, because it imports its sibling `compare.py`) ends with `PASS: three arms, seven calls, budgets, handoffs, and final proof bytes`.
-- `python3 -B harness/linux_runner/test_runner.py`: 15 tests OK (A's runner, synthetic transport only).
-- `python3 -B evidence/model-feasibility/audit.py`: PASS for `qwen-1_5b` and `qwen-7b` (B's deposit, offline consistency only).
-- `python3 -B evidence/director-d/audit_comparison.py --repo . --commit 7453be60a3c38e43b75c3498638d4382cf05ab71 --output <new file>`: exit 0, and the output is byte-identical to `evidence/director-d/comparison-audit.json`.
+It runs every offline check and prints PASS or FAIL for each:
+- pilot audit, proof binding, matching census, comparison trace and accounting;
+- A's runner, graph-host and split tests;
+- B's feasibility audit;
+- D's comparison audit, byte-identical to its deposit;
+- C's key verifier;
+- the rehearsal-builder and E-renderer controls.
+
+Its exit code is the number of failures. It was confirmed to fail on a planted wrong input (8 December 2026).
+
+Optional variables enable the checks that need external material:
+- `REHEARSAL_SOURCE`: a Git directory holding the pinned `1stproof/batch-3` commit;
+- `E_INPUT` and `E_PROMPT`: a built `input.json` and First Proof's one-shot prompt file.
+
+Expected on the Z1 branch at the merge of `main` after PRs 11–14: 13 PASS, 0 failed.
 
 These are offline consistency checks of deposited observations. They do not rerun inference or boot the guest. That needs the prepared environment in `docs/replay.md`: a PCP OS image, a Windows toolchain and the model weights. A cloud session's container does not have it.
 
