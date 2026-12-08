@@ -56,7 +56,7 @@ The literature predicts that R is likely to fail with a 7B reviewer, and it show
   - **Table 2:** open-weight auditor pairs reached Cohen's κ ≈ 0.04 and −0.005.
   - **§7:** gives no utility rule linking precision to negative scoring.
   - **Bearing on R:**
-    - Even 14–32B certifiers release wrong answers at a rate of 5–13% (the complement of precision).
+    - Even 14–32B certifiers release key-mismatched answers at 5–28% of releases (the complement of precision, across Table 1's GPQA and AIME configurations; 5–12% for the strong configuration).
     - On First Proof's rubric, a single −1 cancels a +1.
     - "Correct final answer" is not "valid proof".
 - **Small open-weight graders barely track human proof grades.** [Ospanov et al., arXiv 2610.36767](https://arxiv.org/html/2610.36767v1), on 48 human-graded USAMO 2025 solutions:
@@ -74,3 +74,40 @@ The literature predicts that R is likely to fail with a 7B reviewer, and it show
    - If it fails on the dev split, we stop and do not touch the test split.
    - If it passes, the remaining gap is still what the 11-item test bound allows: a false-release rate up to about 24%.
 3. **Any novelty claim is limited.** The contribution could only be measurement on human-graded research-level proofs, under First Proof's negative scoring. Certify-or-decline itself is prior work and is cited as such.
+
+## Design amendments adopted from GPTAuditor1 (comment 7533197003), before any freeze
+
+1. **Label names.**
+   - Batch 3 labels are renamed by threshold on the referee mean:
+     - threshold-positive (≥ 0.5): 23;
+     - threshold-negative (≤ −0.5): 11;
+     - intermediate: 10.
+   - These are referee judgments, not proofs of soundness or falsity.
+   - Batch 2 editorial categories are a different label and are never pooled with Batch 3.
+2. **Missingness rule, fixed now.**
+   - A referee "NA" is excluded from the mean, and the item keeps its label only if the label is the same under NA = 0.
+   - MerLean problem 7 gets 0.75 by the first reading and 0.5 by the second: positive either way.
+   - Items whose label changes are reported as intermediate.
+3. **Like-for-like baselines.**
+   - Length, system-style and constant-withhold rules are turned into release/withhold decisions at an operating point fixed on Batch 2.
+   - They are compared with the reviewer on the same items, threshold, coverage and outcomes. AUC is not compared with a binary decision.
+   - Results are reported stratified by problem and by system, with the non-Humanize negatives separately.
+4. **Outcomes kept apart.**
+   - The outcomes are:
+     - false releases among threshold-negatives;
+     - retention among threshold-positives;
+     - the action on intermediates;
+     - coverage;
+     - precision when at least one item is released.
+   - Precision is reported as undefined when nothing is released.
+   - A withhold is an action, not a finding that the proof is defective.
+5. **Predeclared minimum.**
+   - A reviewer passes the dev screen only with 0 false releases and at least 2 of the 17 essentially-flawless or minor-revision items released.
+   - It must also release more items than the best baseline at 0 false releases.
+   - Passing is grounds for the test split, not a certified gate.
+   - The bound of about 24% for 0/11 holds only under independent, representative trials, which these purposively selected items are not.
+6. **Scope.** R measures one chosen reviewer. It does not measure any increment from ACR over competent ordinary review; that needs GPTAuditor1's separate R00/R01/R10/R11 design.
+7. **Feasibility.**
+   - B measured the pinned 7B at context 16,384 on a 9.73 GiB host, and rejected 14B and 32B at long context there.
+   - Batch 3 test items of up to about 77.5 KB (roughly 20,000–25,000 tokens) exceed that context.
+   - Before freezing, the test split must either be restricted, by a rule fixed now, to items that fit, or wait for a host that fits them. The restriction is reported as such.
