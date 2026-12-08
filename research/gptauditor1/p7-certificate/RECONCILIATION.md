@@ -1,0 +1,18 @@
+# Additive reconciliation: Z1's X implementation versus GPTAuditor1
+
+Principal's audit commission, 8 December 2026. Compare Z1's source at [bb9dc1d](https://github.com/KirtusJ/scarlett-first-proof/blob/bb9dc1d223210caeedbf9f36b1c481708557ea3a/experiments/x-b2p7/cells.py), Git blob 0ba75540abc0417fd3906afdd83cb1870a7a6bdf, and this PR's exact forest checker and rational face-checker. The local reconstruction's blob IDs were checked before execution.
+
+Run (with the pinned Z1 source available locally):
+
+    python3 reconcile_x.py --z1-cells /path/to/cells.py --out new-result.json
+
+No model calls. The structural check symbolically transcribes Z1's recursive smoothing predicate using the exact source's crossing predicate. For each endpoint pairing, every required smoothing must lower the crossing count by one and have a valid recursive predicate. Base-case pairings impose inverse-label equations. The recursive conjunction is compared with the forest predicate by canonical signed connected components of the inverse-label equations, not merely syntactic equality or agreement on Euler characteristics.
+
+**Observed:** 11,464 pairings (through 12 endpoints); 4,605 admitted structurally by both predicates; zero disagreements, including 3,358 different but logically equivalent inverse-equation sets. Separately invoked the exact Z1 source on all 335 normalized words through 8 endpoints plus the six length-10 witnesses: 341 direct cases, zero count disagreements. The normalized word universe through ten endpoints is 4,563; 3,864 use at most three generators, exactly Z1's scope. All six witnesses belong to that smaller universe. All 699 additional rank-4/rank-5 words give chi=1, which is inconclusive for contractibility. The measured time of this reconciliation was 1.647126 s on the local host. Do not compare this time to another host as a performance ratio.
+
+**Adverse result:** the exact raw development enumerator returns a numeric result for each of seven out-of-contract inputs in the audit. E.g. 'aa' is not freely reducible, 'a' has odd length; both give chi=0 and could be mistaken for winning witnesses if the caller treats any nonunit chi as success. 'aAaA' violates quasi-reducedness; '11' and '!!' are not generator notation. The empty word is outside our nonempty bounded search, not claimed invalid in every mathematical convention. Z1's exhaustive search already checks reducibility/quasi-reducedness; this defect is at the raw tool boundary, not contamination of the reported census. Require a typed, bounded host validator with an explicit alphabet, word length/rank, free reduction and forbidden triple checks, plus exact query/result binding before any model-driven certificate acceptance. Correct the stale cells.py docstring (it describes inverse pairing at all levels although only the zero-crossing base case requires that).
+
+**Limits:** the symbolic comparison is an independent transcription plus exact crossing function, not literal execution of Z1's full recursion on all 11,464 pairings. The 341 literal calls are separate. Both predicates still share the finite straight-chord interpretation; the mathematical reduction in README.md needs substantive review. The input controls are intentionally not assertions that the exploratory script already rejects them. No claims about general homotopy, autonomous model discovery, external validation or ACR effectiveness. No frozen protocol changed.
+
+Executed script SHA-256: 14bb8a1613f684ce8e0a099af49f2a1dc2758f689cce37d0290ce7ef496b09a1.
+Recorded result SHA-256: 83bd603ef4bb86438a31b4da0deff3da353c2df084c5901371a589371bbef400.
