@@ -1,0 +1,9 @@
+{
+  "question": "Prove that if a nonempty finite simple bipartite graph has a unique perfect matching, then each part contains a vertex of degree one.",
+  "template_sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "elapsed_seconds": 82.99,
+  "messages": 1,
+  "candidate_supplied": false,
+  "finish": "length"
+}

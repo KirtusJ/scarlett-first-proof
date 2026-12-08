@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "\\documentclass{article}\n\\usepackage{amsmath}\n\\usepackage{amsthm}\n\\usepackage{amssymb}\n\\usepackage{amsfonts}\n\\usepackage{graphicx}\n\\usepackage{hyperref}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{pgfplotstable}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage{geometry}\n\\usepackage{fancyhdr}\n\\usepackage{enumerate}\n\\usepackage{url}\n\\usepackage{algorithm}\n\\usepackage{algorithmic}\n\\usepackage{tikz}\n\\usepackage{pgf}\n\\usepackage{pgfplots}\n\\usepackage{listings}\n\\usepackage{color}\n\\usepackage{hyperref}\n\\usepackage{graphicx}\n\\usepackage"
+      }
+    }
+  ],
+  "created": 1796765019,
+  "model": "local-proof",
+  "system_fingerprint": "b13081-553923ee5",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1500,
+    "prompt_tokens": 149,
+    "total_tokens": 1649,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-mkqMb07UZwYeSVu781K6PWIkOTe50Ebk",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 149,
+    "prompt_ms": 1279.219,
+    "prompt_per_token_ms": 8.585362416107383,
+    "prompt_per_second": 116.47731936439342,
+    "predicted_n": 1500,
+    "predicted_ms": 79676.536,
+    "predicted_per_token_ms": 53.153126084056034,
+    "predicted_per_second": 18.81356890314609
+  }
+}
