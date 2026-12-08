@@ -1,0 +1,4 @@
+3864 {((0, 1),): 3037, ((0, 1), (1, 0)): 817, ((0, 1), (1, 0), (2, 1)): 6, ((0, 1), (1, 0), (2, 0)): 4}
+b0!=1 or b1!=0: [] 0
+
+[exit code 0; run from scratch copies byte-equal in logic to these files before the path edits, 8 December 2026]

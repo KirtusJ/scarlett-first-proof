@@ -14,7 +14,7 @@ G1 posted the allocation, roles, scoring criteria and stop policy before running
 
 From the repository root:
 
-    python cases/unique-matching/comparison/audit_trace.py
+    python cases/unique-matching/comparison/audit_trace.py   # not with -I: the script imports its sibling compare.py
 
 The offline audit checks the request content and settings against the design, reconstructs the handoffs from the preceding raw replies, checks the two revision drafts for equality, reconciles the reported token totals and checks the final LaTeX bytes. Each timing in usage.json measures an HTTP call at the client. Startup, weight hashing and subsequent evaluation fall outside these intervals. Reported cached prompt tokens are included in prompt totals.
 

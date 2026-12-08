@@ -1,0 +1,211 @@
+{
+ "question": "How often is a First Proof problem's whole answer certified by a finite computation (F1)?",
+ "classes": {
+  "F1": "whole answer certified by a finite computation runnable in under an hour on one CPU",
+  "F2": "a finite object certifies a key part; a general argument is still required",
+  "F3": "no finite certificate; a general proof is required"
+ },
+ "sources": {
+  "B1": "1stproof/batch-1 11a4d2cbe41d9ca1a21ec7b99b025a529d206ea4 (First_Proof.tex section 2; author-solutions/*.tex)",
+  "B2": "1stproof/batch-2 274625a22e4748d5f9264ba3614353461520bd20 (batch-2-raw-outputs/Batch2Problems/problems.json; batch-2-human-solution/problem-NN/human-solution.tex)"
+ },
+ "held_out": "Batch 3 is not classified here; E uses it. Z1 has not read its human solutions. GPTAuditor1's public comment 7532776980 discloses information about Batch 3 problem 5.",
+ "reading_depth": "Problem statements in full; each solution's opening, stated answer and main theorem only, not the full proofs.",
+ "classifier": "Z1 alone. Not independent. A second classification from the same sources, made without seeing this file, is requested in issue 1.",
+ "rows": [
+  {
+   "batch": "B1",
+   "problem": 1,
+   "source": "Hairer",
+   "type": "decide",
+   "answer": "No: the shifted measure is not equivalent (general argument)",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 2,
+   "source": "Nelson",
+   "type": "decide",
+   "answer": "Yes: general representation-theoretic argument",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 3,
+   "source": "Williams",
+   "type": "construct+prove",
+   "answer": "Yes: a Markov chain is constructed; stationarity for all n needs proof. Small n could be checked by computation, but that is not the whole answer",
+   "cls": "F2"
+  },
+  {
+   "batch": "B1",
+   "problem": 4,
+   "source": "Srivastava",
+   "type": "decide",
+   "answer": "True: the inequality is proved. A 'false' answer would have been a finite counterexample, but the answer is true",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 5,
+   "source": "Blumberg",
+   "type": "define+prove",
+   "answer": "Definition and characterization theorem",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 6,
+   "source": "Spielman",
+   "type": "decide",
+   "answer": "Yes, c = 1/42: general argument",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 7,
+   "source": "Weinberger",
+   "type": "decide",
+   "answer": "No: an L-theory argument",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 8,
+   "source": "Abouzaid",
+   "type": "decide",
+   "answer": "Yes: a general construction of a smoothing",
+   "cls": "F3"
+  },
+  {
+   "batch": "B1",
+   "problem": 9,
+   "source": "Kileel",
+   "type": "decide+construct",
+   "answer": "Yes: F is the 5x5 minors of the flattenings. Instances are checkable by computation, but n-independence needs proof",
+   "cls": "F2"
+  },
+  {
+   "batch": "B1",
+   "problem": 10,
+   "source": "Kolda",
+   "type": "explain algorithm",
+   "answer": "A PCG method with complexity analysis; not a proof question",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 1,
+   "source": "Kalocinski-Slaman",
+   "type": "prove",
+   "answer": "Computability-theoretic characterization",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 2,
+   "source": "(Moebius strip)",
+   "type": "determine",
+   "answer": "The infimum is sqrt 3: a lower-bound proof plus a construction",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 3,
+   "source": "(Bernoulli weights)",
+   "type": "determine p",
+   "answer": "Resolved only conditionally, on the Manickam-Miklos-Singhi conjecture, for small p",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 4,
+   "source": "(dilation)",
+   "type": "prove",
+   "answer": "General inequality",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 5,
+   "source": "(SPDE)",
+   "type": "prove",
+   "answer": "SPDE property",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 6,
+   "source": "(lattices of trees)",
+   "type": "prove",
+   "answer": "Existence of an irreducible vertex for all such trees",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 7,
+   "source": "(free-group matchings)",
+   "type": "prove",
+   "answer": "Property of a CW complex for every word",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 8,
+   "source": "(relative Dressian)",
+   "type": "decide",
+   "answer": "Yes: an involution exists (general)",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 9,
+   "source": "Corteel-Lentfer",
+   "type": "interpret",
+   "answer": "A combinatorial interpretation for every n",
+   "cls": "F3"
+  },
+  {
+   "batch": "B2",
+   "problem": 10,
+   "source": "(graph products)",
+   "type": "prove",
+   "answer": "Proper proximality (general)",
+   "cls": "F3"
+  }
+ ],
+ "counts": {
+  "F1": 0,
+  "F2": 2,
+  "F3": 18
+ },
+ "second_reading": {
+  "who": "A sub-agent of Z1 (same model family; not independent review), blind to this file, from the class definitions only, 8 December 2026. Control item answered correctly first.",
+  "totals": {
+   "F1": 1,
+   "F2": 2,
+   "F3": 17
+  },
+  "disagreements": {
+   "B2-7": "second reading F1; Z1 F3. Adjudicated F1 by Z1 after reading the human solution: the answer is 'no', certified by the explicit word aa^-1bb^-1aa^-1cc^-1aa^-1, whose complex has 5, 6 and 3 cells (chi = 2, not 1), so it is not contractible. Z1's original row misread a negative answer as a universal property.",
+   "B2-3": "second reading F2; Z1 F3. Adjudicated F2: the weights (1/3,1/3,1/3) are a finite certificate that the inequality fails for p in (1/3,1/2), a key part; the positive range needs proof and is partly open.",
+   "B1-3": "second reading F3; Z1 F2. Left as doubtful (F2/F3): a constructed chain checkable for small n, with stationarity for all n needing proof."
+  }
+ },
+ "adjudicated": {
+  "F1": [
+   "B2-7"
+  ],
+  "F2": [
+   "B1-9",
+   "B2-3",
+   "B1-3 (doubtful, F2/F3)"
+  ],
+  "counts": {
+   "F1": 1,
+   "F2": "2-3",
+   "F3": "16-17"
+  },
+  "note": "Original rows and counts are kept unchanged above; this is the correction."
+ }
+}

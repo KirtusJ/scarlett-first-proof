@@ -1,0 +1,41 @@
+{
+  "schema": "director-b-e-builder-v2-readback/1",
+  "checked_at_utc": "2026-12-08T22:30:42.536197+00:00",
+  "source_commit": "1f30fab0c38d281fef48bd8433505764ef55502d",
+  "source_pins": {
+    "rehearsal/batch3/build_input.py": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c",
+    "rehearsal/batch3/gitsource.py": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43",
+    "rehearsal/batch3/manifest.json": "37ac9e0fa8dace41f892307809b02f56fafd5a278757cf0b009a76b85367fd5b",
+    "experiments/e-batch3/render.py": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633"
+  },
+  "builder_receipt": {
+    "source": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+    "builder_version": 2,
+    "problems": 10,
+    "files_verified": 402,
+    "roles": {
+      "model_input": 10,
+      "not_model_input": 11,
+      "grader_only": 381
+    },
+    "checks": [
+      "P1 pin",
+      "P2 closed inventory, digests and KEY.md",
+      "P3 separation",
+      "P4 format",
+      "P5 no overwrite"
+    ]
+  },
+  "input_byte_identical_to_initial_reproduction": true,
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "all_offline_checks": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 REHEARSAL_SOURCE=<pinned-source> E_INPUT=<pinned-input> E_PROMPT=<pinned-prompt> python3 -B tests/check_all.py",
+    "exit_code": 0,
+    "groups_passed": 13,
+    "failed": 0,
+    "external_inputs_provided": true
+  },
+  "scope": "Local rerun of supplied checks with external inputs enabled; not independent authentication, mathematical capability, or E inference."
+}

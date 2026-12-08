@@ -1,0 +1,11 @@
+words checked 3864, time 83.3s, chi!=1: 6
+('aAAaaAAaaA', {0: 7, 1: 9, 2: 4}, 2)
+('aAAaaAbBaA', {0: 5, 1: 6, 2: 3}, 2)
+('aAbBaAAaaA', {0: 5, 1: 6, 2: 3}, 2)
+('aAbBaAbBaA', {0: 7, 1: 9, 2: 4}, 2)
+('aAbBaABbaA', {0: 5, 1: 6, 2: 3}, 2)
+('aAbBaAcCaA', {0: 5, 1: 6, 2: 3}, 2)
+
+real	1m23.313s
+user	1m23.106s
+sys	0m0.036s

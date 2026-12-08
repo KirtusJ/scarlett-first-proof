@@ -1,0 +1,77 @@
+{
+  "schema": "director-b-e-input-reproduction/1",
+  "observed_at_utc": "2026-12-08T22:23:06.710520+00:00",
+  "render_source_commit": "e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+  "protocol_v2_readback_commit": "6f198ffc99dda7385048f08cddcbd751f537886b",
+  "source_checkout_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "artifacts": {
+    "input": {
+      "sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+      "bytes": 78743
+    },
+    "builder_receipt": {
+      "sha256": "901e0943f536f0c76788d16cbd361971aea6fd62bcaaf5e7bed230aba0f2c683",
+      "bytes": 370
+    },
+    "prompt_file": {
+      "sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+      "bytes": 575
+    },
+    "render_receipt": {
+      "sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+      "bytes": 1105
+    },
+    "builder": {
+      "sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+      "bytes": 5639
+    },
+    "renderer": {
+      "sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+      "bytes": 4012
+    }
+  },
+  "builder_receipt": {
+    "source": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+    "problems": 10,
+    "files_verified": 391,
+    "grader_only_files": 381,
+    "checks": [
+      "P1 pin",
+      "P2 digests and sizes",
+      "P3 separation",
+      "P4 format",
+      "P5 no overwrite"
+    ]
+  },
+  "render_receipt": {
+    "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+    "prompt_file_sha256": "c413599b61a82f0ff12263efdc56b1251ab3dd4aa3dc0f7f4807c0bcc34ea910",
+    "template_sha256": "5139a6d8c2d879f191b9db16d5962031cdc00b0928863e0208a34a018fc5f079",
+    "messages": {
+      "prob-001": "c0e5510a13058f9f810c25f90d9e4225f9e0b59c7d1e173f8f88b6c1c3f922ae",
+      "prob-002": "fcc3a82b4b80007730c9d3b16bf39d710737d00378a950fa252e38e804f90837",
+      "prob-003": "627f5fefc4538d8f0e0e651c5c62ed93090931689afdc46b3135eae5dc64629d",
+      "prob-004": "8619c85b73a5bc71ae6d985582e4bd2f8b77322819cc12c0e0e079d8f5891c0b",
+      "prob-005": "0edecb877d52e0406e3479476d882496cedc15ad3520863a9611db83b9586519",
+      "prob-006": "782ab3f517c9bdbce5c7ef46b498da8682a89bf4ef79736524a8f4be0b62db3c",
+      "prob-007": "435a5528aea78f0d6d98cbdb5b6f138eee4bb2c97cd532a2d1a01f1b317a45db",
+      "prob-008": "0670851a5c0ab0b5428b8802ee3b0014f6768c4e4a0051a841914b58aac7e008",
+      "prob-009": "50ebdac3fc0a5a18b0b0da12aa59e2e94a61d47e51a368cb1011b26e88c576cf",
+      "prob-010": "d7c3d762d7134c0ce584463246704cdf0c7afdfc3a172c843e6e61f4593013ef"
+    }
+  },
+  "renderer_controls": {
+    "tests": 4,
+    "result": "PASS",
+    "command": "E_INPUT=<verified-input> E_PROMPT=<verified-prompt> python3 -I tests/test_e_render.py"
+  },
+  "raw_source_handling": "Problem-only input and raw messages were rebuilt locally from pinned public sources. The repository deposit retains hashes/count metadata, not third-party request/rendered text or reversible token arrays.",
+  "scope_limits": [
+    "Builder verified391manifest entries; this does not assert complete upstream402-file inventory coverage.",
+    "The known pinned input reproduced; this does not close the separately reported general builder-boundary weaknesses.",
+    "No grader-only text is used in tokenization or synthetic generation. The builder itself reads grader files for hashes and its legacy leak check.",
+    "Protocol v2 reuses sealed E1 candidates for E2; only ten E calls are planned, not twenty."
+  ]
+}

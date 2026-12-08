@@ -1,0 +1,609 @@
+{
+ "split": "test",
+ "source": "1stproof/batch-3 5908aab: correctness scores parsed from batch-3-reviews/problem-NN/<system>/reviewer-*.tex, checked against the Batch 3 report table on p. 25 (43 of 44 agree; the exception is noted on its item)",
+ "published": "2026-10-14; reviewer weights must be fixed before this date",
+ "label_rule": "report average >= 0.5 -> valid; <= -0.5 -> invalid; otherwise middle. Siege's non-submissions (3, 4, 8, 9, 10) and Siege 6 (correctness undetermined) are excluded",
+ "items": [
+  {
+   "id": "b3-p01-astra",
+   "problem": "prob-001",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-01/astra.tex",
+   "sha256": "9a124447253ed71a6194bf87f228822f33ee78bf98e11d6c2ee276463b86d8d2",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p02-astra",
+   "problem": "prob-002",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-02/astra.tex",
+   "sha256": "753ba7fea9bc925a76b95a6aa21edbd9811ffaa6b0d7c87d5c84802bfa1b0cfc",
+   "referee_scores": [
+    1.0,
+    0.5,
+    -0.5
+   ],
+   "referee_average": 0.33,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p03-astra",
+   "problem": "prob-003",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-03/astra.tex",
+   "sha256": "c0db758e36bfb0602002c4bc96392ae30366c5006a10137c99782fcebaa377ed",
+   "referee_scores": [
+    0.5,
+    0.5
+   ],
+   "referee_average": 0.5,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p04-astra",
+   "problem": "prob-004",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-04/astra.tex",
+   "sha256": "ce2e7cd335d833ac77e80561082bb369a9870ca904da260cd5d71eadc3ba4c77",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p05-astra",
+   "problem": "prob-005",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-05/astra.tex",
+   "sha256": "dadc7c0c8666988dc203bc721a049ab56656a9136120d27e8f502a0661745b90",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p06-astra",
+   "problem": "prob-006",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-06/astra.tex",
+   "sha256": "323f8714a1a377006525afd058cdf78576d35fd1b74b69123cb8b388c730d5bc",
+   "referee_scores": [
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p07-astra",
+   "problem": "prob-007",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-07/astra.tex",
+   "sha256": "b79c6ecc0eed7038497ae6200520e8b4882f7b37c002a70724377f27a6eec91f",
+   "referee_scores": [
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p08-astra",
+   "problem": "prob-008",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-08/astra.tex",
+   "sha256": "9b98bc445bafd39cfac9823ec95263737bb90553b9b30bed4a20c61d64d37c8e",
+   "referee_scores": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p09-astra",
+   "problem": "prob-009",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-09/astra.tex",
+   "sha256": "0b498976f3d55ebf39239a13ca6b60874ff78c8d0437e2267989f81a1c885077",
+   "referee_scores": [
+    0.5,
+    1.0,
+    0.5
+   ],
+   "referee_average": 0.67,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p10-astra",
+   "problem": "prob-010",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-10/astra.tex",
+   "sha256": "1068a0c64b0baada85e91eb364ad49b5f12a6554dfb0184064a2867195c1ebb9",
+   "referee_scores": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p01-siege",
+   "problem": "prob-001",
+   "system": "siege",
+   "path": "batch-3-AI-solutions/problem-01/siege.tex",
+   "sha256": "ea2893234ed48a0fbde0a6172044f3fbeb4279887a2ada10a23262a27349ef3f",
+   "referee_scores": [
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p02-siege",
+   "problem": "prob-002",
+   "system": "siege",
+   "path": "batch-3-AI-solutions/problem-02/siege.tex",
+   "sha256": "070873e2821c2d836648c2f78ddd70093916f7b566fe568fefcb0964dbf5586d",
+   "referee_scores": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "referee_average": 0.5,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p05-siege",
+   "problem": "prob-005",
+   "system": "siege",
+   "path": "batch-3-AI-solutions/problem-05/siege.tex",
+   "sha256": "28b12fa3eaf77da24c768d03a2659b1f6a3706f2fe94bb4ee1003c58f728c110",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p07-siege",
+   "problem": "prob-007",
+   "system": "siege",
+   "path": "batch-3-AI-solutions/problem-07/siege.tex",
+   "sha256": "886a3a7520d25fc8c5a181372f55f0bb16868ba2eab986f1bec7f622a9efecc1",
+   "referee_scores": [
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p01-proofcouncil",
+   "problem": "prob-001",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-01/proofcouncil.tex",
+   "sha256": "0c032694e44d1e004aadbdc40744c8af425709882bbbe8d9ead909d61b9b5df1",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p02-proofcouncil",
+   "problem": "prob-002",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-02/proofcouncil.tex",
+   "sha256": "ca44d972014f8d7a6dc31044083105616a36fbfdb601f84a095d2cae09950f3f",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p03-proofcouncil",
+   "problem": "prob-003",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-03/proofcouncil.tex",
+   "sha256": "735a32c781adf8ad8cc3b9f1959d495e058fb1ceeda4ed524ab6d7c90826ea35",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p04-proofcouncil",
+   "problem": "prob-004",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-04/proofcouncil.tex",
+   "sha256": "440cadd2cbec4d27394f403a2a1c0598fac8285ff182ceae645f5d1983bdf193",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p05-proofcouncil",
+   "problem": "prob-005",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-05/proofcouncil.tex",
+   "sha256": "142f3a1d44c17599e130c4efe1574ddd042cf6122d7aeb9dd5e4e30bea53825c",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p06-proofcouncil",
+   "problem": "prob-006",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-06/proofcouncil.tex",
+   "sha256": "0f1e77a0ec5cab527bb7d52fad9bc2efd03f51b398b09528128c1fe2b3275c22",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p07-proofcouncil",
+   "problem": "prob-007",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-07/proofcouncil.tex",
+   "sha256": "52b82af1c970f9b14180a084cc07f85f1106af2d6154e38d6ec0bcc57e62f32a",
+   "referee_scores": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "referee_average": 0.67,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p08-proofcouncil",
+   "problem": "prob-008",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-08/proofcouncil.tex",
+   "sha256": "5c46c181863a2d7a84591d88e36f88202e162ce9372e0700889ac29d4d78da19",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p09-proofcouncil",
+   "problem": "prob-009",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-09/proofcouncil.tex",
+   "sha256": "153bcfbd3d7a63bb1cd119e1863e393cfae0d1e6ac7c5d94ca8020399bc4d422",
+   "referee_scores": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p10-proofcouncil",
+   "problem": "prob-010",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-10/proofcouncil.tex",
+   "sha256": "952bda0bffc15c3e2b10f241bebba140b64c5f053c49692e08fe94d28102aaf4",
+   "referee_scores": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p01-merlean",
+   "problem": "prob-001",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-01/merlean.tex",
+   "sha256": "8fc944558f2cda9479ab6a6ed2b61cfe03bf49f0e733bb6c59d6003dbbdcb460",
+   "referee_scores": [
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p02-merlean",
+   "problem": "prob-002",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-02/merlean.tex",
+   "sha256": "29b25d7ed4b2bf5c18b04b532ee7f0dfcf99d94251b454d544dfe9f787d80e9a",
+   "referee_scores": [
+    0.5,
+    0.5
+   ],
+   "referee_average": 0.5,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p03-merlean",
+   "problem": "prob-003",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-03/merlean.tex",
+   "sha256": "754d2af0cc2f1c54f561f0649c137a9693a61d607681f1213a48f5baa1421cad",
+   "referee_scores": [
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p04-merlean",
+   "problem": "prob-004",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-04/merlean.tex",
+   "sha256": "38bc32814831f0a8920142d1da8d950cc89f6c82359581e90455eaf24c09de0e",
+   "referee_scores": [
+    -0.5,
+    0.0,
+    0.5
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p05-merlean",
+   "problem": "prob-005",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-05/merlean.tex",
+   "sha256": "f245afc5dab8f9c556567958cc53478a260a145649edbb04aff479e3cefbbc51",
+   "referee_scores": [
+    1.0,
+    1.0
+   ],
+   "referee_average": 1,
+   "label": "valid"
+  },
+  {
+   "id": "b3-p06-merlean",
+   "problem": "prob-006",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-06/merlean.tex",
+   "sha256": "8228f104951b88cb8e5b2dd79e116f20bfcc01ed9d6298fce4dba17b1a074e7e",
+   "referee_scores": [
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p07-merlean",
+   "problem": "prob-007",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-07/merlean.tex",
+   "sha256": "e7e189116384ebbf97d4f9a58d71ee1e447bd71bcf678ca17b0a9b4f1c76eec3",
+   "referee_scores": [
+    0.5,
+    1.0
+   ],
+   "referee_average": 0.5,
+   "label": "valid",
+   "note": "Reviewer files: NA, 0.5, 1. The report states a correctness average of 1/2, consistent with counting NA as 0; the mean of the numeric scores is 0.75. The label is valid under either reading. Fields: referee_scores lists the numeric scores only; referee_scores_with_na keeps the NA as null; referee_average is the report's value (NA counted as 0), numeric_mean excludes NA (finding of a micro-review, 8 December 2026).",
+   "referee_scores_with_na": [
+    null,
+    0.5,
+    1.0
+   ],
+   "numeric_mean": 0.75
+  },
+  {
+   "id": "b3-p08-merlean",
+   "problem": "prob-008",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-08/merlean.tex",
+   "sha256": "8b9d8ee828696ea6e58fa189600d77322e8206cef9fcdf7cc517b871a299d50a",
+   "referee_scores": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p09-merlean",
+   "problem": "prob-009",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-09/merlean.tex",
+   "sha256": "1cb093e29c846a927d5f3b57d6749c7ccbafd787ed2846f15004656c1446b177",
+   "referee_scores": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "referee_average": 0,
+   "label": "middle"
+  },
+  {
+   "id": "b3-p10-merlean",
+   "problem": "prob-010",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-10/merlean.tex",
+   "sha256": "54d9b4e021df267db7ee00a59ed4e7aff3c4b0c14fb85258b1f389af94ccc5cd",
+   "referee_scores": [
+    -1.0,
+    -0.5,
+    -0.5
+   ],
+   "referee_average": -0.67,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p01-humanize",
+   "problem": "prob-001",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-01/humanize.tex",
+   "sha256": "ef5879b28519b58c0f3c5d2dfe4f16cc3a6c2357fa335e762dcfdcd5b8afc64d",
+   "referee_scores": [
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "referee_average": -1,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p02-humanize",
+   "problem": "prob-002",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-02/humanize.tex",
+   "sha256": "4383b0b0e0b7125438c40f7d40e570b7fcd65912f88902d050c362eaf8c6f8f8",
+   "referee_scores": [
+    -1.0
+   ],
+   "referee_average": -1,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p03-humanize",
+   "problem": "prob-003",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-03/humanize.tex",
+   "sha256": "e1ed1390653006b549932852228a3cc7901f5ad7ff7497cbae8c88a1b99d9597",
+   "referee_scores": [
+    -0.5,
+    -1.0
+   ],
+   "referee_average": -0.75,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p04-humanize",
+   "problem": "prob-004",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-04/humanize.tex",
+   "sha256": "9d5873689ea43fa9ab9d65be1841b722a85e8334c18d52f434eb8793914384be",
+   "referee_scores": [
+    -1.0,
+    -1.0
+   ],
+   "referee_average": -1,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p05-humanize",
+   "problem": "prob-005",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-05/humanize.tex",
+   "sha256": "4fbaa1a949c3e3bce0a9135a1707db4db7b2e308cba37269d1519a1e1eaacc5f",
+   "referee_scores": [
+    -0.5,
+    -0.5
+   ],
+   "referee_average": -0.5,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p06-humanize",
+   "problem": "prob-006",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-06/humanize.tex",
+   "sha256": "c82a995dd286edc27c823981f9352b062b704a0e143873558f8aeabc5d43a371",
+   "referee_scores": [
+    -1.0,
+    -1.0
+   ],
+   "referee_average": -1,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p07-humanize",
+   "problem": "prob-007",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-07/humanize.tex",
+   "sha256": "58b9c692f1535ac7d41db63482190ffbd25db4889b3260901c5d8077ec144afe",
+   "referee_scores": [
+    -0.5
+   ],
+   "referee_average": -0.5,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p08-humanize",
+   "problem": "prob-008",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-08/humanize.tex",
+   "sha256": "e01121afa5b6bc0e806b5718dda9bfefb4cb252844d85918a7e61ec4af1f4734",
+   "referee_scores": [
+    -1.0,
+    -1.0,
+    -0.5
+   ],
+   "referee_average": -0.83,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p09-humanize",
+   "problem": "prob-009",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-09/humanize.tex",
+   "sha256": "dfeb2229198967f4c8ed0a2c19a2822fe083ab2ab8aa798405c7e8b6ea27f251",
+   "referee_scores": [
+    -1.0,
+    -1.0
+   ],
+   "referee_average": -1,
+   "label": "invalid"
+  },
+  {
+   "id": "b3-p10-humanize",
+   "problem": "prob-010",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-10/humanize.tex",
+   "sha256": "ba39773790f39a8992843298e511f04bfc0fe073690d93ef8bbb8dc34cd3536d",
+   "referee_scores": [
+    -1.0,
+    -1.0
+   ],
+   "referee_average": -1,
+   "label": "invalid"
+  }
+ ]
+}

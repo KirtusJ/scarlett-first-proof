@@ -1,0 +1,475 @@
+{
+  "schema": "director-b-e-larger-model-assessment/1",
+  "base_commit": "e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+  "assessment_kind": "research_only_no_new_model_execution",
+  "observed_at_utc": "2026-12-08T22:12:25.679043+00:00",
+  "scope": {
+    "models": [
+      "Qwen2.5-14B-Instruct Q4_K_M",
+      "Qwen2.5-32B-Instruct Q4_K_M"
+    ],
+    "proposed_long_contexts_tokens": [
+      16384,
+      32768
+    ],
+    "configuration_assessed": {
+      "parallel_sequences": 1,
+      "device": "CPU",
+      "kv_key_type": "f16",
+      "kv_value_type": "f16",
+      "fully_resident_weight_working_set_assumed_for_planning": true
+    },
+    "larger_weight_downloads": 0,
+    "larger_model_launches": 0,
+    "model_quality_assessed": false,
+    "pricing_or_provisioning_assessed": false
+  },
+  "local_evidence": [
+    {
+      "path": "evidence/model-feasibility/host-and-runtime.json",
+      "bytes": 8937,
+      "sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab"
+    },
+    {
+      "path": "evidence/model-feasibility/qwen-7b-cpu-01/result.json",
+      "bytes": 3853,
+      "sha256": "da633e9529d1148993403b6a72e0f4fbe23aa522e4ed52c8ea40483c109639c2"
+    },
+    {
+      "path": "evidence/model-feasibility/runtime-download.json",
+      "bytes": 493,
+      "sha256": "24c8c03a8954041129b4a43653f829d5df7dddc7ec969072468053d3d64ac789"
+    },
+    {
+      "path": "evidence/model-feasibility/model-source-observations.json",
+      "bytes": 3883,
+      "sha256": "16e3fac88c747d26579786953f6f75eaf31b3e58c951fa9d369e7b76e4fc9a55"
+    }
+  ],
+  "host_observation": {
+    "source": "/proc/meminfo read during assessment",
+    "observed_at_utc": "2026-12-08T22:12:25.679043+00:00",
+    "memory_bytes": {
+      "MemTotal": 10451398656,
+      "MemFree": 8057769984,
+      "MemAvailable": 9520263168,
+      "SwapTotal": 0,
+      "SwapFree": 0
+    },
+    "mem_total_gib": 9.733624,
+    "mem_available_gib": 8.866436,
+    "swap_total_bytes": 0,
+    "linux_proc_kb_interpretation": "1024 bytes per kB",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "visible_cpu_affinity_ids_in_prior_record": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cgroup_observations": {
+      "/sys/fs/cgroup/memory.max": null,
+      "/sys/fs/cgroup/memory.current": null,
+      "/sys/fs/cgroup/memory.swap.max": null
+    },
+    "allocation_limit": "Shared virtual host. Host MemTotal and momentary MemAvailable are observations, not an exclusive or guaranteed allocation; cgroup memory limits are not exposed here."
+  },
+  "historical_7b_runtime_observation": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+    "record_path": "evidence/model-feasibility/qwen-7b-cpu-01/result.json",
+    "runtime": "llama.cpp b13081 Linux x86-64 CPU",
+    "runtime_commit": "553923ee5c23e89fcb91efe21be851d75e4bb08f",
+    "server_binary_sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+    "runtime_archive_sha256": "206fcd594b62718b1d28743e7b1d7a3a410adf82ada73dbc3b24bcf11328fffd",
+    "context_tokens": 2048,
+    "threads": 4,
+    "parallel_slots": 1,
+    "kv_types": "f16 keys and values",
+    "weight_file_bytes": 4683073632,
+    "weight_file_gib": 4.361452,
+    "kernel_max_rss_kib": 7746024,
+    "sampled_max_rss_kib": 7746432,
+    "larger_of_recorded_peak_rss_gib": 7.387573,
+    "measurement_scope": "Owned server over startup, request and shutdown, including its default warmup; Linux ru_maxrss units KiB.",
+    "sample_count": 1,
+    "prompt_tokens": 41,
+    "observation_limit": "Prior short synthetic request at 2048 context, including startup/default warmup/shutdown; not a measurement of 16384/32768 context or either larger model. Its runtime overhead is not assumed to scale unchanged to 14B or 32B."
+  },
+  "calculation_method": {
+    "fp16_kv_formula": "2 (K and V) * number_of_layers * number_of_KV_heads * (hidden_size / attention_heads) * 2 bytes * context_tokens",
+    "weight_memory_limit": "GGUF storage bytes are not RSS. Storage bytes plus FP16 KV are a transparent fully resident working-set planning proxy, not measured RSS or a universal lower bound under mmap/page eviction. GGUF metadata/alignment and runtime mapping may differ. Runtime buffers, temporary conversions, prompt processing, allocator overhead, OS and other processes are excluded; they do not create extra capacity.",
+    "other_unassessed_configurations": [
+      "quantized KV cache",
+      "different runtime or quantization",
+      "GPU offload",
+      "disk-backed weight thrashing or swap",
+      "multiple sequences"
+    ],
+    "interpretation": "Reject a speculative run on this host when the fully resident planning proxy already exceeds total physical memory; do not try to demonstrate an OOM or claim that mmap could never open the files."
+  },
+  "models": [
+    {
+      "model_id": "Qwen/Qwen2.5-14B-Instruct-GGUF",
+      "quantization": "Q4_K_M",
+      "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
+      "public": true,
+      "gated": false,
+      "repository_created_at": "2024-09-17T13:58:37.000Z",
+      "repository_last_modified": "2024-09-20T06:43:49.000Z",
+      "publisher_parameter_count_billions": 14.7,
+      "metadata_source": {
+        "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-14B-Instruct-GGUF/revision/b466e1f8c07172155743e8e1307507d8a4f91fbd?blobs=true",
+        "http_status": 200,
+        "source_bytes": 12366,
+        "source_sha256": "4b0af3533c8fbbcbd1fb90b62d4d3c1ee6229e814d71eb5955ad73a8a842e796"
+      },
+      "file_history_source": {
+        "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-14B-Instruct-GGUF/tree/b466e1f8c07172155743e8e1307507d8a4f91fbd?recursive=false&expand=true",
+        "http_status": 200,
+        "source_bytes": 44930,
+        "source_sha256": "8c7a3f5ff6c5c99926835e552e1ede592aa8aa27d17cac69a8199c60cc619f1c"
+      },
+      "model_card_source": {
+        "url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GGUF/resolve/b466e1f8c07172155743e8e1307507d8a4f91fbd/README.md",
+        "http_status": 200,
+        "source_bytes": 5642,
+        "source_sha256": "04f07e2206495d2aaf71701e3b87790553b06468a9c969f56e76972f68192d49"
+      },
+      "license": {
+        "identifier": "Apache-2.0",
+        "source": {
+          "url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GGUF/resolve/b466e1f8c07172155743e8e1307507d8a4f91fbd/LICENSE",
+          "http_status": 200,
+          "source_bytes": 11343,
+          "source_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+        },
+        "terms_summary": "Permissive use and modification; redistribution conditions include the license, applicable retained notices, modification notices, and NOTICE attribution if applicable. No broad trademark grant."
+      },
+      "weight_shards": [
+        {
+          "filename": "qwen2.5-14b-instruct-q4_k_m-00001-of-00003.gguf",
+          "bytes": 3991999872,
+          "publisher_lfs_sha256": "a09ea5e7b1eafb1b30b241726c3cc3c905c96f14ad41e246ffa5f44e53904f68",
+          "git_pointer_blob_sha1": "b230da84e512a6f39797646bc0ad5e58ded2a640",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GGUF/resolve/b466e1f8c07172155743e8e1307507d8a4f91fbd/qwen2.5-14b-instruct-q4_k_m-00001-of-00003.gguf",
+          "last_file_commit": {
+            "id": "2b6a96d780143b4e8e3b970394e39e3774551f29",
+            "title": "upload weights",
+            "date": "2024-09-18T06:49:07.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        },
+        {
+          "filename": "qwen2.5-14b-instruct-q4_k_m-00002-of-00003.gguf",
+          "bytes": 3989373504,
+          "publisher_lfs_sha256": "21b9457d079680d284e90ef69607c4b2d8ef64a09d4729cb7b5e1357bdba41ae",
+          "git_pointer_blob_sha1": "7fd61e0ca0900769fd6e77df0f78209ae5a9c5e0",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GGUF/resolve/b466e1f8c07172155743e8e1307507d8a4f91fbd/qwen2.5-14b-instruct-q4_k_m-00002-of-00003.gguf",
+          "last_file_commit": {
+            "id": "2b6a96d780143b4e8e3b970394e39e3774551f29",
+            "title": "upload weights",
+            "date": "2024-09-18T06:49:07.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        },
+        {
+          "filename": "qwen2.5-14b-instruct-q4_k_m-00003-of-00003.gguf",
+          "bytes": 1006737120,
+          "publisher_lfs_sha256": "c8d37006760a387a35216e070e6664d7da927f10be8eb870fef2e3d4833d9976",
+          "git_pointer_blob_sha1": "5f039159fa0c79961eb111148ed50b9ce4a9327d",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GGUF/resolve/b466e1f8c07172155743e8e1307507d8a4f91fbd/qwen2.5-14b-instruct-q4_k_m-00003-of-00003.gguf",
+          "last_file_commit": {
+            "id": "2b6a96d780143b4e8e3b970394e39e3774551f29",
+            "title": "upload weights",
+            "date": "2024-09-18T06:49:07.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        }
+      ],
+      "total_weight_file_bytes": 8988110496,
+      "total_weight_file_gib": 8.37083,
+      "weight_file_bytes_exceed_observed_host_total": false,
+      "architecture_reference": {
+        "repository": "Qwen/Qwen2.5-14B-Instruct",
+        "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+        "source": {
+          "url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct/resolve/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8/config.json",
+          "http_status": 200,
+          "source_bytes": 663,
+          "source_sha256": "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e"
+        },
+        "fields": {
+          "hidden_size": 5120,
+          "num_attention_heads": 40,
+          "num_hidden_layers": 48,
+          "num_key_value_heads": 8,
+          "max_position_embeddings": 32768,
+          "rope_theta": 1000000.0,
+          "use_sliding_window": false
+        },
+        "head_dimension": 128,
+        "provenance_limit": "Pinned architecture reference; the exact upstream revision used to convert these GGUF weights is not established by the model card."
+      },
+      "context": {
+        "native_config_tokens": 32768,
+        "gguf_card_total_tokens": 32768,
+        "gguf_card_generation_tokens": 8192,
+        "long_context_limit": "The card directs 131072-token YaRN extrapolation users to non-GGUF models. No such extrapolation is assumed or tested here."
+      },
+      "calculated_fp16_kv_bytes_per_token": 196608,
+      "memory_scenarios": [
+        {
+          "context_tokens": 2048,
+          "calculated_fp16_kv_bytes": 402653184,
+          "calculated_fp16_kv_gib": 0.375,
+          "weight_file_bytes_plus_kv_proxy_bytes": 9390763680,
+          "weight_file_bytes_plus_kv_proxy_gib": 8.74583,
+          "proxy_exceeds_observed_host_total": false,
+          "proxy_exceeds_observed_mem_available": false,
+          "proxy_excess_over_host_total_bytes": 0
+        },
+        {
+          "context_tokens": 8192,
+          "calculated_fp16_kv_bytes": 1610612736,
+          "calculated_fp16_kv_gib": 1.5,
+          "weight_file_bytes_plus_kv_proxy_bytes": 10598723232,
+          "weight_file_bytes_plus_kv_proxy_gib": 9.87083,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 147324576
+        },
+        {
+          "context_tokens": 16384,
+          "calculated_fp16_kv_bytes": 3221225472,
+          "calculated_fp16_kv_gib": 3.0,
+          "weight_file_bytes_plus_kv_proxy_bytes": 12209335968,
+          "weight_file_bytes_plus_kv_proxy_gib": 11.37083,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 1757937312
+        },
+        {
+          "context_tokens": 32768,
+          "calculated_fp16_kv_bytes": 6442450944,
+          "calculated_fp16_kv_gib": 6.0,
+          "weight_file_bytes_plus_kv_proxy_bytes": 15430561440,
+          "weight_file_bytes_plus_kv_proxy_gib": 14.37083,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 4979162784
+        }
+      ],
+      "local_runtime_measurement": null,
+      "bounded_decision": "DO_NOT_DOWNLOAD_OR_LAUNCH_FOR_PROPOSED_16384_OR_32768_CONTEXT_ON_THIS_HOST"
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-32B-Instruct-GGUF",
+      "quantization": "Q4_K_M",
+      "revision": "a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d",
+      "public": true,
+      "gated": false,
+      "repository_created_at": "2024-09-17T13:58:49.000Z",
+      "repository_last_modified": "2024-09-20T06:52:34.000Z",
+      "publisher_parameter_count_billions": 32.5,
+      "metadata_source": {
+        "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-32B-Instruct-GGUF/revision/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d?blobs=true",
+        "http_status": 200,
+        "source_bytes": 20368,
+        "source_sha256": "2fdd3d5015d3943cc51a7c58b7b322e4e29b34fa8d10a546418b71ee66ef3c80"
+      },
+      "file_history_source": {
+        "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-32B-Instruct-GGUF/tree/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d?recursive=false&expand=true",
+        "http_status": 200,
+        "source_bytes": 61317,
+        "source_sha256": "71fc951dfaf1e61a27fd19ab3bb7a11ad0b4ebe15470fe97a7b270fd1ee6d3f8"
+      },
+      "model_card_source": {
+        "url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/README.md",
+        "http_status": 200,
+        "source_bytes": 5642,
+        "source_sha256": "583537c75d2b22d35c9cbe62545beca5f4c9571113fc1a315fcab96ac2d040ca"
+      },
+      "license": {
+        "identifier": "Apache-2.0",
+        "source": {
+          "url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/LICENSE",
+          "http_status": 200,
+          "source_bytes": 11343,
+          "source_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+        },
+        "terms_summary": "Permissive use and modification; redistribution conditions include the license, applicable retained notices, modification notices, and NOTICE attribution if applicable. No broad trademark grant."
+      },
+      "weight_shards": [
+        {
+          "filename": "qwen2.5-32b-instruct-q4_k_m-00001-of-00005.gguf",
+          "bytes": 3961498272,
+          "publisher_lfs_sha256": "403434e5c845452c013661d586b97d5a53cf207462d180a07c301eafa9390d05",
+          "git_pointer_blob_sha1": "5e2ba87cf79314ef67beaa8d44d14fb5773d84a3",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/qwen2.5-32b-instruct-q4_k_m-00001-of-00005.gguf",
+          "last_file_commit": {
+            "id": "84a3a6a9bb7f6d77eecaff32c2ff29ad6d39c19a",
+            "title": "upload weights",
+            "date": "2024-09-18T07:12:12.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        },
+        {
+          "filename": "qwen2.5-32b-instruct-q4_k_m-00002-of-00005.gguf",
+          "bytes": 3948996064,
+          "publisher_lfs_sha256": "7371e5c5d717a8c20f526dbfce5d3f201dc3f02140d1c836314cd0756e02e8d7",
+          "git_pointer_blob_sha1": "15faa15b0a54a9600c58fb8eb9e6eb9513af2cf6",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/qwen2.5-32b-instruct-q4_k_m-00002-of-00005.gguf",
+          "last_file_commit": {
+            "id": "84a3a6a9bb7f6d77eecaff32c2ff29ad6d39c19a",
+            "title": "upload weights",
+            "date": "2024-09-18T07:12:12.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        },
+        {
+          "filename": "qwen2.5-32b-instruct-q4_k_m-00003-of-00005.gguf",
+          "bytes": 3993478688,
+          "publisher_lfs_sha256": "f023ccc294c3bd3b2eac5b2dd40dea3aa4ca1d06c7460ead67c36386cd62e8fc",
+          "git_pointer_blob_sha1": "925bfe19687578076cfdd61cd9f7c583d247c1f3",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/qwen2.5-32b-instruct-q4_k_m-00003-of-00005.gguf",
+          "last_file_commit": {
+            "id": "84a3a6a9bb7f6d77eecaff32c2ff29ad6d39c19a",
+            "title": "upload weights",
+            "date": "2024-09-18T07:12:12.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        },
+        {
+          "filename": "qwen2.5-32b-instruct-q4_k_m-00004-of-00005.gguf",
+          "bytes": 3950347744,
+          "publisher_lfs_sha256": "05fe76d941454390cd7aa0de3b342f83a1d1226a959479af85bbfae7cd93e771",
+          "git_pointer_blob_sha1": "0a31aa227f0ca06f5beb598cd4b74ec2cb7a477f",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/qwen2.5-32b-instruct-q4_k_m-00004-of-00005.gguf",
+          "last_file_commit": {
+            "id": "84a3a6a9bb7f6d77eecaff32c2ff29ad6d39c19a",
+            "title": "upload weights",
+            "date": "2024-09-18T07:12:12.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        },
+        {
+          "filename": "qwen2.5-32b-instruct-q4_k_m-00005-of-00005.gguf",
+          "bytes": 3997015616,
+          "publisher_lfs_sha256": "8c2e8ecc686129c37821bd9f3b3e251e6ae80deadd3d3348f7e3e84492a63c24",
+          "git_pointer_blob_sha1": "a00a010f7508f72e4e867dfa3ce79dd9ff21d028",
+          "download_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF/resolve/a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d/qwen2.5-32b-instruct-q4_k_m-00005-of-00005.gguf",
+          "last_file_commit": {
+            "id": "84a3a6a9bb7f6d77eecaff32c2ff29ad6d39c19a",
+            "title": "upload weights",
+            "date": "2024-09-18T07:12:12.000Z"
+          },
+          "downloaded": false,
+          "local_full_weight_digest_verified": false
+        }
+      ],
+      "total_weight_file_bytes": 19851336384,
+      "total_weight_file_gib": 18.487998,
+      "weight_file_bytes_exceed_observed_host_total": true,
+      "architecture_reference": {
+        "repository": "Qwen/Qwen2.5-32B-Instruct",
+        "revision": "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+        "source": {
+          "url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct/resolve/5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd/config.json",
+          "http_status": 200,
+          "source_bytes": 663,
+          "source_sha256": "9c6772f138ef9e5b3d1c18f2c87e451bbc01f5f1a4eabb36f9bf4f53829b903e"
+        },
+        "fields": {
+          "hidden_size": 5120,
+          "num_attention_heads": 40,
+          "num_hidden_layers": 64,
+          "num_key_value_heads": 8,
+          "max_position_embeddings": 32768,
+          "rope_theta": 1000000.0,
+          "use_sliding_window": false
+        },
+        "head_dimension": 128,
+        "provenance_limit": "Pinned architecture reference; the exact upstream revision used to convert these GGUF weights is not established by the model card."
+      },
+      "context": {
+        "native_config_tokens": 32768,
+        "gguf_card_total_tokens": 32768,
+        "gguf_card_generation_tokens": 8192,
+        "long_context_limit": "The card directs 131072-token YaRN extrapolation users to non-GGUF models. No such extrapolation is assumed or tested here."
+      },
+      "calculated_fp16_kv_bytes_per_token": 262144,
+      "memory_scenarios": [
+        {
+          "context_tokens": 2048,
+          "calculated_fp16_kv_bytes": 536870912,
+          "calculated_fp16_kv_gib": 0.5,
+          "weight_file_bytes_plus_kv_proxy_bytes": 20388207296,
+          "weight_file_bytes_plus_kv_proxy_gib": 18.987998,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 9936808640
+        },
+        {
+          "context_tokens": 8192,
+          "calculated_fp16_kv_bytes": 2147483648,
+          "calculated_fp16_kv_gib": 2.0,
+          "weight_file_bytes_plus_kv_proxy_bytes": 21998820032,
+          "weight_file_bytes_plus_kv_proxy_gib": 20.487998,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 11547421376
+        },
+        {
+          "context_tokens": 16384,
+          "calculated_fp16_kv_bytes": 4294967296,
+          "calculated_fp16_kv_gib": 4.0,
+          "weight_file_bytes_plus_kv_proxy_bytes": 24146303680,
+          "weight_file_bytes_plus_kv_proxy_gib": 22.487998,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 13694905024
+        },
+        {
+          "context_tokens": 32768,
+          "calculated_fp16_kv_bytes": 8589934592,
+          "calculated_fp16_kv_gib": 8.0,
+          "weight_file_bytes_plus_kv_proxy_bytes": 28441270976,
+          "weight_file_bytes_plus_kv_proxy_gib": 26.487998,
+          "proxy_exceeds_observed_host_total": true,
+          "proxy_exceeds_observed_mem_available": true,
+          "proxy_excess_over_host_total_bytes": 17989872320
+        }
+      ],
+      "local_runtime_measurement": null,
+      "bounded_decision": "DO_NOT_DOWNLOAD_OR_LAUNCH_FOR_PROPOSED_16384_OR_32768_CONTEXT_ON_THIS_HOST"
+    }
+  ],
+  "decision": {
+    "status": "NO_LARGER_MODEL_RUN_ON_CURRENT_HOST",
+    "14b_reason": "Weights alone are about 8.37 GiB and do not exceed the 9.73 GiB host total. However, FP16 KV adds 3 GiB at 16384 context and 6 GiB at 32768: approximately 11.37 and 14.37 GiB before runtime/OS overhead. Safe fit for the proposed long contexts is not supported.",
+    "32b_reason": "Q4_K_M weight files alone total about 18.49 GiB, exceeding host physical memory before FP16 KV, runtime, or OS overhead. At the proposed contexts KV adds another 4 or 8 GiB.",
+    "shorter_context_caveat": "The 14B 2048-context storage-plus-KV proxy being below MemTotal does not establish a safe fit. This task does not approve or execute a short-context fallback.",
+    "7b_scope": "The separate 7B long-context measurement remains the root task. This assessment does not assert that 7B fits at 16384 or 32768 or select a context on its behalf.",
+    "evidence_level": "Conservative planning inference from pinned official metadata/configs plus observed local memory; no 14B/32B runtime or latency measurement."
+  },
+  "date_and_identity_limits": [
+    "Repository lastModified is a repository metadata date, not necessarily a weight-change date. Per-shard lastCommit records are provided separately.",
+    "The official metadata records September 2024 repository/upload events. These dates do not prove the training completion date, training cutoff, source-data history, or freedom from evaluation contamination.",
+    "Publisher LFS content hashes and sizes were cross-checked between model metadata and the expanded pinned tree. No full larger-model weight bytes were downloaded, so local full-digest verification is not claimed.",
+    "The pinned model card/config/license bytes were retrieved and hashed; only their metadata and extracted facts are retained here."
+  ]
+}
