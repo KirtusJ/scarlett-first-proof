@@ -120,7 +120,7 @@ The literature predicts that R is likely to fail with a 7B reviewer, and it show
    - Batch 3 test items of up to about 77.5 KB (roughly 20,000–25,000 tokens) exceed that context.
    - Before freezing, the test split must either be restricted, by a rule fixed now, to items that fit, or wait for a host that fits them. The restriction is reported as such.
 
-## Baselines at the dev operating point (Z1, 8 December 2026; Batch 2 only, strict labels; script output reproduced below)
+## Baselines at the dev operating point (Z1, 8 December 2026; Batch 2 only, strict labels; `python3 -I baselines.py` reproduces the table)
 
 These operating points are fixed before any reviewer is run. Zero false releases means none of the 22 rejects and major revisions is released.
 
