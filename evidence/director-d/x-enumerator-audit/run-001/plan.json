@@ -1,0 +1,277 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[1, -1, 2, -2, 1, -1, 3, -3, 1, -1]"
+      ],
+      "expected_exit": 0,
+      "kind": "published",
+      "name": "PR20-published"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py"
+      ],
+      "expected_exit": 0,
+      "kind": "search",
+      "name": "PR20-rank-one-search"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/verify.py"
+      ],
+      "expected_exit": 0,
+      "kind": "verify",
+      "name": "PR20-verify"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+        "aAbBaAcCaA"
+      ],
+      "expected_exit": 0,
+      "kind": "X-cells",
+      "name": "X-published-cells"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/homology.py",
+        "aAbBaAcCaA"
+      ],
+      "expected_exit": 0,
+      "kind": "X-homology",
+      "name": "X-published-homology"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-empty"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[true, -1]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-boolean"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[1, 1]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-irreducible"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[1, -1, 1, -1]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-non-quasi-reduced"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[1.0, -1]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-float"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "{\"word\": [1, -1]}"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-object"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[6, -6]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-id-out-of-range"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-too-many-letters"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[1, -1, 2]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-odd-length"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "[0, 0]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-zero-id"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "["
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-malformed-json"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--word",
+        "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 [1,-1]"
+      ],
+      "expected_exit": 2,
+      "kind": "invalid",
+      "name": "PR20-invalid-oversize-argument"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+        ""
+      ],
+      "expected_exit": 0,
+      "kind": "X-contract",
+      "name": "X-contract-empty"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+        "aa"
+      ],
+      "expected_exit": 0,
+      "kind": "X-contract",
+      "name": "X-contract-irreducible"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+        "aAaA"
+      ],
+      "expected_exit": 0,
+      "kind": "X-contract",
+      "name": "X-contract-non-quasi-reduced"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+        "11"
+      ],
+      "expected_exit": 0,
+      "kind": "X-contract",
+      "name": "X-contract-nonletter"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py"
+      ],
+      "expected_exit": 1,
+      "kind": "X-contract",
+      "name": "X-contract-missing-argument"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/independent_faces.py",
+        "--baseline",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+        "--cells",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+        "--out",
+        "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/run-001/independent-faces-report.json"
+      ],
+      "expected_exit": 0,
+      "kind": "independent",
+      "name": "D-independent-faces"
+    }
+  ],
+  "created_utc": "2026-12-08T23:03:26.627986+00:00",
+  "independent_scope": "1069 exact chord diagrams and twelve selected words, with independently generated involutions and actual face-boundary connected components.",
+  "interpretation": "Expected acceptance of invalid X words is a contract limitation, not a passing rejection control.",
+  "limits": "No X search.py/sweep.py run, no new broad search, no model calls, no geometric completeness proof.",
+  "schema": "director-d-X-control-plan/1"
+}

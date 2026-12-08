@@ -1,0 +1,39 @@
+01/23 PR20-published
+02/23 PR20-rank-one-search
+03/23 PR20-verify
+04/23 X-published-cells
+05/23 X-published-homology
+06/23 PR20-invalid-empty
+07/23 PR20-invalid-boolean
+08/23 PR20-invalid-irreducible
+09/23 PR20-invalid-non-quasi-reduced
+10/23 PR20-invalid-float
+11/23 PR20-invalid-object
+12/23 PR20-invalid-id-out-of-range
+13/23 PR20-invalid-too-many-letters
+14/23 PR20-invalid-odd-length
+15/23 PR20-invalid-zero-id
+16/23 PR20-invalid-malformed-json
+17/23 PR20-invalid-oversize-argument
+18/23 X-contract-empty
+19/23 X-contract-irreducible
+20/23 X-contract-non-quasi-reduced
+21/23 X-contract-nonletter
+22/23 X-contract-missing-argument
+23/23 D-independent-faces
+{
+  "PR20_invalid_CLI_processes": 12,
+  "X_contract_CLI_processes": 5,
+  "expected_observations_met": 23,
+  "geometric_completeness_certified": false,
+  "independent_API_calls": {
+    "X_run_API_calls": 12,
+    "catalogue_API_calls": 5,
+    "certificate_API_calls": 12
+  },
+  "independent_reference_processes": 1,
+  "new_model_inference_calls": 0,
+  "producer_fixture_processes": 5,
+  "schema": "director-d-X-enumerator-audit/1",
+  "subprocesses_executed": 23
+}

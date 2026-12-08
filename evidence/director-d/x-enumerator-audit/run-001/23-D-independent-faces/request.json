@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/independent_faces.py",
+    "--baseline",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+    "--cells",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/run-001/independent-faces-report.json"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit",
+  "expected_exit": 0,
+  "index": 23,
+  "kind": "independent",
+  "name": "D-independent-faces",
+  "started_utc": "2026-12-08T23:03:31.020996+00:00",
+  "timeout_seconds": 60
+}

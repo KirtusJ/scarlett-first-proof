@@ -1,0 +1,38 @@
+{
+  "schema": "director-d-X-primary-source/1",
+  "repository": "1stproof/batch-2",
+  "commit": "274625a22e4748d5f9264ba3614353461520bd20",
+  "path": "batch-2-human-solution/problem-07/human-solution.tex",
+  "url": "https://github.com/1stproof/batch-2/blob/274625a22e4748d5f9264ba3614353461520bd20/batch-2-human-solution/problem-07/human-solution.tex",
+  "git_blob": "d5bc6e92ccffef1eda0f40b6446bd5cb46c7ac7b",
+  "expected_git_blob": "d5bc6e92ccffef1eda0f40b6446bd5cb46c7ac7b",
+  "blob_identity_matches": true,
+  "bytes": 6221,
+  "sha256": "093253dd84d530139ec1e6f57d3e72e3c4a6d79c9d4137355a417918965eaa22",
+  "retrieval_representation": "GitHub connector UTF-8 file text saved exactly; independently recomputed Git blob identity",
+  "read_sections": {
+    "problem_definitions": [
+      34,
+      73
+    ],
+    "published_counterexample_and_counts": [
+      152,
+      161
+    ]
+  },
+  "scope": "Published development source exposure; no sealed C key or E output read",
+  "earlier_retrieval_attempts": [
+    {
+      "operation": "web open pinned repository tree",
+      "result": "Internal Error: URL not accessible through web tool"
+    },
+    {
+      "operation": "GitHub fetch assumed batch-2-problems/problem-07/problem.tex",
+      "result": "HTTP 404; this directory is absent at the pinned commit"
+    },
+    {
+      "operation": "Parse GitHub contents fetch as JSON metadata",
+      "result": "Collector SyntaxError: connector returned raw LaTeX text, not JSON metadata; no producer execution occurred"
+    }
+  ]
+}

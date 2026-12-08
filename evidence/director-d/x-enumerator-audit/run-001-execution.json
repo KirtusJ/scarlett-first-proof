@@ -1,0 +1,21 @@
+{
+  "schema": "director-d-X-audit-execution/1",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/run_controls.py",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/run-001"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator",
+  "started_utc": "2026-12-08T23:03:26.566878+00:00",
+  "elapsed_seconds": 5.000656200998492,
+  "exit": 0,
+  "stdout_sha256": "644357169ae02615fe7bc1d1f335e956edc564aba500f616ea8039901aac787d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_sha256": {
+    "run_controls.py": "3df1241113ffc64c1291fc67d8a4c6159140f9aa26f31dbc39af46f0b40405ca",
+    "independent_faces.py": "061aa74be1c6f57c4f7c46df4f236a7a6fa2f5b19b677a20d050956605847205"
+  },
+  "new_model_inference_calls": 0
+}

@@ -1,0 +1,14 @@
+{
+  "all_words_match": true,
+  "pairing_checks": 1069,
+  "pairing_disagreements": 0,
+  "published_word_counts": [
+    5,
+    6,
+    3,
+    0,
+    0
+  ],
+  "published_word_euler": 2,
+  "word_checks": 12
+}

@@ -1,0 +1,53 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py"
+  ],
+  "content_check": true,
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit",
+  "elapsed_seconds": 0.08448268500069389,
+  "exit": 0,
+  "expected_exit": 0,
+  "expected_exit_observed": true,
+  "expected_observation_met": true,
+  "index": 2,
+  "kind": "search",
+  "matches_deposited_stdout_sha256": true,
+  "name": "PR20-rank-one-search",
+  "result": {
+    "first_nonunit_index": 31,
+    "total_words_tested": 37,
+    "witnesses": [
+      {
+        "cells": [
+          7,
+          9,
+          4,
+          0,
+          0
+        ],
+        "euler": 2,
+        "word": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ]
+      }
+    ]
+  },
+  "started_utc": "2026-12-08T23:03:26.677649+00:00",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 956,
+  "stdout_sha256": "4abc72a4177c83c2da9b3a3a49617f0452d64401c465bc4daea26f9d1c9b2ede",
+  "timed_out": false,
+  "timeout_seconds": 60
+}

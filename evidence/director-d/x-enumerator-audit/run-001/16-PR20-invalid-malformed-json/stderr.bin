@@ -1,0 +1,2 @@
+usage: baseline.py [-h] [--word WORD]
+baseline.py: error: Expecting value: line 1 column 2 (char 1)
