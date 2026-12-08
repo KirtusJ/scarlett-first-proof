@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The draft provides a clear outline of the proof, but it could benefit from some additional details and clarity. Here is a revised version:\n\n---\n\n**Proof:**\n\nLet \\(G = (L \\sqcup R, E)\\) be a nonempty finite simple bipartite graph with a unique perfect matching \\(M\\). We will prove that some vertex in \\(L\\) has degree one and some vertex in \\(R\\) has degree one.\n\n1. **Perfect Matching and Bipartition:**\n   Since \\(G\\) is bipartite, \\(M\\) can be partitioned into two sets of edges, \\(M_L\\) and \\(M_R\\), such that each set contains edges between \\(L\\) and \\(R\\). Note that \\(M_L\\) and \\(M_R\\) are disjoint and cover all edges in \\(M\\).\n\n2. **Uniqueness of the Perfect Matching:**\n   Since \\(M\\) is unique, \\(M_L\\) and \\(M_R\\) must each contain exactly half of the edges in \\(M\\). Let \\(M_L\\) contain \\(m_L\\) edges and \\(M_R\\) contain \\(m_R\\) edges, where \\(m_L + m_R = |M|\\).\n\n3. **"
+      }
+    }
+  ],
+  "created": 1796765522,
+  "model": "local-proof",
+  "system_fingerprint": "b13081-553923ee5",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 402,
+    "total_tokens": 652,
+    "prompt_tokens_details": {
+      "cached_tokens": 24
+    }
+  },
+  "id": "chatcmpl-B6UzupjISEbBt7N4ftbhA051AXMib0wh",
+  "timings": {
+    "cache_n": 24,
+    "prompt_n": 378,
+    "prompt_ms": 5655.031,
+    "prompt_per_token_ms": 14.960399470899471,
+    "prompt_per_second": 66.84313490058676,
+    "predicted_n": 250,
+    "predicted_ms": 14098.762,
+    "predicted_per_token_ms": 56.62153413654619,
+    "predicted_per_second": 17.66112513992363
+  }
+}

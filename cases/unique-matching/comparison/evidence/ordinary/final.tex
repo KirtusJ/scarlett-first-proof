@@ -1,0 +1,28 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\begin{document}
+\begin{proof}
+Let \(G = (L \sqcup R, E)\) be a nonempty finite simple bipartite graph with a unique perfect matching \(M\). We will prove that some vertex in \(L\) has degree one and some vertex in \(R\) has degree one.
+
+1. **Perfect Matching and Bipartition:**
+   Since \(G\) is bipartite, \(M\) can be partitioned into two sets of edges, \(M_L\) and \(M_R\), such that each set contains edges between \(L\) and \(R\). Note that \(M_L\) and \(M_R\) are disjoint and cover all edges in \(M\).
+
+2. **Uniqueness of the Perfect Matching:**
+   Since \(M\) is unique, \(M_L\) and \(M_R\) must each contain exactly half of the edges in \(M\). Let \(M_L\) contain \(m_L\) edges and \(M_R\) contain \(m_R\) edges, where \(m_L + m_R = |M|\).
+
+3. **Degree Analysis:**
+   Consider the degrees of vertices in \(L\) and \(R\). Let \(d_L\) be the degree of a vertex in \(L\) and \(d_R\) be the degree of a vertex in \(R\). Since \(M_L\) and \(M_R\) are disjoint, the sum of the degrees of vertices in \(L\) and \(R\) must be equal to the sum of the degrees of the edges in \(M_L\).
+
+   The sum of the degrees of the edges in \(M_L\) is \(2m_L\), and the sum of the degrees of the edges in \(M_R\) is \(2m_R\). Therefore, the total sum of the degrees of vertices in \(L\) and \(R\) is \(2m_L + 2m_R = 2(m_L + m_R) = 2|M|\).
+
+4. **Degree Distribution:**
+   Since \(G\) is a perfect matching, the sum of the degrees of the vertices in \(L\) and \(R\) must be equal to the sum of the degrees of the edges in \(M\). Let \(d_L\) be the degree of a vertex in \(L\) and \(d_R\) be the degree of a vertex in \(R\). Then, we have:
+   \[
+   d_L + d_R = 2m_L + 2m_R = 2|M|
+   \]
+
+5. **Conclusion:**
+   Since \(d_L + d_R = 2|M|\), and \(d_L\) and \(d_R\) are non-negative integers, it follows that at least one of \(d_L\) or \(d_R\) must be at least 1. Therefore, some vertex in \(L\) has degree one and some vertex in \(R\) has degree one.
+
+\end{proof}
+\end{document}

@@ -1,0 +1,24 @@
+{
+  "engine": "Tectonic 0.17.0+20260731",
+  "command": "tectonic -C --untrusted -o <fresh-output-directory> final.tex",
+  "results": {
+    "one-shot": {
+      "source_sha256": "517b60a6cc6abbc81c9ea5e4271398a91dce2db2bbc9af3064d00d838ea330a8",
+      "exit": 1,
+      "produced_pdf": false,
+      "first_error": "error: final.tex:51: LaTeX Error: \\begin{proof} on input line 4 ended by \\end{document}."
+    },
+    "ordinary": {
+      "source_sha256": "ced03ed43b5dc032ba0c7b256c1db6debddeff241df2510e1f5624f0f1e974d9",
+      "exit": 0,
+      "produced_pdf": true,
+      "first_error": null
+    },
+    "acr": {
+      "source_sha256": "393778dab9579d0b8a916017ee60711de5dce2da29a3224883b7c42316972408",
+      "exit": 0,
+      "produced_pdf": true,
+      "first_error": null
+    }
+  }
+}
