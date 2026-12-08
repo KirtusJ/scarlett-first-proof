@@ -1,0 +1,55 @@
+{
+  "schema": "scarlett.director-c.grading-source-pins.v1",
+  "source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "repository": "https://github.com/KirtusJ/scarlett-first-proof",
+  "tool_path": "cases/unique-matching/executable-review/graph_tool.py",
+  "files": [
+    {
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "bytes": 188,
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "bytes": 1007,
+      "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "bytes": 778,
+      "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "bytes": 1511,
+      "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/fixtures.json",
+      "bytes": 893,
+      "sha256": "9d4d57f3b09c7791fa189f82cd66b3f5f765d1ce16905814bd9956109788ca20"
+    },
+    {
+      "path": "cases/unique-matching/executable-review/README.md",
+      "bytes": 2002,
+      "sha256": "a3f1d0ddd7e0c89e55de307cf92b1cff0040834eb89921bfe52da038c4d23da3"
+    }
+  ],
+  "protocol_direction": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7532053456",
+  "assignment_acceptance": "https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7532109873",
+  "fixture_declarations_status": "Reconciled against git blob bytes at f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "inference_freeze_reconciliation": "Owner corrected problem/tool declarations; candidates, problem and tool content remain unchanged",
+  "fixture_manifest_path": "cases/unique-matching/executable-review/fixtures.json",
+  "fixture_entry_paths": {
+    "problem": "cases/unique-matching/comparison/problem.tex",
+    "candidate_x": "cases/unique-matching/executable-review/candidate-x.txt",
+    "candidate_y": "cases/unique-matching/executable-review/candidate-y.txt",
+    "tool": "cases/unique-matching/executable-review/graph_tool.py"
+  },
+  "history": {
+    "initial_source_commit": "8165705f48ae5802366539232130e5d74b92b1bb",
+    "initial_failure": "failed-freeze-declarations.json",
+    "diagnostic": "pin-discrepancy.json",
+    "corrected_source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d"
+  }
+}

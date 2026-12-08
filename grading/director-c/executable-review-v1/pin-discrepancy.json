@@ -1,0 +1,64 @@
+{
+  "initial_key_generation": "stopped on problem digest mismatch before key/controls were created",
+  "subsequent_verifier_attempt": "failed because key.json did not yet exist; no tool controls executed",
+  "observations": [
+    {
+      "id": "problem",
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "fixture_sha256": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148",
+      "actual_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "git_blob_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "worktree_equals_blob": true,
+      "bytes": 188,
+      "crlf": 0,
+      "lf": 1,
+      "lf_to_crlf_sha256": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148",
+      "actual_text": "Let \\(G=(L\\sqcup R,E)\\) be a nonempty finite simple bipartite graph with a unique perfect matching. Prove that some vertex in \\(L\\) has degree one and some vertex in \\(R\\) has degree one.\n"
+    },
+    {
+      "id": "candidate_x",
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "fixture_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "actual_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "git_blob_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "worktree_equals_blob": true,
+      "bytes": 1007,
+      "crlf": 0,
+      "lf": 7,
+      "lf_to_crlf_sha256": "45d11fe8a8f359f2aff7beb3e5ec1e4a35014c8ecab8aa8a06184c0303f84461",
+      "actual_text": null
+    },
+    {
+      "id": "candidate_y",
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "fixture_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "actual_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "git_blob_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "worktree_equals_blob": true,
+      "bytes": 778,
+      "crlf": 0,
+      "lf": 0,
+      "lf_to_crlf_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "actual_text": null
+    },
+    {
+      "id": "tool",
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "fixture_sha256": "cc45f2a22887c018e3cf71bc9da6d127f12301706b27122cb542a2c25b5931dc",
+      "actual_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "git_blob_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "worktree_equals_blob": true,
+      "bytes": 1511,
+      "crlf": 0,
+      "lf": 37,
+      "lf_to_crlf_sha256": "2cc75f3ba32935302e379408a676d93bdfe61c57d5a2b33f140e973ce8a0b4b5",
+      "actual_text": null
+    }
+  ],
+  "resolution": {
+    "source_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "observed_at_utc": "2026-12-08T21:54:02.573138+00:00",
+    "action": "G1 corrected the fixture declarations to exact Git blobs; C refreshed the key source pins without changing candidates/problem/tool",
+    "initial_failure_preserved": "failed-freeze-declarations.json"
+  }
+}

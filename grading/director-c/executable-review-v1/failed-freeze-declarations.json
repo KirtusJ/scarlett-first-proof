@@ -1,0 +1,78 @@
+{
+  "status": "failed_freeze_declarations",
+  "failures": [
+    "Fixture declaration differs: problem",
+    "Fixture declaration differs: tool"
+  ],
+  "source_commit": "8165705f48ae5802366539232130e5d74b92b1bb",
+  "observed_pins": [
+    {
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "bytes": 188,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "bytes": 1007,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "bytes": 778,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "bytes": 1511,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/fixtures.json",
+      "sha256": "a35f4aa24e0d69066ea1e010909139e0ea70b98c47e5aecf0a110a1e03f10140",
+      "bytes": 787,
+      "matches": true
+    },
+    {
+      "path": "cases/unique-matching/executable-review/README.md",
+      "sha256": "a3f1d0ddd7e0c89e55de307cf92b1cff0040834eb89921bfe52da038c4d23da3",
+      "bytes": 2002,
+      "matches": true
+    }
+  ],
+  "fixture_comparisons": [
+    {
+      "entry": "problem",
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "declared_sha256": "8f7d530d3d43f9faee7ea2990d52db024881f15796a81ae76aa02d25e3b29148",
+      "actual_sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "matches": false
+    },
+    {
+      "entry": "candidate_x",
+      "path": "cases/unique-matching/executable-review/candidate-x.txt",
+      "declared_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "actual_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+      "matches": true
+    },
+    {
+      "entry": "candidate_y",
+      "path": "cases/unique-matching/executable-review/candidate-y.txt",
+      "declared_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "actual_sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2",
+      "matches": true
+    },
+    {
+      "entry": "tool",
+      "path": "cases/unique-matching/executable-review/graph_tool.py",
+      "declared_sha256": "cc45f2a22887c018e3cf71bc9da6d127f12301706b27122cb542a2c25b5931dc",
+      "actual_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+      "matches": false
+    }
+  ],
+  "controls": [],
+  "model_calls": 0
+}
