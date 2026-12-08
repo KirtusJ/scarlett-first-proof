@@ -1,0 +1,43 @@
+{
+  "case": "changed-key-only",
+  "predicate": "Builder accepts despite actual KEY.md being changed",
+  "expected_exit": 0,
+  "observed_exit": 0,
+  "started_utc": "2026-12-08T22:08:14.887025+00:00",
+  "elapsed_seconds": 0.07143289900068339,
+  "checks": {
+    "expected_exit": true,
+    "output_presence": true,
+    "actual_key_changed": true
+  },
+  "passed": true,
+  "facts": {
+    "synthetic_source_commit": "0a9508964a747e3214b84732b4b0d5326c2564b3",
+    "source_key_sha256_before": "f2df8af648fe51b175397efff9e4ebd1c126330c804f5c7e64213fa7269d4eb7",
+    "synthetic_grader_bytes": 2460,
+    "synthetic_grader_sha256": "0df882b4bdc42ed59f69b80702584206edfc2261cf4d185985cb0eef65f86724",
+    "original_first_problem_sha256": "e0e599b688b6bc4d16f6d9c0eb3258aebf0b3b7d3547640452b5d26d6fb26259",
+    "selected_manifest_path": "batch-3-problems/problem-01/problem.tex",
+    "selected_path_within_source": true,
+    "selected_path_is_symlink": false,
+    "source_key_sha256_after": "751c3f15df4ef495679c96d99dbb7588836fd735248f46cc7c61170ce40a61c7",
+    "manifest_problem_key_fields": 10,
+    "source_worktree_dirty": true
+  },
+  "builder_sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+  "manifest_sha256": "5ead31c364755c131ce7c64fb733a5a42add750ac11313342e8b2533c2574399",
+  "stdout_sha256": "170ba63c68c4da72ea24af87066e19250e7ed287cee77049572bbe33e7a7dd7e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "input_sha256": "6134afa26b8e1e94e4cc68f0e66d50a7bf4124b29bfee5b8db233be7e9737509",
+  "command_representation": [
+    "python",
+    "-I",
+    "<snapshot>/rehearsal/batch3/build_input.py",
+    "--source",
+    "<synthetic-source>",
+    "--out",
+    "<fresh-output>"
+  ],
+  "paths_normalized": true,
+  "scope": "Synthetic characterization of the unchanged builder; not a real contamination event"
+}

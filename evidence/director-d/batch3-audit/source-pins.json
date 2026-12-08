@@ -1,0 +1,30 @@
+{
+  "scarlett_source_commit": "caf20eb33f8d00da158caf2fec7573ef62fb0731",
+  "files": [
+    {
+      "path": "rehearsal/batch3/build_input.py",
+      "bytes": 5639,
+      "sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2"
+    },
+    {
+      "path": "rehearsal/batch3/make_manifest.py",
+      "bytes": 3129,
+      "sha256": "b2aa31ac615be831ab507dcb32174bc25d1e2783344c21e1ca5b721256e1bebd"
+    },
+    {
+      "path": "rehearsal/batch3/manifest.json",
+      "bytes": 80650,
+      "sha256": "7d46e1d6bcbfa6d8976fadbda609906c241f2f9c3dd67c4e01ebb6869dc5ae1a"
+    },
+    {
+      "path": "rehearsal/batch3/README.md",
+      "bytes": 6129,
+      "sha256": "e8d9a7aa9778e746b5847dbff387a689e98be98527bad40e739de70e360704da"
+    },
+    {
+      "path": "tests/test_rehearsal_input.py",
+      "bytes": 4299,
+      "sha256": "e4c29587426a69c5a8f16b989fe91fc7a1217dedc34598eeaaaf17f78797b4d9"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+ "problems": [
+  {
+   "id": "prob-001",
+   "latex": "Synthetic problem 1.\n"
+  },
+  {
+   "id": "prob-002",
+   "latex": "Synthetic problem 2.\n"
+  },
+  {
+   "id": "prob-003",
+   "latex": "Synthetic problem 3.\n"
+  },
+  {
+   "id": "prob-004",
+   "latex": "Synthetic problem 4.\n"
+  },
+  {
+   "id": "prob-005",
+   "latex": "Synthetic problem 5.\n"
+  },
+  {
+   "id": "prob-006",
+   "latex": "Synthetic problem 6.\n"
+  },
+  {
+   "id": "prob-007",
+   "latex": "Synthetic problem 7.\n"
+  },
+  {
+   "id": "prob-008",
+   "latex": "Synthetic problem 8.\n"
+  },
+  {
+   "id": "prob-009",
+   "latex": "Synthetic problem 9.\n"
+  },
+  {
+   "id": "prob-010",
+   "latex": "Synthetic problem 10.\n"
+  }
+ ]
+}

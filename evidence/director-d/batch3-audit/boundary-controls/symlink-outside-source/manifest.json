@@ -1,0 +1,94 @@
+{
+  "source": {
+    "repository": "synthetic-local-fixture",
+    "commit": "0a9508964a747e3214b84732b4b0d5326c2564b3"
+  },
+  "files": [
+    {
+      "path": "batch-3-problems/problem-01/problem.tex",
+      "bytes": 21,
+      "sha256": "e0e599b688b6bc4d16f6d9c0eb3258aebf0b3b7d3547640452b5d26d6fb26259",
+      "key_sha256": "e0e599b688b6bc4d16f6d9c0eb3258aebf0b3b7d3547640452b5d26d6fb26259",
+      "role": "model_input",
+      "id": "prob-001"
+    },
+    {
+      "path": "batch-3-problems/problem-02/problem.tex",
+      "bytes": 21,
+      "sha256": "38636ccb5e0f1b21cc41008671afc9c28ef6c59ee6bfb02a3021f1daf1659b3b",
+      "key_sha256": "38636ccb5e0f1b21cc41008671afc9c28ef6c59ee6bfb02a3021f1daf1659b3b",
+      "role": "model_input",
+      "id": "prob-002"
+    },
+    {
+      "path": "batch-3-problems/problem-03/problem.tex",
+      "bytes": 21,
+      "sha256": "86ae41de11125939c1a2d3728e7768a54e5befdc3305ebf223b0a9f431531545",
+      "key_sha256": "86ae41de11125939c1a2d3728e7768a54e5befdc3305ebf223b0a9f431531545",
+      "role": "model_input",
+      "id": "prob-003"
+    },
+    {
+      "path": "batch-3-problems/problem-04/problem.tex",
+      "bytes": 21,
+      "sha256": "f1a72c769920969e27a03a9c32127ddcc169ab4bf69f29843173a0550ae048c2",
+      "key_sha256": "f1a72c769920969e27a03a9c32127ddcc169ab4bf69f29843173a0550ae048c2",
+      "role": "model_input",
+      "id": "prob-004"
+    },
+    {
+      "path": "batch-3-problems/problem-05/problem.tex",
+      "bytes": 21,
+      "sha256": "0422dc41e07112e0d69775bd3d571a03bc86028b53c142de7dfb342844df541b",
+      "key_sha256": "0422dc41e07112e0d69775bd3d571a03bc86028b53c142de7dfb342844df541b",
+      "role": "model_input",
+      "id": "prob-005"
+    },
+    {
+      "path": "batch-3-problems/problem-06/problem.tex",
+      "bytes": 21,
+      "sha256": "f38e512109325bb43b6a140e88cb5f2f2d2b2f52010c2d302c8107841456d08e",
+      "key_sha256": "f38e512109325bb43b6a140e88cb5f2f2d2b2f52010c2d302c8107841456d08e",
+      "role": "model_input",
+      "id": "prob-006"
+    },
+    {
+      "path": "batch-3-problems/problem-07/problem.tex",
+      "bytes": 21,
+      "sha256": "63a7938386e79e06bb2657d3b23f8fb0b35c6aa5e416c63b1491f8886625bcac",
+      "key_sha256": "63a7938386e79e06bb2657d3b23f8fb0b35c6aa5e416c63b1491f8886625bcac",
+      "role": "model_input",
+      "id": "prob-007"
+    },
+    {
+      "path": "batch-3-problems/problem-08/problem.tex",
+      "bytes": 21,
+      "sha256": "84d09cc5fe8db4e6f7e1d9be68a4ac203964ac07ca9d340fbaa3849ae3d5e61f",
+      "key_sha256": "84d09cc5fe8db4e6f7e1d9be68a4ac203964ac07ca9d340fbaa3849ae3d5e61f",
+      "role": "model_input",
+      "id": "prob-008"
+    },
+    {
+      "path": "batch-3-problems/problem-09/problem.tex",
+      "bytes": 21,
+      "sha256": "b74e36ea8344d6b9122767c15e6e0c2fef5e1127ea27c995ab09c6ea5eab81bd",
+      "key_sha256": "b74e36ea8344d6b9122767c15e6e0c2fef5e1127ea27c995ab09c6ea5eab81bd",
+      "role": "model_input",
+      "id": "prob-009"
+    },
+    {
+      "path": "batch-3-problems/problem-10/problem.tex",
+      "bytes": 22,
+      "sha256": "67a64651b6e972bfcc4f5390cc23e5f49cc62331fdaf960620d07d940fee2c1b",
+      "key_sha256": "67a64651b6e972bfcc4f5390cc23e5f49cc62331fdaf960620d07d940fee2c1b",
+      "role": "model_input",
+      "id": "prob-010"
+    },
+    {
+      "path": "batch-3-human-solution/synthetic-grader.tex",
+      "bytes": 2460,
+      "sha256": "0df882b4bdc42ed59f69b80702584206edfc2261cf4d185985cb0eef65f86724",
+      "role": "grader_only"
+    }
+  ]
+}

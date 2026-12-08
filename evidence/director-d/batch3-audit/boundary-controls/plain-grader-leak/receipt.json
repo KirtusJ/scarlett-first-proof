@@ -1,0 +1,43 @@
+{
+  "case": "plain-grader-leak",
+  "predicate": "Unescaped synthetic grader text is detected by the existing raw search",
+  "expected_exit": 1,
+  "observed_exit": 1,
+  "started_utc": "2026-12-08T22:08:15.125046+00:00",
+  "elapsed_seconds": 0.04949987700001657,
+  "checks": {
+    "expected_exit": true,
+    "output_presence": true,
+    "p3_diagnostic": true
+  },
+  "passed": true,
+  "facts": {
+    "synthetic_source_commit": "9150ba2164c16493e5008a2ebd20f2211453dc5d",
+    "source_key_sha256_before": "19baec260f2b7f77a9fd75c2696bfd02bce7bf0b0c81156d80a5f7608394970d",
+    "synthetic_grader_bytes": 2222,
+    "synthetic_grader_sha256": "1b8c3e15394720a4bcdcb25670a7981611e29a2aad7178f3f5b4b582f345d8ba",
+    "original_first_problem_sha256": "376974b4e7bf6f1c11a16b90d347aa95b85d5bb440b07f408e9a1f62d08c4b88",
+    "selected_manifest_path": "batch-3-problems/problem-01/problem.tex",
+    "selected_path_within_source": true,
+    "selected_path_is_symlink": false,
+    "source_key_sha256_after": "19baec260f2b7f77a9fd75c2696bfd02bce7bf0b0c81156d80a5f7608394970d",
+    "manifest_problem_key_fields": 10,
+    "source_worktree_dirty": false
+  },
+  "builder_sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+  "manifest_sha256": "bf7726b811614f7d8a810b8ec94e3dc216c7a8d18bf9717d7e90115b16bb6533",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "d1df7de7f096047e86db3127f6bb86fb90dd97b61427c75a059d862c05762a7c",
+  "input_sha256": null,
+  "command_representation": [
+    "python",
+    "-I",
+    "<snapshot>/rehearsal/batch3/build_input.py",
+    "--source",
+    "<synthetic-source>",
+    "--out",
+    "<fresh-output>"
+  ],
+  "paths_normalized": true,
+  "scope": "Synthetic characterization of the unchanged builder; not a real contamination event"
+}
