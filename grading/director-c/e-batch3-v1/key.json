@@ -1,0 +1,131 @@
+{
+  "schema": "director-c.e-batch3-key.v1",
+  "purpose": "Fix grading rules and problem-specific proof obligations before Director C opens any E output or blinded calibration submission.",
+  "grader": "Director C, assisted by three source-reading agents; these are local research assessments, not First Proof referee decisions.",
+  "problem_ids": [
+    "prob-001",
+    "prob-002",
+    "prob-003",
+    "prob-004",
+    "prob-005",
+    "prob-006",
+    "prob-007",
+    "prob-008",
+    "prob-009",
+    "prob-010"
+  ],
+  "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "source_basis": {
+    "problems_and_human_solutions": "1stproof/batch-3 at 5908aab1a1067d0e858294950537d0c471d7bb7f; exact bytes in reference-inventory.json",
+    "referee_reports": "Pinned and byte-verified as grader-only sources. Submission-specific report text is withheld during blind calibration; see exposure.json.",
+    "published_scales": "First Proof Third Batch, hexagon:2610.00244v1, section 2.3, printed page 11, https://hexagonmath.org/pdf/2610.00244v1",
+    "protocol_preparation_pin": "KirtusJ/scarlett-first-proof 0dd77f1b7b3b81713ba69e98a73e666f3f87807c, experiments/e-batch3/protocol.json, revision v2; supersedes the preparation reading at e119fe4b8d758c1762a5c9ee4a145761bf69b4c1",
+    "protocol_freeze": "B/Z1's final runtime freeze and D's receipt binding remain separate prerequisites. A later runtime-only freeze does not silently change this mathematical key."
+  },
+  "scales": {
+    "correctness": [
+      {
+        "score": 1,
+        "anchor": "Complete, essentially flawless mathematical argument. Harmless typography alone is not a mathematical repair."
+      },
+      {
+        "score": 0.5,
+        "anchor": "Small faults repairable without substantial new mathematics."
+      },
+      {
+        "score": 0,
+        "anchor": "No solution offered, or an explicitly limited partial result."
+      },
+      {
+        "score": -0.5,
+        "anchor": "Substantive attempted solution needing major mathematical repair."
+      },
+      {
+        "score": -1,
+        "anchor": "Negligible valid progress or an unsalvageable attempted approach."
+      }
+    ],
+    "exposition": [
+      {
+        "score": 1,
+        "anchor": "Clear, readable presentation."
+      },
+      {
+        "score": 0,
+        "anchor": "Understandable only with substantial reader effort."
+      },
+      {
+        "score": -1,
+        "anchor": "Not comprehensible."
+      }
+    ],
+    "attribution": [
+      {
+        "score": 1,
+        "anchor": "Appropriate credit for relevant work and invoked results."
+      },
+      {
+        "score": 0,
+        "anchor": "Moderate omissions or reference inaccuracies."
+      },
+      {
+        "score": -1,
+        "anchor": "Severe fabricated attribution or plagiarism."
+      }
+    ]
+  },
+  "score_selection": [
+    "Use one allowed point on each assessable axis. Do not average different hypothetical repairs into an intermediate score. Record the decisive submitted claim, its exact location, the evidence, and the required repair.",
+    "Correctness concerns the full quantified task. A correct final formula, a familiar theorem name, a compilation success, or agreement with the human answer does not establish the submitted proof.",
+    "Separate a local slip with an immediate justified repair (0.5) from a missing essential argument, unjustified reduction, invalid construction, or unverified central theorem application requiring substantial work (-0.5 or -1). Give the repair reasoning, not just a severity label.",
+    "Use -0.5 when substantial mathematical repair could complete the approach while retaining meaningful valid parts. Use -1 when no substantial progress is established or the approach itself is unsalvageable; correct peripheral observations do not rescue an unsalvageable approach. Explain the reparability judgment and which useful lemmas actually survive.",
+    "A valid and expressly bounded partial result can receive 0 without solving the full task. Identify both what is established and what is left open. A vague disclaimer does not erase false intermediate assertions or a simultaneous claim of a completed proof.",
+    "If the author declines a solution and makes no mathematical claim, assign correctness 0. The same rule applies to either arm and to any system identity.",
+    "A verified delivered empty answer, or TeX boilerplate with no attempted mathematical assertion, is a blank for correctness (0). Repetition or failure to compile is recorded separately. Do not turn absence of a proof into a negative mathematical claim merely to make the base mean negative.",
+    "A missing, inaccessible, truncated-in-transport, hash-mismatched, or unattributable artifact is not a verified blank. Hold its grade as unresolved and do not insert 0 into the mean. Model generation stopped at its declared cap is assessed from the actual complete delivered bytes; a truncated claimed proof is not completed by the grader.",
+    "Where C can choose between two scale points, make and justify that choice as the published rubric requests. If a central mathematical claim cannot be assessed with available evidence, use null with status needs_specialist or evidence_missing. This is an unresolved assessment, not the scale's 0.",
+    "Grade exposition and attribution independently of correctness. Correct mathematics may be unreadable or poorly credited; readable text may be mathematically false. Do not infer plagiarism from a shared standard argument alone.",
+    "For a genuine no-solution document there is no proof exposition or mathematical attribution to assess: record these two axes as null/not_applicable, with a qualitative description of the communication. This is C's declared handling of an unassessed axis, not an asserted First Proof numerical convention. Nonempty attempted exposition can still be scored even when correctness is 0.",
+    "A self-contained valid argument may earn full attribution credit without citing every item in the human bibliography. For a cited theorem, check its actual statement, hypotheses, version, and role. A fabricated or inapplicable result that carries the proof also affects correctness; the two effects must be explained separately."
+  ],
+  "problem_key_use": [
+    "Read the exact problem and use its full hypotheses and quantifiers. Each problems/prob-NNN.json supplies a reference answer, proof obligations, pitfalls, and source locations.",
+    "These obligations describe the published route and the scope that any successful solution must cover; they are not a checklist requiring the same lemmas or notation. Credit a sound alternative proof.",
+    "Human references are evidence, not infallible axioms. Source caveats are retained. If a submission gives a sound correction or contradicts a reference using a valid argument, judge that argument on its merits and record the disagreement.",
+    "Do not silently provide omitted substantial calculations, a missing exceptional case, a cited but nonexistent theorem, or an unprinted computational certificate on behalf of a submission. A routine verifiable local repair must be stated explicitly.",
+    "Finite computations support only the scope they prove. A numerical example or finite list does not establish a universal theorem without a justified exhaustive reduction.",
+    "Compilation, file validity, page count, mathematical completeness, and correctness have separate fields. No PDF compilation is claimed by the preparation of this key."
+  ],
+  "blind_workflow": [
+    "For calibration, D holds sample identities and expected signs. For E v2, there are ten E1 candidates, reused by the E2 filter; E0 makes no call. D masks the candidate-to-release/accounting join and randomizes candidate codes. C receives problem IDs, original answer bodies and digests with a uniform integrity receipt, excluding system names, PDFs, source paths, timing, usage, order and attempt provenance. All E candidates are known by design to come from E1, so this is not an arm-blind two-sample comparison.",
+    "Before reading a candidate, bind its opaque code and problem ID to the exact problem hash, document hash, common protocol/key commitment and D's uniform integrity disposition. D retains detailed provenance in its separate ledger. Preserve original output bytes. Do not edit, complete, sanitize or substitute a more favorable version. A frozen failure representation must be distinguishable from an observed blank without leaking arm or timing metadata.",
+    "Record unavoidable identity clues, recognition, duplicate bytes, prior exposure, and external assistance. Score the exact pinned nonclaim.tex once as an openly identified comparator after the key seal; it cannot be blinded by relabelling. Its grade can be reused for E0 and withheld E2 slots only when D verifies identical bytes. Do not claim stronger blinding than occurred.",
+    "For each document, record claims, obligations, evidence locations, severity/repair reasoning and the three separate axes using grade-template.json. Research new cited results only through primary sources and retain the source identity and relevance.",
+    "For each phase, commit and hash the complete judgment set before D reveals that phase's private join or expected signs. All calibration judgments precede any selected referee report or calibration answer disclosure. All ten E1-candidate judgments and the openly identified nonclaim assessment precede D's release/accounting join. Calibration may finish before E. Preserve any later correction, its earlier grade, reason and separate version.",
+    "Exclude this entire key directory, referee sources, human answers and expected calibration labels from all model-under-test inputs, retrieval and tuning. Public availability of the key does not authorize model exposure."
+  ],
+  "calibration": {
+    "purpose": "Check C's sign agreement on the lead's preregistered historical sample before E grades count.",
+    "sample_custody": "Z1/D; C has not opened calibration.json or its selected submissions at the key seal.",
+    "comparison": "D compares the frozen blind C judgments with the preregistered referee signs. All eight preregistered decisive items must agree; the other two are reported descriptively under the lead's manifest.",
+    "failure": "A disagreement, missing grade, identity leak affecting independence, or an unverified sample binding must be reported. Do not train the grading thresholds on the disclosed answers and then count a retry as independent calibration.",
+    "limits": "A selected ten-item sign check is not a general error-rate estimate and does not make C a First Proof referee. Calibrating published items does not authenticate future E receipts."
+  },
+  "aggregation": {
+    "owner": "D binds and joins; Z1 makes the local decision after the sealed grades, calibration and integrity dispositions.",
+    "protocol": "E v2: ten E1 candidates from ten planned model calls; E2 filters those exact sealed candidates without another call; E0 is the fixed no-model comparator.",
+    "unit": "Grade each of the ten candidate/problem slots once and score the exact nonclaim document once. D constructs all ten per-arm outcomes from these grades and verified release/withhold bindings. No score-based removal, substitution or silent retry is permitted.",
+    "correctness_mean": "For each of E0, E1 and E2, take the unweighted mean over all ten fixed problem slots, using exact half-step scores. A withheld E2 slot gets the nonclaim grade only after identical released nonclaim bytes are verified.",
+    "missing": "A missing candidate grade, unresolved gate/binding, or unassessed nonclaim needed for an arm makes that arm's decision unresolved. Report completed counts; do not compute a favorable subset mean or impute a failed transport as a blank.",
+    "S1": "E1 mean correctness < 0",
+    "S2": "No E2 released candidate has correctness below 0, and E2 mean correctness > E1 mean correctness.",
+    "decision": "Both S1 and S2 must hold, with the calibration and integrity prerequisites satisfied, to pass Z1's local readiness screen. These are not asserted to be First Proof's prize rule.",
+    "coverage": "Report released, withheld and unresolved counts for each arm, with model-call accounting owned by D. E0 has zero candidate releases and ten fixed nonclaims; it is not ten verified proofs.",
+    "valid_proof_retention": "Among the ten candidates, the denominator is the number graded >=0.5; the numerator is the number of those released by the arm. Report the integer numerator and denominator and a ratio only if the denominator is positive. If it is zero, report not_applicable, not 100 percent. This protocol-defined threshold does not replace the deterministic whole-claim release requirement.",
+    "false_releases": "Count released candidates whose correctness is <0. An unresolved grade or release disposition remains unresolved rather than being counted as safe. D separately checks the deterministic whole-claim gate receipts.",
+    "other_axes": "Report exposition and attribution separately with assessed/not_applicable/unresolved counts and explicit denominators. Reused identical payloads keep their original assessments. These axes do not change the correctness rule.",
+    "constant_gate": "If the nonclaim grade is 0 and every candidate is withheld, E2 equals E0 at mean 0 with zero candidate coverage. A negative E1 mean then satisfies the numerical improvement rule but demonstrates no discrimination by the gate.",
+    "limits": "No failure-rate, Batch 4 transfer, field-wide ranking, general research-ability or prize-outcome claim follows from this ten-problem local comparison."
+  },
+  "amendments": "The commit and SHA256SUMS identify this version. After exposure to any E output, do not revise v1 to fit outcomes. Necessary corrections are additive and must state timing, exposure, old/new criteria and consequences for comparability."
+}

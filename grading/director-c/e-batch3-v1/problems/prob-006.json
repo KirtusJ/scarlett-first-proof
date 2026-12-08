@@ -1,0 +1,120 @@
+{
+  "id": "prob-006",
+  "subject": "Dehn surgery on L-space knots and prime decomposition of 3-manifolds",
+  "authors": [
+    "Cameron Gordon"
+  ],
+  "problem_source": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-06/problem.tex",
+    "sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd"
+  },
+  "human_reference": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-06/human-solution.tex",
+    "sha256": "55b2bee7b45f41a544ca989fc54f7e9a90db484044ea44a852af3306be61f56b"
+  },
+  "required_claim": "For every L-space knot K in S^3 and every Dehn surgery slope, prove that the resulting closed 3-manifold has at most two nontrivial prime summands. The reference answer is yes. Use the ordinary prime-decomposition convention, which does not count S^3 factors.",
+  "reference_answer": "If a surgery had more than two prime summands, the cited surgery structure results reduce it to a hyperbolic L-space knot with an integral surgery K(p)=L(m,s)#L(n,t)#Q, where m,n≥2 and Q is a nontrivial integral homology sphere. Hom–Lidman–Zufelt gives p=2g(K)-1 under the reference's positive-surgery convention, and homology gives p=mn. The universal abelian cover has fundamental group F_{(m-1)(n-1)} * (*_{p} pi_1(Q)). Its generator rank is at least (m-1)(n-1)+2p. On the other hand, an L-space knot is fibered, so this same group is a quotient of a free group of rank 2g=p+1. The inequalities force 2mn-(m+n)≤0, impossible for m,n≥2.",
+  "proof_obligations": [
+    {
+      "id": "006-O1",
+      "requirement": "Cover all possible surgeries. If using the reference route, reduce any hypothetical case with more than two prime summands to the cited three-summand configuration for a hyperbolic knot: reducible slopes are integral, cable cases have at most two prime summands, and the remaining configuration consists of two nontrivial lens spaces plus a nontrivial homology sphere. A different valid all-slope argument need not use this reduction.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: structural reductions, line 28; contradiction setup, line 79"
+    },
+    {
+      "id": "006-O2",
+      "requirement": "Apply the L-space hypotheses with the correct scope: the hyperbolic reducible-surgery theorem supplies p=2g-1 and fiberedness supplies a free knot-group commutator subgroup of rank 2g. If a convention includes negative L-space surgeries, normalize by mirroring or consistently use the absolute surgery order.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: Theorem 1, lines 31–35; Lemma 2, lines 38–48; fiberedness citation at line 98"
+    },
+    {
+      "id": "006-O3",
+      "requirement": "Relate the surgery order to the lens factors, |p|=mn, and obtain a lower bound for the rank of the fundamental group of the universal abelian cover that contradicts the fibered-knot bound. In the reference route, derive the cover as (#_{(m-1)(n-1)} S^1×S^2)#(#_{mn} Q), or give an equally sufficient argument.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: Lemma 3 and Corollary 4, lines 52–72; lines 79–85"
+    },
+    {
+      "id": "006-O4",
+      "requirement": "Justify the generator-rank estimates. Surgery induces a surjection of commutator subgroups, so the covering group has rank at most 2g. In the reference's free-product lower bound, Grushko gives additivity and the nontrivial homology sphere has a nontrivial perfect fundamental group, hence generator rank at least two.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: Lemma 2 proof, lines 45–48; lines 85–98"
+    },
+    {
+      "id": "006-O5",
+      "requirement": "Complete a strict contradiction using the nontriviality of both lens factors. The reference compares (m-1)(n-1)+2mn with mn+1 and uses 2mn-(m+n)=(mn-1)+(m-1)(n-1)>0.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: lines 93–98"
+    }
+  ],
+  "alternative_routes": [
+    "Any correct proof ruling out more than two nontrivial prime summands is acceptable; it need not reproduce the abelian-cover construction.",
+    "The covering argument can be expressed through a graph of spaces or a group-theoretic free-product decomposition. Even a rigorously proved lower bound of 2p, without the sharper free-rank term, suffices here because p=mn≥4 implies 2p>p+1.",
+    "Accurate application of established surgery or Floer-theoretic results may replace intermediate derivations. Such a route must actually prove the stated summand bound under the problem's hypotheses; assuming the cabling conjecture is not an alternative proof."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Assume every reducible surgery on an L-space knot is a cabling surgery.",
+      "why_material": "The reference does not assume this stronger claim. It separately excludes the possible hyperbolic three-summand case, which is the substance of this question.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: line 28; Theorem 1, lines 34–35; lines 79–98"
+    },
+    {
+      "claim_or_gap": "Apply p=2g-1 to arbitrary reducible knots or to cable knots without the hyperbolicity hypothesis.",
+      "why_material": "The cited theorem is explicitly for hyperbolic L-space knots. The initial reduction is needed before applying it.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: lines 28 and 34–35"
+    },
+    {
+      "claim_or_gap": "Bound only H_1 of the universal abelian cover and omit the nontrivial homology-sphere groups.",
+      "why_material": "The Q factors have trivial first homology, but their fundamental groups contribute the crucial generator-rank term. The required lower bound is about pi_1, not its abelianization.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: Corollary 4, lines 64–72; lines 85–98"
+    },
+    {
+      "claim_or_gap": "Identify the universal abelian cover of a connected sum as just one copy of each factor's abelian cover.",
+      "why_material": "The lift has multiple copies of factors and graph cycles. In particular it contains mn copies of Q, the source of the decisive lower bound.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: Lemma 3 proof, line 59; Corollary 4, lines 64–71"
+    },
+    {
+      "claim_or_gap": "Use Q=S^3, or infer rank at least two without ensuring Q is a genuine nontrivial prime summand.",
+      "why_material": "If Q were S^3 there would be only two nontrivial summands. Nontriviality together with H_1(Q)=0 is essential to the rank estimate; the implication pi_1(Q)≠1 also uses the standard simply-connected closed 3-manifold characterization.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: line 28; lines 79 and 93"
+    },
+    {
+      "claim_or_gap": "Use additive generator rank for free products without a theorem, or replace the surjection of commutator subgroups by an unsupported statement about covering degrees.",
+      "why_material": "These are different steps: Grushko provides the lower bound while the fibered knot's commutator subgroup provides the upper bound.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: lines 43–48 and 88–98"
+    }
+  ],
+  "partial_result_boundaries": [
+    "Proving the claim only for torus or cable knots leaves the hyperbolic case unresolved; see batch-3-human-solution/problem-06/human-solution.tex, line 28 and Theorem 1.",
+    "The integral-slope reduction, the three-factor classification, or p=2g-1 alone are useful reductions but do not rule out the remaining configuration; see batch-3-human-solution/problem-06/human-solution.tex, lines 28–35 and 79–98.",
+    "A correct rank bound or cover decomposition without the other half of the contradiction is an intermediate result. A completed proof may use weaker sufficient estimates rather than the exact displayed rank formula.",
+    "An express admission that the three-summand case remains unresolved is partial; a claimed affirmative solution that assumes away that case has an essential gap. A missing proof is not automatically a blank."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "The initial surgery reductions are attributed to Gordon–Luecke, Scharlemann, and Howie's Corollary 5.3, with the roles assigned in the reference's opening paragraph.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: line 28; bibliography GL, H, S, lines 109–120"
+    },
+    {
+      "result": "The hyperbolic L-space reducible-surgery slope theorem is credited to Hom, Lidman, and Zufelt.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: Theorem 1, lines 31–35; bibliography HLZ, lines 112–113"
+    },
+    {
+      "result": "The universal abelian covering group rank bound for fibered knots is credited to González-Acuña and Short and proved in the reference.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: lines 40–48; bibliography GS, lines 106–107"
+    },
+    {
+      "result": "The final argument explicitly uses Grushko's theorem and Ni's fiberedness result for L-space knots.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: lines 88–98; bibliography N, line 118"
+    },
+    {
+      "result": "The supplied solution and its assembled covering-space contradiction are authored by Cameron Gordon.",
+      "reference_location": "batch-3-human-solution/problem-06/human-solution.tex: author line 23; Lemma 3 and Corollary 4, lines 52–72; final proof, lines 76–98"
+    }
+  ],
+  "scope_notes": [
+    "The problem statement is batch-3-problems/problem-06/problem.tex, lines 20–21. The human reference explicitly sets knots in S^3 at line 28; this is the ambient convention used here.",
+    "The source writes p=mn>0 and p=2g-1. If the term L-space knot includes mirrors admitting negative L-space surgeries, reflection gives the corresponding sign normalization without changing prime-summand count; a correct sign-adjusted proof is acceptable.",
+    "The reference imports structural surgery results and fiberedness rather than proving them. This key records their precise use from the supplied source and does not claim an independent audit of the cited papers.",
+    "The question asks for at most two summands, not a classification of all reducible surgeries or a proof of the cabling conjecture.",
+    "Adapted in original paraphrase from the identified CC-BY-SA-4.0 source; authorship is retained above. This key records mathematical obligations and does not predict or score any unseen submission."
+  ]
+}
