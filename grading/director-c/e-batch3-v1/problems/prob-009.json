@@ -1,0 +1,135 @@
+{
+  "id": "prob-009",
+  "subject": "Teichmüller geometry; rigidity of constant factors in boundary deformations",
+  "authors": [
+    "Benjamin Dozier",
+    "Sidhanth Raman",
+    "Carlos Serván"
+  ],
+  "problem_source": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-09/problem.tex",
+    "sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367"
+  },
+  "human_reference": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-09/human-solution.tex",
+    "sha256": "b876b6df015b6c62b58b733349f8751c492e1fcd09c0480283f68014599e90f7"
+  },
+  "required_claim": "Let V_0 be a smooth complex surface in M_g, totally geodesic for the Teichmüller metric. Let (V_t)_(t in Delta) be the stated holomorphic, smoothly trivial family of smooth submanifolds, with smoothly trivial intersections of their Deligne-Mumford closures with every boundary stratum. Assume the stated boundary-incidence compatibility: the local equality closure(closure(V_0) intersect Delta_G) intersect Delta_Gprime intersect U = closure(V_0) intersect Delta_Gprime intersect U, for a stratum Delta_Gprime in the boundary of Delta_G, persists with V_t replacing V_0 for every t. Fix a boundary stratum Delta_Gamma identified with a product of moduli spaces, without the excluded finite quotient, and suppose partial V_t=closure(V_t) intersect Delta_Gamma has complex dimension one and, for one fixed factor i, pi_i(partial V_t)={Y_t} for every t. Prove Y_t=Y_0 for every t in Delta. Only V_0, not V_t for t unequal to zero, is assumed totally geodesic. Source: batch-3-problems/problem-09/problem.tex, lines 143-169.",
+  "reference_answer": "The fixed factor cannot move. Write its moduli space as M_c and label the boundary stratum by its pinched multicurve Lambda. A varying factor of the one-dimensional boundary is totally geodesic at t=0 and can be further degenerated, producing a deeper stratum indexed by Lambda union Lambda', without degenerating M_c. Boundary results for totally geodesic varieties allow the original Lambda nodes to be smoothed while keeping Lambda' pinched. This produces a different boundary curve whose projection to a larger factor M_c' is one-dimensional and totally geodesic, with M_c as one of its boundary factors. Holomorphic rigidity of this Teichmüller curve fixes the projected curve and its relevant boundary values under deformation. The two boundary-incidence equalities supplied by the hypotheses identify this fixed value with Y_t. The argument is local near t=0 and analyticity extends constancy to the entire parameter disc. Sources: human-solution.tex, lines 143-160 and 489-508.",
+  "proof_obligations": [
+    {
+      "id": "009-O1",
+      "requirement": "Keep the distinction between a factor constant on each individual boundary curve and a factor constant through the family. Work with the holomorphic map t -> Y_t, locally if necessary, and explain why proving its constancy near t=0 suffices on the connected disc. Set up local markings or multicurve labels consistently for the degenerations used.",
+      "reference_location": "batch-3-problems/problem-09/problem.tex, lines 147-169; batch-3-human-solution/problem-09/human-solution.tex, line 143 and lines 506-508."
+    },
+    {
+      "id": "009-O2",
+      "requirement": "Produce a genuine further degeneration of the boundary curve at t=0 that leaves M_c unchanged. Since the boundary has dimension one and is constant on M_c, some other factor has a positive-dimensional projection. On the reference route, invoke the applicable boundary total-geodesicity result, use noncompactness of that projected totally geodesic variety, and reach a deeper boundary point X' in Delta_(Lambda union Lambda') with Lambda' supported away from the M_c component.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 143-148 and 489."
+    },
+    {
+      "id": "009-O3",
+      "requirement": "Justify the alternative smoothing at X': one must be able to unpinch Lambda while retaining Lambda'. The reference uses that Lambda and Lambda union Lambda' are unions of disjoint equivalence classes for V_0, hence Lambda' is too, and then invokes the corresponding boundary-smoothing theorem. Establish the local incidence equality between the closure of closure(V_0) intersect Delta_(Lambda') and closure(V_0) intersect Delta_(Lambda union Lambda'). Arbitrary smoothing in the ambient compactification does not establish smoothing within closure(V_0).",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, line 148, citing Arana-Herrera-Wright Theorem 1.6(4) and Corollary 3.17."
+    },
+    {
+      "id": "009-O4",
+      "requirement": "Use the family's assumptions to carry both incidence relations to small t: the deeper stratum is locally reached from Delta_Lambda and also from Delta_(Lambda'). The smoothly trivial stratum families supply the relevant nearby branches; compatibility (ii) transfers the equalities. Both directions of approach have a role: one relates the deeper boundary to the original singleton Y_t, and the other relates it to the rigid curve constructed below.",
+      "reference_location": "batch-3-problems/problem-09/problem.tex, items item:smooth and item:compatible, lines 150-163; batch-3-human-solution/problem-09/human-solution.tex, eq:bdy-mon-lam and eq:bdy-mon-lam', lines 150-160."
+    },
+    {
+      "id": "009-O5",
+      "requirement": "Identify the factor M_c' in Delta_(Lambda') whose degeneration includes M_c, and justify that the projection of closure(V_0) intersect Delta_(Lambda') to M_c' has complex dimension exactly one. In the reference it has positive dimension because this factor genuinely degenerates under pinching Lambda, and dimension at most one because it comes from the boundary of the surface V_0. This dimensional step is essential to the subsequent curve-rigidity theorem.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 489-490; diagram fig:degen, lines 479-484."
+    },
+    {
+      "id": "009-O6",
+      "requirement": "Show that this one-dimensional projected boundary variety at t=0 is totally geodesic, and apply a holomorphic-rigidity result to its actual projected deformation. The needed rigidity concerns holomorphic deformations of that curve; it must not be replaced by an assumption that all V_t, or all their projected boundary curves, are totally geodesic. Explain why the projected family falls within the theorem's hypotheses, using local parametrizations or normalizations as appropriate.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 492-494; batch-3-problems/problem-09/problem.tex, line 165."
+    },
+    {
+      "id": "009-O7",
+      "requirement": "Transfer constancy of the rigid projected curve to its relevant boundary value in M_c. Work locally near X' and use eq:bdy-mon-lam' to identify the moving deeper-stratum branch with a boundary of that fixed curve. If there are several boundary branches or values, continuity in a small parameter disc must select the same one; equality of ambient closures alone must not conceal an unsupported interchange of projection and boundary.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 494-502 and eq:bdy-mon-lam', lines 157-160."
+    },
+    {
+      "id": "009-O8",
+      "requirement": "Finally identify this fixed deeper-stratum value with Y_t by the original singleton projection assumption, the fact that Lambda' leaves M_c unchanged, and eq:bdy-mon-lam. Conclude local constancy of Y_t and then its equality to Y_0 throughout Delta by analyticity.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 506-508 and 143; eq:bdy-mon-lam, lines 153-156."
+    }
+  ],
+  "alternative_routes": [
+    "An argument proving the same constant-factor conclusion by another valid rigidity or deformation theorem is acceptable if it verifies that theorem under precisely the stated family hypotheses. The two-multicurve construction and its notation are not mandatory.",
+    "A proof may formulate the argument on local marked covers, normalizations, or suitable local charts of moduli space, provided it descends to the stated equality of points in M_(g_i,n_i) and respects the chosen boundary factor.",
+    "The substantial boundary and curve-rigidity results may be proved instead of cited. Conversely, precise applicable citations may discharge those ingredients; reproducing the reference's illustrative TikZ diagram is unnecessary.",
+    "A local constancy proof near t=0 followed by the identity principle is sufficient. There is no requirement to construct simultaneous global markings or a global smoothing path over the whole disc."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Assuming V_t is totally geodesic for nonzero t, or invoking a boundary theorem for totally geodesic varieties on every V_t without justification.",
+      "why_material": "The problem explicitly withholds this assumption. The reference uses total geodesicity at t=0 to find a rigid curve and uses holomorphic rigidity and compatibility to control the general deformation.",
+      "reference_location": "batch-3-problems/problem-09/problem.tex, line 165; batch-3-human-solution/problem-09/human-solution.tex, lines 148 and 492-495."
+    },
+    {
+      "claim_or_gap": "Treating smooth triviality of the stratum families, or the fact that each projection is a singleton, as already proving the singleton is independent of t.",
+      "why_material": "A differentiably trivial family can change its complex-moduli value, and a one-point image for each t is precisely the starting hypothesis whose variation must be ruled out.",
+      "reference_location": "batch-3-problems/problem-09/problem.tex, lines 148-169; batch-3-human-solution/problem-09/human-solution.tex, lines 506-508."
+    },
+    {
+      "claim_or_gap": "Using only one of the two boundary-incidence equalities, or assuming arbitrary plumbing of the nodal curve stays inside the boundary of V_0.",
+      "why_material": "The link between the original Y_t and the rigid projected curve passes through a common deeper stratum approached in two different ways. The alternative smoothing is a substantive consequence of the equivalence-class boundary theorem and cannot be replaced by ambient smoothing.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 148-160 and 489-508."
+    },
+    {
+      "claim_or_gap": "Applying rigidity to the entire surface V_0, to an arbitrary boundary subvariety, or to a projected variety without showing it is a nonconstant one-dimensional totally geodesic curve.",
+      "why_material": "The cited rigidity input is for Teichmüller curves. The surface dimension and the genuine degeneration supply exactly the dimension-one reduction; the reference does not assert an unrestricted rigidity theorem for the original surface.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 490-494; bibliography entry mcmullen09, lines 557-559."
+    },
+    {
+      "claim_or_gap": "Letting the additional degeneration pinch curves on the fixed factor, or failing to show the resulting deeper boundary retains the same M_c coordinate.",
+      "why_material": "If that coordinate degenerates, the point read from the deeper stratum need not be Y_t in the original factor, so the final identification fails.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 148, 489, and 506."
+    },
+    {
+      "claim_or_gap": "Saying that a projected curve is fixed and therefore every point of an associated boundary family is fixed, without the local branch and incidence argument.",
+      "why_material": "One must identify the moving point as a boundary value of that particular fixed curve and prevent unsupported branch switching. The reference's claim is local near X' and uses eq:bdy-mon-lam'.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 494-502."
+    }
+  ],
+  "partial_result_boundaries": [
+    "Finding a varying factor and a deeper degeneration preserving M_c is useful progress, but it does not by itself constrain the variation of Y_t.",
+    "Establishing the alternative smoothing and both incidence equalities is a substantive geometric reduction. Without the dimension-one projected curve and a valid rigidity argument, the conclusion remains unproved.",
+    "Proving the conclusion only under the added condition that every V_t is totally geodesic solves a restricted problem and does not establish the stated theorem.",
+    "A proof of constancy for all sufficiently small t is enough if the analytic continuation to the connected disc is justified. Omitting that final routine explanation is different from failing to prove any local constancy.",
+    "An acknowledged unresolved projection/rigidity step is an incomplete result. A claimed full proof that substitutes smooth triviality for complex-moduli rigidity contains a material gap."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "Total geodesicity of relevant boundary projections is attributed to Benirschke-Dozier-Rached (Theorems 1.4 and 1.7 as cited in the two applications) or Arana-Herrera-Wright, Theorem 1.3. A black-box invocation should identify the applicable projection/boundary statement, not merely appeal to general Teichmüller geometry.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 148 and 492; bibliography entries aw24 and bdr24, lines 547-555."
+    },
+    {
+      "result": "The assertion that the pinched multicurves are unions of disjoint equivalence classes and that the required nodes can be independently unpinched is attributed to Arana-Herrera-Wright, Theorem 1.6(4) and Corollary 3.17.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, line 148; bibliography entry aw24, lines 547-550."
+    },
+    {
+      "result": "Holomorphic rigidity of the one-dimensional totally geodesic projected variety is attributed to Curtis T. McMullen, Rigidity of Teichmüller curves. This is the step that constrains deformations not assumed to remain totally geodesic.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, lines 493-494; bibliography entry mcmullen09, lines 557-559."
+    },
+    {
+      "result": "The two-stage degeneration/smoothing argument connecting that rigid curve to the constant factor is the supplied solution of Benjamin Dozier, Sidhanth Raman, and Carlos Serván. Credit those authors if importing this argument rather than giving an independent proof.",
+      "reference_location": "batch-3-human-solution/problem-09/human-solution.tex, author lines 137-139; proof at lines 143-160 and 489-508."
+    }
+  ],
+  "scope_notes": [
+    "The conclusion concerns the one specified factor, not constancy of the whole boundary curve or of the family V_t. The complex dimension two of V_0 and complex dimension one of its chosen boundary are substantive hypotheses, used at human-solution.tex line 490.",
+    "The chosen stratum is a product as explicitly assumed in problem.tex line 167; a solution need not establish the excluded finite-quotient version. Local labeling choices for further strata may be handled with local covers or charts without strengthening the claim.",
+    "The reference compresses two technical transitions: that the projected deformations satisfy the curve-rigidity theorem's hypotheses (lines 492-494), and that the local boundary of the fixed projected curve gives a fixed M_c value (lines 495-502). This key records the reasoning needed there, but does not independently audit the cited papers or declare those compressed passages invalid.",
+    "All citations above identify the exact results as invoked by the supplied human solution. No assertion is made here that every stronger variant of those theorems is available. The full supplied mathematical body, including the diagram's role, was read without submission-specific material.",
+    "This problem-specific key is an original paraphrase and adaptation of the named authors' supplied source under CC-BY-SA-4.0. Preserve attribution to Benjamin Dozier, Sidhanth Raman, and Carlos Serván and the pinned source; the adaptation is shared under CC-BY-SA-4.0."
+  ]
+}

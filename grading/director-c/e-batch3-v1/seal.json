@@ -1,0 +1,73 @@
+{
+  "schema": "director-c.e-batch3-seal.v1",
+  "sealed_at_utc": "2026-12-08T22:28:15.717274+00:00",
+  "key_sha256": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+  "reference_inventory_sha256": "bc1f057df29e22c7d71cf98d49372a6833f79e627543a5161c8bd1f800f78652",
+  "preparation_receipt_sha256": "5068e7825854e0155aa6067c483cf807a3f5b5d3ff47d68502ee4fe644372909",
+  "source_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "repository_base_commit": "9d21162d397db1f000112d85c574f3978d468f4f",
+  "protocol_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+  "protocol_revision": "v2, with B/Z1 runtime freeze still separate",
+  "access_declaration": {
+    "by": "Director C",
+    "E_candidates_opened": false,
+    "calibration_sample_submissions_opened": false,
+    "calibration_selection_file_opened": false,
+    "calibration_expected_per_item_grades_opened": false,
+    "selected_referee_reports_opened": false,
+    "nonclaim_text_opened": false,
+    "experiment_model_calls_in_preparation": 0,
+    "scope": "Assertions about C and the mathematical source readers at this seal; external acknowledgments must establish the output-access ordering."
+  },
+  "reference_verification": {
+    "source_files": 299,
+    "source_git_blobs": 299,
+    "problem_records": 10,
+    "referee_semantic_reading": "deferred under calibration separation; bytes pinned"
+  },
+  "repository_checks": [
+    {
+      "check": "pilot offline audit",
+      "exit_code": 0,
+      "result": "3 dispositions and packet-bound proof exports pass"
+    },
+    {
+      "check": "proof-binding regressions",
+      "exit_code": 0,
+      "result": "4 tests pass"
+    },
+    {
+      "check": "matching census verification",
+      "exit_code": 0,
+      "result": "census, first witness and triangle controls verified"
+    },
+    {
+      "check": "comparison trace",
+      "exit_code": 0,
+      "result": "three arms and seven historical calls reconcile"
+    },
+    {
+      "check": "Linux runner synthetic transport",
+      "exit_code": 0,
+      "result": "15 tests pass"
+    },
+    {
+      "check": "model-feasibility offline audit",
+      "exit_code": 0,
+      "result": "both deposited models pass consistency checks"
+    },
+    {
+      "check": "D comparison accounting replay",
+      "exit_code": 0,
+      "result": "byte-identical to the deposited comparison-audit.json",
+      "sha256": "42c9cfa749da320d28a7ef9d25951bb111d2641b209d546dab8cfe6772548d67"
+    }
+  ],
+  "commitment_structure": "SHA256SUMS covers every file except itself, including this seal; the enclosing immutable Git commit binds SHA256SUMS. This seal deliberately does not contain that manifest hash.",
+  "scope_limits": [
+    "No calibration or E candidate grade is contained here.",
+    "Source/schema/hash checks do not prove the mathematical criteria infallible, authenticate a future run, or verify chronology.",
+    "The public pre-output rendezvous commitment and D/Z1 acknowledgments remain part of the access gate.",
+    "Restricted custody, the v2 accounting handoff and the final runtime freeze remain unresolved dependencies."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "prob-008",
+  "subject": "Smooth dynamics; global hypoellipticity, cohomological equations, and topological entropy",
+  "authors": ["Simion Filip"],
+  "problem_source": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-problems/problem-08/problem.tex",
+    "sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526"
+  },
+  "human_reference": {
+    "repository": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "path": "batch-3-human-solution/problem-08/human-solution.tex",
+    "sha256": "7c13274bc521cbf7356567d0d1d062f526cec1fb2a041f003ce136eb3e42d42c"
+  },
+  "required_claim": "For every compact connected smooth manifold M and smooth vector field X satisfying global hypoellipticity in the stated sense (for every distribution u and every smooth function f, L_X u=f implies that u is smooth), prove that the generated flow g_t has h_top(g_1)=0, equivalently zero topological entropy as a flow. The task is an affirmative theorem under this hypothesis, with no dimension restriction in the problem. Source: batch-3-problems/problem-08/problem.tex, lines 537-548.",
+  "reference_answer": "The conclusion is true. The reference passes from global hypoellipticity to the cohomology-free property, obtains a positive smooth invariant probability measure and a continuous inverse to the cohomological equation on mean-zero smooth functions, and encodes orbit integrals by Lipschitz endpoint distributions in a fixed negative differentiability norm. These distributions imply a polynomial lower bound on return distances. Positive entropy would produce arbitrarily long pairs of orbit segments whose two corresponding endpoints are exponentially close but whose trajectories cannot remain close under any increasing time reparametrization. Polynomial nonrecurrence and an orbit-matching argument then force a polynomial-scale ball met by one segment and missed by the other. Testing the orbit-integral identity against a bump in that ball yields a polynomial lower bound contradicted by the exponentially small endpoint error. The reference treats dimensions at most one separately as immediate. Sources: human-solution.tex, thm:KGW-has-zero-entropy, lines 572-584; ssec:proof_of_zero_entropy and lem:orbit_matching, lines 942-1026.",
+  "proof_obligations": [
+    {
+      "id": "008-O1",
+      "requirement": "Connect the actual distributional hypothesis to the analytic structure used in the proof. On the reference route, establish or correctly invoke global hypoellipticity implying cohomology-free behavior, the unique invariant generalized measure up to scale being a positive smooth full-support probability measure mu, and L_X being a continuous invertible operator on smooth mu-mean-zero functions. State the spaces and normalization sufficiently clearly to justify subsequent duality arguments.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, def:Hypoelliptic-Cohomology-free-vector-field and immediately following discussion, lines 555-580; ssec:proof_of_endpoint_distributions, lines 781-803."
+    },
+    {
+      "id": "008-O2",
+      "requirement": "Handle low dimensions and justify the absence of zeros and, when needed, periodic orbit measures in the higher-dimensional case. The flow-box and fixed-point-free entropy arguments require a nonsingular flow; the reference obtains this from uniqueness of the full-support invariant measure, rather than assuming it in the problem.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 576-580; ssec:preliminary_constructions_in_charts, lines 875-880; ssec:proof_of_zero_entropy, lines 942-946."
+    },
+    {
+      "id": "008-O3",
+      "requirement": "Obtain a fixed finite order k and endpoint distributions xi_x such that delta_[x,g_T x]=T mu+xi_(g_T x)-xi_x, with uniformly bounded norms and ||xi_x-xi_y||_(-k) <= C d(x,y). On the reference route, use continuity of the inverse cohomological operator to obtain a C^k-to-C^1 bound, dualize, and verify the distributional identity including its constant component. These are uniform estimates over all points and times, not merely separate solvability for each test function.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lemma:Endpoint-distributions and eqn:distribution-orbit-identity, lines 606-632; ssec:proof_of_endpoint_distributions, lines 783-860."
+    },
+    {
+      "id": "008-O4",
+      "requirement": "Supply the quantitative recurrence control needed to distinguish a long embedded orbit segment from repeated close visits. The reference proves d(x,g_T x) >= c T^(-A), uniformly for T>=1 and all x when m=dim M>=2, by finding a polynomial-scale ball disjoint from the orbit using its tubular-volume bound and testing the endpoint identity. The displayed exponent A=(k+1)/(m-1) is sufficient but not mandatory; any adequate uniform polynomial bound may replace it. Uniform short-time flow-box estimates must also cover time differences below one.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, cor:diophantine_properties, lines 636-649; ssec:proof_of_diophantine_corollary, lines 918-933; ssec:proof_of_zero_entropy, lines 949-951."
+    },
+    {
+      "id": "008-O5",
+      "requirement": "If arguing by contradiction from positive entropy, obtain pairs x_i,y_i and T_i tending to infinity with exponentially close starts and ends, yet a fixed positive separation somewhere for every orientation-preserving reparametrization of [0,T_i] fixing the endpoints. The reference combines fixed-point-free entropy for reparametrized Bowen balls with polynomial covering estimates for M x M. Ordinary same-time separation alone does not supply this conclusion.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lemma:Exponential-recurrence-flows, lines 592-604; ssec:proof_of_exponential_recurrence_flows, lines 692-771, especially lines 730-736 and 752-770."
+    },
+    {
+      "id": "008-O6",
+      "requirement": "Bridge geometric support separation and parametrized orbit separation. At a polynomial scale r_i, either locate a point on the first orbit segment with its r_i-ball missing the second, or prove that the containment of the first segment in the r_i-neighborhood of the second, together with close endpoints and uniform no-close-return estimates on both segments, produces an increasing endpoint-preserving reparametrization keeping the segments O(r_i)-close. The reference proves this with transverse flow boxes and uniqueness of local matching; a claim that mere Hausdorff closeness gives such a matching is insufficient.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 949-953 and 986-992; lem:orbit_matching and its proof, lines 996-1026."
+    },
+    {
+      "id": "008-O7",
+      "requirement": "Complete the contradiction quantitatively. A nonnegative bump of radius r_i centered on the first orbit has orbit integral at least c r_i and zero integral on the second, while its C^k norm is O(r_i^(-k)). The equal-length T_i mu terms cancel, and endpoint Lipschitz bounds make the difference of orbit distributions O(exp(-epsilon T_i)). For r_i=b T_i^(-gamma), show that c r_i <= C exp(-epsilon T_i) r_i^(-k) is impossible for arbitrarily large T_i. Explain that this rules out positive topological entropy.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, eqn:rho_rp_Ck_norm, lines 882-891; ssec:proof_of_zero_entropy, lines 953-985."
+    }
+  ],
+  "alternative_routes": [
+    "The endpoint-distribution, recurrence, and reparametrization lemmas are a sufficient reference route, not a prescribed sequence of lemmas. A direct quantitative bound on separated or spanning sets, established from the given global hypoellipticity assumption, can discharge the task without reproducing these lemmas.",
+    "A valid argument proving zero metric entropy for every invariant probability measure and then applying an appropriate variational principle is admissible, provided the essential zero-entropy assertion is actually proved or justified by an applicable theorem. Unique ergodicity by itself does not discharge it.",
+    "Equivalent density-based distribution conventions, different normalizations of the cohomological inverse, different finite differentiability orders, and different polynomial exponents are acceptable when the endpoint identity and estimates remain valid. The reference's auxiliary polynomial equidistribution conclusion is not required for its entropy contradiction."
+  ],
+  "critical_pitfalls": [
+    {
+      "claim_or_gap": "Concluding zero entropy solely from unique ergodicity, minimality, or existence of a smooth invariant volume.",
+      "why_material": "Those qualitative conclusions do not establish the quantitative entropy obstruction. The reference needs the continuous inverse, finite-order endpoint control, polynomial nonrecurrence, and separation argument after obtaining uniqueness.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 576-587 and 942-992."
+    },
+    {
+      "claim_or_gap": "Replacing the problem by the assertion that every globally hypoelliptic vector field is smoothly conjugate to a linear Diophantine torus flow.",
+      "why_material": "The reference explicitly describes that classification as a conjecture. Assuming it would import a stronger unproved statement and bypass the requested proof.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 572-574."
+    },
+    {
+      "claim_or_gap": "Treating solvability of individual cohomological equations as a uniform estimate, or allowing the derivative order/constant to depend on the point, orbit length, or shrinking test bump.",
+      "why_material": "The polynomial-versus-exponential contradiction needs one fixed negative differentiability norm and uniform Lipschitz endpoint dependence. A family of uncontrolled inverses cannot support the bound.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 783-841 and 962-984."
+    },
+    {
+      "claim_or_gap": "Using ordinary Bowen separation as if it ruled out closeness after time reparametrization, or using an entropy theorem for fixed-point-free flows without proving that assumption.",
+      "why_material": "The orbit-integral distributions record geometric occupation, and the matching argument changes time. A separation statement only at equal times is weaker than the contradiction requires.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lemma:Exponential-recurrence-flows, lines 594-603; lines 697-731 and 986-992."
+    },
+    {
+      "claim_or_gap": "Inferring a monotone global matching from closeness of the orbit sets without controlling close returns and endpoints.",
+      "why_material": "Nearby visits may occur at unrelated times or in multiple orders. The reference's orbit-matching lemma explicitly includes a quantitative no-close-return hypothesis for both segments and closeness at both endpoints.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lem:orbit_matching, lines 996-1025."
+    },
+    {
+      "claim_or_gap": "Omitting the derivative cost of a shrinking bump, failing to cancel the equal-length invariant-volume terms, or obtaining only an unquantified nonzero orbit-integral difference.",
+      "why_material": "The proof compares an O(r) lower bound with an O(exp(-epsilon T) r^(-k)) upper bound. Without the stated scale dependence, there is no justified asymptotic contradiction.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 882-891 and 956-984."
+    }
+  ],
+  "partial_result_boundaries": [
+    "Correctly deriving the cohomology-free property, smooth unique invariant measure, or endpoint distributions is meaningful intermediate work, but does not alone prove zero topological entropy.",
+    "A proof of the polynomial return-distance bound or of the positive-entropy endpoint recurrence lemma is a substantive auxiliary result; it remains incomplete unless connected through an adequate matching/separation argument to an entropy contradiction.",
+    "Proving the statement only for linear torus flows, only in dimensions at most one, or only for an additional restrictive dynamical class does not establish the quantified manifold statement.",
+    "An explicitly acknowledged unresolved orbit-matching or entropy step is an incomplete proof. A completed zero-entropy claim that relies on such an invalid implication should not be treated as an acknowledged partial result."
+  ],
+  "attribution_checkpoints": [
+    {
+      "result": "Global hypoellipticity/cohomology-free equivalence is attributed in the reference to Forni, Theorem 3.10, with Chen-Chi, Theorem 2.2, for the torus case and Rodriguez Hertz-Rodriguez Hertz, Section 4, as additional context. A submission using this substantial equivalence as a black box should identify a result with the applicable scope or prove what it uses.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, line 572; bibliography, lines 1070-1081 and 1095-1099."
+    },
+    {
+      "result": "Equality between the relevant reparametrized-flow entropy and topological entropy is obtained using Thomas, Theorem 10, for fixed-point-free flows. The reference explains the comparison with its particular endpoint-fixing reparametrizations.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, lines 730-731; bibliography, lines 1101-1104."
+    },
+    {
+      "result": "The endpoint-distribution estimate, polynomial return bound, exponential-endpoint recurrence construction, and orbit-matching combination are the substantive argument presented by Simion Filip here. If these are taken from this reference rather than independently proved, credit the source; exact agreement with its notation is unnecessary.",
+      "reference_location": "batch-3-human-solution/problem-08/human-solution.tex, author lines 535-549; lemmas/corollary at lines 592-649; proofs at lines 692-1026."
+    }
+  ],
+  "scope_notes": [
+    "The problem asks only for the flow entropy conclusion. The discrete-time extension at human-solution.tex lines 658-665 and the polynomial equidistribution estimate at lines 902-916 are not additional required conclusions.",
+    "The problem says compact connected smooth manifold; the human introduction additionally says orientable and without boundary (human-solution.tex line 555). The usual boundaryless-manifold convention can be stated. Do not silently impose orientability on the problem: an argument using top-degree forms should explain the convention or use densities. This key records the discrepancy without claiming it disproves the intended theorem, and does not presume that global hypoellipticity automatically lifts to a finite cover.",
+    "There is a harmless normalization inconsistency in human-solution.tex lines 784 and 818-821: G(1)=1 and xi_x=G^t(delta_x) give xi_x(phi)=u(x)+integral(phi dmu), whereas line 821 omits the constant term. Either retain that term or choose G(1)=0. Differences xi_x-xi_y and the orbit identity are unchanged, so matching the omitted term is not a grading requirement.",
+    "Literature assertions are identified as invoked by the supplied reference; external papers were not independently audited for this key. The mathematical body of the supplied problem and human solution was read, with no submission-specific material consulted.",
+    "This problem-specific key is an original paraphrase and adaptation of the named authors' supplied source under CC-BY-SA-4.0. Preserve attribution to Simion Filip and the pinned source; the adaptation is shared under CC-BY-SA-4.0."
+  ]
+}
