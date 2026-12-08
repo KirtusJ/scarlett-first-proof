@@ -68,7 +68,7 @@ The call names two differences from Batch 3: proof length and preliminary testin
     - C's calibration grades.
   - No E inference has run. Bears on rows 3, 6, 9 and 12.
 - **8 Dec 2026, Z1, answer census and proposal R.**
-  - No Batch 1 or Batch 2 problem has a whole answer that a finite computation certifies (F1 = 0 of 20), so a check-certified gate would have released nothing.
+  - One of 20 Batch 1 and 2 problems (Batch 2 problem 7, a "no" settled by an explicit word whose complex has Euler characteristic 2) has a whole answer certified by a finite computation. The first reading said 0 of 20 and was corrected by a blind second reading.
   - Proposal R (reviewer discrimination on human-graded proofs) is drafted, with external priors near chance for a 7B reviewer (arXiv 2610.36767, 2611.14794), development labels from Batch 2's per-referee figure, and baselines that release nothing at 0 false releases.
   - The Batch 3 test items exceed the measured context.
   - Nothing has run.
