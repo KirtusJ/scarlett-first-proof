@@ -1,0 +1,42 @@
+[
+  {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "evidence/model-feasibility/run_probe.py",
+      "--server",
+      "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081/llama-server",
+      "--models-dir",
+      "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models",
+      "--metadata",
+      "/workspace/scratch/be8ad0575d90/scarlett-first-proof-director-b/evidence/model-feasibility/qwen-1_5b-hub-metadata.json",
+      "--label",
+      "qwen2.5-1.5b-instruct-q4_k_m",
+      "--out",
+      "/workspace/scratch/be8ad0575d90/scarlett-first-proof-director-b/evidence/model-feasibility/qwen-1_5b-cpu-01"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"OBSERVED\",\n  \"model_id\": \"Qwen/Qwen2.5-1.5B-Instruct-GGUF\",\n  \"server_ready_seconds\": 4.056395587000225,\n  \"request_wall_seconds\": 4.357792828000129,\n  \"first_content_delta_seconds\": 0.5523070330000337,\n  \"server_reported_usage\": {\n    \"completion_tokens\": 65,\n    \"prompt_tokens\": 41,\n    \"total_tokens\": 106,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0\n    }\n  },\n  \"finish_reason\": \"stop\",\n  \"sampled_max_rss_kib\": 1838920,\n  \"server_exit_code\": 0,\n  \"error\": null\n}\n",
+    "stderr": "",
+    "observed_at_utc": "2026-12-08T21:38:15.192393+00:00"
+  },
+  {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "evidence/model-feasibility/run_probe.py",
+      "--server",
+      "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081/llama-server",
+      "--models-dir",
+      "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models",
+      "--metadata",
+      "/workspace/scratch/be8ad0575d90/scarlett-first-proof-director-b/evidence/model-feasibility/qwen-7b-hub-metadata.json",
+      "--label",
+      "qwen2.5-7b-instruct-q4_k_m",
+      "--out",
+      "/workspace/scratch/be8ad0575d90/scarlett-first-proof-director-b/evidence/model-feasibility/qwen-7b-cpu-01"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"status\": \"OBSERVED\",\n  \"model_id\": \"Qwen/Qwen2.5-7B-Instruct-GGUF\",\n  \"server_ready_seconds\": 11.098476338000182,\n  \"request_wall_seconds\": 22.247996252999656,\n  \"first_content_delta_seconds\": 2.6219103249995896,\n  \"server_reported_usage\": {\n    \"completion_tokens\": 78,\n    \"prompt_tokens\": 41,\n    \"total_tokens\": 119,\n    \"prompt_tokens_details\": {\n      \"cached_tokens\": 0\n    }\n  },\n  \"finish_reason\": \"stop\",\n  \"sampled_max_rss_kib\": 7746432,\n  \"server_exit_code\": 0,\n  \"error\": null\n}\n",
+    "stderr": "",
+    "observed_at_utc": "2026-12-08T21:38:56.531007+00:00"
+  }
+]

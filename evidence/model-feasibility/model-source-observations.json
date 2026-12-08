@@ -1,0 +1,98 @@
+[
+  {
+    "label": "qwen-1_5b-model-card",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/raw/91cad51170dc346986eccefdc2dd33a9da36ead9/README.md",
+    "observed_at_utc": "2026-12-08T21:38:50.054319+00:00",
+    "http_status": 200,
+    "source_bytes": 4856,
+    "source_sha256": "57c72d4010fb11a98fc8e62dc8ef112b23a7a7525b71e571ca978d35cb3b2eec",
+    "relevant_card_lines": [
+      "license: apache-2.0",
+      "- Number of Parameters: 1.54B",
+      "- Number of Layers: 28",
+      "- Number of Attention Heads (GQA): 12 for Q and 2 for KV",
+      "- Context Length: Full 32,768 tokens and generation 8192 tokens"
+    ]
+  },
+  {
+    "label": "qwen-7b-model-card",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/raw/bb5d59e06d9551d752d08b292a50eb208b07ab1f/README.md",
+    "observed_at_utc": "2026-12-08T21:38:54.268122+00:00",
+    "http_status": 200,
+    "source_bytes": 5633,
+    "source_sha256": "b813de546b5f0a1d8c49307d428582fd649be627d9b33a60ecf807a3381af05e",
+    "relevant_card_lines": [
+      "license: apache-2.0",
+      "- Number of Parameters: 7.61B",
+      "- Number of Layers: 28",
+      "- Number of Attention Heads (GQA): 28 for Q and 4 for KV",
+      "- Context Length: Full 32,768 tokens and generation 8192 tokens",
+      "  - Note: Currently, only vLLM supports YARN for length extrapolating. If you want to process sequences up to 131,072 tokens, please refer to non-GGUF models."
+    ]
+  },
+  {
+    "label": "qwen-1_5b-architecture-reference",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json",
+    "observed_at_utc": "2026-12-08T21:39:01.450655+00:00",
+    "http_status": 200,
+    "source_bytes": 660,
+    "source_sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "relevant_fields": {
+      "architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "hidden_size": 1536,
+      "num_hidden_layers": 28,
+      "num_attention_heads": 12,
+      "num_key_value_heads": 2,
+      "max_position_embeddings": 32768,
+      "rope_theta": 1000000.0,
+      "torch_dtype": "bfloat16",
+      "transformers_version": "4.43.1"
+    },
+    "provenance_limit": "Architecture reference revision; exact GGUF upstream conversion revision not established by the card."
+  },
+  {
+    "label": "qwen-7b-architecture-reference",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/config.json",
+    "observed_at_utc": "2026-12-08T21:39:08.480737+00:00",
+    "http_status": 200,
+    "source_bytes": 663,
+    "source_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "relevant_fields": {
+      "architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "hidden_size": 3584,
+      "num_hidden_layers": 28,
+      "num_attention_heads": 28,
+      "num_key_value_heads": 4,
+      "max_position_embeddings": 32768,
+      "rope_theta": 1000000.0,
+      "torch_dtype": "bfloat16",
+      "transformers_version": "4.43.1"
+    },
+    "provenance_limit": "Architecture reference revision; exact GGUF upstream conversion revision not established by the card."
+  },
+  {
+    "label": "published-comparison",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-llm/",
+    "observed_at_utc": "2026-12-08T21:39:12.360324+00:00",
+    "http_status": 200,
+    "source_bytes": 95900,
+    "source_sha256": "0d5651d2c4e49d3dd58c3988127d04a14e787cda9d7f9e4881e1f6a4d3f44fef",
+    "publisher_reported_instruction_scores": {
+      "Qwen2.5-1.5B-Instruct": {
+        "MATH": 55.2,
+        "GSM8K": 73.2,
+        "MMLU-Pro": 32.4
+      },
+      "Qwen2.5-7B-Instruct": {
+        "MATH": 75.5,
+        "GSM8K": 91.6,
+        "MMLU-Pro": 56.3
+      }
+    },
+    "limits": "Publisher reports for original instruction models; not measured here and not assigned to the Q4_K_M artifacts."
+  }
+]

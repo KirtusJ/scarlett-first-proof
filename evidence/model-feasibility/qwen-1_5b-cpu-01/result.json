@@ -1,0 +1,111 @@
+{
+  "schema": "director-b-model-feasibility-probe/1",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "model_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "weights": [
+    {
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "bytes": 1117320736
+    }
+  ],
+  "server_binary_sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+  "argv": [
+    "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/llama-b13081/llama-b13081/llama-server",
+    "-m",
+    "/workspace/scratch/be8ad0575d90/model-feasibility-runtime/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "--alias",
+    "qwen2.5-1.5b-instruct-q4_k_m",
+    "-c",
+    "2048",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-np",
+    "1",
+    "-ngl",
+    "0",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "43331",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-cache-prompt",
+    "--no-context-shift",
+    "--no-webui",
+    "--threads-http",
+    "1",
+    "--perf"
+  ],
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "source_metadata_sha256": "5a3a5893e619b9808cef51c6d0af070ff56864d94e0ee4ef30d845b3aa178bde",
+  "plan_sha256": "86f9ca1b0a08ade32348dac22739fcf40bb55de1d66f4ea348d5f15078b5d782",
+  "driver_sha256": "721e2b5bbf4fce2759f89035562f1c10eb14af8608478d945116b74038451435",
+  "request_sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9",
+  "started_at_utc": "2026-12-08T21:38:06.646377+00:00",
+  "status": "OBSERVED",
+  "model_quality": "NOT_ASSESSED",
+  "cold_cache_claim": false,
+  "sample_count": 1,
+  "owned_pid": 7,
+  "server_ready_seconds": 4.056395587000225,
+  "http_status": 200,
+  "finish_reason": "stop",
+  "server_reported_usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 41,
+    "total_tokens": 106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "server_reported_timings": {
+    "cache_n": 0,
+    "prompt_n": 41,
+    "prompt_ms": 545.881,
+    "prompt_per_token_ms": 13.314170731707316,
+    "prompt_per_second": 75.10794477184588,
+    "predicted_n": 65,
+    "predicted_ms": 3808.5,
+    "predicted_per_token_ms": 59.5078125,
+    "predicted_per_second": 16.80451621373244
+  },
+  "stream_done": true,
+  "request_wall_seconds": 4.357792828000129,
+  "first_content_delta_seconds": 0.5523070330000337,
+  "response_stream_sha256": "fd1de12bd0bd45eb659f98ae97ebcc2ece17ed29b60342ed8df9a1b0e80f2a6c",
+  "forced_kill": false,
+  "server_exit_code": 0,
+  "child_process_resource_usage": {
+    "kernel_max_rss_kib": 1838496,
+    "user_cpu_seconds": 19.046319,
+    "system_cpu_seconds": 2.879082,
+    "scope": "Owned server over startup, request and shutdown, including its default warmup; Linux ru_maxrss units KiB."
+  },
+  "sampled_max_rss_kib": 1838920,
+  "process_sampling_interval_seconds": 0.05,
+  "total_observation_wall_seconds": 8.53223587499997,
+  "finished_at_utc": "2026-12-08T21:38:15.178652+00:00",
+  "limits": [
+    "single request per model",
+    "shared virtual host; no exclusive allocation",
+    "OS file cache not controlled",
+    "runtime default warmup retained",
+    "short synthetic prompt",
+    "no model-quality score",
+    "no paid provisioning",
+    "no extrapolation to organizer hardware or 24-hour proof completion",
+    "Usage/timings are reported by the pinned runtime; not an independent retokenization.",
+    "Readiness includes runtime default warmup and polling; not a controlled cold-storage benchmark.",
+    "First content delta measures client-visible text arrival, not model-internal first-token time."
+  ]
+}

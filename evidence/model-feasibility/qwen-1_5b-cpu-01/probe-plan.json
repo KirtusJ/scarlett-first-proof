@@ -1,0 +1,27 @@
+{
+  "schema": "director-b-model-feasibility-probe/1",
+  "selected_by": "Director B",
+  "commission": "G1 rendezvous comment 7531910626",
+  "base_commit": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
+  "scope": "One local synthetic latency/usage observation per accessible model; no proof evaluation and no comparison-arm inference.",
+  "models": ["Qwen2.5-1.5B-Instruct Q4_K_M", "Qwen2.5-7B-Instruct Q4_K_M"],
+  "runtime": "llama.cpp b13081, Linux x86-64 CPU release",
+  "context_tokens": 2048,
+  "parallel_slots": 1,
+  "cpu_threads": 4,
+  "gpu_layers": 0,
+  "kv_cache": "f16 keys and values",
+  "prompt_cache": false,
+  "context_shift": false,
+  "temperature": 0,
+  "seed": 17,
+  "max_completion_tokens": 128,
+  "stream": true,
+  "messages": [
+    {"role": "system", "content": "You are a helpful assistant."},
+    {"role": "user", "content": "Explain a simple method for organizing a collection of numbered notes. Use plain prose and keep the explanation concise."}
+  ],
+  "observables": ["server readiness time", "first nonempty content delta latency", "request wall time", "server-reported usage and finish reason", "sampled process RSS and kernel maximum RSS", "server shutdown status"],
+  "completion_criteria": ["pinned weights and runtime identities verified", "local server reaches ready state", "request and raw response retained", "usage or its absence explicitly reported", "owned server stopped"],
+  "limitations": ["single request per model", "shared virtual host; no exclusive allocation", "OS file cache not controlled", "runtime default warmup retained", "short synthetic prompt", "no model-quality score", "no paid provisioning", "no extrapolation to organizer hardware or 24-hour proof completion"]
+}

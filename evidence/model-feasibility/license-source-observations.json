@@ -1,0 +1,43 @@
+[
+  {
+    "name": "qwen-1_5b-license",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/raw/91cad51170dc346986eccefdc2dd33a9da36ead9/LICENSE",
+    "observed_at_utc": "2026-12-08T21:37:07.264716+00:00",
+    "http_status": 200,
+    "bytes": 11343,
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "declared_license": "Apache-2.0",
+    "copyright_lines": [
+      "2. Grant of Copyright License. Subject to the terms and conditions of",
+      "Copyright 2024 Alibaba Cloud"
+    ],
+    "license_text_inspected": true
+  },
+  {
+    "name": "qwen-7b-license",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/raw/bb5d59e06d9551d752d08b292a50eb208b07ab1f/LICENSE",
+    "observed_at_utc": "2026-12-08T21:37:10.964651+00:00",
+    "http_status": 200,
+    "bytes": 11343,
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "declared_license": "Apache-2.0",
+    "copyright_lines": [
+      "2. Grant of Copyright License. Subject to the terms and conditions of",
+      "Copyright 2024 Alibaba Cloud"
+    ],
+    "license_text_inspected": true
+  },
+  {
+    "name": "llama-license",
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/553923ee5c23e89fcb91efe21be851d75e4bb08f/LICENSE",
+    "observed_at_utc": "2026-12-08T21:37:14.519308+00:00",
+    "http_status": 200,
+    "bytes": 1078,
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "declared_license": "MIT",
+    "copyright_lines": [
+      "Copyright (c) 2023-2026 The ggml authors"
+    ],
+    "license_text_inspected": true
+  }
+]

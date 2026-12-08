@@ -1,0 +1,58 @@
+{
+  "source_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct-GGUF/revision/91cad51170dc346986eccefdc2dd33a9da36ead9?blobs=true",
+  "observed_at_utc": "2026-12-08T21:34:26.525705+00:00",
+  "http_status": 200,
+  "response_sha256": "59e4cce9c69452335c93e1d174f023b56aa006eeddb5e985b11760e35443d76b",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "gguf",
+    "chat",
+    "text-generation",
+    "en",
+    "arxiv:2407.10671",
+    "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+    "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us",
+    "conversational"
+  ],
+  "cardData": {
+    "license": "apache-2.0",
+    "license_link": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/main/LICENSE",
+    "language": [
+      "en"
+    ],
+    "pipeline_tag": "text-generation",
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "tags": [
+      "chat"
+    ]
+  },
+  "selected_files": [
+    {
+      "rfilename": "LICENSE",
+      "blobId": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+      "size": 11343
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c6d9d97367083098b753d8960ac8b4a76d81039f",
+      "size": 4856
+    },
+    {
+      "rfilename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "blobId": "eca68f83004d8b86fa1742ee507ddee8f4b2abce",
+      "size": 1117320736,
+      "lfs": {
+        "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+        "size": 1117320736,
+        "pointerSize": 135
+      }
+    }
+  ]
+}
