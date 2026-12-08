@@ -1,7 +1,7 @@
 {
  "purpose": "Check, before E is graded, that C's correctness signs agree with First Proof's referees on published Batch 3 submissions. E's decision rests on signs.",
  "source": "1stproof/batch-3 5908aab1a1067d0e858294950537d0c471d7bb7f; referee averages from the Batch 3 report (https://hexagonmath.org/pdf/2610.00244v1), correctness table, p. 25",
- "selection": "Fixed by hash before C sees anything. Humanize: the 5 problems with the smallest sha256('E-calibration-v1:humanize:<p>'). Each other problem: the system at index sha256('E-calibration-v1:other:<p>') mod n among the refereed systems in the order astra, siege, proofcouncil, merlean. Siege is excluded where it submitted nothing (3, 4, 8, 9, 10) or no referee could determine correctness (6).",
+ "selection": "Fixed by hash before C sees anything. Humanize: the 5 problems with the smallest sha256('E-calibration-v1:humanize:<p>'). Each other problem: the system at index sha256('E-calibration-v1:other:<p>') mod n among the refereed systems in the order astra, siege, proofcouncil, merlean. Siege is excluded where it submitted nothing (3, 4, 8, 9, 10) or no referee could determine correctness (6). Encoding (stated 8 December 2026 at D's request, comment 7533299457; the selection is unchanged): <p> is the problem number as an unpadded decimal (1..10), the string is UTF-8, and the SHA-256 digest is read as an unsigned big-endian integer.",
  "items": [
   {
    "problem": "prob-001",
@@ -85,6 +85,6 @@
   }
  ],
  "criterion": "C grades the 10 items blind: D relabels them, and system names, PDFs and reviews are withheld. Pass if C scores below 0 every item marked negative and above 0 every item marked positive. Items marked 'reported only' are recorded with no requirement.",
- "on_failure": "E's grades are not used. C revises the key and is recalibrated on a fresh sample drawn with the label E-calibration-v2. The failed calibration is kept.",
+ "on_failure": "E's grades are not used. C revises the key and is recalibrated on a fresh sample with the label E-calibration-v2 and the same encoding, excluding every item already graded: Humanize is drawn from the 5 problems not yet used (all 5 remain); for each other problem the system list in the stated order omits any system already graded on that problem before the index sha256(label:other:<p>) mod n is taken. The failed calibration is kept.",
  "verification": "D checks the referee averages against the reviewer files in batch-3-reviews/ before calibration."
 }

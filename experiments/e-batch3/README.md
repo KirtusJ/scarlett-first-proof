@@ -51,7 +51,7 @@ Controls: `E_INPUT=<input.json> E_PROMPT=<prompt file> python3 -I tests/test_e_r
 - a changed input is refused;
 - an existing output directory is refused.
 
-**Assumption.** Removing the title follows the earlier one-shot case. First Proof has not said whether its baseline sends the title line. If it does, E1 differs from First Proof's control by those 27 characters.
+**Assumption.** Removing the title follows the earlier one-shot case. First Proof has not said whether its baseline sends the title line. If it does, E1 differs from First Proof's control by those 28 characters (the 26-character title line and two line feeds; count corrected by D, comment 7533299457).
 
 ## Owners
 
