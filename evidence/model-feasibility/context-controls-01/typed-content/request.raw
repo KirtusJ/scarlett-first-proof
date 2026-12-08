@@ -1,0 +1,25 @@
+{
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant."
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Synthetic"
+        }
+      ]
+    }
+  ],
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": 128,
+  "stream": true,
+  "stream_options": {
+    "include_usage": true
+  }
+}

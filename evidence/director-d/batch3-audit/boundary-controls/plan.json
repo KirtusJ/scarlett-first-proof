@@ -1,0 +1,47 @@
+{
+  "pinned_builder_commit": "caf20eb33f8d00da158caf2fec7573ef62fb0731",
+  "pinned_builder_sha256": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+  "cases": [
+    {
+      "name": "unchanged-synthetic",
+      "expected_exit": 0,
+      "predicate": "Correct synthetic input passes"
+    },
+    {
+      "name": "changed-problem-stale-digest",
+      "expected_exit": 1,
+      "predicate": "Changed problem with stale manifest is rejected"
+    },
+    {
+      "name": "traversal-outside-source",
+      "expected_exit": 0,
+      "predicate": "Allowed-looking prefix follows traversal outside source; equal bytes preserve output"
+    },
+    {
+      "name": "symlink-outside-source",
+      "expected_exit": 0,
+      "predicate": "Canonical-looking path follows symlink outside source; equal bytes preserve output"
+    },
+    {
+      "name": "changed-key-only",
+      "expected_exit": 0,
+      "predicate": "Builder accepts despite actual KEY.md being changed"
+    },
+    {
+      "name": "missing-key-fields",
+      "expected_exit": 0,
+      "predicate": "Builder accepts missing optional manifest key_sha256 fields"
+    },
+    {
+      "name": "decoded-grader-leak",
+      "expected_exit": 0,
+      "predicate": "Escaped synthetic grader text is included in decoded problem but missed in serialized JSON"
+    },
+    {
+      "name": "plain-grader-leak",
+      "expected_exit": 1,
+      "predicate": "Unescaped synthetic grader text is detected by the existing raw search"
+    }
+  ],
+  "input_origin": "Entirely synthetic director-selected controls; no actual grader text"
+}

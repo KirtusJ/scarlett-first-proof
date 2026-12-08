@@ -1,5 +1,7 @@
 # Director B: initial model feasibility
 
+Follow-up: the [exact-request context checker](CONTEXT_PREFLIGHT.md) has ten retained tokenizer/template-only controls for the paused 1.5B executable-review experiment. Its conservative input ceilings are 1,747/1,647 for generation caps 300/400; exact experiment fit remains conditional. This follow-up does not set the separate E experiment's 7B context or generation cap.
+
 **Date:** 8 December 2026. **Base examined:** `3d30a2e3629ab700cffbca85d3840e5268c8328f`. **Commission:** [G1's accepted scope](https://github.com/KirtusJ/scarlett-first-proof/issues/1#issuecomment-7531910626). **Owned paths:** `docs/model-feasibility/` and `evidence/model-feasibility/`.
 
 ## Finding

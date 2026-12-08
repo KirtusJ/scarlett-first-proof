@@ -51,6 +51,29 @@ def reject_constant(value):
     raise ValueError("Non-finite JSON constant")
 
 
+def validate_response_framing(framing, count):
+    lengths = framing["content_length"]
+    encodings = framing["transfer_encoding"]
+    if lengths and encodings:
+        raise RunFailure("TRANSPORT_ERROR", "Response has both Transfer-Encoding and Content-Length")
+    # This client deliberately refuses even identical repeated lengths instead
+    # of relying on one parser's choice of the first or joined header value.
+    if len(lengths) > 1:
+        raise RunFailure("TRANSPORT_ERROR", "Response has repeated Content-Length headers")
+    if encodings and (len(encodings) != 1 or encodings[0].strip(" \t").lower() != "chunked"):
+        raise RunFailure("TRANSPORT_ERROR", "Response has unsupported or repeated Transfer-Encoding")
+    if lengths:
+        value = lengths[0].strip(" \t")
+        if not value or any(char < "0" or char > "9" for char in value):
+            raise RunFailure("TRANSPORT_ERROR", "Content-Length must be one ASCII decimal integer")
+        try:
+            expected = int(value)
+        except ValueError as exc:
+            raise RunFailure("TRANSPORT_ERROR", "Content-Length is outside the supported decimal range") from exc
+        if count != expected:
+            raise RunFailure("TRANSPORT_ERROR", "HTTP response body does not match its declared length")
+
+
 def validate(args):
     try:
         url = urlsplit(args.endpoint)
@@ -69,6 +92,8 @@ def validate(args):
         raise RunFailure("INPUT_ERROR", "Temperature must be nonnegative and finite")
     if args.max_tokens < 1 or args.max_response_bytes < 1:
         raise RunFailure("INPUT_ERROR", "Token and response-byte limits must be positive")
+    if args.seed is not None and (type(args.seed) is not int or not 0 <= args.seed <= 2147483647):
+        raise RunFailure("INPUT_ERROR", "Seed must be an integer from 0 through 2147483647")
 
 
 def run(args):
@@ -88,6 +113,7 @@ def run(args):
         "evidence_kind_origin": "operator-declared; not authenticated",
         "status": "INPUT_ERROR",
         "http_status": None,
+        "response_framing": None,
         "finish_reason": None,
         "usage_present": False,
         "usage_origin": "endpoint-reported; not independently measured",
@@ -127,14 +153,18 @@ def run(args):
             receipt["authentication"] = {"kind": "bearer-environment", "variable": args.token_env}
         else:
             receipt["authentication"] = {"kind": "none"}
-        request_body = json.dumps({
+        request_payload = {
             "model": args.model,
             "messages": [{"role": "user", "content": problem}],
             "stream": False,
             "n": 1,
             "max_tokens": args.max_tokens,
             "temperature": args.temperature,
-        }, ensure_ascii=False, allow_nan=False, separators=(",", ":")).encode("utf-8")
+        }
+        if args.seed is not None:
+            request_payload["seed"] = args.seed
+        request_body = json.dumps(request_payload, ensure_ascii=False, allow_nan=False,
+                                  separators=(",", ":")).encode("utf-8")
         (out / "request.json").write_bytes(request_body)
         request = Request(args.endpoint, data=request_body, headers=headers, method="POST")
         # No implicit environment proxy, redirect, or automatic retry.
@@ -146,12 +176,14 @@ def run(args):
         try:
             try:
                 response = opener.open(request, timeout=args.socket_timeout_seconds)
-                http_error = False
             except HTTPError as exc:
                 response = exc
-                http_error = True
             try:
                 receipt["http_status"] = response.code
+                receipt["response_framing"] = {
+                    "content_length": response.headers.get_all("Content-Length", []),
+                    "transfer_encoding": response.headers.get_all("Transfer-Encoding", []),
+                }
                 count = 0
                 with (out / "response.body").open("wb") as response_file:
                     while True:
@@ -166,16 +198,13 @@ def run(args):
                         count += len(chunk)
                         if count > args.max_response_bytes:
                             raise RunFailure("RESPONSE_TOO_LARGE", "Response exceeded the configured byte limit")
-                expected_length = response.getheader("Content-Length")
-                if expected_length is not None:
-                    expected_length = expected_length.strip()
-                if (not response.getheader("Transfer-Encoding") and expected_length is not None
-                        and expected_length.isdigit() and count != int(expected_length)):
-                    raise RunFailure("TRANSPORT_ERROR", "HTTP response body is shorter than its declared length")
+                # Preserve the bytes exposed by the HTTP decoder before rejecting
+                # ambiguous framing. They are not claimed to be a complete body.
+                validate_response_framing(receipt["response_framing"], count)
                 receipt["response_complete"] = True
             finally:
                 response.close()
-            if http_error:
+            if receipt["http_status"] != 200:
                 raise RunFailure("HTTP_ERROR", f"Endpoint returned HTTP {receipt['http_status']}")
         finally:
             receipt["request_elapsed_seconds"] = time.monotonic() - http_started
@@ -254,6 +283,7 @@ def main():
     parser.add_argument("--socket-timeout-seconds", type=float, default=30.0)
     parser.add_argument("--max-tokens", type=int, default=1024)
     parser.add_argument("--temperature", type=float, default=0.0)
+    parser.add_argument("--seed", type=int, help="Optional endpoint seed, an integer from 0 through 2147483647; omitted by default")
     parser.add_argument("--max-response-bytes", type=int, default=8 * 1024 * 1024)
     parser.add_argument("--token-env", help="Bearer-token environment variable; Authorization is omitted from request metadata, raw replies are retained")
     return run(parser.parse_args())

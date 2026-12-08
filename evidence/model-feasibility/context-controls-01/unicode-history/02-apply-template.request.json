@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "temperature": 0,
+  "seed": 17,
+  "max_tokens": 300,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Synthetic transport check. Preserve literal text."
+    },
+    {
+      "role": "user",
+      "content": "Record: café, λ, 東京, 🧪.\r\nSecond line."
+    },
+    {
+      "role": "assistant",
+      "content": "Recorded the supplied text."
+    },
+    {
+      "role": "user",
+      "content": "Count this complete conversation, including its final assistant prefix."
+    }
+  ]
+}

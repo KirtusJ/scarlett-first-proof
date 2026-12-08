@@ -121,12 +121,14 @@ class LinuxRunnerContract(unittest.TestCase):
         self.problem.write_bytes(PROBLEM)
         self.output = self.root / "run"
 
-    def invoke(self, endpoint, *, timeout=2.0, output=None, token=False):
+    def invoke(self, endpoint, *, timeout=2.0, output=None, token=False, seed=None):
         command = [sys.executable, "-B", str(RUNNER), "--problem", str(self.problem),
                    "--endpoint", endpoint, "--model", "fixture", "--out",
                    str(output or self.output), "--evidence-kind", "synthetic",
                    "--socket-timeout-seconds", str(timeout), "--max-tokens", "512",
                    "--temperature", "0"]
+        if seed is not None:
+            command += ["--seed", str(seed)]
         environment = os.environ.copy()
         if token:
             command += ["--token-env", "SCARLETT_SYNTHETIC_TEST_TOKEN"]
@@ -167,6 +169,7 @@ class LinuxRunnerContract(unittest.TestCase):
         self.assertEqual(request["temperature"], 0)
         self.assertEqual(request["n"], 1)
         self.assertIs(request["stream"], False)
+        self.assertNotIn("seed", request)
         self.assertEqual((self.output / "response.body").read_bytes(), raw)
         self.assertEqual((self.output / "answer.txt").read_bytes(), ANSWER.encode("utf-8"))
         self.assertEqual(json.loads((self.output / "usage.json").read_text("utf-8")), USAGE)
@@ -175,6 +178,25 @@ class LinuxRunnerContract(unittest.TestCase):
                 data = (self.output / name).read_bytes()
                 self.assertEqual(receipt["artifacts"][name]["bytes"], len(data))
                 self.assertEqual(receipt["artifacts"][name]["sha256"], hashlib.sha256(data).hexdigest())
+
+    def test_explicit_seed_is_preserved_in_request(self):
+        with synthetic_endpoint() as (endpoint, requests):
+            result = self.invoke(endpoint + "/seeded", seed=17)
+        self.assertEqual(result.returncode, 0, result.stderr.decode("utf-8", "replace"))
+        self.assertEqual(len(requests), 1)
+        request = json.loads(requests[0]["body"])
+        self.assertEqual(request["seed"], 17)
+        self.assertIs(type(request["seed"]), int)
+        self.assertEqual((self.output / "request.json").read_bytes(), requests[0]["body"])
+
+    def test_invalid_seed_stops_before_http(self):
+        for index, seed in enumerate((-1, 2147483648)):
+            with self.subTest(seed=seed):
+                output = self.root / f"invalid-seed-{index}"
+                with synthetic_endpoint() as (endpoint, requests):
+                    result = self.invoke(endpoint + "/unused", seed=seed, output=output)
+                self.assert_error(result, "INPUT_ERROR", output)
+                self.assertEqual(requests, [])
 
     def test_length_cutoff_preserves_answer_as_incomplete(self):
         raw = response_bytes(finish_reason="length")
@@ -196,6 +218,18 @@ class LinuxRunnerContract(unittest.TestCase):
         self.assertEqual(receipt["http_status"], 429)
         self.assertEqual((self.output / "response.body").read_bytes(), raw)
         self.assertEqual(len(requests), 1)
+
+    def test_partial_or_other_success_status_is_not_completion(self):
+        raw = response_bytes()
+        for code in (206, 201):
+            with self.subTest(status=code):
+                output = self.root / f"http-{code}"
+                with synthetic_endpoint(raw, status=code) as (endpoint, requests):
+                    result = self.invoke(endpoint + "/unexpected-status", output=output)
+                receipt = self.assert_error(result, "HTTP_ERROR", output)
+                self.assertEqual(receipt["http_status"], code)
+                self.assertEqual((output / "response.body").read_bytes(), raw)
+                self.assertEqual(len(requests), 1)
 
     def test_socket_timeout_is_recorded(self):
         with synthetic_endpoint(delay=0.4) as (endpoint, requests):
@@ -315,6 +349,85 @@ class LinuxRunnerContract(unittest.TestCase):
                 self.assertEqual(receipt["artifacts"]["response.body"]["bytes"], len(partial))
                 self.assertEqual(receipt["artifacts"]["response.body"]["sha256"],
                                  hashlib.sha256(partial).hexdigest())
+                self.assertEqual(len(requests), 1)
+
+    def test_duplicate_or_comma_content_lengths_are_rejected(self):
+        raw = response_bytes()
+        length = str(len(raw)).encode("ascii")
+        larger = str(len(raw) + 1).encode("ascii")
+        cases = [
+            ("conflicting", b"Content-Length: " + length + b"\r\ncontent-length: " + larger),
+            ("identical", b"Content-Length: " + length + b"\r\nContent-Length: " + length),
+            ("joined-conflict", b"Content-Length: " + length + b", " + larger),
+            ("joined-identical", b"Content-Length: " + length + b", " + length),
+        ]
+        for name, headers in cases:
+            with self.subTest(case=name):
+                output = self.root / name
+                wire = b"HTTP/1.1 200 OK\r\n" + headers + b"\r\nConnection: close\r\n\r\n" + raw
+                with synthetic_endpoint(wire_response=wire) as (endpoint, requests):
+                    result = self.invoke(endpoint + "/ambiguous-length", output=output)
+                receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+                self.assertIs(receipt["response_complete"], False)
+                self.assertEqual((output / "response.body").read_bytes(), raw)
+                self.assertEqual(len(requests), 1)
+
+    def test_invalid_content_length_is_rejected(self):
+        raw = response_bytes()
+        for index, value in enumerate((b"", b"+" + str(len(raw)).encode("ascii"),
+                                       b"-1", b"NaN", b"1.0", b"0x10", b"\xb2")):
+            with self.subTest(value=value):
+                output = self.root / f"invalid-length-{index}"
+                wire = (b"HTTP/1.1 200 OK\r\nContent-Length: " + value +
+                        b"\r\nConnection: close\r\n\r\n" + raw)
+                with synthetic_endpoint(wire_response=wire) as (endpoint, requests):
+                    result = self.invoke(endpoint + "/invalid-length", output=output)
+                receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+                self.assertIs(receipt["response_complete"], False)
+                self.assertEqual((output / "response.body").read_bytes(), raw)
+                self.assertEqual(len(requests), 1)
+
+    def test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected(self):
+        raw = response_bytes()
+        chunked = f"{len(raw):x}\r\n".encode("ascii") + raw + b"\r\n0\r\n\r\n"
+        cases = [
+            ("te-and-length", b"Transfer-Encoding: chunked\r\nContent-Length: " +
+             str(len(raw)).encode("ascii"), chunked),
+            ("duplicate-te", b"Transfer-Encoding: chunked\r\nTransfer-Encoding: chunked", chunked),
+            ("combined-te", b"Transfer-Encoding: gzip, chunked", raw),
+            ("unsupported-te", b"Transfer-Encoding: gzip", raw),
+        ]
+        for name, headers, body in cases:
+            with self.subTest(case=name):
+                output = self.root / name
+                wire = b"HTTP/1.1 200 OK\r\n" + headers + b"\r\nConnection: close\r\n\r\n" + body
+                with synthetic_endpoint(wire_response=wire) as (endpoint, requests):
+                    result = self.invoke(endpoint + "/ambiguous-framing", output=output)
+                receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+                self.assertIs(receipt["response_complete"], False)
+                self.assertEqual((output / "response.body").read_bytes(), raw)
+                self.assertEqual(len(requests), 1)
+
+    def test_supported_success_framing_preserves_complete_body(self):
+        raw = response_bytes()
+        cases = [
+            ("whitespace-length", b"Content-Length: \t000" + str(len(raw)).encode("ascii") + b" \t\r\n", raw),
+            ("chunked", b"Transfer-Encoding: chunked\r\n",
+             f"{len(raw):x}\r\n".encode("ascii") + raw + b"\r\n0\r\n\r\n"),
+            ("close-delimited", b"", raw),
+        ]
+        for name, headers, body in cases:
+            with self.subTest(case=name):
+                output = self.root / name
+                wire = b"HTTP/1.1 200 OK\r\n" + headers + b"Connection: close\r\n\r\n" + body
+                with synthetic_endpoint(wire_response=wire) as (endpoint, requests):
+                    result = self.invoke(endpoint + "/valid-framing", output=output)
+                self.assertEqual(result.returncode, 0, result.stderr.decode("utf-8", "replace"))
+                receipt = self.receipt(output)
+                self.assertEqual(receipt["status"], "COMPLETED")
+                self.assertIs(receipt["response_complete"], True)
+                self.assertEqual((output / "response.body").read_bytes(), raw)
+                self.assertEqual((output / "answer.txt").read_bytes(), ANSWER.encode("utf-8"))
                 self.assertEqual(len(requests), 1)
 
     def test_invalid_http_status_line_is_recorded(self):

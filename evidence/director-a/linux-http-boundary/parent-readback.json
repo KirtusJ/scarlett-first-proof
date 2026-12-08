@@ -1,0 +1,15 @@
+{
+  "schema": "scarlett.director-a.http-boundary-readback/1",
+  "actor": "Director A parent; executed suite and replay by auxiliary implementation agent",
+  "at_utc": "2026-12-08T22:11:58.707197+00:00",
+  "checks": {
+    "source_hashes": true,
+    "log_hashes": true,
+    "processes": true,
+    "replay": true,
+    "test_log": true,
+    "baseline_preserved": true
+  },
+  "passed": true,
+  "scope": "Source, retained log and receipt reconciliation, not another model run"
+}

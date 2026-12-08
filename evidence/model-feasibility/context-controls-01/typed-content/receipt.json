@@ -1,0 +1,26 @@
+{
+  "schema": "director-b-context-preflight/1",
+  "started_at_utc": "2026-12-08T22:05:59.028698+00:00",
+  "status": "REJECTED_INPUT",
+  "checker_sha256": "369e1f08a693cad7c852427bf56b28e6486bb62c8bd54031371281699939369e",
+  "request_source": "/workspace/scratch/be8ad0575d90/scarlett-first-proof-director-b/evidence/model-feasibility/context-controls-01/inputs/typed-content.raw",
+  "expected_model_alias": "qwen2.5-1.5b-instruct-q4_k_m",
+  "expected_context": 2048,
+  "expected_build": "b13081-553923ee5",
+  "operational_headroom_tokens": 1,
+  "http_calls": [],
+  "generation_requests_issued": 0,
+  "scope": "Text-only request token count and budget arithmetic; no generation or proof evaluation.",
+  "limitations": [
+    "Server props and alias do not authenticate loaded weight or runtime file bytes; bind a separate launch receipt.",
+    "One-token headroom is a source-derived policy for the pinned runtime with context shifting disabled.",
+    "No claim of full output length, output correctness, elapsed time, or future request fit."
+  ],
+  "server_origin": "http://127.0.0.1:50687",
+  "request_bytes_read": 415,
+  "request_complete": true,
+  "request_sha256": "c2f8f4979dd4b1c923baa63c5904732bc6588183e0a0beeec15752f4b5124473",
+  "error": "Only string message content is supported; no tools or media",
+  "finished_at_utc": "2026-12-08T22:05:59.028867+00:00",
+  "exit_code": 2
+}

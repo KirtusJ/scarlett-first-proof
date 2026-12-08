@@ -1,0 +1,27 @@
+{
+  "cwd": "repository root",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/linux_runner/runner.py",
+    "--problem",
+    "evidence/director-a/linux-http-boundary/replay-01/fixture-problem.tex",
+    "--endpoint",
+    "http://127.0.0.1:41005/incomplete",
+    "--model",
+    "synthetic-fixture",
+    "--out",
+    "evidence/director-a/linux-http-boundary/replay-01/incomplete",
+    "--evidence-kind",
+    "synthetic",
+    "--socket-timeout-seconds",
+    "0.05",
+    "--max-tokens",
+    "512",
+    "--temperature",
+    "0"
+  ],
+  "exit_code": 3,
+  "stdout": "{\"status\": \"INCOMPLETE\", \"run_id\": \"09239d51-2bbf-4501-8c47-5c53aecb9d77\", \"receipt\": \"evidence/director-a/linux-http-boundary/replay-01/incomplete/run.json\"}\n",
+  "stderr": ""
+}

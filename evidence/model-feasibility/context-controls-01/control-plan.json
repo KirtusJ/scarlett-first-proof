@@ -1,0 +1,72 @@
+[
+  {
+    "name": "historical-request",
+    "request_sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9",
+    "expected_exit": 0,
+    "expected_fields": {
+      "input_tokens": 41
+    }
+  },
+  {
+    "name": "unicode-history",
+    "request_sha256": "6ae69d623f1cff1f23cea8384fed248f9c99c751b45ce3241b7563be4de2f614",
+    "expected_exit": 0,
+    "expected_fields": {}
+  },
+  {
+    "name": "one-token-headroom",
+    "request_sha256": "ad7de0021f0611cb764b2988f45d515dbcecdd51ae93f7961015d03b97be5f6d",
+    "expected_exit": 0,
+    "expected_fields": {
+      "remaining_after_cap_and_headroom": 0
+    }
+  },
+  {
+    "name": "exact-context-equality",
+    "request_sha256": "27aea1d04b2e245a2221a210907a5442897058294f9196b580bb5b61e97c53bf",
+    "expected_exit": 1,
+    "expected_fields": {
+      "requested_budget_fits": true,
+      "fits_with_headroom": false,
+      "requested_total_tokens": 2048
+    }
+  },
+  {
+    "name": "overlong-prompt",
+    "request_sha256": "d017fd346c1d5f6ec2b93f56375b6ee1dd3fe11e4d5af1dbad350a0d532ff64d",
+    "expected_exit": 1,
+    "expected_fields": {
+      "prompt_admissible": false
+    }
+  },
+  {
+    "name": "duplicate-key",
+    "request_sha256": "09e916b0e06fe011330d3fa6ed7f4892d5a4441ff346663e1c74d215c11715ca",
+    "expected_exit": 2,
+    "expected_fields": {}
+  },
+  {
+    "name": "unsupported-tools",
+    "request_sha256": "f4ad8b19e04311b3f1d974c052a9007e6b8c9d61ebbb6c364936192903594fd8",
+    "expected_exit": 2,
+    "expected_fields": {}
+  },
+  {
+    "name": "typed-content",
+    "request_sha256": "c2f8f4979dd4b1c923baa63c5904732bc6588183e0a0beeec15752f4b5124473",
+    "expected_exit": 2,
+    "expected_fields": {}
+  },
+  {
+    "name": "boolean-budget",
+    "request_sha256": "20f14eac8ac8a60285ba02ed36ce75919f3ab0c66a3fae7d05b4ef1b2a1eab18",
+    "expected_exit": 2,
+    "expected_fields": {}
+  },
+  {
+    "name": "wrong-model",
+    "request_sha256": "61f8fad1d73ecab50e5ce800249c4dcbf792787b8e15aca4315a93f1daccc288",
+    "expected_exit": 2,
+    "expected_fields": {}
+  }
+]

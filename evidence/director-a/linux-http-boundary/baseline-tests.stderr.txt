@@ -1,0 +1,217 @@
+test_bearer_token_is_sent_but_not_persisted (__main__.LinuxRunnerContract.test_bearer_token_is_sent_but_not_persisted) ... ok
+test_connection_failure_is_recorded (__main__.LinuxRunnerContract.test_connection_failure_is_recorded) ... ok
+test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) ... 
+  test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='conflicting') ... FAIL
+  test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='identical') ... FAIL
+  test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='joined-conflict') ... FAIL
+  test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='joined-identical') ... FAIL
+test_exact_input_answer_usage_and_raw_http_bytes (__main__.LinuxRunnerContract.test_exact_input_answer_usage_and_raw_http_bytes) ... ok
+test_existing_output_is_unchanged_and_no_request_is_sent (__main__.LinuxRunnerContract.test_existing_output_is_unchanged_and_no_request_is_sent) ... ok
+test_http_error_is_recorded_without_retry (__main__.LinuxRunnerContract.test_http_error_is_recorded_without_retry) ... ok
+test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) ... 
+  test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'') ... FAIL
+  test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'+507') ... FAIL
+  test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'-1') ... FAIL
+  test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'NaN') ... FAIL
+  test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'1.0') ... FAIL
+  test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'0x10') ... FAIL
+test_invalid_http_status_line_is_recorded (__main__.LinuxRunnerContract.test_invalid_http_status_line_is_recorded) ... ok
+test_invalid_utf8_input_stops_before_http (__main__.LinuxRunnerContract.test_invalid_utf8_input_stops_before_http) ... ok
+test_length_cutoff_preserves_answer_as_incomplete (__main__.LinuxRunnerContract.test_length_cutoff_preserves_answer_as_incomplete) ... ok
+test_malformed_chunk_preserves_observable_partial_body (__main__.LinuxRunnerContract.test_malformed_chunk_preserves_observable_partial_body) ... ok
+test_malformed_json_preserves_received_body (__main__.LinuxRunnerContract.test_malformed_json_preserves_received_body) ... ok
+test_missing_or_nonstring_answer_is_not_invented (__main__.LinuxRunnerContract.test_missing_or_nonstring_answer_is_not_invented) ... ok
+test_missing_usage_remains_unavailable (__main__.LinuxRunnerContract.test_missing_usage_remains_unavailable) ... ok
+test_partial_or_other_success_status_is_not_completion (__main__.LinuxRunnerContract.test_partial_or_other_success_status_is_not_completion) ... 
+  test_partial_or_other_success_status_is_not_completion (__main__.LinuxRunnerContract.test_partial_or_other_success_status_is_not_completion) (status=206) ... FAIL
+  test_partial_or_other_success_status_is_not_completion (__main__.LinuxRunnerContract.test_partial_or_other_success_status_is_not_completion) (status=201) ... FAIL
+test_premature_content_length_eof_is_not_a_complete_response (__main__.LinuxRunnerContract.test_premature_content_length_eof_is_not_a_complete_response) ... ok
+test_redirect_does_not_forward_request_or_token (__main__.LinuxRunnerContract.test_redirect_does_not_forward_request_or_token) ... ok
+test_socket_timeout_is_recorded (__main__.LinuxRunnerContract.test_socket_timeout_is_recorded) ... ok
+test_supported_success_framing_preserves_complete_body (__main__.LinuxRunnerContract.test_supported_success_framing_preserves_complete_body) ... ok
+test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) ... 
+  test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='te-and-length') ... FAIL
+  test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='duplicate-te') ... FAIL
+  test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='combined-te') ... FAIL
+  test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='unsupported-te') ... FAIL
+
+======================================================================
+FAIL: test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='conflicting')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 348, in test_duplicate_or_comma_content_lengths_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='identical')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 348, in test_duplicate_or_comma_content_lengths_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='joined-conflict')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 348, in test_duplicate_or_comma_content_lengths_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_duplicate_or_comma_content_lengths_are_rejected (__main__.LinuxRunnerContract.test_duplicate_or_comma_content_lengths_are_rejected) (case='joined-identical')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 348, in test_duplicate_or_comma_content_lengths_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 363, in test_invalid_content_length_is_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'+507')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 363, in test_invalid_content_length_is_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'-1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 363, in test_invalid_content_length_is_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'NaN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 363, in test_invalid_content_length_is_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'1.0')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 363, in test_invalid_content_length_is_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_invalid_content_length_is_rejected (__main__.LinuxRunnerContract.test_invalid_content_length_is_rejected) (value=b'0x10')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 363, in test_invalid_content_length_is_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_partial_or_other_success_status_is_not_completion (__main__.LinuxRunnerContract.test_partial_or_other_success_status_is_not_completion) (status=206)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 207, in test_partial_or_other_success_status_is_not_completion
+    receipt = self.assert_error(result, "HTTP_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_partial_or_other_success_status_is_not_completion (__main__.LinuxRunnerContract.test_partial_or_other_success_status_is_not_completion) (status=201)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 207, in test_partial_or_other_success_status_is_not_completion
+    receipt = self.assert_error(result, "HTTP_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='te-and-length')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 384, in test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='duplicate-te')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 384, in test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='combined-te')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 384, in test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+======================================================================
+FAIL: test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected (__main__.LinuxRunnerContract.test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected) (case='unsupported-te')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 384, in test_transfer_encoding_conflicts_or_unsupported_codings_are_rejected
+    receipt = self.assert_error(result, "TRANSPORT_ERROR", output)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-http-boundary/harness/linux_runner/test_runner.py", line 141, in assert_error
+    self.assertEqual(result.returncode, 2, result.stderr.decode("utf-8", "replace"))
+AssertionError: 0 != 2 : 
+
+----------------------------------------------------------------------
+Ran 20 tests in 3.591s
+
+FAILED (failures=16)

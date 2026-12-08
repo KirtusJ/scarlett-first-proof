@@ -1,0 +1,38 @@
+{
+  "executions": [
+    {
+      "name": "root-controls",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "tests/test_comparison_accounting.py",
+        "--receipt-dir",
+        "evidence/director-d/comparison-checker/root-replay"
+      ],
+      "started_utc": "2026-12-08T22:08:43.237748+00:00",
+      "elapsed_seconds": 0.905607857999712,
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "15de3a5dd3fc62e2a3975a0454a5df483d1e5ec5abafd154ffe8f1a3988d02f5"
+    },
+    {
+      "name": "root-frozen-checker",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "started_utc": "2026-12-08T22:08:44.143411+00:00",
+      "elapsed_seconds": 0.0859500950000438,
+      "exit": 0,
+      "stdout_sha256": "ce0da5c03dabbeaac98409926440ac87526e062210a3669c867ca6d4c84017f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_sha256": {
+    "cases/unique-matching/comparison/audit_trace.py": "65c5d59750238640ec66501fe73e72676e2c3f60899d7846af2622484dd89e29",
+    "tests/test_comparison_accounting.py": "e79f1406ea154bce43d0da15f8fff67b7020cccbedb6bb90fc58c3beb276fe6d"
+  },
+  "inference_calls": 0,
+  "scope": "Root rerun of delegated targeted tests and unchanged frozen deposit entry point"
+}

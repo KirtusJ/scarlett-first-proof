@@ -3,17 +3,25 @@
   "base_commit": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
   "scope": "new B-owned source and evidence only; model weights and runtime binaries are external pinned downloads",
   "files": {
+    "docs/model-feasibility/CONTEXT_PREFLIGHT.md": {
+      "bytes": 8988,
+      "sha256": "22a2a71fe1d91925c27adace45177e9495350f52be0166b20dbf7bcccf2a6fc2"
+    },
+    "docs/model-feasibility/CONTEXT_RUNTIME_BASIS.md": {
+      "bytes": 8236,
+      "sha256": "21414b844f6733e394c24cd0a1acad55f6de8b41d2360966d4c77f345908df43"
+    },
     "docs/model-feasibility/EXECUTABLE_REVIEW_BUDGET.md": {
-      "bytes": 2767,
-      "sha256": "abb8a207a8fa91862c22f9a7c30901b61ef7e1d116a455611b2585ddf7dd90d9"
+      "bytes": 4021,
+      "sha256": "0235afe193d6e0108cb431d2a44acc46f4897a8dbed4e1c2085f6509acfd97e6"
     },
     "docs/model-feasibility/README.md": {
-      "bytes": 14692,
-      "sha256": "bfab7f96e6370911362ae8ce1e0159b8888a4244781f8f326d8d69e49fee8a59"
+      "bytes": 15067,
+      "sha256": "54e9f3dcb2acaaa2176115bfb1bb5461038c07e0d7dfa3b6405e6ab96a1d0aed"
     },
     "docs/model-feasibility/REVIEW.md": {
-      "bytes": 1416,
-      "sha256": "1dce972cce11813a4db7784eb8f07defca877c5d41834edd265157439fb155e7"
+      "bytes": 3115,
+      "sha256": "dcb3005a7c715a92c5764553655ca70b6b2e5f544356d4d29e21330112126cd7"
     },
     "evidence/model-feasibility/audit.py": {
       "bytes": 4107,
@@ -23,9 +31,317 @@
       "bytes": 389,
       "sha256": "c06532d249c6e34b27211999eb2691aa4ecbd6bd531aeb6d7803777917bfc49c"
     },
+    "evidence/model-feasibility/context-controls-01/boolean-budget/receipt.json": {
+      "bytes": 1399,
+      "sha256": "4b8d9cf499159e1ad4e12e35937c966df195f425fcd1c586f1301adbeafa1844"
+    },
+    "evidence/model-feasibility/context-controls-01/boolean-budget/request.raw": {
+      "bytes": 453,
+      "sha256": "20f14eac8ac8a60285ba02ed36ce75919f3ab0c66a3fae7d05b4ef1b2a1eab18"
+    },
+    "evidence/model-feasibility/context-controls-01/control-plan.json": {
+      "bytes": 2040,
+      "sha256": "cb4b9cf291f761ef38d88180e1ab79a165914414af27fc68f3988ab0018b4425"
+    },
+    "evidence/model-feasibility/context-controls-01/duplicate-key/receipt.json": {
+      "bytes": 1357,
+      "sha256": "8c370b2bb4ae9eb4332d70dc74189340d0c3a23c5341137a76bc21b2cf775b58"
+    },
+    "evidence/model-feasibility/context-controls-01/duplicate-key/request.raw": {
+      "bytes": 126,
+      "sha256": "09e916b0e06fe011330d3fa6ed7f4892d5a4441ff346663e1c74d215c11715ca"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/01-props.response.raw": {
+      "bytes": 4621,
+      "sha256": "6d4cb331428a08b66132bd9c6cf411ef7faf38b8770d29056cb145a10df8cac2"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/02-apply-template.request.json": {
+      "bytes": 453,
+      "sha256": "27aea1d04b2e245a2221a210907a5442897058294f9196b580bb5b61e97c53bf"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/02-apply-template.response.raw": {
+      "bytes": 246,
+      "sha256": "f7ac52f00694e3f4f67b92979e8a1d6569296e995e0e5e5bef52350a33959820"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/03-input-tokens.request.json": {
+      "bytes": 453,
+      "sha256": "27aea1d04b2e245a2221a210907a5442897058294f9196b580bb5b61e97c53bf"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/03-input-tokens.response.raw": {
+      "bytes": 52,
+      "sha256": "d113bdebc9a50f633a5108d08f478ee4441aad4baa9340a27214360e542231fc"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/04-tokenize.request.json": {
+      "bytes": 325,
+      "sha256": "d96b99823c7c23137a66fc01cd539ea46e1079ecadd7b792095b8319201bf348"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/04-tokenize.response.raw": {
+      "bytes": 216,
+      "sha256": "026bc6db88a54301d12b41d20a69b3b9c71995799a331d87371112dfba0a5c00"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/receipt.json": {
+      "bytes": 4352,
+      "sha256": "540f99f997948e06cbd6f8d79c8740cc4424470de40e82fe5df0393d430f374b"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/rendered-prompt.txt": {
+      "bytes": 228,
+      "sha256": "14a6d34bb9a555a1b20bc368bc391debf79b1e9b3e2f025462635f0f65dc7c46"
+    },
+    "evidence/model-feasibility/context-controls-01/exact-context-equality/request.raw": {
+      "bytes": 453,
+      "sha256": "27aea1d04b2e245a2221a210907a5442897058294f9196b580bb5b61e97c53bf"
+    },
+    "evidence/model-feasibility/context-controls-01/health.response.raw": {
+      "bytes": 15,
+      "sha256": "a29ee2b15c494311c52521766e44af56a3ad2248e7a8ab465e5206463c13d288"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/01-props.response.raw": {
+      "bytes": 4621,
+      "sha256": "6d4cb331428a08b66132bd9c6cf411ef7faf38b8770d29056cb145a10df8cac2"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/02-apply-template.request.json": {
+      "bytes": 359,
+      "sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/02-apply-template.response.raw": {
+      "bytes": 246,
+      "sha256": "f7ac52f00694e3f4f67b92979e8a1d6569296e995e0e5e5bef52350a33959820"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/03-input-tokens.request.json": {
+      "bytes": 359,
+      "sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/03-input-tokens.response.raw": {
+      "bytes": 52,
+      "sha256": "d113bdebc9a50f633a5108d08f478ee4441aad4baa9340a27214360e542231fc"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/04-tokenize.request.json": {
+      "bytes": 325,
+      "sha256": "d96b99823c7c23137a66fc01cd539ea46e1079ecadd7b792095b8319201bf348"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/04-tokenize.response.raw": {
+      "bytes": 216,
+      "sha256": "026bc6db88a54301d12b41d20a69b3b9c71995799a331d87371112dfba0a5c00"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/receipt.json": {
+      "bytes": 4338,
+      "sha256": "67171ba4c1b042c753cc8395c93adc69af8552a0ec6bd2453ecbb62447847907"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/rendered-prompt.txt": {
+      "bytes": 228,
+      "sha256": "14a6d34bb9a555a1b20bc368bc391debf79b1e9b3e2f025462635f0f65dc7c46"
+    },
+    "evidence/model-feasibility/context-controls-01/historical-request/request.raw": {
+      "bytes": 359,
+      "sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/boolean-budget.raw": {
+      "bytes": 453,
+      "sha256": "20f14eac8ac8a60285ba02ed36ce75919f3ab0c66a3fae7d05b4ef1b2a1eab18"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/duplicate-key.raw": {
+      "bytes": 126,
+      "sha256": "09e916b0e06fe011330d3fa6ed7f4892d5a4441ff346663e1c74d215c11715ca"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/exact-context-equality.raw": {
+      "bytes": 453,
+      "sha256": "27aea1d04b2e245a2221a210907a5442897058294f9196b580bb5b61e97c53bf"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/historical-request.raw": {
+      "bytes": 359,
+      "sha256": "29312b68228293b2fbcdd91776188c74d2d9e072fc7846786bd1fe1b7f7312f9"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/one-token-headroom.raw": {
+      "bytes": 453,
+      "sha256": "ad7de0021f0611cb764b2988f45d515dbcecdd51ae93f7961015d03b97be5f6d"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/overlong-prompt.raw": {
+      "bytes": 17642,
+      "sha256": "d017fd346c1d5f6ec2b93f56375b6ee1dd3fe11e4d5af1dbad350a0d532ff64d"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/typed-content.raw": {
+      "bytes": 415,
+      "sha256": "c2f8f4979dd4b1c923baa63c5904732bc6588183e0a0beeec15752f4b5124473"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/unicode-history.raw": {
+      "bytes": 543,
+      "sha256": "6ae69d623f1cff1f23cea8384fed248f9c99c751b45ce3241b7563be4de2f614"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/unsupported-tools.raw": {
+      "bytes": 467,
+      "sha256": "f4ad8b19e04311b3f1d974c052a9007e6b8c9d61ebbb6c364936192903594fd8"
+    },
+    "evidence/model-feasibility/context-controls-01/inputs/wrong-model.raw": {
+      "bytes": 440,
+      "sha256": "61f8fad1d73ecab50e5ce800249c4dcbf792787b8e15aca4315a93f1daccc288"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/01-props.response.raw": {
+      "bytes": 4621,
+      "sha256": "6d4cb331428a08b66132bd9c6cf411ef7faf38b8770d29056cb145a10df8cac2"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/02-apply-template.request.json": {
+      "bytes": 453,
+      "sha256": "ad7de0021f0611cb764b2988f45d515dbcecdd51ae93f7961015d03b97be5f6d"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/02-apply-template.response.raw": {
+      "bytes": 246,
+      "sha256": "f7ac52f00694e3f4f67b92979e8a1d6569296e995e0e5e5bef52350a33959820"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/03-input-tokens.request.json": {
+      "bytes": 453,
+      "sha256": "ad7de0021f0611cb764b2988f45d515dbcecdd51ae93f7961015d03b97be5f6d"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/03-input-tokens.response.raw": {
+      "bytes": 52,
+      "sha256": "d113bdebc9a50f633a5108d08f478ee4441aad4baa9340a27214360e542231fc"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/04-tokenize.request.json": {
+      "bytes": 325,
+      "sha256": "d96b99823c7c23137a66fc01cd539ea46e1079ecadd7b792095b8319201bf348"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/04-tokenize.response.raw": {
+      "bytes": 216,
+      "sha256": "026bc6db88a54301d12b41d20a69b3b9c71995799a331d87371112dfba0a5c00"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/receipt.json": {
+      "bytes": 4338,
+      "sha256": "771527fd3f63fd28932cce51339f0462bbb97ca281a8846b4af44e762c9dc689"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/rendered-prompt.txt": {
+      "bytes": 228,
+      "sha256": "14a6d34bb9a555a1b20bc368bc391debf79b1e9b3e2f025462635f0f65dc7c46"
+    },
+    "evidence/model-feasibility/context-controls-01/one-token-headroom/request.raw": {
+      "bytes": 453,
+      "sha256": "ad7de0021f0611cb764b2988f45d515dbcecdd51ae93f7961015d03b97be5f6d"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/01-props.response.raw": {
+      "bytes": 4621,
+      "sha256": "6d4cb331428a08b66132bd9c6cf411ef7faf38b8770d29056cb145a10df8cac2"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/02-apply-template.request.json": {
+      "bytes": 17642,
+      "sha256": "d017fd346c1d5f6ec2b93f56375b6ee1dd3fe11e4d5af1dbad350a0d532ff64d"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/02-apply-template.response.raw": {
+      "bytes": 17666,
+      "sha256": "275a9567302dadbf73ab9793caf25b99d6864f4cd19e55be2adaec4daf65771f"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/03-input-tokens.request.json": {
+      "bytes": 17642,
+      "sha256": "d017fd346c1d5f6ec2b93f56375b6ee1dd3fe11e4d5af1dbad350a0d532ff64d"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/03-input-tokens.response.raw": {
+      "bytes": 54,
+      "sha256": "97f406a115123e001ce09d1617238b71b2653b6659be306dcdca6feda610a254"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/04-tokenize.request.json": {
+      "bytes": 17745,
+      "sha256": "784ad53d981caff21acbcdc8afd9faa369ed0d76f1114c30af8fca0f6cfa453c"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/04-tokenize.response.raw": {
+      "bytes": 12662,
+      "sha256": "53628c5d4219278cedffea635c25e874be501bcea424657d953517599fb2df2f"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/receipt.json": {
+      "bytes": 4364,
+      "sha256": "91361c373c6120f61385061bf4ce355a02f64229b5234852f897bd25221ad3e5"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/rendered-prompt.txt": {
+      "bytes": 17648,
+      "sha256": "42398b82d04640084c8c71f18e138f01c1445c06f65daea40da30d76150c86ee"
+    },
+    "evidence/model-feasibility/context-controls-01/overlong-prompt/request.raw": {
+      "bytes": 17642,
+      "sha256": "d017fd346c1d5f6ec2b93f56375b6ee1dd3fe11e4d5af1dbad350a0d532ff64d"
+    },
+    "evidence/model-feasibility/context-controls-01/result.json": {
+      "bytes": 10487,
+      "sha256": "eda1f37ca3e4890de1073d24ea8c0ef58eefe0845f11d10cad01edfe26fd7e76"
+    },
+    "evidence/model-feasibility/context-controls-01/server.stderr.txt": {
+      "bytes": 1117,
+      "sha256": "9c9b6a6079be310f80ee83408babfa1bc66efc69629a8b5b3cdb1914f39da678"
+    },
+    "evidence/model-feasibility/context-controls-01/server.stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/model-feasibility/context-controls-01/typed-content/receipt.json": {
+      "bytes": 1386,
+      "sha256": "e0ea0f1a567ea74a68a8b7c308657afef1a65726c37f3de87e306354a0a32553"
+    },
+    "evidence/model-feasibility/context-controls-01/typed-content/request.raw": {
+      "bytes": 415,
+      "sha256": "c2f8f4979dd4b1c923baa63c5904732bc6588183e0a0beeec15752f4b5124473"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/01-props.response.raw": {
+      "bytes": 4621,
+      "sha256": "6d4cb331428a08b66132bd9c6cf411ef7faf38b8770d29056cb145a10df8cac2"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/02-apply-template.request.json": {
+      "bytes": 543,
+      "sha256": "6ae69d623f1cff1f23cea8384fed248f9c99c751b45ce3241b7563be4de2f614"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/02-apply-template.response.raw": {
+      "bytes": 358,
+      "sha256": "e7598f9f6d80beb3196e0d4deb72b5466984c9e452f5df053572d1dd18a4ff62"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/03-input-tokens.request.json": {
+      "bytes": 543,
+      "sha256": "6ae69d623f1cff1f23cea8384fed248f9c99c751b45ce3241b7563be4de2f614"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/03-input-tokens.response.raw": {
+      "bytes": 52,
+      "sha256": "22cccbe0eed1e5cbc294fa05e56fe09508f75cea48ca5d0c9f94ec9a6c5099e5"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/04-tokenize.request.json": {
+      "bytes": 437,
+      "sha256": "e98b3b5a45649883a1ca92faa3ed3221d12e5719b8f87ec87a8e5105fc6db4eb"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/04-tokenize.response.raw": {
+      "bytes": 338,
+      "sha256": "0b8677c72fa54fbb1900bbbb4ff75b68a981ae8e6c99e8235e271d86ccdd44a6"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/receipt.json": {
+      "bytes": 4335,
+      "sha256": "a41935423a0ce0876f10eadaac9cee98fad4bd670e4d541d02103563cd812b63"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/rendered-prompt.txt": {
+      "bytes": 334,
+      "sha256": "9265d2da876d94e3d48938a7770dce3f87458c88b5d3d38e1227112ec492cddc"
+    },
+    "evidence/model-feasibility/context-controls-01/unicode-history/request.raw": {
+      "bytes": 543,
+      "sha256": "6ae69d623f1cff1f23cea8384fed248f9c99c751b45ce3241b7563be4de2f614"
+    },
+    "evidence/model-feasibility/context-controls-01/unsupported-tools/receipt.json": {
+      "bytes": 1414,
+      "sha256": "33ddfdab05bc470ba368de3f64165f22438045c5a84ddca76f7f645b27bbb2eb"
+    },
+    "evidence/model-feasibility/context-controls-01/unsupported-tools/request.raw": {
+      "bytes": 467,
+      "sha256": "f4ad8b19e04311b3f1d974c052a9007e6b8c9d61ebbb6c364936192903594fd8"
+    },
+    "evidence/model-feasibility/context-controls-01/wrong-model/receipt.json": {
+      "bytes": 1386,
+      "sha256": "c9589dde5df1de1dbc060fbd7a4a8c893d9584bcb3cf84251ee095839ca8c577"
+    },
+    "evidence/model-feasibility/context-controls-01/wrong-model/request.raw": {
+      "bytes": 440,
+      "sha256": "61f8fad1d73ecab50e5ce800249c4dcbf792787b8e15aca4315a93f1daccc288"
+    },
+    "evidence/model-feasibility/context_preflight.py": {
+      "bytes": 14446,
+      "sha256": "369e1f08a693cad7c852427bf56b28e6486bb62c8bd54031371281699939369e"
+    },
     "evidence/model-feasibility/executable-review-budget.json": {
-      "bytes": 3166,
-      "sha256": "1ba6ccd6a38ff062e0b5c54b626afe21d8efb5709b1f4381d77522c18dfd2b33"
+      "bytes": 3974,
+      "sha256": "9db6f96bb8b9903afdfcc5b469285b9e5bfe3a63de7a11cb51fb70800ff06027"
+    },
+    "evidence/model-feasibility/fixture-reconciliation-f3ba106.json": {
+      "bytes": 15297,
+      "sha256": "70cdd4d1481845aa7f56d46daa0aa0a177165edb2363cad4004ccd64109aaa5d"
     },
     "evidence/model-feasibility/host-and-runtime.json": {
       "bytes": 8937,
@@ -166,6 +482,10 @@
     "evidence/model-feasibility/qwen-7b-weight-download.json": {
       "bytes": 1176,
       "sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb"
+    },
+    "evidence/model-feasibility/run_context_controls.py": {
+      "bytes": 10977,
+      "sha256": "c8685a60cabb6aa8366af5610ed85c8a7df46b0b73c85f50fb3a0d4d22c870d6"
     },
     "evidence/model-feasibility/run_probe.py": {
       "bytes": 10607,
