@@ -1,0 +1,96 @@
+{
+  "files": [
+    {
+      "bytes": 10814,
+      "path": "README.md",
+      "sha256": "76f83921b51435896de65aec46463e2b6cce0b60b13a85b3ca54682790f20c3b"
+    },
+    {
+      "bytes": 7108,
+      "path": "c-freeze-independent-review.json",
+      "sha256": "d1b4db3104dc7f7f99e3238173767266136a341bf201da4522224f4bd43c7019"
+    },
+    {
+      "bytes": 5285,
+      "path": "comparison.json",
+      "sha256": "4d30685a8e2781133ad581e5b73ae30c8e003f304e42f1b157df24cf3fcc7717"
+    },
+    {
+      "bytes": 12170,
+      "path": "independent-sign-review.json",
+      "sha256": "1960c59b5f8c93726e9d8b83e5d8cd45eb6763c2f5e402f1335ba1763b27ef0a"
+    },
+    {
+      "bytes": 27623,
+      "path": "numeric-audit-independent.json",
+      "sha256": "36ca4176f04e27ae80288b5955a5ee7f7ba176a7ad3e5867a6d4c4952650b159"
+    },
+    {
+      "bytes": 14709,
+      "path": "numeric-audit-root.json",
+      "sha256": "f48e890e1c1d2bea873b218d792be64bea16b58926e628a38888913bf2153fbe"
+    },
+    {
+      "bytes": 765,
+      "path": "reveal-receipt.json",
+      "sha256": "480029007e7cac51b08a4e02d57a3225a4e2ea50f05e5436bc88f5361184fdd2"
+    },
+    {
+      "bytes": 26893,
+      "path": "reveal.json",
+      "sha256": "daed69815a8f56c13841d581cc2bf3edf1659bb26b0e44fdb81e787abca5c631"
+    },
+    {
+      "bytes": 12600,
+      "path": "reveal_mapping.py",
+      "sha256": "3455203307fe55ed5d911582abed0abfb6f163531898ee7d23ef85e14655c82c"
+    },
+    {
+      "bytes": 767,
+      "path": "verification/c-verifier-receipt.json",
+      "sha256": "53f1dfbea5e7ed4440a2d8baf923f00f9c8c49020e4ad3506b75bbec1d6c3b28"
+    },
+    {
+      "bytes": 0,
+      "path": "verification/c-verifier.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 462,
+      "path": "verification/c-verifier.stdout",
+      "sha256": "93e1d38cbb7f0afd9f6855a8f8eedf30f5fe487f2f31779f56f797f589759f3b"
+    },
+    {
+      "bytes": 861,
+      "path": "verification/public-verifier-receipt.json",
+      "sha256": "d152db1c123d60e463c96a83688a7a4d40a2abfa2686325606f3255d2dc59004"
+    },
+    {
+      "bytes": 0,
+      "path": "verification/public-verifier.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 381,
+      "path": "verification/public-verifier.stdout",
+      "sha256": "7106cee350bc8b826bf7d24dc01888638bc621e82bc2e5847b8fbaf27afcacdb"
+    },
+    {
+      "bytes": 528,
+      "path": "verification/reveal-terminal-receipt.json",
+      "sha256": "9d1f537543d754e5a349b45314043e95d4691a9ac6ab951c4c0f27a696294662"
+    },
+    {
+      "bytes": 730,
+      "path": "verification/reveal-terminal.txt",
+      "sha256": "eeba9e8fd156ca38136b4efeb6ff75c584edda87729624264dd6c28a19520b32"
+    },
+    {
+      "bytes": 7658,
+      "path": "verify_reveal.py",
+      "sha256": "f6e42c916d60002e1db20b47a4cdc4fd85e2311c169f682484886e0d59aebbeb"
+    }
+  ],
+  "schema": "director-d-calibration-result-artifacts/1",
+  "self_excluded": true
+}

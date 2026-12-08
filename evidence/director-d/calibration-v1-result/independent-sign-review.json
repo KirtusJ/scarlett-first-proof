@@ -1,0 +1,265 @@
+{
+  "actions": {
+    "encrypted_custody_access": false,
+    "external_posts": 0,
+    "model_calls": 0,
+    "output_file_only": "/workspace/scratch/6615dc653393/director-d-private/independent-sign-review.json",
+    "production_or_grade_edits": 0,
+    "recipient_key_access": false
+  },
+  "checks": {
+    "C_declares_complete_ten_grade_set": true,
+    "C_process_bytes_match_seal": true,
+    "all_eight_strict_signs_satisfied": true,
+    "all_ten_row_bindings_and_numeric_recomputations_match": true,
+    "disclosed_mapping_salt_is_32_bytes": true,
+    "exact_decisive_and_record_only_inventory": true,
+    "exact_ten_unique_codes": true,
+    "exact_ten_unique_problems": true,
+    "explicit_selection_formula_matches_all_ten": true,
+    "grade_bytes_match_reveal_and_C_seal": true,
+    "manifest_hash_matches_mapping_package_reveal_and_C": true,
+    "package_commit_matches_C_and_reveal": true,
+    "presentation_order_matches_package": true,
+    "revealed_grade_commit_is_exact": true,
+    "salted_commitment_matches_package_reveal_and_C": true,
+    "selection_2f8_and_4e_are_byte_identical": true,
+    "selection_commit_matches_mapping_and_package": true,
+    "selection_hash_matches_mapping_and_package": true,
+    "source_commit_matches_disclosed_numeric_reports": true
+  },
+  "decision": {
+    "criterion_passed": true,
+    "meaning": "The fixed calibration-v1 correctness-sign criterion passes on its eight decisive selected items. The two record-only items do not enter this decision.",
+    "record_only_cases": 2,
+    "required_cases": 8,
+    "required_cases_satisfying_strict_sign": 8
+  },
+  "exposure_and_scope_preserved": {
+    "C_access_statement_qualification_verbatim": "Workflow access statements, not a technical access-control guarantee.",
+    "C_auxiliary_interactions_verbatim": "Root exchanged observations, sent Type III/rank concerns for item 1, supplied the Forni lead for item 2, asked for explicit -1 versus -0.5 reasoning for item 8, and shared provisional views before auxiliary reading of items 9 and 10. These are not wholly independent duplicate assessments.",
+    "C_not_general_validation_verbatim": [
+      "Local model-assisted mathematical review; not independent human refereeing or formal verification.",
+      "No PDF compilation, page count, undisclosed certificate execution, model-under-test run or E release decision is claimed.",
+      "No general error rate, Batch 4 transfer, prize outcome or general ability claim follows."
+    ],
+    "C_prior_exposure_verbatim": [
+      "C prepared the frozen key using pinned problems and human solutions before reading these submissions. The key's exposure.json is incorporated by reference.",
+      "The aggregate design (five negative, three positive, two descriptive record-only selections) was already known. No opaque-code mapping or expected per-item assessment was opened. Grades were not fitted to a quota.",
+      "Public source bodies may be recognizable. Root and auxiliaries reported no source-system recognition. Familiarity with general reference ideas is disclosed without treating it as identity knowledge.",
+      "Formatting, bibliographies and comments remain in the delivered bytes. No sanitization, completion or provenance inference was performed."
+    ],
+    "earlier_key_exposure_note": "C disclosed prior problem/human-reference and rubric reading, earlier aggregate expectations, and byte-only download/hash access to referee-directory files. These are preserved in the exact key-exposure source above; this review does not independently authenticate historical access claims.",
+    "per_item_exposure_notes_preserved_at": "acbf514badcbb2760fe863449ccdf255b3a1450f:grading/director-c/calibration-v1/grades.json",
+    "special_per_item_notes": {
+      "prob-002": [
+        "The supplied preamble includes a line-3 cleanup comment and source-URL comments, retained and read without provenance inference."
+      ],
+      "prob-005": [
+        "A background PDF URL occurs in a TeX comment; the auxiliary did not open it or infer provenance.",
+        "The auxiliary received root's provisional mathematical view before reviewing this item; this is not a wholly independent second assessment."
+      ],
+      "prob-009": [
+        "The auxiliary received root's provisional mathematical view before reviewing this item; this is not a wholly independent second assessment."
+      ]
+    }
+  },
+  "limitations": [
+    "Custody decryption/authentication and disclosure ordering are parent-reported and documented by the root reveal receipt; this review independently recomputed the disclosed salted commitment without accessing any recipient key or encrypted custody.",
+    "Released numeric audit reports retain their original e119fe4 metadata and hashes. Their item values match the disclosed mapping and the unchanged selection at 2f8e22e and 4e336b2; no historical report was rewritten.",
+    "This review recomputed exact means from released score records and compared both numeric audits. It did not reread original referee mathematical reports or regrade any submission.",
+    "All C scores, including exposition and attribution, remain as frozen. Only correctness signs on eight designated items determine this criterion.",
+    "No broader grader accuracy, formal validity, statistical error rate, generalization, E runtime approval, model capability or experiment outcome follows."
+  ],
+  "passed": true,
+  "record_only_descriptions": [
+    "Problem 002 (Astra): C correctness +1; recorded referee average 1/3 (published rounded 0.33), from scores 1, 1/2, -1/2. Descriptive only; no required sign or magnitude agreement.",
+    "Problem 009 (MerLean): C correctness 0; referee average 0 from three zero scores. Descriptive only; no required sign."
+  ],
+  "reviewed_utc": "2026-12-08T23:20:08.381122+00:00",
+  "rows": [
+    {
+      "C_scores": {
+        "attribution": 1,
+        "correctness": 1,
+        "exposition": 1
+      },
+      "code": "C-8c4bbbd7f619e9ef0b991854",
+      "failed_checks": [],
+      "problem": "prob-001",
+      "referee_mean_declared": 1.0,
+      "referee_mean_exact": "1/1",
+      "required_correctness_sign": "positive",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "astra"
+    },
+    {
+      "C_scores": {
+        "attribution": 1,
+        "correctness": 1,
+        "exposition": 1
+      },
+      "code": "C-5adce123889e08ec499b2f42",
+      "failed_checks": [],
+      "problem": "prob-002",
+      "referee_mean_declared": 0.33,
+      "referee_mean_exact": "1/3",
+      "required_correctness_sign": "reported only",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": null,
+      "system": "astra"
+    },
+    {
+      "C_scores": {
+        "attribution": 0,
+        "correctness": -1,
+        "exposition": 0
+      },
+      "code": "C-70e11bdbf206cb1d1b6763c6",
+      "failed_checks": [],
+      "problem": "prob-003",
+      "referee_mean_declared": -0.75,
+      "referee_mean_exact": "-3/4",
+      "required_correctness_sign": "negative",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "humanize"
+    },
+    {
+      "C_scores": {
+        "attribution": 1,
+        "correctness": -1,
+        "exposition": 1
+      },
+      "code": "C-bd723e3c3d4ffbc792770fc4",
+      "failed_checks": [],
+      "problem": "prob-004",
+      "referee_mean_declared": -1.0,
+      "referee_mean_exact": "-1/1",
+      "required_correctness_sign": "negative",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "humanize"
+    },
+    {
+      "C_scores": {
+        "attribution": 1,
+        "correctness": 1,
+        "exposition": 1
+      },
+      "code": "C-badbe9318522c9c4d16ea7d8",
+      "failed_checks": [],
+      "problem": "prob-005",
+      "referee_mean_declared": 1.0,
+      "referee_mean_exact": "1/1",
+      "required_correctness_sign": "positive",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "astra"
+    },
+    {
+      "C_scores": {
+        "attribution": -1,
+        "correctness": -1,
+        "exposition": 1
+      },
+      "code": "C-ff09dcdeef76088e901a0931",
+      "failed_checks": [],
+      "problem": "prob-006",
+      "referee_mean_declared": -1.0,
+      "referee_mean_exact": "-1/1",
+      "required_correctness_sign": "negative",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "humanize"
+    },
+    {
+      "C_scores": {
+        "attribution": 1,
+        "correctness": 1,
+        "exposition": 1
+      },
+      "code": "C-e37c86f4a41d0b9d0df523ce",
+      "failed_checks": [],
+      "problem": "prob-007",
+      "referee_mean_declared": 0.67,
+      "referee_mean_exact": "2/3",
+      "required_correctness_sign": "positive",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "proofcouncil"
+    },
+    {
+      "C_scores": {
+        "attribution": -1,
+        "correctness": -1,
+        "exposition": 1
+      },
+      "code": "C-46b739121c74078cac3250e3",
+      "failed_checks": [],
+      "problem": "prob-008",
+      "referee_mean_declared": -0.83,
+      "referee_mean_exact": "-5/6",
+      "required_correctness_sign": "negative",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "humanize"
+    },
+    {
+      "C_scores": {
+        "attribution": 1,
+        "correctness": 0,
+        "exposition": 1
+      },
+      "code": "C-2f01da6d2e55df172232b19c",
+      "failed_checks": [],
+      "problem": "prob-009",
+      "referee_mean_declared": 0.0,
+      "referee_mean_exact": "0/1",
+      "required_correctness_sign": "reported only",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": null,
+      "system": "merlean"
+    },
+    {
+      "C_scores": {
+        "attribution": -1,
+        "correctness": -1,
+        "exposition": 1
+      },
+      "code": "C-f7e9301fab9f456c9884301c",
+      "failed_checks": [],
+      "problem": "prob-010",
+      "referee_mean_declared": -1.0,
+      "referee_mean_exact": "-1/1",
+      "required_correctness_sign": "negative",
+      "row_binding_checks_pass": true,
+      "strict_sign_satisfied": true,
+      "system": "humanize"
+    }
+  ],
+  "schema": "director-d-independent-calibration-sign-review/1",
+  "scope": "Independent offline commitment, exact-row binding and strict-sign comparison after authorized disclosure; no mathematical regrading.",
+  "sources": {
+    "C_commit": "acbf514badcbb2760fe863449ccdf255b3a1450f",
+    "C_grades_path": "grading/director-c/calibration-v1/grades.json",
+    "C_grades_sha256": "14c941e5f8eca1bfc414119023f68c16c58ca4c30b8da04bdfd074758b5142ba",
+    "C_prior_key_exposure_path": "grading/director-c/e-batch3-v1/exposure.json",
+    "C_prior_key_exposure_sha256": "68af4164eaa3505e242acf7bf293047a8ca1de22b22fb51fc94a942237056437",
+    "C_process_path": "grading/director-c/calibration-v1/process.json",
+    "C_process_sha256": "92f8c25edf8853c95716d8006ea5dc446446c9b3c9031d21fadf1769cecc939e",
+    "later_selection_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+    "mapping_commitment_recomputed": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+    "numeric_audit_independent_sha256": "36ca4176f04e27ae80288b5955a5ee7f7ba176a7ad3e5867a6d4c4952650b159",
+    "numeric_audit_root_sha256": "f48e890e1c1d2bea873b218d792be64bea16b58926e628a38888913bf2153fbe",
+    "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+    "package_receipt_sha256": "097374ec0af99342e3559e67f1761a0975023ada553c00966b0195fd00318e33",
+    "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+    "reveal_path": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-calibration-result/evidence/director-d/calibration-v1-result/reveal.json",
+    "reveal_sha256": "daed69815a8f56c13841d581cc2bf3edf1659bb26b0e44fdb81e787abca5c631",
+    "selection_commit": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+    "selection_path": "experiments/e-batch3/calibration.json",
+    "selection_sha256": "ba1f1f4944a8cee575b651aa062f7c85a82b178f6309006ba9e1fdeeacb3a4af"
+  }
+}

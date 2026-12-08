@@ -1,0 +1,16 @@
+{
+  "C_verifier_receipt_sha256": "53f1dfbea5e7ed4440a2d8baf923f00f9c8c49020e4ad3506b75bbec1d6c3b28",
+  "commitment_recomputed": true,
+  "complete_C_verification_before_key_input": true,
+  "decryption_authenticated": true,
+  "disclosed_utc": "2026-12-08T23:17:32.345197+00:00",
+  "embedded_numeric_reports_verified": 2,
+  "exact_source_problem_and_title_transform_pairs": 10,
+  "key_input_channel": "echo-disabled terminal stdin",
+  "mapping_disclosed_after_complete_grade_commit": "acbf514badcbb2760fe863449ccdf255b3a1450f",
+  "new_model_calls": 0,
+  "private_key_file_created": false,
+  "private_key_printed": false,
+  "schema": "director-d-calibration-disclosure-receipt/1",
+  "script_sha256": "3455203307fe55ed5d911582abed0abfb6f163531898ee7d23ef85e14655c82c"
+}

@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-calibration-result/evidence/director-d/calibration-v1-result/verify_reveal.py",
+    "--repo",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-calibration",
+    "--result",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-calibration-result/evidence/director-d/calibration-v1-result"
+  ],
+  "elapsed_seconds": 0.09421134300100675,
+  "exit": 0,
+  "new_model_calls": 0,
+  "private_key_access": false,
+  "source_sha256": "f6e42c916d60002e1db20b47a4cdc4fd85e2311c169f682484886e0d59aebbeb",
+  "started_utc": "2026-12-08T23:19:19.881806+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "7106cee350bc8b826bf7d24dc01888638bc621e82bc2e5847b8fbaf27afcacdb"
+}

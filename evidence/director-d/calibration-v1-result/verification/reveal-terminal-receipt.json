@@ -1,0 +1,15 @@
+{
+  "schema": "director-d-calibration-reveal-terminal-capture/1",
+  "session_id": 31067,
+  "exit": 0,
+  "capture_representation": "Tool-returned terminal text; CRLF normalized to LF.",
+  "private_input_retained": false,
+  "private_key_file_created": false,
+  "source_script": "reveal_mapping.py",
+  "tool_wall_seconds": {
+    "start": 1.001565812,
+    "final": 0.54431399
+  },
+  "whole_process_elapsed_seconds": null,
+  "whole_process_elapsed_scope": "Not measured by the two tool interactions; no runtime estimate inferred."
+}

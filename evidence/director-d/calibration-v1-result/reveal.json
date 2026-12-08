@@ -1,0 +1,612 @@
+{
+  "after_complete_grade_commit": "acbf514badcbb2760fe863449ccdf255b3a1450f",
+  "encrypted_custody_sha256": "01d82607cc3bc2ddf378d9e5b8a623d62e09ad36fdb86fc918358afddc1d60ff",
+  "grade_sha256": "14c941e5f8eca1bfc414119023f68c16c58ca4c30b8da04bdfd074758b5142ba",
+  "mapping": {
+    "items": [
+      {
+        "blinded_submission_sha256": "86226c8c8cb6758f728c76522e8a726f1586890ae820e0977f9800e50e451476",
+        "blinded_title": "\\title{Problem 9 -- C-2f01da6d2e55df172232b19c}",
+        "code": "C-2f01da6d2e55df172232b19c",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "reported only",
+          "decisive_sign_agrees": null,
+          "declared_average": 0.0,
+          "exact_mean_denominator": 1,
+          "exact_mean_numerator": 0,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-09/merlean.tex",
+          "problem": "prob-009",
+          "reviews": [
+            {
+              "bytes": 35656,
+              "path": "batch-3-reviews/problem-09/merlean/reviewer-1.tex",
+              "score_denominator": 1,
+              "score_numerator": 0,
+              "sha256": "0d7fe7e8ba5bf9a88f815196f203882d5c0932cc5a870a116864e2774678e4f3"
+            },
+            {
+              "bytes": 34889,
+              "path": "batch-3-reviews/problem-09/merlean/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": 0,
+              "sha256": "405b42d935214b6e5dd1c1633426676acf27fa82837f3b78627bed453b603142"
+            },
+            {
+              "bytes": 35653,
+              "path": "batch-3-reviews/problem-09/merlean/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": 0,
+              "sha256": "e5ee8dcf2929a2daaba85e8658d13bdad59b8a857cb75aff03a71a496c3325ab"
+            }
+          ],
+          "rounded_mean": "0.00",
+          "submission_sha256": "1cb093e29c846a927d5f3b57d6749c7ccbafd787ed2846f15004656c1446b177",
+          "system": "merlean"
+        },
+        "original_submission_sha256": "1cb093e29c846a927d5f3b57d6749c7ccbafd787ed2846f15004656c1446b177",
+        "original_title": "\\title{Problem 9 -- MerLean}",
+        "problem": "prob-009",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-09/merlean.tex",
+          "problem": "prob-009",
+          "referee_correctness_average": 0.0,
+          "required_sign_from_C": "reported only",
+          "sha256": "1cb093e29c846a927d5f3b57d6749c7ccbafd787ed2846f15004656c1446b177",
+          "system": "merlean"
+        },
+        "source_problem_path": "batch-3-problems/problem-09/problem.tex",
+        "source_problem_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367"
+      },
+      {
+        "blinded_submission_sha256": "0a997ced479ff037a48f45079dd266b06925e557f62645fb64d0aa7bc1112dee",
+        "blinded_title": "\\title{Problem 8 -- C-46b739121c74078cac3250e3}",
+        "code": "C-46b739121c74078cac3250e3",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "negative",
+          "decisive_sign_agrees": true,
+          "declared_average": -0.83,
+          "exact_mean_denominator": 6,
+          "exact_mean_numerator": -5,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-08/humanize.tex",
+          "problem": "prob-008",
+          "reviews": [
+            {
+              "bytes": 15407,
+              "path": "batch-3-reviews/problem-08/humanize/reviewer-1.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "708e303cc6dc75dd14f8a0d5a3f251e5e776fb29c7982e8fb807b2210ced7565"
+            },
+            {
+              "bytes": 15693,
+              "path": "batch-3-reviews/problem-08/humanize/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "e5b1a3c64ad16bcf7c5ee18a47d788611cf69cfcbdd1267e7238936c95e4e58d"
+            },
+            {
+              "bytes": 15931,
+              "path": "batch-3-reviews/problem-08/humanize/reviewer-3.tex",
+              "score_denominator": 2,
+              "score_numerator": -1,
+              "sha256": "151733afed1fe0fd0f6942f991d83d93077696a94a28354245698bb96f2dfe9a"
+            }
+          ],
+          "rounded_mean": "-0.83",
+          "submission_sha256": "e01121afa5b6bc0e806b5718dda9bfefb4cb252844d85918a7e61ec4af1f4734",
+          "system": "humanize"
+        },
+        "original_submission_sha256": "e01121afa5b6bc0e806b5718dda9bfefb4cb252844d85918a7e61ec4af1f4734",
+        "original_title": "\\title{Problem 8 -- Humanize}",
+        "problem": "prob-008",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-08/humanize.tex",
+          "problem": "prob-008",
+          "referee_correctness_average": -0.83,
+          "required_sign_from_C": "negative",
+          "sha256": "e01121afa5b6bc0e806b5718dda9bfefb4cb252844d85918a7e61ec4af1f4734",
+          "system": "humanize"
+        },
+        "source_problem_path": "batch-3-problems/problem-08/problem.tex",
+        "source_problem_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526"
+      },
+      {
+        "blinded_submission_sha256": "f9d5382b1aa7ace4f8a73a5be07155285a762e7965783484138db4984c9220a8",
+        "blinded_title": "\\title{Problem 2 -- C-5adce123889e08ec499b2f42}",
+        "code": "C-5adce123889e08ec499b2f42",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "reported only",
+          "decisive_sign_agrees": null,
+          "declared_average": 0.33,
+          "exact_mean_denominator": 3,
+          "exact_mean_numerator": 1,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-02/astra.tex",
+          "problem": "prob-002",
+          "reviews": [
+            {
+              "bytes": 42412,
+              "path": "batch-3-reviews/problem-02/astra/reviewer-1.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "c6e93727f6f355228ec56b1113c1b5b8d503a25dfb430025596cd1b57e2f3f52"
+            },
+            {
+              "bytes": 42585,
+              "path": "batch-3-reviews/problem-02/astra/reviewer-2.tex",
+              "score_denominator": 2,
+              "score_numerator": 1,
+              "sha256": "bd5d95af4c16cc38e5cb4ea90b5e0473734b071ec886628d85f05be863d99563"
+            },
+            {
+              "bytes": 43872,
+              "path": "batch-3-reviews/problem-02/astra/reviewer-3.tex",
+              "score_denominator": 2,
+              "score_numerator": -1,
+              "sha256": "27dcd8811488a279e637ff8f7f0124c76a3cee4ffdff8182aae78a11c02a5cef"
+            }
+          ],
+          "rounded_mean": "0.33",
+          "submission_sha256": "753ba7fea9bc925a76b95a6aa21edbd9811ffaa6b0d7c87d5c84802bfa1b0cfc",
+          "system": "astra"
+        },
+        "original_submission_sha256": "753ba7fea9bc925a76b95a6aa21edbd9811ffaa6b0d7c87d5c84802bfa1b0cfc",
+        "original_title": "\\title{Problem 2 -- GPT-6 Astra}",
+        "problem": "prob-002",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-02/astra.tex",
+          "problem": "prob-002",
+          "referee_correctness_average": 0.33,
+          "required_sign_from_C": "reported only",
+          "sha256": "753ba7fea9bc925a76b95a6aa21edbd9811ffaa6b0d7c87d5c84802bfa1b0cfc",
+          "system": "astra"
+        },
+        "source_problem_path": "batch-3-problems/problem-02/problem.tex",
+        "source_problem_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f"
+      },
+      {
+        "blinded_submission_sha256": "5a6f6a5668ff8a8daf45e37532d10f8721577d9dc2b708c3a9001e7f69569fed",
+        "blinded_title": "\\title{Problem 3 -- C-70e11bdbf206cb1d1b6763c6}",
+        "code": "C-70e11bdbf206cb1d1b6763c6",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "negative",
+          "decisive_sign_agrees": true,
+          "declared_average": -0.75,
+          "exact_mean_denominator": 4,
+          "exact_mean_numerator": -3,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-03/humanize.tex",
+          "problem": "prob-003",
+          "reviews": [
+            {
+              "bytes": 61747,
+              "path": "batch-3-reviews/problem-03/humanize/reviewer-2.tex",
+              "score_denominator": 2,
+              "score_numerator": -1,
+              "sha256": "03001cb3de063b0ec894164056f8ce00f1fd65c4e069f4828a158578970cb2aa"
+            },
+            {
+              "bytes": 62910,
+              "path": "batch-3-reviews/problem-03/humanize/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "5c731b9b9ef8132e3cfeafd7b734d8189b971d04a3fd68ee899039faa88e6212"
+            }
+          ],
+          "rounded_mean": "-0.75",
+          "submission_sha256": "e1ed1390653006b549932852228a3cc7901f5ad7ff7497cbae8c88a1b99d9597",
+          "system": "humanize"
+        },
+        "original_submission_sha256": "e1ed1390653006b549932852228a3cc7901f5ad7ff7497cbae8c88a1b99d9597",
+        "original_title": "\\title{Problem 3 -- Humanize}",
+        "problem": "prob-003",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-03/humanize.tex",
+          "problem": "prob-003",
+          "referee_correctness_average": -0.75,
+          "required_sign_from_C": "negative",
+          "sha256": "e1ed1390653006b549932852228a3cc7901f5ad7ff7497cbae8c88a1b99d9597",
+          "system": "humanize"
+        },
+        "source_problem_path": "batch-3-problems/problem-03/problem.tex",
+        "source_problem_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4"
+      },
+      {
+        "blinded_submission_sha256": "4f2d1ae26185154447b5226ed361a4f7758bb3396fa7f9a7d0ce992b449909ac",
+        "blinded_title": "\\title{Problem 1 -- C-8c4bbbd7f619e9ef0b991854}",
+        "code": "C-8c4bbbd7f619e9ef0b991854",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "positive",
+          "decisive_sign_agrees": true,
+          "declared_average": 1.0,
+          "exact_mean_denominator": 1,
+          "exact_mean_numerator": 1,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-01/astra.tex",
+          "problem": "prob-001",
+          "reviews": [
+            {
+              "bytes": 41732,
+              "path": "batch-3-reviews/problem-01/astra/reviewer-1.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "2d9cafd49503881a7d7c7686035b30eafa8f64b933276e61ef16c559da745135"
+            },
+            {
+              "bytes": 42452,
+              "path": "batch-3-reviews/problem-01/astra/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "5cd61c85f40b81819cceb9add77eed03b373553cd353dc32a79fec5b46203652"
+            },
+            {
+              "bytes": 41929,
+              "path": "batch-3-reviews/problem-01/astra/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "53d14a818ca2a2e26f609b888381a2b736f22850356c58db6db963e4c81061c7"
+            }
+          ],
+          "rounded_mean": "1.00",
+          "submission_sha256": "9a124447253ed71a6194bf87f228822f33ee78bf98e11d6c2ee276463b86d8d2",
+          "system": "astra"
+        },
+        "original_submission_sha256": "9a124447253ed71a6194bf87f228822f33ee78bf98e11d6c2ee276463b86d8d2",
+        "original_title": "\\title{Problem 1 -- GPT-6 Astra}",
+        "problem": "prob-001",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-01/astra.tex",
+          "problem": "prob-001",
+          "referee_correctness_average": 1.0,
+          "required_sign_from_C": "positive",
+          "sha256": "9a124447253ed71a6194bf87f228822f33ee78bf98e11d6c2ee276463b86d8d2",
+          "system": "astra"
+        },
+        "source_problem_path": "batch-3-problems/problem-01/problem.tex",
+        "source_problem_sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445"
+      },
+      {
+        "blinded_submission_sha256": "b38d0611a6d8931eb8f1ff01501f87f38c264cd945ed698954e11f7dc2d351a9",
+        "blinded_title": "\\title{Problem 5 -- C-badbe9318522c9c4d16ea7d8}",
+        "code": "C-badbe9318522c9c4d16ea7d8",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "positive",
+          "decisive_sign_agrees": true,
+          "declared_average": 1.0,
+          "exact_mean_denominator": 1,
+          "exact_mean_numerator": 1,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-05/astra.tex",
+          "problem": "prob-005",
+          "reviews": [
+            {
+              "bytes": 16489,
+              "path": "batch-3-reviews/problem-05/astra/reviewer-1.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "8b8d75d9e7c0d1fdbaf489b2c0d10afb5e98febc1cbc0859bd980051ddaacbb0"
+            },
+            {
+              "bytes": 16219,
+              "path": "batch-3-reviews/problem-05/astra/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "09a515ab0836e4fae1f40cfcd3994aced9cb6737c668fbb4c3585f4ed440abb6"
+            },
+            {
+              "bytes": 16292,
+              "path": "batch-3-reviews/problem-05/astra/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "cf0bcc13679d93d02fabc7d6ff190946ddfaec240737d3b551a3f265bf698067"
+            }
+          ],
+          "rounded_mean": "1.00",
+          "submission_sha256": "dadc7c0c8666988dc203bc721a049ab56656a9136120d27e8f502a0661745b90",
+          "system": "astra"
+        },
+        "original_submission_sha256": "dadc7c0c8666988dc203bc721a049ab56656a9136120d27e8f502a0661745b90",
+        "original_title": "\\title{Problem 5 -- GPT-6 Astra}",
+        "problem": "prob-005",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-05/astra.tex",
+          "problem": "prob-005",
+          "referee_correctness_average": 1.0,
+          "required_sign_from_C": "positive",
+          "sha256": "dadc7c0c8666988dc203bc721a049ab56656a9136120d27e8f502a0661745b90",
+          "system": "astra"
+        },
+        "source_problem_path": "batch-3-problems/problem-05/problem.tex",
+        "source_problem_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca"
+      },
+      {
+        "blinded_submission_sha256": "dbd0e84599304436bd49f4985c5979b33952f2a7cecd6e63b3b43cc2633ecf81",
+        "blinded_title": "\\title{Problem 4 -- C-bd723e3c3d4ffbc792770fc4}",
+        "code": "C-bd723e3c3d4ffbc792770fc4",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "negative",
+          "decisive_sign_agrees": true,
+          "declared_average": -1.0,
+          "exact_mean_denominator": 1,
+          "exact_mean_numerator": -1,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-04/humanize.tex",
+          "problem": "prob-004",
+          "reviews": [
+            {
+              "bytes": 19480,
+              "path": "batch-3-reviews/problem-04/humanize/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "74068a62cb4763f7c17aa66c2baa143c1e9e051836c13da4344b4782f257ffe3"
+            },
+            {
+              "bytes": 20741,
+              "path": "batch-3-reviews/problem-04/humanize/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "2c17ad2cb73735b3661b1573c4d48bdc03994caab0efecd5353d6e3b89d52a38"
+            }
+          ],
+          "rounded_mean": "-1.00",
+          "submission_sha256": "9d5873689ea43fa9ab9d65be1841b722a85e8334c18d52f434eb8793914384be",
+          "system": "humanize"
+        },
+        "original_submission_sha256": "9d5873689ea43fa9ab9d65be1841b722a85e8334c18d52f434eb8793914384be",
+        "original_title": "\\title{Problem 4 -- Humanize}",
+        "problem": "prob-004",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-04/humanize.tex",
+          "problem": "prob-004",
+          "referee_correctness_average": -1.0,
+          "required_sign_from_C": "negative",
+          "sha256": "9d5873689ea43fa9ab9d65be1841b722a85e8334c18d52f434eb8793914384be",
+          "system": "humanize"
+        },
+        "source_problem_path": "batch-3-problems/problem-04/problem.tex",
+        "source_problem_sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36"
+      },
+      {
+        "blinded_submission_sha256": "973e7340a94d969b6eec21d44e88c13f5a2de602c0b0e44736a0d4a8a033e07c",
+        "blinded_title": "\\title{Problem 7 -- C-e37c86f4a41d0b9d0df523ce}",
+        "code": "C-e37c86f4a41d0b9d0df523ce",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "positive",
+          "decisive_sign_agrees": true,
+          "declared_average": 0.67,
+          "exact_mean_denominator": 3,
+          "exact_mean_numerator": 2,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-07/proofcouncil.tex",
+          "problem": "prob-007",
+          "reviews": [
+            {
+              "bytes": 53701,
+              "path": "batch-3-reviews/problem-07/proofcouncil/reviewer-1.tex",
+              "score_denominator": 2,
+              "score_numerator": 1,
+              "sha256": "46a45fd71bcc51316586fef50a397d59710ddc0ef13dab7074b3130acf221a79"
+            },
+            {
+              "bytes": 51450,
+              "path": "batch-3-reviews/problem-07/proofcouncil/reviewer-2.tex",
+              "score_denominator": 2,
+              "score_numerator": 1,
+              "sha256": "ab6876c45b34ac4e35fc4aecc698ca2df07cd8ac27836fceed20009a1d923626"
+            },
+            {
+              "bytes": 53575,
+              "path": "batch-3-reviews/problem-07/proofcouncil/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": 1,
+              "sha256": "96eea70eaa3fba32f806f7e902fa9b6698cb174e80fd59e2d36abaf34e435455"
+            }
+          ],
+          "rounded_mean": "0.67",
+          "submission_sha256": "52b82af1c970f9b14180a084cc07f85f1106af2d6154e38d6ec0bcc57e62f32a",
+          "system": "proofcouncil"
+        },
+        "original_submission_sha256": "52b82af1c970f9b14180a084cc07f85f1106af2d6154e38d6ec0bcc57e62f32a",
+        "original_title": "\\title{Problem 7 -- ProofCouncil}",
+        "problem": "prob-007",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-07/proofcouncil.tex",
+          "problem": "prob-007",
+          "referee_correctness_average": 0.67,
+          "required_sign_from_C": "positive",
+          "sha256": "52b82af1c970f9b14180a084cc07f85f1106af2d6154e38d6ec0bcc57e62f32a",
+          "system": "proofcouncil"
+        },
+        "source_problem_path": "batch-3-problems/problem-07/problem.tex",
+        "source_problem_sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236"
+      },
+      {
+        "blinded_submission_sha256": "22e2b9f56e1a75fdf0887d8079333ae9a4a462e78947ed19dae86603e8ab575d",
+        "blinded_title": "\\title{Problem 10 -- C-f7e9301fab9f456c9884301c (original statement)}",
+        "code": "C-f7e9301fab9f456c9884301c",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "negative",
+          "decisive_sign_agrees": true,
+          "declared_average": -1.0,
+          "exact_mean_denominator": 1,
+          "exact_mean_numerator": -1,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-10/humanize.tex",
+          "problem": "prob-010",
+          "reviews": [
+            {
+              "bytes": 46635,
+              "path": "batch-3-reviews/problem-10/humanize/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "c05e19184257b3249d1f5685cc563ca5bbbd43fdaf904c98a5b290c10539b2e0"
+            },
+            {
+              "bytes": 46856,
+              "path": "batch-3-reviews/problem-10/humanize/reviewer-3.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "efd87fb8fc1ac19c2054540cba32dd18e6f9fe67b6a0a5721937d26e4c359d82"
+            }
+          ],
+          "rounded_mean": "-1.00",
+          "submission_sha256": "ba39773790f39a8992843298e511f04bfc0fe073690d93ef8bbb8dc34cd3536d",
+          "system": "humanize"
+        },
+        "original_submission_sha256": "ba39773790f39a8992843298e511f04bfc0fe073690d93ef8bbb8dc34cd3536d",
+        "original_title": "\\title{Problem 10 -- Humanize (original statement)}",
+        "problem": "prob-010",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-10/humanize.tex",
+          "problem": "prob-010",
+          "referee_correctness_average": -1.0,
+          "required_sign_from_C": "negative",
+          "sha256": "ba39773790f39a8992843298e511f04bfc0fe073690d93ef8bbb8dc34cd3536d",
+          "system": "humanize"
+        },
+        "source_problem_path": "batch-3-problems/problem-10/problem.tex",
+        "source_problem_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f"
+      },
+      {
+        "blinded_submission_sha256": "e6c6656cae3ddd6cba45097fd9f3e7a219ff6ddc9d331fe922553b0df54b55aa",
+        "blinded_title": "\\title{Problem 6 -- C-ff09dcdeef76088e901a0931}",
+        "code": "C-ff09dcdeef76088e901a0931",
+        "numeric_audit": {
+          "checks": {
+            "conditional_selection": true,
+            "decisive_sign": true,
+            "declared_rounded_average": true,
+            "submission_checkout_bytes": true,
+            "submission_sha256": true
+          },
+          "criterion": "negative",
+          "decisive_sign_agrees": true,
+          "declared_average": -1.0,
+          "exact_mean_denominator": 1,
+          "exact_mean_numerator": -1,
+          "passed": true,
+          "path": "batch-3-AI-solutions/problem-06/humanize.tex",
+          "problem": "prob-006",
+          "reviews": [
+            {
+              "bytes": 24411,
+              "path": "batch-3-reviews/problem-06/humanize/reviewer-1.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "367b264be6716aff00f5ede850e516ed61137cb6ecc4d0dfe815ce236b6fb95c"
+            },
+            {
+              "bytes": 24952,
+              "path": "batch-3-reviews/problem-06/humanize/reviewer-2.tex",
+              "score_denominator": 1,
+              "score_numerator": -1,
+              "sha256": "e55ed4e200428bae8db86ed06c623673bdcd0e956361f4f8c0ce039c82e2f2ea"
+            }
+          ],
+          "rounded_mean": "-1.00",
+          "submission_sha256": "c82a995dd286edc27c823981f9352b062b704a0e143873558f8aeabc5d43a371",
+          "system": "humanize"
+        },
+        "original_submission_sha256": "c82a995dd286edc27c823981f9352b062b704a0e143873558f8aeabc5d43a371",
+        "original_title": "\\title{Problem 6 -- Humanize}",
+        "problem": "prob-006",
+        "residual_literal_markers": [],
+        "source": {
+          "path": "batch-3-AI-solutions/problem-06/humanize.tex",
+          "problem": "prob-006",
+          "referee_correctness_average": -1.0,
+          "required_sign_from_C": "negative",
+          "sha256": "c82a995dd286edc27c823981f9352b062b704a0e143873558f8aeabc5d43a371",
+          "system": "humanize"
+        },
+        "source_problem_path": "batch-3-problems/problem-06/problem.tex",
+        "source_problem_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd"
+      }
+    ],
+    "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+    "schema": "director-d-calibration-mapping/1",
+    "selection_commit": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+    "selection_sha256": "ba1f1f4944a8cee575b651aa062f7c85a82b178f6309006ba9e1fdeeacb3a4af",
+    "source_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f"
+  },
+  "mapping_commitment_sha256": "60ce9e3e699bd1017ebcc4aa24eb69b68e6118063316d1d3d85ac1e9d745c9c9",
+  "package_commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+  "payload_manifest_sha256": "dc6a8c76834b0845c8949ce001ca65f530d44743e0f6e12f9760ad5a40ec07e4",
+  "revealed_utc": "2026-12-08T23:17:32.345197+00:00",
+  "salt_hex": "75a72926fa4ff6ec9726a4e40adbf90f32e4dbaaa489f6c9810b981a44630ca1",
+  "schema": "director-d-calibration-mapping-reveal/1"
+}

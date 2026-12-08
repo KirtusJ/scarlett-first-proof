@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "/workspace/scratch/6615dc653393/director-d-c-calibration-freeze/grading/director-c/calibration-v1/verify_calibration.py"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/director-d-c-calibration-freeze",
+  "elapsed_seconds": 0.2251255310002307,
+  "exit": 0,
+  "grade_commit": "acbf514badcbb2760fe863449ccdf255b3a1450f",
+  "grade_commit_tree": "e9d5bc518f30bfc0d511c9fce846c0912c04ab16",
+  "new_model_calls": 0,
+  "source_sha256": "1ec39db4fe4fc32b0cf30bb7c73f24e209893ea0932c954078a6c79c30dd2fdf",
+  "started_utc": "2026-12-08T23:15:50.748461+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "93e1d38cbb7f0afd9f6855a8f8eedf30f5fe487f2f31779f56f797f589759f3b"
+}
