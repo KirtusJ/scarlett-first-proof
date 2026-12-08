@@ -1,0 +1,940 @@
+{
+  "schema": "director-d-independent-accounting-review/v1",
+  "reviewer": "/root/batch4_runner, delegated independent arithmetic readback for Director D",
+  "reviewed_at_utc": "2026-12-08T21:41:31.248357+00:00",
+  "source_commit": "7453be60a3c38e43b75c3498638d4382cf05ab71",
+  "source_worktree": "/workspace/scratch/6615dc653393/director-d-comparison-source",
+  "source_subtree": "cases/unique-matching/comparison",
+  "source_git_worktree_clean_before_and_after": true,
+  "handoff": {
+    "issue_comment_id": "7531980296",
+    "provenance": "Identifier relayed by root; comment not independently retrieved in this subtask."
+  },
+  "scope": "Accounting, caps, cutoff labels, usage summaries and timing/runtime observables only. Root owns exact stage handoff and final-file reconstruction. No inference, source edits, external posting or producer replay execution.",
+  "method": {
+    "implementation": "Fresh Python standard-library calculations; no imports or execution of deposited compare.py/audit_trace.py/harness/run.py. Duplicate JSON keys and nonfinite constants rejected. Decimal arithmetic used for recorded timings.",
+    "counter_evidence": "Server-reported counters independently cross-reconciled and summed; no tokenizer-level recount without model/tokenizer bytes.",
+    "independence": "Separate analysis implementation over the same deposited files, not an independent experimental execution.",
+    "new_inference_calls": 0,
+    "producer_code_executed": false,
+    "preparation_error": "One initial analysis-command submission had a missing brace and failed Python parsing before any code or write ran; corrected invocation produced this report."
+  },
+  "disposition": {
+    "arithmetic_and_payload_consistency": "SUPPORTED_IN_SCOPE",
+    "actual_runtime_identity_and_total_compute": "UNRESOLVED for missing observables listed below"
+  },
+  "inventory": {
+    "request_files": 7,
+    "response_files": 7,
+    "unique_response_ids": 7,
+    "expected_stage_inventory_matches": true
+  },
+  "arms": {
+    "one-shot": {
+      "stages": [
+        {
+          "arm": "one-shot",
+          "stage": "answer",
+          "requested_generation_cap": 1200,
+          "reported_prompt_tokens": 133,
+          "reported_cached_tokens": 0,
+          "reported_new_prompt_tokens": 133,
+          "reported_generated_tokens": 1200,
+          "reported_total_tokens": 1333,
+          "unused_generation_allowance": 0,
+          "finish_reason": "length",
+          "reported_client_seconds": "71.093",
+          "reported_server_prompt_seconds": "1.522214",
+          "reported_server_generation_seconds": "69.549243",
+          "reported_server_processing_seconds": "71.071457",
+          "client_minus_server_ms": "21.543",
+          "reported_prompt_plus_cap": 1333,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 715,
+          "reported_prompt_plus_actual_completion": 1333,
+          "created_unix_seconds": 1796765481,
+          "response_id": "chatcmpl-jl6MK1NiMMLNivoPqiNmdNo3bNzTzoco",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "329450f343c95e27c7c7c2639bef20d90d5ddb8e0c5a96f98403b6614c9fc3fd",
+          "response_sha256": "09bea30a5abcdfed6a5e197be6d06ec45c79deea056e6fc5f541c1eba931c46f",
+          "explicit_user_content_sha256": "23eecd3a52c379d3fd2a4f027768e890594c28c06ca57e584d9611049304f568",
+          "response_content_sha256": "c5eff297c9c5c5ff31a3ee66f2a6b071d8a974d2a4ff76821092c7511fc138c2",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "11.445218045112782",
+              "recalculated": "11.44521804511278195488721805",
+              "absolute_difference": "0.00000000000000004511278195",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "87.37273471404153",
+              "recalculated": "87.37273471404152110018696451",
+              "absolute_difference": "0.00000000000000889981303549",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "58.006040867389494",
+              "recalculated": "58.00604086738949124270225188",
+              "absolute_difference": "0.00000000000000275729774812",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "17.239583757942555",
+              "recalculated": "17.23958375794255589525251914",
+              "absolute_difference": "0.00000000000000089525251914",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        }
+      ],
+      "totals": {
+        "calls": 1,
+        "generation_ceiling": 1200,
+        "length_stops": 1,
+        "stop_stops": 0,
+        "reported_prompt_tokens": 133,
+        "reported_cached_tokens": 0,
+        "reported_new_prompt_tokens": 133,
+        "reported_generated_tokens": 1200,
+        "reported_total_tokens": 1333,
+        "unused_generation_allowance": 0,
+        "reported_client_seconds": "71.093",
+        "reported_server_prompt_seconds": "1.522214",
+        "reported_server_generation_seconds": "69.549243",
+        "reported_server_processing_seconds": "71.071457",
+        "client_minus_server_ms": "21.543"
+      },
+      "weight_hash_in_host_summary": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    },
+    "ordinary": {
+      "stages": [
+        {
+          "arm": "ordinary",
+          "stage": "draft",
+          "requested_generation_cap": 300,
+          "reported_prompt_tokens": 133,
+          "reported_cached_tokens": 0,
+          "reported_new_prompt_tokens": 133,
+          "reported_generated_tokens": 300,
+          "reported_total_tokens": 433,
+          "unused_generation_allowance": 0,
+          "finish_reason": "length",
+          "reported_client_seconds": "19.074",
+          "reported_server_prompt_seconds": "2.366147",
+          "reported_server_generation_seconds": "16.693167",
+          "reported_server_processing_seconds": "19.059314",
+          "client_minus_server_ms": "14.686",
+          "reported_prompt_plus_cap": 433,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 1615,
+          "reported_prompt_plus_actual_completion": 433,
+          "created_unix_seconds": 1796765502,
+          "response_id": "chatcmpl-IA3AeZ0tNceGhOCmW14hXFgCoHTtD72g",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2",
+          "response_sha256": "f6a53efda18ad0f41cf2b0ab6a65aa99f002d5e6a483e164a6c70536456c7ee1",
+          "explicit_user_content_sha256": "23eecd3a52c379d3fd2a4f027768e890594c28c06ca57e584d9611049304f568",
+          "response_content_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "17.79057894736842",
+              "recalculated": "17.79057894736842105263157895",
+              "absolute_difference": "0.00000000000000105263157895",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "56.20952544368546",
+              "recalculated": "56.20952544368545149561713621",
+              "absolute_difference": "0.00000000000000850438286379",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "55.82998996655519",
+              "recalculated": "55.82998996655518394648829431",
+              "absolute_difference": "0.00000000000000605351170569",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "17.91152032445371",
+              "recalculated": "17.91152032445371210867296781",
+              "absolute_difference": "0.00000000000000210867296781",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        },
+        {
+          "arm": "ordinary",
+          "stage": "feedback",
+          "requested_generation_cap": 250,
+          "reported_prompt_tokens": 402,
+          "reported_cached_tokens": 24,
+          "reported_new_prompt_tokens": 378,
+          "reported_generated_tokens": 250,
+          "reported_total_tokens": 652,
+          "unused_generation_allowance": 0,
+          "finish_reason": "length",
+          "reported_client_seconds": "19.765",
+          "reported_server_prompt_seconds": "5.655031",
+          "reported_server_generation_seconds": "14.098762",
+          "reported_server_processing_seconds": "19.753793",
+          "client_minus_server_ms": "11.207",
+          "reported_prompt_plus_cap": 652,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 1396,
+          "reported_prompt_plus_actual_completion": 652,
+          "created_unix_seconds": 1796765522,
+          "response_id": "chatcmpl-B6UzupjISEbBt7N4ftbhA051AXMib0wh",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "56566d2ab2c30a6121398716c2f060bbb8b7cddece0b7fca0c3222d3baa91ca3",
+          "response_sha256": "093dd2231ff3a8f1a9dd9b7de9f659e542cdb9872b67b6066898e6cd83ca8bbd",
+          "explicit_user_content_sha256": "b5b87204939d3e8fe8a9d5c6cfb220268fc5da3c8780c951447e5eb236ea8d46",
+          "response_content_sha256": "8183ccb1b2cc326b91a045afa22128cc01cb57d614b28ab123a80239a4018d1c",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "14.960399470899471",
+              "recalculated": "14.96039947089947089947089947",
+              "absolute_difference": "0.00000000000000010052910053",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "66.84313490058676",
+              "recalculated": "66.84313490058675186749639392",
+              "absolute_difference": "0.00000000000000813250360608",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "56.62153413654619",
+              "recalculated": "56.62153413654618473895582329",
+              "absolute_difference": "0.00000000000000526104417671",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "17.66112513992363",
+              "recalculated": "17.66112513992363301118211656",
+              "absolute_difference": "0.00000000000000301118211656",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        },
+        {
+          "arm": "ordinary",
+          "stage": "answer",
+          "requested_generation_cap": 650,
+          "reported_prompt_tokens": 703,
+          "reported_cached_tokens": 127,
+          "reported_new_prompt_tokens": 576,
+          "reported_generated_tokens": 606,
+          "reported_total_tokens": 1309,
+          "unused_generation_allowance": 44,
+          "finish_reason": "stop",
+          "reported_client_seconds": "53.519",
+          "reported_server_prompt_seconds": "8.202006",
+          "reported_server_generation_seconds": "45.300107",
+          "reported_server_processing_seconds": "53.502113",
+          "client_minus_server_ms": "16.887",
+          "reported_prompt_plus_cap": 1353,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 695,
+          "reported_prompt_plus_actual_completion": 1309,
+          "created_unix_seconds": 1796765575,
+          "response_id": "chatcmpl-JFM6YMN7YVvVKJqyKhmIh23GWxxRJlpY",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "520cfa68155a3a4c194ad31136db5382bd2f59085a032b20951154713085bdbf",
+          "response_sha256": "6f6d9f7418de4282dda73db19aa10deb9846b101d833aeb0f7d43c655fb50bbb",
+          "explicit_user_content_sha256": "a759b39e9fb7e619ecf243352057b07c02c873fd1b31fed4cf78766b393000bf",
+          "response_content_sha256": "6e8f10617e6c5da4805e18b9b199e7a32067254251e0afd4704717fc1a26d9c7",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "14.23959375",
+              "recalculated": "14.23959375",
+              "absolute_difference": "0.00000000",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "70.22672258469453",
+              "recalculated": "70.22672258469452472968198268",
+              "absolute_difference": "0.00000000000000527031801732",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "74.87620991735538",
+              "recalculated": "74.87620991735537190082644628",
+              "absolute_difference": "0.00000000000000809917355372",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "13.35537684270812",
+              "recalculated": "13.35537684270811987265283943",
+              "absolute_difference": "0.00000000000000012734716057",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        }
+      ],
+      "totals": {
+        "calls": 3,
+        "generation_ceiling": 1200,
+        "length_stops": 2,
+        "stop_stops": 1,
+        "reported_prompt_tokens": 1238,
+        "reported_cached_tokens": 151,
+        "reported_new_prompt_tokens": 1087,
+        "reported_generated_tokens": 1156,
+        "reported_total_tokens": 2394,
+        "unused_generation_allowance": 44,
+        "reported_client_seconds": "92.358",
+        "reported_server_prompt_seconds": "16.223184",
+        "reported_server_generation_seconds": "76.092036",
+        "reported_server_processing_seconds": "92.315220",
+        "client_minus_server_ms": "42.780"
+      },
+      "weight_hash_in_host_summary": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    },
+    "acr": {
+      "stages": [
+        {
+          "arm": "acr",
+          "stage": "draft",
+          "requested_generation_cap": 300,
+          "reported_prompt_tokens": 133,
+          "reported_cached_tokens": 0,
+          "reported_new_prompt_tokens": 133,
+          "reported_generated_tokens": 300,
+          "reported_total_tokens": 433,
+          "unused_generation_allowance": 0,
+          "finish_reason": "length",
+          "reported_client_seconds": "24.402",
+          "reported_server_prompt_seconds": "2.889993",
+          "reported_server_generation_seconds": "21.507181",
+          "reported_server_processing_seconds": "24.397174",
+          "client_minus_server_ms": "4.826",
+          "reported_prompt_plus_cap": 433,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 1615,
+          "reported_prompt_plus_actual_completion": 433,
+          "created_unix_seconds": 1796765603,
+          "response_id": "chatcmpl-udhAyyLJyPNb9cPJBQpVGt57ihN27HLf",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2",
+          "response_sha256": "82b7d1c4813b994aa91364ad51560b6c80c7d9f9cd58841a238735a9f105c6f5",
+          "explicit_user_content_sha256": "23eecd3a52c379d3fd2a4f027768e890594c28c06ca57e584d9611049304f568",
+          "response_content_sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "21.72927067669173",
+              "recalculated": "21.72927067669172932330827068",
+              "absolute_difference": "0.00000000000000067669172932",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "46.020872714916614",
+              "recalculated": "46.02087271491661052466217046",
+              "absolute_difference": "0.00000000000000347533782954",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "71.93037123745819",
+              "recalculated": "71.93037123745819397993311037",
+              "absolute_difference": "0.00000000000000397993311037",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "13.902333364842189",
+              "recalculated": "13.90233336484218922042828393",
+              "absolute_difference": "0.00000000000000022042828393",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        },
+        {
+          "arm": "acr",
+          "stage": "feedback",
+          "requested_generation_cap": 250,
+          "reported_prompt_tokens": 418,
+          "reported_cached_tokens": 24,
+          "reported_new_prompt_tokens": 394,
+          "reported_generated_tokens": 250,
+          "reported_total_tokens": 668,
+          "unused_generation_allowance": 0,
+          "finish_reason": "length",
+          "reported_client_seconds": "29.606",
+          "reported_server_prompt_seconds": "8.5005",
+          "reported_server_generation_seconds": "21.094959",
+          "reported_server_processing_seconds": "29.595459",
+          "client_minus_server_ms": "10.541",
+          "reported_prompt_plus_cap": 668,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 1380,
+          "reported_prompt_plus_actual_completion": 668,
+          "created_unix_seconds": 1796765632,
+          "response_id": "chatcmpl-nyGca9r4OxOj0Ab5wccNIEo5nZ6taw7F",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "94692a9a118b4d6b2d768a51681bd94000e204a327a874936e7e2b2ffa6cef2d",
+          "response_sha256": "a7bd7e2cfe6dba9af29a5387093b5ac862fcbbc7e58d62cd296cc9aed221a772",
+          "explicit_user_content_sha256": "cbce3c392879acac9c3eb0ac99c2206fce2e45c80c80c637b68eb145674e063b",
+          "response_content_sha256": "183586762d66e54b0f0bb6a6a9de0a9883ae3363065e5edd8568ce5e18feddf2",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "21.5748730964467",
+              "recalculated": "21.57487309644670050761421320",
+              "absolute_difference": "0.00000000000000050761421320",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "46.350214693253335",
+              "recalculated": "46.35021469325333803893888595",
+              "absolute_difference": "0.00000000000000303893888595",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "84.71871084337349",
+              "recalculated": "84.71871084337349397590361446",
+              "absolute_difference": "0.00000000000000397590361446",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "11.803767904929327",
+              "recalculated": "11.80376790492932458413405781",
+              "absolute_difference": "0.00000000000000241586594219",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        },
+        {
+          "arm": "acr",
+          "stage": "answer",
+          "requested_generation_cap": 650,
+          "reported_prompt_tokens": 712,
+          "reported_cached_tokens": 127,
+          "reported_new_prompt_tokens": 585,
+          "reported_generated_tokens": 528,
+          "reported_total_tokens": 1240,
+          "unused_generation_allowance": 122,
+          "finish_reason": "stop",
+          "reported_client_seconds": "54.064",
+          "reported_server_prompt_seconds": "12.630788",
+          "reported_server_generation_seconds": "41.410128",
+          "reported_server_processing_seconds": "54.040916",
+          "client_minus_server_ms": "23.084",
+          "reported_prompt_plus_cap": 1362,
+          "nominal_context_size": 2048,
+          "nominal_context_headroom_at_cap": 686,
+          "reported_prompt_plus_actual_completion": 1240,
+          "created_unix_seconds": 1796765686,
+          "response_id": "chatcmpl-1aM7Fy5FhbFeYysjVklOsoZdzpMtADbG",
+          "system_fingerprint": "b13081-553923ee5",
+          "request_sha256": "4074655e3d13df48b5f7f1c494f0fac0199bc7c78ca25c4bc9b2442c8f835517",
+          "response_sha256": "7b651f865298e584e4550b6bfe86fc34786ea9bee0279798776714e188f6a340",
+          "explicit_user_content_sha256": "4ad996173f7789e2cdff1937be13347fb3de9c0f851b0c595ea40987a8aea1a0",
+          "response_content_sha256": "32b83c165fc78f83dbafe513b2be63f782a21b8e6ed981219aa988ba0a175488",
+          "consistency_checks": {
+            "nonnegative_integer_counters": true,
+            "planned_request_cap": true,
+            "completion_within_cap": true,
+            "cache_within_prompt": true,
+            "usage_token_sum": true,
+            "prompt_evaluation_plus_cache": true,
+            "cache_counter_agreement": true,
+            "generation_counter_agreement": true,
+            "summary_raw_agreement": true,
+            "length_means_cap_reached_here": true,
+            "one_explicit_user_message": true,
+            "recorded_settings": true,
+            "request_fields": true,
+            "fingerprint": true,
+            "single_assistant_content": true,
+            "nominal_context_headroom": true,
+            "positive_reported_times": true,
+            "prompt_per_token_ms_reconciles": true,
+            "prompt_per_second_reconciles": true,
+            "predicted_per_token_ms_reconciles": true,
+            "predicted_per_second_reconciles": true
+          },
+          "rate_checks": {
+            "prompt_per_token_ms": {
+              "reported": "21.5910905982906",
+              "recalculated": "21.59109059829059829059829060",
+              "absolute_difference": "0.00000000000000170940170940",
+              "within_relative_tolerance_1e_10": true
+            },
+            "prompt_per_second": {
+              "reported": "46.3154001159706",
+              "recalculated": "46.31540011597059502542517537",
+              "absolute_difference": "0.00000000000000497457482463",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_token_ms": {
+              "reported": "78.57709297912713",
+              "recalculated": "78.57709297912713472485768501",
+              "absolute_difference": "0.00000000000000472485768501",
+              "within_relative_tolerance_1e_10": true
+            },
+            "predicted_per_second": {
+              "reported": "12.726355252995114",
+              "recalculated": "12.72635525299511269320394276",
+              "absolute_difference": "0.00000000000000130679605724",
+              "within_relative_tolerance_1e_10": true
+            }
+          }
+        }
+      ],
+      "totals": {
+        "calls": 3,
+        "generation_ceiling": 1200,
+        "length_stops": 2,
+        "stop_stops": 1,
+        "reported_prompt_tokens": 1263,
+        "reported_cached_tokens": 151,
+        "reported_new_prompt_tokens": 1112,
+        "reported_generated_tokens": 1078,
+        "reported_total_tokens": 2341,
+        "unused_generation_allowance": 122,
+        "reported_client_seconds": "108.072",
+        "reported_server_prompt_seconds": "24.021281",
+        "reported_server_generation_seconds": "84.012268",
+        "reported_server_processing_seconds": "108.033549",
+        "client_minus_server_ms": "38.451"
+      },
+      "weight_hash_in_host_summary": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    }
+  },
+  "grand_totals": {
+    "calls": 7,
+    "generation_ceiling": 3600,
+    "reported_prompt_tokens": 2634,
+    "reported_cached_tokens": 302,
+    "reported_new_prompt_tokens": 2332,
+    "reported_generated_tokens": 3434,
+    "reported_total_tokens": 6068,
+    "unused_generation_allowance": 166,
+    "length_stops": 5,
+    "stop_stops": 2,
+    "reported_client_seconds": "271.523",
+    "reported_server_prompt_seconds": "41.766679",
+    "reported_server_generation_seconds": "229.653547",
+    "reported_server_processing_seconds": "271.420226",
+    "client_minus_server_ms": "102.774"
+  },
+  "failed_consistency_checks": [],
+  "findings": [
+    "All three arms have requested generation ceilings of1200; seven calls total3600. Reported generation is1200/1156/1078, totaling3434, with166 tokens of allocated allowance unused.",
+    "One-shot answer and both draft/feedback pairs end length at exact requested caps: five capped responses. Ordinary final ends stop at606/650; ACR final ends stop at528/650.",
+    "Prompt totals include cached tokens:133/1238/1263. Newly evaluated prompt totals are133/1087/1112; cache totals are0/151/151. All raw and summary counter equalities hold.",
+    "All provided rate fields reconcile. Prompt rates use prompt_n; generation rates algebraically use predicted_n minus1. Usage completion_tokens equals predicted_n. This is a numerical observation, not an independently verified explanation of runtime token-timing semantics.",
+    "Reported prompt tokens plus requested output cap fit inside the source-declared2048 context on every call. Minimum nominal headroom is686 tokens. Actual effective context and no-truncation are not independently observed.",
+    "Nonzero cache reuse is reported within each revision arm. Source declares one new server process per arm, with three calls sharing it. A cold-cache or new-process-per-call claim is unsupported.",
+    "The initial explicit user-content hashes coincide across all three arms. Exact subsequent handoff and final-byte verification remain in the parent audit."
+  ],
+  "timing_interpretation": {
+    "client_code": "compare.py starts monotonic immediately before urlopen and ends after json.load; elapsed seconds rounded to0.001 are written into usage.json.",
+    "independent_limit": "Only rounded elapsed values are deposited; the original client monotonic start/end samples are absent. Their sums can be reproduced but the individual stopwatch durations cannot be independently remeasured.",
+    "server_fields": "prompt_ms plus predicted_ms are server-reported processing segments, not process CPU time.",
+    "outside_client_intervals": [
+      "weight hashing",
+      "server startup/readiness",
+      "request/prompt construction and request-file writing",
+      "response-file writing",
+      "server termination",
+      "final LaTeX wrapping/file writing",
+      "subsequent evaluation"
+    ],
+    "complete_experiment_wall_seconds": null,
+    "process_cpu_seconds": null,
+    "energy_or_hardware_cost": null,
+    "rounding_limit": "Seven client intervals rounded to milliseconds can differ from their unrounded sum by up to3.5ms.",
+    "response_created_unix_seconds": [
+      1796765481,
+      1796765502,
+      1796765522,
+      1796765575,
+      1796765603,
+      1796765632,
+      1796765686
+    ],
+    "last_minus_first_created_seconds": 205,
+    "created_timestamp_limit": "The205-second first-to-last response-created span is not the duration of all seven calls; the first call start is absent and timestamp semantics are not independently established."
+  },
+  "freshness_and_retry": {
+    "cache_vectors": {
+      "one-shot": [
+        0
+      ],
+      "ordinary": [
+        0,
+        24,
+        127
+      ],
+      "acr": [
+        0,
+        24,
+        127
+      ]
+    },
+    "source_lifecycle": "One server context per arm; multiple requests within each revision server context.",
+    "actual_lifecycle_logs_in_comparison_deposit": false,
+    "comparison_retry_source": "No retry branch in compare.py call(). harness/run.py has retry logic in ask(), but compare.py uses only save/server and never calls ask().",
+    "call_completeness_limit": "Seven files and the inspected producer source establish deposited coverage, not authenticated absence of unlogged calls or retries."
+  },
+  "model_runtime_observables": {
+    "observed_request_fields": {
+      "model_alias": "local-proof",
+      "temperature": 0,
+      "seed": 17,
+      "one_explicit_user_message_per_request": true
+    },
+    "observed_response_fingerprints": [
+      "b13081-553923ee5"
+    ],
+    "declared_weight_sha256_values": [
+      "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    ],
+    "declared_in_source": {
+      "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+      "runtime": "llama.cpp b13081 on CPU",
+      "context": 2048,
+      "threads": 4,
+      "parallel_slots": 1,
+      "weight_precheck": "compare.py hashes the supplied model file and compares the expected hash before creating run output; execution is not separately authenticated here.",
+      "server_log": "server() writes server.log, but these logs are absent from the comparison deposit."
+    },
+    "not_established": [
+      "actual model bytes, GGUF metadata/quantization and recomputed file hash",
+      "actual executable bytes/hash",
+      "actual process command/PIDs/start-stop and effective settings",
+      "CPU-only execution, CPU hardware/utilization/process time",
+      "exact chat template and token IDs",
+      "effective context and truncation/context-shift status",
+      "fresh server/slot state beyond returned cache counters"
+    ]
+  },
+  "comparability_limits": [
+    "Equal output ceilings do not equalize input processing or actual generated output. Request time is not whole-run compute.",
+    "The identical initial draft requests/outputs report the same133 prompt and300 completion tokens, but HTTP times are19.074s ordinary versus24.402s ACR. No review has occurred at that point; its cause cannot be assigned to the review intervention without host-load/throughput observations.",
+    "Arms run in fixed source order one-shot, ordinary, ACR. There are no repeated or randomized-order comparison runs in this deposit.",
+    "No mathematical correctness, benchmark performance, speed advantage, or equal-total-compute conclusion follows from these accounting checks."
+  ],
+  "missing_observables": [
+    {
+      "item": "Independent tokenization",
+      "missing": "Raw token IDs, exact rendered chat template and pinned usable tokenizer/model bytes.",
+      "effect": "Counts reconciled as reported, not independently re-tokenized."
+    },
+    {
+      "item": "Total compute and wall time",
+      "missing": "Whole-run start/end, process CPU counters, host load/hardware/energy, and per-arm load/shutdown durations.",
+      "effect": "No total-compute estimate or equal-compute finding."
+    },
+    {
+      "item": "Client stopwatch raw samples",
+      "missing": "Per-request monotonic start/end values.",
+      "effect": "HTTP times remain reported rounded measurements."
+    },
+    {
+      "item": "Runtime/model identity",
+      "missing": "Model bytes, executable digest, actual launch receipts and server logs.",
+      "effect": "Alias/fingerprint/declared hashes do not authenticate loaded model/runtime."
+    },
+    {
+      "item": "Freshness and all-call inventory",
+      "missing": "Server access/slot logs and observed process lifecycle.",
+      "effect": "Cannot establish cold cache per call, exactly seven total executions, or absence of unlogged retries."
+    },
+    {
+      "item": "Stopping and context mechanisms",
+      "missing": "Stop token/sequence IDs, effective context/truncation flags.",
+      "effect": "length/stop and nominal headroom provide bounded indications only."
+    },
+    {
+      "item": "HTTP wire provenance",
+      "missing": "Original transport bytes/headers and authenticated execution receipts.",
+      "effect": "save() reserializes parsed JSON; the audit checks saved semantic fields rather than original wire bytes."
+    }
+  ],
+  "false_pass_cases_to_avoid": [
+    "Self-consistent hashes cannot authenticate execution, a correct handoff, or a true timing measurement.",
+    "Seven response files cannot alone rule out an unlogged retry.",
+    "A fingerprint/model alias or repeated weight hash is not an actual independent file measurement.",
+    "Treating cached prefix tokens as new prompt evaluation inflates compute accounting.",
+    "Equal token caps, request duration, full experiment wall time and CPU time are distinct.",
+    "A stop finish label is not mathematical completion or a uniquely identified stop mechanism.",
+    "Using predicted_n rather than the observed n-1 rate convention can falsely flag generation-rate arithmetic."
+  ],
+  "selected_file_hashes": [
+    {
+      "path": "cases/unique-matching/comparison/README.md",
+      "sha256": "1611dcb454887d591d6aadf54d88c2bd311dd22d2f0010cf86aab84bcb610586",
+      "bytes": 2360,
+      "inspection_role": "design and timing-scope description"
+    },
+    {
+      "path": "cases/unique-matching/comparison/audit_trace.py",
+      "sha256": "bef89ee20170dd1f6d237821da1cf18f26c7029eb13042d8b91d91b8d685b5ca",
+      "bytes": 3037,
+      "inspection_role": "producer replay source inspected, not executed"
+    },
+    {
+      "path": "cases/unique-matching/comparison/compare.py",
+      "sha256": "d604a66f84658b3113d4e75b0c5970152d72246267b931c1a8e5972c8b662b1a",
+      "bytes": 4321,
+      "inspection_role": "read-only call and timing implementation inspection"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/answer-request.json",
+      "sha256": "4074655e3d13df48b5f7f1c494f0fac0199bc7c78ca25c4bc9b2442c8f835517",
+      "bytes": 2926,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/answer-response.json",
+      "sha256": "7b651f865298e584e4550b6bfe86fc34786ea9bee0279798776714e188f6a340",
+      "bytes": 2853,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/draft-request.json",
+      "sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2",
+      "bytes": 614,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/draft-response.json",
+      "sha256": "82b7d1c4813b994aa91364ad51560b6c80c7d9f9cd58841a238735a9f105c6f5",
+      "bytes": 1950,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/feedback-request.json",
+      "sha256": "94692a9a118b4d6b2d768a51681bd94000e204a327a874936e7e2b2ffa6cef2d",
+      "bytes": 1651,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/feedback-response.json",
+      "sha256": "a7bd7e2cfe6dba9af29a5387093b5ac862fcbbc7e58d62cd296cc9aed221a772",
+      "bytes": 1925,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/acr/usage.json",
+      "sha256": "ac5d42209688d08f2d3eb6f141751824caa53ef9d6bb87cb928de453e6c7a4f5",
+      "bytes": 755,
+      "inspection_role": "host-written summary; client durations are reported rounded observations"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/answer-request.json",
+      "sha256": "329450f343c95e27c7c7c2639bef20d90d5ddb8e0c5a96f98403b6614c9fc3fd",
+      "bytes": 615,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/answer-response.json",
+      "sha256": "09bea30a5abcdfed6a5e197be6d06ec45c79deea056e6fc5f541c1eba931c46f",
+      "bytes": 5225,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/one-shot/usage.json",
+      "sha256": "8fc571a85aab2e18f4ef3358881fa05c6cc1b33bb0f2306f5a38bb317b2971ea",
+      "bytes": 402,
+      "inspection_role": "host-written summary; client durations are reported rounded observations"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/answer-request.json",
+      "sha256": "520cfa68155a3a4c194ad31136db5382bd2f59085a032b20951154713085bdbf",
+      "bytes": 2740,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/answer-response.json",
+      "sha256": "6f6d9f7418de4282dda73db19aa10deb9846b101d833aeb0f7d43c655fb50bbb",
+      "bytes": 2925,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/draft-request.json",
+      "sha256": "1e939b0766b7185b29355078d8b9f4cccb7b36aa51609afc4d80ff59f3c9dff2",
+      "bytes": 614,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/draft-response.json",
+      "sha256": "f6a53efda18ad0f41cf2b0ab6a65aa99f002d5e6a483e164a6c70536456c7ee1",
+      "bytes": 1948,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/feedback-request.json",
+      "sha256": "56566d2ab2c30a6121398716c2f060bbb8b7cddece0b7fca0c3222d3baa91ca3",
+      "bytes": 1573,
+      "inspection_role": "captured semantic request fields"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/feedback-response.json",
+      "sha256": "093dd2231ff3a8f1a9dd9b7de9f659e542cdb9872b67b6066898e6cd83ca8bbd",
+      "bytes": 1808,
+      "inspection_role": "captured semantic response; counters independently reconciled"
+    },
+    {
+      "path": "cases/unique-matching/comparison/evidence/ordinary/usage.json",
+      "sha256": "675e0af64fb3f12ec88ecc8978cc9d4b2423d3dcbd4e9abb1da39bac7fc1cd2c",
+      "bytes": 760,
+      "inspection_role": "host-written summary; client durations are reported rounded observations"
+    },
+    {
+      "path": "cases/unique-matching/comparison/problem.tex",
+      "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef",
+      "bytes": 188,
+      "inspection_role": "input identity; mathematical assessment outside this subtask"
+    },
+    {
+      "path": "cases/unique-matching/model.json",
+      "sha256": "7a72a4c9ff55dce3861a5fc7be9868f30c5497cf2d302f2bb2696d8415acd828",
+      "bytes": 118,
+      "inspection_role": "earlier case metadata, not the seven-call comparison manifest"
+    },
+    {
+      "path": "harness/run.py",
+      "sha256": "155166ec28cb02176daf3e049cd40584bf47f854b41d36f1144eaafc4b663e0c",
+      "bytes": 9145,
+      "inspection_role": "read-only server launcher and imported helper inspection"
+    }
+  ]
+}
