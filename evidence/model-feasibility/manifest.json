@@ -3,6 +3,10 @@
   "base_commit": "3d30a2e3629ab700cffbca85d3840e5268c8328f",
   "scope": "new B-owned source and evidence only; model weights and runtime binaries are external pinned downloads",
   "files": {
+    "docs/model-feasibility/EXECUTABLE_REVIEW_BUDGET.md": {
+      "bytes": 2767,
+      "sha256": "abb8a207a8fa91862c22f9a7c30901b61ef7e1d116a455611b2585ddf7dd90d9"
+    },
     "docs/model-feasibility/README.md": {
       "bytes": 14692,
       "sha256": "bfab7f96e6370911362ae8ce1e0159b8888a4244781f8f326d8d69e49fee8a59"
@@ -18,6 +22,10 @@
     "evidence/model-feasibility/audit.txt": {
       "bytes": 389,
       "sha256": "c06532d249c6e34b27211999eb2691aa4ecbd6bd531aeb6d7803777917bfc49c"
+    },
+    "evidence/model-feasibility/executable-review-budget.json": {
+      "bytes": 3166,
+      "sha256": "1ba6ccd6a38ff062e0b5c54b626afe21d8efb5709b1f4381d77522c18dfd2b33"
     },
     "evidence/model-feasibility/host-and-runtime.json": {
       "bytes": 8937,
