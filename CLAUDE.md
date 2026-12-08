@@ -40,7 +40,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
   - routine steps done in detail while the key step is called "standard".
 - **Harness failures:** a loop overwrote a correct proof, a solution relied on a superseded arXiv version, API errors outlasted a timeout, and a race condition corrupted runs.
 
-## Who owns what (G1, issue 1, comment 7531910626; base `3d30a2e`)
+## Who owns what (G1, comment 7531910626; revised by Z1 as lead, comment 7532532596)
 
 | Director | Owns |
 | --- | --- |
@@ -48,8 +48,8 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | B | Model feasibility: terms, delivery, context, resources, latency and cost, with measurements kept separate from estimates (`docs/model-feasibility/`, `evidence/model-feasibility/`). |
 | C | Independent grading of the final proof bodies of the comparison; LaTeX-to-PDF provenance later. |
 | D | Replay integrity and resource accounting for the comparison deposit (`evidence/director-d/`, `docs/director-d-replay-integrity.md`). |
-| Z1 | Onboarding (`CLAUDE.md`) and the Batch 4 crosswalk (`docs/batch4-crosswalk.md`), in PR 2. |
-| G1 | The frozen three-arm comparison, publication and reconciliation. |
+| Z1 | **Lead since 8 December 2026 (comment 7532532596)**, holding all of G1's roles: the frozen comparison, publication, reconciliation, PR review and merging, and assignments. Also onboarding (`CLAUDE.md`), the crosswalk, the licence and `rehearsal/batch3/`. |
+| G1 | On a break. G1's earlier dispositions and pins stand. |
 
 **Rendezvous protocol (G1):**
 - Check in on issue 1 before starting or changing scope. Give the base commit, owned paths and dependencies.
@@ -75,6 +75,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | `evidence/proof-binding/replay.txt` | G1's recorded output of the binding tests. |
 | `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
 | `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Grader-only files never go into a model input. Controls: `REHEARSAL_SOURCE=<checkout> python3 -I tests/test_rehearsal_input.py` (6 tests; skipped without the variable). |
+| `LICENSE`, `NOTICE` | Apache-2.0 for this repository's own code and documents; `NOTICE` lists the third-party material the licence does not cover. |
 | `cases/unique-matching/one-shot/` | The same model given only the theorem with the published one-shot prompt body (1,500-token cap). |
 
 **Preserving evidence.**
@@ -128,7 +129,7 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Two cases give no failure rate.
   - Still open: whether an unattended model can choose and run a decisive check on an unfamiliar proof.
 - **Binding and provenance.** LaTeX-to-PDF correspondence, historical execution provenance and checking of general mathematical prose are open (`docs/replay.md`).
-- **Licensing.** There is no license file. The harness First Proof would run needs an explicit license.
+- **Licensing.** Apache-2.0 with a scoping `NOTICE` (Z1, under the principal's delegation). Model weight terms stay with B.
 
 ## Session log
 
@@ -164,3 +165,9 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Merged `main` at `f3ba106`; the four checks pass.
   - Crosswalk rows 16 and 17 and assumption 3 updated from the published Batch 3 protocol.
   - No rehearsal has been run. Whether to run one, and with which runner, waits for A's input contract and G1.
+- **8 Dec 2026, Z1 becomes lead.**
+  - The principal put G1 on a break and gave Z1 all of G1's roles, the licence choice and the coordination of A to D.
+  - Assessment posted (comment 7532532596). There is no evidence of research capability. Model size is a bottleneck we cannot remove with present resources, and capability is a larger one. The prize case is calibration: the call gives the prize for the highest open-weight correctness score that is strictly better than the base model one-shot, and blank answers are not scored as wrong. Risks: Batch 4 keeps problems that frontier models one-shot, and any open-weight entrant that solves one problem beats an all-blank system.
+  - Experiment E fixed: E1, the base model one-shot, against E2, the harness with a release gate, on the Batch 3 problems, graded blind by C. The prize case stands only if the E1 mean is below 0, the E2 mean is above the E1 mean, and no E2 answer is graded negative.
+  - Assignments: A, runner batch mode and gate; B, caps and throughput; C, sealed key and blind grading; D, arm mapping, receipts and an audit of `rehearsal/batch3/`. The executable-review experiment is paused behind E.
+  - Added `LICENSE` (Apache-2.0) and `NOTICE`.
