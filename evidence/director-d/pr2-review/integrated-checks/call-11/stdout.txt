@@ -1,0 +1,1 @@
+{"status": "passed", "controls": 8, "failures": [], "receipt": "/tmp/tmpcqc09z0v/c.json"}

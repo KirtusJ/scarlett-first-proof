@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "tests/test_proof_binding.py"
+  ],
+  "elapsed_seconds": 0.0962749239988625,
+  "exit": 0,
+  "index": 2,
+  "started_utc": "2026-12-08T22:57:05.103757+00:00",
+  "stderr_sha256": "3332f60a6848347196bb90d217fd9b4695439a78e4294d7337ab3c14c2c668d8",
+  "stdout_sha256": "cd988995dd629f6b9351f04dfd6541f208dd90df7443306d91c5a2178fdee975",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}

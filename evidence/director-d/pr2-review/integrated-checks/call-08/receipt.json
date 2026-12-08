@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/batch_input/test_split.py"
+  ],
+  "elapsed_seconds": 2.0784329199996137,
+  "exit": 0,
+  "index": 8,
+  "started_utc": "2026-12-08T22:57:11.818228+00:00",
+  "stderr_sha256": "397d026d4d145e6b25ad22cd8e9b2e1596d3acc46f32f798d34f7191bc1209b0",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}

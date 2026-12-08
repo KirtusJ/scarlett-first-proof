@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "evidence/model-feasibility/audit.py"
+  ],
+  "elapsed_seconds": 0.035253807000117376,
+  "exit": 0,
+  "index": 9,
+  "started_utc": "2026-12-08T23:02:47.268397+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "c06532d249c6e34b27211999eb2691aa4ecbd6bd531aeb6d7803777917bfc49c",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

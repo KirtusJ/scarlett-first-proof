@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "tests/test_rehearsal_input.py"
+  ],
+  "elapsed_seconds": 6.749308577000193,
+  "exit": 0,
+  "index": 15,
+  "started_utc": "2026-12-08T23:02:54.547148+00:00",
+  "stderr_sha256": "76c8876d16b1f5ec05e61a3a70edd81e8d5a901b98e63537a1f5f7d6fa5f9baf",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

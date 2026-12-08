@@ -1,0 +1,268 @@
+{
+  "additional_offline_metadata_audits": 2,
+  "check_all_executed_pass": 16,
+  "check_all_failed": 0,
+  "check_all_partial_or_skipped": 0,
+  "checks": [
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "harness/audit.py",
+        "evidence/pilot"
+      ],
+      "call": "call-01",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "cd988995dd629f6b9351f04dfd6541f208dd90df7443306d91c5a2178fdee975",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "tests/test_proof_binding.py"
+      ],
+      "call": "call-02",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "6c75df791587da7a48c840bcf5cefa6d67087af9e6800bad5652174e41f9f1bf",
+      "stdout_sha256": "cd988995dd629f6b9351f04dfd6541f208dd90df7443306d91c5a2178fdee975",
+      "unittest_methods": 4
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "cases/unique-matching/check.py",
+        "--verify"
+      ],
+      "call": "call-03",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f3bce8116a6d766d3aa000314e6deb6fa0e4096f8288df66a261df8100c9be60",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "cases/unique-matching/comparison/audit_trace.py"
+      ],
+      "call": "call-04",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ce0da5c03dabbeaac98409926440ac87526e062210a3669c867ca6d4c84017f5",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tests/test_comparison_accounting.py"
+      ],
+      "call": "call-05",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "7c9d8743c5456f8682391dcb807a4a9430a9302404d3fb87e309041882ae4fda",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 8
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/linux_runner/test_runner.py"
+      ],
+      "call": "call-06",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "beb9752d694741929a1ff364b4d8e6b7cf7b4dac43dfa3e0336be0ab41b07bb0",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 22
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/graph_tool_runner/test_runner.py"
+      ],
+      "call": "call-07",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "837d73694672ac4d4f0dca4b60f56ac7ae95ca9371ce7653fcbfd74260be3f65",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 11
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/batch_input/test_split.py"
+      ],
+      "call": "call-08",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "af657cbcde620ca8396d0ad8a7abe8ae29689e4daa3479b70fb7815b4f62611e",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 11
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "evidence/model-feasibility/audit.py"
+      ],
+      "call": "call-09",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "c06532d249c6e34b27211999eb2691aa4ecbd6bd531aeb6d7803777917bfc49c",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "evidence/director-d/audit_comparison.py",
+        "--repo",
+        ".",
+        "--commit",
+        "7453be60a3c38e43b75c3498638d4382cf05ab71",
+        "--output",
+        "/tmp/tmpm1zkh3h8/d.json"
+      ],
+      "call": "call-10",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "8af31e08f3c93a9ac69e648968b74d9e92b65bfc2c9e9ca3b7bdbf5831359d28",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "grading/director-c/executable-review-v1/verify_key.py",
+        "--out",
+        "/tmp/tmpm1zkh3h8/c.json"
+      ],
+      "call": "call-11",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "4f74e506321ae1c04dd76562793b5bc7f93428b8a6bac4a24e0e9bb86041e6e8",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "-c",
+        "import hashlib,pathlib,sys;d=pathlib.Path('grading/director-c/e-batch3-v1');rows=[l.split(None,1) for l in (d/'SHA256SUMS').read_text().splitlines() if l.strip()];bad=[n for h,n in rows if hashlib.sha256((d/n.strip().lstrip('*')).read_bytes()).hexdigest()!=h];print('E key digests:',len(rows),'files,',len(bad),'mismatched');sys.exit(bool(bad) or len(rows)<19)"
+      ],
+      "call": "call-12",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "5ec401ab3490201fa26a74accc81c9adf48bff208d7e53188c62b236c11c823d",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "grading/director-c/e-batch3-v1/verify_key.py",
+        "--source",
+        "/workspace/scratch/6615dc653393/director-d-batch3-upstream",
+        "--out",
+        "/tmp/tmpm1zkh3h8/ce"
+      ],
+      "call": "call-13",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "aa34ecb5704fd05572e49ca8b36626b61cbdbf6bdd405d7cac6d4420ed6a65aa",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "harness/e_batch_runner/test_run.py"
+      ],
+      "call": "call-14",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "12e36057b21b6a6fefbd8965e66ec74d33ca6786f54405ac4c98553a1a6b3737",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 13
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "tests/test_rehearsal_input.py"
+      ],
+      "call": "call-15",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "76c8876d16b1f5ec05e61a3a70edd81e8d5a901b98e63537a1f5f7d6fa5f9baf",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 16
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-I",
+        "tests/test_e_render.py"
+      ],
+      "call": "call-16",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "2429ba5b51e60c9ed54e2c384c17e6bdddd3ce7c3950ce1fc453091319c679ea",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unittest_methods": 4
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "evidence/model-feasibility/audit_e_context.py",
+        "--run",
+        "evidence/model-feasibility/e-7b-context-01",
+        "--driver",
+        "evidence/model-feasibility/e-7b-context-01/driver_snapshot.py"
+      ],
+      "call": "call-17",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "0b81977f5f0ebc445b287aba8d046ac14b6c9fb731503ff8540d275a0297e461",
+      "unittest_methods": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "evidence/model-feasibility/audit_e_context.py",
+        "--run",
+        "evidence/model-feasibility/e-7b-context-02",
+        "--driver",
+        "evidence/model-feasibility/e-7b-context-02/driver_snapshot.py"
+      ],
+      "call": "call-18",
+      "exit": 0,
+      "skipped_marker_present": false,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "bc845ef23c83e951bd26eb93b6955cbb80fd67fd47c9f185487821d2ca9e58bf",
+      "unittest_methods": 0
+    }
+  ],
+  "nested_process_count": "Not counted by this parent observer; suite method counts are distinct from subprocess totals.",
+  "reviewed_head": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "schema": "director-d-pr2-check-counts/1",
+  "unittest_methods": 89,
+  "unittest_suites": 8
+}

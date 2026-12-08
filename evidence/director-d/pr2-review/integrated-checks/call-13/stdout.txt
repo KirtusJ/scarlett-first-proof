@@ -1,0 +1,1 @@
+{"mode": "sealed_verification", "problem_records_verified": 10, "receipt_sha256": "5763a1333c1af44cfea6003e95c2e933e4eb8bc60a77d54d8c13ca7e692247a7", "source_files_verified": 299, "status": "pass"}

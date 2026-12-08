@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "cases/unique-matching/check.py",
+    "--verify"
+  ],
+  "elapsed_seconds": 0.03294710800037137,
+  "exit": 0,
+  "index": 3,
+  "started_utc": "2026-12-08T23:02:38.729002+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "f3bce8116a6d766d3aa000314e6deb6fa0e4096f8288df66a261df8100c9be60",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

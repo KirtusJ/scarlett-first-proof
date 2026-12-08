@@ -1,0 +1,41 @@
+{
+  "schema": "director-c.e-batch3-verification.v1",
+  "started_at_utc": "2026-12-08T23:02:47.716782+00:00",
+  "mode": "sealed_verification",
+  "source_repository": "https://github.com/1stproof/batch-3",
+  "source_commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "source_files_verified": 299,
+  "source_git_blobs_verified": 299,
+  "problem_records_verified": 10,
+  "experiment_model_calls": 0,
+  "upstream_code_executions": 0,
+  "reference_text_printed": false,
+  "scope": "Byte identity, schema and source binding only; no proof correctness or calibration claim.",
+  "python_version": "3.12.16",
+  "key_manifest": {
+    "verified_files": 19,
+    "sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839"
+  },
+  "core_key_sha256": {
+    "NOTICE.md": "e47371abf9b485c99129c6554ff1ce154869477a1faf344742ed7dece1ff3572",
+    "README.md": "8d5c2d4575ea025c08f2e85b69fc4f84b34839fd9f8b09e632e0e6bea96aced8",
+    "exposure.json": "68af4164eaa3505e242acf7bf293047a8ca1de22b22fb51fc94a942237056437",
+    "grade-template.json": "c5553e0ab44d1a737ebab145345380945c56a48a233f0c7f767a4137dfae00fb",
+    "key.json": "0561f4539e0600f6db4e5677243d7d37e9d4de478d85d8efea2e43046af77443",
+    "problems/prob-001.json": "8af5460dc7107608e2dc74176f41bafd2dde419ec5c93dc6f9bb57fb5a0a85f1",
+    "problems/prob-002.json": "ad36d066a45a6335922e6ce375ba28e7c8b5a0f117e134540dbfb8cc653a2bc6",
+    "problems/prob-003.json": "d9dfa33022e6322f55ac609b1e0bedb846cb16c3a323791f5967da98e8a0dd8c",
+    "problems/prob-004.json": "3dc9ee0422d4b49ff097db62efa874a7815c3f5046c9d0fcff2f35be830322a3",
+    "problems/prob-005.json": "2fbab830d4a4e3c3c7e0b37200a34656cd489958569fcf7a062bdb3e877dabe9",
+    "problems/prob-006.json": "6b396182621b5e3209ae2fd9ae34e9a07081c376b1e02fb4f473c98bef8ff554",
+    "problems/prob-007.json": "2f5fefda0b0e52606b2be77f568b3d6ba1999371bbd4d68b7053f3b10b80a7ac",
+    "problems/prob-008.json": "f5d6c12cf418019fb64cb7d76de7c1e34e2aa137c1147ae30f0f6e3d13b3d3ee",
+    "problems/prob-009.json": "120d9210297e746f710aa453864b9d07ca7cfc22c595c323224b7fe0cfb07bac",
+    "problems/prob-010.json": "08b1e1d09928c449f98ae466384272efb0ea301ae1ade520af8dc2d44fc967c9",
+    "reference-inventory.json": "bc1f057df29e22c7d71cf98d49372a6833f79e627543a5161c8bd1f800f78652",
+    "verify_key.py": "d691e9fe78c4e0cc7c2453eb59f708b914cb35e3243ee50c70b792f3a5e19783"
+  },
+  "seal_scope": "Schema and file bindings checked; chronology/access assertions require external acknowledgments.",
+  "status": "pass",
+  "finished_at_utc": "2026-12-08T23:02:48.028215+00:00"
+}

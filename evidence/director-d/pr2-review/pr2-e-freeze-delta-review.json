@@ -1,0 +1,725 @@
+{
+  "schema": "director-d.pr2-e-freeze-delta-review.v1",
+  "client_date": "2026-12-08",
+  "reviewed_head": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+  "reviewed_tree": "9eda551031db036022432f137df181ee8ccf2abb",
+  "prior_head": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+  "A_host_plan_commit": "520fd6ffa314fd2cda5a038d28400cebd7f1a2e1",
+  "scope": "B/E numeric-freeze delta, recorded count/resource provenance, auditor source coverage, and alignment to the prospective A host plan. Read-only source/metadata checks; no model calls, producer tests, E outputs or grades.",
+  "previous_review_preserved": {
+    "path": "/workspace/scratch/6615dc653393/director-d-private/pr2-e-review.json",
+    "sha256": "3590e2397228eda4eae775c34bddca1472f5714d784a04a3c5139787288c0f77",
+    "unchanged": true
+  },
+  "disposition": {
+    "new_integration_blockers_found": [],
+    "old_null_budget_blocker": "RESOLVED: exactly context 16384 and cap 4096 replace null; other protocol fields are unchanged from the prior head.",
+    "numerical_fit": "All ten recorded complete chat-prompt counts fit with cap and one-token headroom.",
+    "live_run_authorized_or_observed": false,
+    "fresh_auditor_and_integration_execution_owner": "root"
+  },
+  "reviewed_files": [
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "docs/model-feasibility/E_BUDGET.md",
+      "bytes": 17900,
+      "sha256": "4b7812ff628f3c3c9fb439f571de097e1c74858b250306560b59770c9588761e",
+      "review_scope": "Full source/document text"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e_context_probe.py",
+      "bytes": 20813,
+      "sha256": "43ea2ed9d418918ef31fdb65c793c252931552739def1d6f967934e583c236b6",
+      "review_scope": "Full source/document text"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/audit_e_context.py",
+      "bytes": 7693,
+      "sha256": "d717df9583a6a5572cee191cbe6a2cfd943e07e0cc32c303d75725200c40445b",
+      "review_scope": "Full source/document text"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/export_e_context.py",
+      "bytes": 3063,
+      "sha256": "397d27b933a69352976cb86681e2257cd3fc6062dff85c453e3b2e77b5943d5f",
+      "review_scope": "Full source/document text"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "experiments/e-batch3/protocol.json",
+      "bytes": 6026,
+      "sha256": "fdb86b065fa0c94d3f85af7d1521c7fb8ef52c5332357a438de646d314bc3bea",
+      "review_scope": "Full source/document text"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-budget-freeze.json",
+      "bytes": 9821,
+      "sha256": "2e6f5379c2cad27c7eb781c5399719fd2343bf25d6514f4db0e2fe3bfc7e0285",
+      "review_scope": "Structured fields relevant to freeze, provenance and artifact links; no larger-model assessment rerun"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-input-reproduction.json",
+      "bytes": 3666,
+      "sha256": "151722f7b4f988e38b9b318c88b9bd06bf35a5b77bf4e9a25bfd0d77e698a40e",
+      "review_scope": "Structured fields relevant to freeze, provenance and artifact links; no larger-model assessment rerun"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-builder-v2-readback.json",
+      "bytes": 1748,
+      "sha256": "329255ba60a61b705818b8e98eb194763e99547ce6f0155004c7abfcaae49270",
+      "review_scope": "Structured fields relevant to freeze, provenance and artifact links; no larger-model assessment rerun"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-source-readback.json",
+      "bytes": 4293,
+      "sha256": "820c92249288ee625f72f71ea890e0c9971b5a734ac62ffe75676cc8dc4ba8ed",
+      "review_scope": "Structured fields relevant to freeze, provenance and artifact links; no larger-model assessment rerun"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-manifest.json",
+      "bytes": 19625,
+      "sha256": "7e7bb878c8e245f8e60f2b7a2826ffe1ccf84388e7c73bc123107f2315978b24",
+      "review_scope": "Structured fields relevant to freeze, provenance and artifact links; no larger-model assessment rerun"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/qwen-7b-hub-metadata.json",
+      "bytes": 1962,
+      "sha256": "3803286388fed33f007df2b3c7c4c96709837c8fe96def81b5a50ec68f563551",
+      "review_scope": "Manifest hash and relevant model/runtime identities; no actual model/runtime binary executed or rehashed"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/qwen-7b-weight-download.json",
+      "bytes": 1176,
+      "sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb",
+      "review_scope": "Manifest hash and relevant model/runtime identities; no actual model/runtime binary executed or rehashed"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/host-and-runtime.json",
+      "bytes": 8937,
+      "sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+      "review_scope": "Manifest hash and relevant model/runtime identities; no actual model/runtime binary executed or rehashed"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "CLAUDE.md",
+      "bytes": 26136,
+      "sha256": "44a6e0fcf2c00a056f4f3fdef1746dc522c7fa5dbac63ae6ddabc89fa298523f",
+      "review_scope": "Delta/session-log freeze statement adopting 5400 seconds"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "experiments/e-batch3/README.md",
+      "bytes": 7179,
+      "sha256": "8765bc84c82d9f7828c95f7e10b7899d876c57f43e8bd36981ecca0599f6ca13",
+      "review_scope": "Prior reviewed text plus current stale null-settings declaration"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/result.json",
+      "bytes": 24944,
+      "sha256": "6cad25e2a152b0c24b9981e94d3143c9608c75bcef846b110ebbb3fad35a505e",
+      "review_scope": "Metadata/results/count rows; no E output exists here"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/plan.json",
+      "bytes": 968,
+      "sha256": "2396b7222a3fa64d3c72eaa94b3dbc7e611b45c2314613166ee5b46df224ff75",
+      "review_scope": "Full plan"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/driver_snapshot.py",
+      "bytes": 20559,
+      "sha256": "4f8957be8901c891317b9cd68bf48a5c2a9785dec3a2d50b5bab206285db8e63",
+      "review_scope": "Second source reviewed fully; first reviewed through exact source delta from the second"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/server-props.json",
+      "bytes": 4633,
+      "sha256": "0cd6f6a4dd50a2ccc789f5b4d6e6438f07041ab9e63e5800fecfa2fefb15161f",
+      "review_scope": "Runtime/context/template metadata and exact hash"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/process-samples.json",
+      "bytes": 533581,
+      "sha256": "f311c549b3f411ea48d579e803f3eb015bf62bfd4cd47c3f280792ba7a059818",
+      "review_scope": "First/last records and aggregate RSS/thread values; no line-by-line sample review"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/server.stderr.txt",
+      "bytes": 3672,
+      "sha256": "1578baae94701df9fea45b22a22ced636910a000e1626e70a4604d145935f2ea",
+      "review_scope": "Runtime/thread/slot headers, progress/result and shutdown lines"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/synthetic-request.json",
+      "bytes": 37100,
+      "sha256": "a5d1a741f3ba54838b4636980abec1f6cf450d8938964d4b6f213aa75f0a6e51",
+      "review_scope": "Message roles, cap, streaming flags and hash; synthetic text only"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/synthetic-response.sse",
+      "bytes": 150,
+      "sha256": "ea1339cbddcb59c450ca62e39d155b61f435fa329b05d77d98a64244d237733f",
+      "review_scope": "Parsed stream structure, usage/timing/finish values and byte hashes"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/synthetic-response-chunks.json",
+      "bytes": 115,
+      "sha256": "3d505507b3d0d97a090ae32b33506c8be1fc5fd3a6ca89e3bd3fe9fcda079538",
+      "review_scope": "Structured stream binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/synthetic-answer.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Byte count/hash only; no semantic output grading"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/renders.json",
+      "bytes": 1105,
+      "sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+      "review_scope": "Pinned render manifest hash and message identities"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/working-artifact-manifest.json",
+      "bytes": 21737,
+      "sha256": "d2c9bf07997235f25a4881eeb279502e39e1a3d81513c43979be7d726ef54db8",
+      "review_scope": "Publication/exclusion structure; original working directory unavailable to this agent"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-001/count.json",
+      "bytes": 1242,
+      "sha256": "f1f045c3eab4e9d8533cd61626f304334517d2832dae8deee289327260348ed2",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-002/count.json",
+      "bytes": 1241,
+      "sha256": "a788a9ad2350bc58ab74989def1f1a0cd7bde0c036ca6832ec2596b68630099b",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-003/count.json",
+      "bytes": 1244,
+      "sha256": "c0fb6a8cdde0726ea2ef2e636365421115f3a8f41f7734f1dc0a5f9238b6abb9",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-004/count.json",
+      "bytes": 1241,
+      "sha256": "8b6272e451cc8b96406c656c9b64f2c0f2ad0822e6b8549a85a47a7ccd2c650b",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-005/count.json",
+      "bytes": 1241,
+      "sha256": "0f88e74b91f1f43dd74346f5bdc06f93011b2d6758b99a1e122af1e155eff7ef",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-006/count.json",
+      "bytes": 1241,
+      "sha256": "f9e90b88f2c1ff64a9a0b86a10ad8be6027dec5f5e65fa3ef13ce9d17a9713fd",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-007/count.json",
+      "bytes": 1243,
+      "sha256": "37e6a16d3c3df1cd54e4540ec67f0031591690ca0842a993bf32706f158a383b",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-008/count.json",
+      "bytes": 1244,
+      "sha256": "c396379e346a2fc336f213b5cc813a37ff507bb692ef97fa0870d16ba72dbd40",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-009/count.json",
+      "bytes": 1243,
+      "sha256": "d5d94c8891cb66f2c0519d8cfc67e52d6e182617af141558dba198417cee388e",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/prob-010/count.json",
+      "bytes": 1242,
+      "sha256": "1d599c524876cf7249a0901050f899e9d07638e72aad58d125790c41253d7592",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/synthetic-count-1/count.json",
+      "bytes": 1252,
+      "sha256": "499e5ebc2c4cdddc6535f9974677de1fb8f53f38500b48bcc3b3ae542e7d3b18",
+      "review_scope": "Synthetic count sizing and request identity"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-01/synthetic-count-2/count.json",
+      "bytes": 1254,
+      "sha256": "947dc5e4cb1d564350b68595991c7dac856603a262581985728c8b12ef7530b7",
+      "review_scope": "Synthetic count sizing and request identity"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/result.json",
+      "bytes": 25142,
+      "sha256": "14cef44c8cac1a3c7077ee69e3e5fea3c174a45a3ec8b3a01f6abffe7c384d7f",
+      "review_scope": "Metadata/results/count rows; no E output exists here"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/plan.json",
+      "bytes": 969,
+      "sha256": "0d123d6062c1c3d958cd827dd3ad32ba6140ddd2e12258ba2cbaa8aab8d0d401",
+      "review_scope": "Full plan"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/driver_snapshot.py",
+      "bytes": 20813,
+      "sha256": "43ea2ed9d418918ef31fdb65c793c252931552739def1d6f967934e583c236b6",
+      "review_scope": "Second source reviewed fully; first reviewed through exact source delta from the second"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/server-props.json",
+      "bytes": 4633,
+      "sha256": "96c5ab57c5cd7b2f25c88004a0bca8d803a68939da2c5c95f9949eda7182304e",
+      "review_scope": "Runtime/context/template metadata and exact hash"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/process-samples.json",
+      "bytes": 743114,
+      "sha256": "b521095858a6bb88b2ed7fda25b32c10a70d387e3399d7284641aaf14d038a85",
+      "review_scope": "First/last records and aggregate RSS/thread values; no line-by-line sample review"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/server.stderr.txt",
+      "bytes": 5827,
+      "sha256": "1817bc33ab55afe718ab4ab2ebc559252adf65819e5c2ea6289b8fcfcc6cfd5d",
+      "review_scope": "Runtime/thread/slot headers, progress/result and shutdown lines"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/synthetic-request.json",
+      "bytes": 37100,
+      "sha256": "a5d1a741f3ba54838b4636980abec1f6cf450d8938964d4b6f213aa75f0a6e51",
+      "review_scope": "Message roles, cap, streaming flags and hash; synthetic text only"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/synthetic-response.sse",
+      "bytes": 42543,
+      "sha256": "33aabe1ca37c7a9384d0c42bbef80dfded5e962fc8ad99341c0c9d8b254783e7",
+      "review_scope": "Parsed stream structure, usage/timing/finish values and byte hashes"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/synthetic-response-chunks.json",
+      "bytes": 52483,
+      "sha256": "1b4e2c7520ea6da170c33ebe7dbfdec7ec158e53e86126342837e7842d51d62e",
+      "review_scope": "Structured stream binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/synthetic-answer.txt",
+      "bytes": 730,
+      "sha256": "0b90c3c255ed61dedbb2fae5136e515e2084e6685b0811a82b0b7465a931d46d",
+      "review_scope": "Byte count/hash only; no semantic output grading"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/renders.json",
+      "bytes": 1105,
+      "sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885",
+      "review_scope": "Pinned render manifest hash and message identities"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/working-artifact-manifest.json",
+      "bytes": 21743,
+      "sha256": "5eb0344e2ec89088a3c88caef7b80a8b2ef5bff613f0d8b8558a4954e0eb18af",
+      "review_scope": "Publication/exclusion structure; original working directory unavailable to this agent"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-001/count.json",
+      "bytes": 1242,
+      "sha256": "774af776851c94a2aa195a3190bd0d36efc86cf3c1589791cf1345b978566c99",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-002/count.json",
+      "bytes": 1241,
+      "sha256": "c9f4cc95c8476c1229257fa5c0b345ce2e390bb96882ea6c22c268fac20a4733",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-003/count.json",
+      "bytes": 1244,
+      "sha256": "ac057c67f6a846de4c536746f2666e55a8556eaee6eecdacef2a0a4a74a09758",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-004/count.json",
+      "bytes": 1241,
+      "sha256": "a183448a042267558a85d33796b4aaab304ae614fdb7022ebac28f26d3cba642",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-005/count.json",
+      "bytes": 1241,
+      "sha256": "19437a5e898847fa52c752e171ca309eb92a8bf589497c517377fd2c6e2d9d08",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-006/count.json",
+      "bytes": 1241,
+      "sha256": "fe03d1ceab9c39168106e63e0ca4689a8128f4d04836ec868c4ce3450dda05ac",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-007/count.json",
+      "bytes": 1243,
+      "sha256": "366e682dbc07860891ff6790fc50f62e6d19d848b0406ca1a71a6ac6b6393e37",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-008/count.json",
+      "bytes": 1244,
+      "sha256": "fec5370b2b3bb1d7e53920390fe6b294579cc772ac2a78c3471df92317fb7e46",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-009/count.json",
+      "bytes": 1243,
+      "sha256": "71c44145a778fb8b77b005a04fc835a4b4c8f26464aacb49cfefb4bdb4e56d59",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/prob-010/count.json",
+      "bytes": 1242,
+      "sha256": "0378a86f61674d7c8cd0cfdb6d6f67ca5aa3e23a9eb7e0c13410bd23bb63b2d2",
+      "review_scope": "Count/result metadata binding"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/synthetic-count-1/count.json",
+      "bytes": 1252,
+      "sha256": "77d5925c626de53c2e6a0ca8640a42f214bad101e9fbbc37f7e5d94e15272997",
+      "review_scope": "Synthetic count sizing and request identity"
+    },
+    {
+      "commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "path": "evidence/model-feasibility/e-7b-context-02/synthetic-count-2/count.json",
+      "bytes": 1254,
+      "sha256": "a4aa0f1ece6b63323245fb3e3118f1828b5b144ddce44f8c451bf10d0ace9d0e",
+      "review_scope": "Synthetic count sizing and request identity"
+    },
+    {
+      "commit": "520fd6ffa314fd2cda5a038d28400cebd7f1a2e1",
+      "path": "evidence/director-a/e-host-preflight/launch-plan.json",
+      "bytes": 5750,
+      "sha256": "d0f717a26c3fbbdbafa10ba949432d337b59c981b115fcbf19faea1d13210992",
+      "review_scope": "Full prospective plan"
+    },
+    {
+      "commit": "520fd6ffa314fd2cda5a038d28400cebd7f1a2e1",
+      "path": "harness/e_host_preflight/README.md",
+      "bytes": 6522,
+      "sha256": "091e6ecabd8c3adcafc0f9a14dfe417232950b1621a5b1ff6320aee309a3327b",
+      "review_scope": "Full manifest/host-preparation contract"
+    },
+    {
+      "commit": "520fd6ffa314fd2cda5a038d28400cebd7f1a2e1",
+      "path": "evidence/director-a/e-host-preflight/summary.json",
+      "bytes": 1275,
+      "sha256": "998230233d152b580c64bd4e804fa65ed4c5cd23d2cc2b4400eb7e114c6180a8",
+      "review_scope": "Preparation result metadata only; no model launch"
+    }
+  ],
+  "freeze_binding": {
+    "protocol_sha256": "fdb86b065fa0c94d3f85af7d1521c7fb8ef52c5332357a438de646d314bc3bea",
+    "declared_protocol_hash_matches": true,
+    "budget_freeze_sha256": "2e6f5379c2cad27c7eb781c5399719fd2343bf25d6514f4db0e2fe3bfc7e0285",
+    "global_B_manifest_files": 97,
+    "global_manifest_full_execution": "Root owns the manifest/auditor replay. This subreview checked the named bindings directly rather than rerunning the producer auditor.",
+    "sampling": {
+      "temperature": 0,
+      "seed": 17
+    },
+    "counts": {
+      "prob-001": 2880,
+      "prob-002": 876,
+      "prob-003": 9985,
+      "prob-004": 774,
+      "prob-005": 888,
+      "prob-006": 357,
+      "prob-007": 1108,
+      "prob-008": 4624,
+      "prob-009": 2153,
+      "prob-010": 3112
+    },
+    "sum_prompt_tokens": 26757,
+    "largest_prompt": {
+      "id": "prob-003",
+      "tokens": 9985
+    },
+    "context": 16384,
+    "generation_cap": 4096,
+    "headroom": 1,
+    "smallest_remaining_capacity": 2302,
+    "maximum_E_model_calls": 10,
+    "maximum_E_generated_tokens": 40960,
+    "maximum_E_prompt_plus_generation_tokens": 67717,
+    "E0_E2_additional_model_calls": 0,
+    "both_observations_count_and_request_identities_match": true
+  },
+  "probes": [
+    {
+      "attempt": "01",
+      "status": "FAILED",
+      "plan_deadline_seconds": 600,
+      "observed_E_generation_requests": 0,
+      "synthetic_requests_issued": 1,
+      "synthetic_prompt_tokens": 10012,
+      "synthetic_cap": 256,
+      "wall_seconds": 600.1770902279995,
+      "first_content_seconds": null,
+      "completed_usage": null,
+      "stream_done": false,
+      "finish_reason": null,
+      "decoded_answer_bytes": 0,
+      "sampled_max_rss_kib": 7968100,
+      "sampled_process_threads_range": [
+        5,
+        11
+      ],
+      "configured_inference_threads": 4,
+      "configured_batch_threads": 4,
+      "slots": 1,
+      "context": 16384,
+      "affinity": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "recorded_server_exit": 1,
+      "forced_kill": false,
+      "guard_reasons": [
+        "synthetic total request deadline exceeded"
+      ],
+      "direct_binding_checks": {
+        "result_sha_matches_freeze": true,
+        "executed_snapshot_sha_matches": true,
+        "plan_sha_matches": true,
+        "props_sha_matches": true,
+        "template_sha_matches": true,
+        "render_manifest_sha_matches": true,
+        "count_rows_match_individual_metadata": true,
+        "synthetic_request_matches_selected_count": true,
+        "stream_sha_matches": true,
+        "decoded_chunks_match": true,
+        "answer_reconstructs": true,
+        "RSS_aggregate_matches": true
+      },
+      "server_reported_timings": null,
+      "current_probe_source_matches_snapshot": false,
+      "interpretation": "Retained partial-prefill failure; absent completed usage is not zero resource use."
+    },
+    {
+      "attempt": "02",
+      "status": "OBSERVED",
+      "plan_deadline_seconds": 1200,
+      "observed_E_generation_requests": 0,
+      "synthetic_requests_issued": 1,
+      "synthetic_prompt_tokens": 10012,
+      "synthetic_cap": 256,
+      "wall_seconds": 842.0680546809999,
+      "first_content_seconds": 754.4873515379986,
+      "completed_usage": {
+        "completion_tokens": 159,
+        "prompt_tokens": 10012,
+        "total_tokens": 10171,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "stream_done": true,
+      "finish_reason": "stop",
+      "decoded_answer_bytes": 730,
+      "sampled_max_rss_kib": 7903688,
+      "sampled_process_threads_range": [
+        5,
+        11
+      ],
+      "configured_inference_threads": 4,
+      "configured_batch_threads": 4,
+      "slots": 1,
+      "context": 16384,
+      "affinity": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "recorded_server_exit": 0,
+      "forced_kill": false,
+      "guard_reasons": [],
+      "direct_binding_checks": {
+        "result_sha_matches_freeze": true,
+        "executed_snapshot_sha_matches": true,
+        "plan_sha_matches": true,
+        "props_sha_matches": true,
+        "template_sha_matches": true,
+        "render_manifest_sha_matches": true,
+        "count_rows_match_individual_metadata": true,
+        "synthetic_request_matches_selected_count": true,
+        "stream_sha_matches": true,
+        "decoded_chunks_match": true,
+        "answer_reconstructs": true,
+        "RSS_aggregate_matches": true,
+        "usage_matches": true,
+        "timings_match": true,
+        "finish_matches": true,
+        "timing_counters_match_usage": true
+      },
+      "server_reported_timings": {
+        "cache_n": 0,
+        "prompt_n": 10012,
+        "prompt_ms": 754472.756,
+        "prompt_per_token_ms": 75.35684738314023,
+        "prompt_per_second": 13.270194212287766,
+        "predicted_n": 159,
+        "predicted_ms": 87583.147,
+        "predicted_per_token_ms": 554.3237151898734,
+        "predicted_per_second": 1.8040000321066336
+      },
+      "current_probe_source_matches_snapshot": true,
+      "interpretation": "One completed synthetic streaming observation with a natural 159-token stop; not a 4096-token or ten-call completion test."
+    }
+  ],
+  "provenance_interpretation": {
+    "first_attempt_log": "Last retained prompt-progress line reports 8192 tokens processed in 597.53 seconds; cancellation followed by a second interrupt. The source snapshot independently shows guard termination followed by cleanup termination. Exit 1 and no forced SIGKILL are recorded.",
+    "second_attempt_log": "Reports 10012 prompt and 159 generated tokens, 754472.76 ms prompt interval and 87583.15 ms generation interval, untruncated slot release and cleanup before exit. Exact SSE timings match result.json.",
+    "source_delta": "Second snapshot adds the prospective 600/1200 deadline option and avoids repeating termination after a guard. It equals the current published probe source; the first snapshot remains separate.",
+    "process_identity": "Popen return PID, selected affinity, command, properties, log and wait result are retained. No PID start-time/boot identity is in the old probe receipt; no current process existence or later host launch is inferred.",
+    "thread_scope": "Four inference and four batch threads are configured. Samples show five to eleven total process threads, including runtime/HTTP overhead. This is not a four-thread process ceiling.",
+    "server_cleanup_scope": "The driver terminates/waits its owned server; the successful receipt records exit 0 and the failure records exit 1. This is historical recorded cleanup, not independent present-time server attestation."
+  },
+  "auditor_coverage": {
+    "checked_in_source": [
+      "Driver, plan, props and render-manifest digests",
+      "Listed published working-manifest file bytes and absence of listed excluded bodies",
+      "Ten ordered count rows, mirrored metadata, endpoint statuses and count/budget arithmetic",
+      "Sampled RSS maximum",
+      "Raw SSE/chunk/answer reconstruction",
+      "For OBSERVED: final usage, prompt count, total-token arithmetic, bounded synthetic completion, empty guard list and recorded clean process exit"
+    ],
+    "public_only_limits": [
+      "E raw request bodies, rendered prompt strings and token arrays are deliberately excluded. Without --working, count checks use recorded metadata and do not independently retokenize.",
+      "The loop checks listed manifest entries, not a closed expected inventory of all possible paths. Git/source pins remain the outer integrity boundary."
+    ],
+    "not_automatically_reconciled": [
+      "Recorded timing fields and timing counters against SSE/logs",
+      "Finish reason, client wall/first-content timing and overall timing plausibility",
+      "Model/adjacent-library file bytes on the actual host, argv/affinity/thread settings or PID ownership against a live process",
+      "Freeze-record aggregates, current protocol bytes and A prospective launch alignment"
+    ],
+    "additional_direct_readback_here": "The preserved current timing values/counters/finish reason match raw SSE and the logs, and selected freeze/count/source bindings match. No mutation controls were run; these omissions describe source coverage rather than a demonstrated incorrect current record."
+  },
+  "A_alignment": {
+    "plan_status": "PROPOSED_NOT_A_RUNNABLE_LAUNCH",
+    "budget_and_sampling_match": true,
+    "ten_prompt_counts_match": true,
+    "prospective_total_deadline_seconds": 3600,
+    "prospective_socket_deadline_seconds": 3600,
+    "adopted_total_deadline_seconds": 5400,
+    "adoption_source": "CLAUDE.md at reviewed head, E settings frozen entry; E_BUDGET.md recommends 5400 seconds.",
+    "freeze_commit_in_old_plan": null,
+    "preflight_hash_in_old_plan": null,
+    "classification": "Stale nonrunnable planning metadata, not an observed live deadline defect. Preserve this plan and produce a newly reviewed runnable launch with the exact freeze/protocol/preflight bindings and adopted timeout configuration.",
+    "host_refresh": "A records its existing host byte check as preparation only and explicitly requires a fresh check before launch plus owned server command/PID/start identity/health/props.",
+    "model_manifest_join": {
+      "B_source_manifest_sha256": "3803286388fed33f007df2b3c7c4c96709837c8fe96def81b5a50ec68f563551",
+      "A_download_manifest_sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb",
+      "same_two_shard_name_size_hash_tuples": true,
+      "qualification": "Different hashes identify different manifest schemas, not different weights. The final handoff should name both roles explicitly."
+    },
+    "runtime_inventory_sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab",
+    "B_runtime_executable_sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+    "streaming_transfer_limit": "B measured SSE streaming with cap 256. A proposes nonstreaming with cap 4096; long quiet prefill requires the reviewed socket and total deadlines, and an actual run remains unobserved."
+  },
+  "carry_forward_alignment": [
+    {
+      "id": "E-STATUS-WORDING",
+      "finding": "Numeric settings are now committed, but protocol.status and the E README still describe null/open caps. Align the administrative wording with the reviewed freeze; numeric enforcement itself reads the new values."
+    },
+    {
+      "id": "E-GRADING-POLICY",
+      "finding": "The older protocol describes random candidate codes and a D-held mapping, while the inherited runner documents public E1/direct grading and calibration-only private mapping. Carry the earlier documentation alignment item."
+    },
+    {
+      "id": "CALIBRATION-RETRY-EXPOSURE",
+      "finding": "A future retry excludes previously graded items but must also reconcile any permitted outside-sample report exposure before claiming blinding. No current exposure breach was observed."
+    }
+  ],
+  "planning_estimate_scope": {
+    "worst_problem_seconds": 3022.9480585383762,
+    "ten_calls_hours": 6.86706181655775,
+    "measured_full_batch": false,
+    "qualification": "Constant-rate extrapolation from a single 159-token synthetic completion. Neither the 4096-token cap nor ten-call wall time was tested. Two endpoints used for prompt counts share the same runtime/tokenizer."
+  },
+  "limits": [
+    "No source edits, model/runtime execution, E candidate generation, calibration mathematics or grading were performed.",
+    "This agent did not rerun the public auditor or root integration suite; root owns those exact-head executions.",
+    "Raw E working bodies were not available through the published deposit; their original --out directory is not recorded there. Runtime/model directories are recorded but are not the working-artifact root.",
+    "No external source-date, license, training-data or larger-model claims were revalidated in this bounded delta review.",
+    "New source tree also changes rehearsal-builder/R material outside this B/E subreview; root owns those checks."
+  ]
+}

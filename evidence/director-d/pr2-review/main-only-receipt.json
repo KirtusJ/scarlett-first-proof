@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/e_batch_runner/test_run.py"
+  ],
+  "elapsed_seconds": 0.1196389110009477,
+  "evidence_type": "actual baseline invocation before PR2 integration",
+  "exit_code": 5,
+  "experiments_directory_present": false,
+  "git_status_before": "clean freshly created worktree",
+  "license_present": false,
+  "main_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "new_model_calls": 0,
+  "schema": "director-d-pr2-main-dependency-observation/1",
+  "started_utc": "2026-12-08T22:55:35.087229+00:00",
+  "stderr_sha256": "2a2fc415e3674fd524a5edf149584b7905c652feda3d37326d8c8ab605a1ebdd",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

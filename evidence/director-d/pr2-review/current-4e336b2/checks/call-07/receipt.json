@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/graph_tool_runner/test_runner.py"
+  ],
+  "elapsed_seconds": 2.0618525339996268,
+  "exit": 0,
+  "index": 7,
+  "started_utc": "2026-12-08T23:02:43.286285+00:00",
+  "stderr_sha256": "837d73694672ac4d4f0dca4b60f56ac7ae95ca9371ce7653fcbfd74260be3f65",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

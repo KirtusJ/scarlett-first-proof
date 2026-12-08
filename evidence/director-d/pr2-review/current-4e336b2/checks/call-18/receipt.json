@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "evidence/model-feasibility/audit_e_context.py",
+    "--run",
+    "evidence/model-feasibility/e-7b-context-02",
+    "--driver",
+    "evidence/model-feasibility/e-7b-context-02/driver_snapshot.py"
+  ],
+  "elapsed_seconds": 0.06660196699886001,
+  "exit": 0,
+  "index": 18,
+  "started_utc": "2026-12-08T23:03:01.593239+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "bc845ef23c83e951bd26eb93b6955cbb80fd67fd47c9f185487821d2ca9e58bf",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

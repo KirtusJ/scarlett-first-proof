@@ -1,0 +1,13 @@
+test_auxiliary_server_logs_do_not_become_extra_calls (__main__.ComparisonAccounting.test_auxiliary_server_logs_do_not_become_extra_calls) ... ok
+test_bad_total_tokens_is_rejected (__main__.ComparisonAccounting.test_bad_total_tokens_is_rejected) ... ok
+test_boolean_temperature_is_rejected (__main__.ComparisonAccounting.test_boolean_temperature_is_rejected) ... ok
+test_extra_unindexed_request_response_pair_is_rejected (__main__.ComparisonAccounting.test_extra_unindexed_request_response_pair_is_rejected) ... ok
+test_generation_counter_mismatch_is_rejected (__main__.ComparisonAccounting.test_generation_counter_mismatch_is_rejected) ... ok
+test_negative_completion_mirrored_in_summary_is_rejected (__main__.ComparisonAccounting.test_negative_completion_mirrored_in_summary_is_rejected) ... ok
+test_negative_http_seconds_is_rejected (__main__.ComparisonAccounting.test_negative_http_seconds_is_rejected) ... ok
+test_unchanged_deposit_passes (__main__.ComparisonAccounting.test_unchanged_deposit_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.664s
+
+OK

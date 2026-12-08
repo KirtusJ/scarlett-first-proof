@@ -1,0 +1,301 @@
+{
+  "schema": "director-d.pr2-e-source-review.v1",
+  "client_date": "2026-12-08",
+  "reviewed_head": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+  "comparison_main": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "prior_audited_source_pins": [
+    "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+    "2f8e22ed075a0cde62fd52d932b2c21b43711203"
+  ],
+  "scope": "Bounded read-only review of all five experiments/e-batch3 source files and tests/test_e_render.py, plus actual integration interfaces inherited from current main. No E outputs, grades, model calls, new calibration mathematics, producer edits, commits or posts.",
+  "disposition": {
+    "new_E_merge_blockers_found": [],
+    "source_integration": "Required E renderer/nonclaim/protocol assets are now present and their declared byte bindings match. This is static evidence; fresh main-plus-PR execution belongs to the root reviewer.",
+    "live_E_ready": false
+  },
+  "reviewed_files": [
+    {
+      "path": "experiments/e-batch3/README.md",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 7179,
+      "sha256": "8765bc84c82d9f7828c95f7e10b7899d876c57f43e8bd36981ecca0599f6ca13",
+      "matches_0dd77f1": false,
+      "matches_2f8e22e": true
+    },
+    {
+      "path": "experiments/e-batch3/protocol.json",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 6025,
+      "sha256": "655311719f33467144d8ceb18654b4e239926cf86fcabe1c19d8c99948338e46",
+      "matches_0dd77f1": true,
+      "matches_2f8e22e": true
+    },
+    {
+      "path": "experiments/e-batch3/render.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 4012,
+      "sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+      "matches_0dd77f1": true,
+      "matches_2f8e22e": true
+    },
+    {
+      "path": "experiments/e-batch3/calibration.json",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 4633,
+      "sha256": "ba1f1f4944a8cee575b651aa062f7c85a82b178f6309006ba9e1fdeeacb3a4af",
+      "matches_0dd77f1": false,
+      "matches_2f8e22e": true
+    },
+    {
+      "path": "experiments/e-batch3/nonclaim.tex",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 214,
+      "sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+      "matches_0dd77f1": true,
+      "matches_2f8e22e": true
+    },
+    {
+      "path": "tests/test_e_render.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 3053,
+      "sha256": "3e6abae4827f832d59049fc25a5a3b2f7178f11bd9159d407dda594e384c6a49",
+      "matches_0dd77f1": true,
+      "matches_2f8e22e": true
+    },
+    {
+      "path": "rehearsal/batch3/build_input.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 7002,
+      "sha256": "e8fdf304b32f456a9b1cc0cb934aec280fac00ea66ed522fc01293d4835e4a4c"
+    },
+    {
+      "path": "rehearsal/batch3/gitsource.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 3294,
+      "sha256": "6ae679a166097ea0142a0b86d1e3e413fc7d9066051422516ac3826ca5fe4c43"
+    },
+    {
+      "path": "rehearsal/batch3/README.md",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 8230,
+      "sha256": "58c94e2eb25eb1ae7060111541b31819505435d4a2c604776ae9cd8ac984c965"
+    },
+    {
+      "path": "harness/e_batch_runner/run.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 34664,
+      "sha256": "617ac6930b3d22d91955c41edf2383edbca9bf60a8da70b20c44544b38fbb0e3"
+    },
+    {
+      "path": "harness/e_batch_runner/README.md",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 9704,
+      "sha256": "dc5e3047ab3e2fb2ceadb5b54cf23895cdd591cb72c0dd26f385444a3c84509b"
+    },
+    {
+      "path": "tests/check_all.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 4115,
+      "sha256": "0fcfbb8e62f3e9466ff5f20a3d8d3637122b708691a3fa6cca29cec0895e406d"
+    },
+    {
+      "path": "grading/director-c/e-batch3-v1/README.md",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 7136,
+      "sha256": "8d5c2d4575ea025c08f2e85b69fc4f84b34839fd9f8b09e632e0e6bea96aced8"
+    },
+    {
+      "path": "grading/director-c/e-batch3-v1/seal.json",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "full source text",
+      "bytes": 3110,
+      "sha256": "13d762f8b77fb161f7e92edf81fca79d22fb2c4593f42f55d25b2a6076da6f41"
+    },
+    {
+      "path": "CLAUDE.md",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "active rules through line 150 plus relevant session-log passages",
+      "bytes": 25613,
+      "sha256": "bfe811809c836a4c98fb318e6afa111dd4545fe76a51a979c3e19c97f292c87b"
+    },
+    {
+      "path": "harness/e_batch_runner/test_run.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "test inventory and dependency path locators only; not a full test-body review",
+      "bytes": 26775,
+      "sha256": "011794f4556634f444b10d96e76da776dfbdbfa0a54c2ecd7e5e03aa50f81676"
+    },
+    {
+      "path": "harness/e_batch_runner/fixture_support.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "renderer/protocol fixture dependency locators only; not a full fixture-body review",
+      "bytes": 9353,
+      "sha256": "e05e990f5a6af6b24116dc33aedeb5f6aa90e6df2382c0c74905ecc6f6a4084a"
+    },
+    {
+      "path": "harness/batch_input/split.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "exact source hash only; parser use reviewed at supervisor call site",
+      "bytes": 8121,
+      "sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf"
+    },
+    {
+      "path": "harness/linux_runner/runner.py",
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "review_scope": "exact source hash only; request/response binding reviewed at supervisor call site",
+      "bytes": 14131,
+      "sha256": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7"
+    },
+    {
+      "path": "evidence/director-d/blind-calibration/package-v1/receipt.json",
+      "commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+      "review_scope": "top-level keys and selection/C-key binding fields only; no payload, custody mapping or grades",
+      "bytes": 2459,
+      "sha256": "097374ec0af99342e3559e67f1761a0975023ada553c00966b0195fd00318e33"
+    }
+  ],
+  "prior_source_comparison": {
+    "all_six_E_files_identical_to_2f8e22e": true,
+    "changes_since_0dd77f1": [
+      "README corrects title removal from 27 to 28 characters.",
+      "calibration.json explicitly defines the existing selection encoding and excludes previously graded items on the proposed retry."
+    ],
+    "protocol_renderer_test_nonclaim_unchanged_since_0dd77f1": true,
+    "calibration_items_unchanged_since_0dd77f1": true
+  },
+  "integration": {
+    "main_is_ancestor_of_reviewed_head": true,
+    "E_assets_absent_from_main_present_in_head": true,
+    "runner_dependency_hash_checks": [
+      {
+        "path": "harness/batch_input/split.py",
+        "declared_constant": "SPLITTER_SHA",
+        "expected_sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+        "actual_sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+        "matches": true
+      },
+      {
+        "path": "harness/linux_runner/runner.py",
+        "declared_constant": "TRANSPORT_SHA",
+        "expected_sha256": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+        "actual_sha256": "a4919474d24236403740e719b7ee23844ed4ec59aa797abaed42c0fc85dd20d7",
+        "matches": true
+      },
+      {
+        "path": "experiments/e-batch3/render.py",
+        "declared_constant": "RENDERER_SHA",
+        "expected_sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+        "actual_sha256": "b6eacff224f6cb761c8339efc61ac3a2e23786e18973172a17d68b1611c14633",
+        "matches": true
+      },
+      {
+        "path": "experiments/e-batch3/nonclaim.tex",
+        "declared_constant": "LIVE_NONCLAIM_SHA",
+        "expected_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+        "actual_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+        "matches": true
+      }
+    ],
+    "A_supervisor_tree": {
+      "main": "7a336b016b734ad03c35a0455a697ac325608b89",
+      "head": "7a336b016b734ad03c35a0455a697ac325608b89"
+    },
+    "C_key_tree": {
+      "f9e138": "455c70e4a5a222c84e155b94f6f976a0baf7664d",
+      "main": "455c70e4a5a222c84e155b94f6f976a0baf7664d",
+      "head": "455c70e4a5a222c84e155b94f6f976a0baf7664d"
+    },
+    "D_package": {
+      "commit": "cc422c1ab05010c4d539df347ad0fad4e518b58a",
+      "tree": "0281d3c07bce080c99ccfb3e9b67e5b723d398fd",
+      "present_in_head": false,
+      "receipt_selection_commit": "2f8e22ed075a0cde62fd52d932b2c21b43711203",
+      "receipt_selection_sha256": "ba1f1f4944a8cee575b651aa062f7c85a82b178f6309006ba9e1fdeeacb3a4af",
+      "matches_current_calibration_bytes": true,
+      "C_commitment_in_receipt": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+      "C_manifest_sha256_in_receipt": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+      "status": "External calibration package, not an integrated source asset or evidence of completed calibration."
+    },
+    "rendering_and_execution_links_observed_in_source": [
+      "Supervisor snapshots and pins renderer, splitter and transport before execution.",
+      "Input bridge validates the ten records before the unchanged renderer runs.",
+      "Supervisor rehashes every rendered file and checks exact one-user-message JSON against the template substitution, supplementing the narrower standalone renderer unit assertions.",
+      "Actual transport request bytes must equal the frozen construction, raw response content binds answer bytes, candidate commitment is written before E1/E2 release, E2 uses the same candidate and writes the exact nonclaim.",
+      "E0 writes the constant comparator independently; unresolved or failed E1/E2 outputs are not scored as blanks."
+    ],
+    "grading_link_limit": "Supervisor validates the shape of the declared E-key commitment and hashes the raw B preflight. It does not authenticate the key reference, sign agreement, role authority, served model weights, or prior access. Its documentation assigns those to operator review."
+  },
+  "current_run_blockers": [
+    {
+      "id": "E-FREEZE",
+      "status": "observed source blocker",
+      "paths": [
+        "experiments/e-batch3/protocol.json:model.context_tokens",
+        "experiments/e-batch3/protocol.json:model.max_generated_tokens_per_problem",
+        "harness/e_batch_runner/run.py:171-177"
+      ],
+      "finding": "Both context and generation limit remain null. The supervisor rejects these before calls; B/Z1 must commit a reviewed freeze and bound launch/preflight before live E."
+    }
+  ],
+  "pre_freeze_alignment_items": [
+    {
+      "id": "E-GRADING-POLICY",
+      "status": "documentation mismatch; not a demonstrated runtime defect",
+      "paths": [
+        "experiments/e-batch3/protocol.json:grading",
+        "experiments/e-batch3/README.md:Owners",
+        "harness/e_batch_runner/README.md:120-126"
+      ],
+      "finding": "The E protocol still describes random candidate codes with a D-held mapping and the E README assigns D arm mapping. The inherited runner describes public E1/direct grading under the lead clarification and limits the private mapping to calibration. Align the frozen protocol with the agreed public-E policy; same-candidate E1/E2 binding itself is explicit."
+    },
+    {
+      "id": "CALIBRATION-RETRY-EXPOSURE",
+      "status": "conditional future procedure gap; no observed breach",
+      "paths": [
+        "experiments/e-batch3/calibration.json:on_failure",
+        "experiments/e-batch3/protocol.json:calibration_handling",
+        "experiments/e-batch3/README.md:Risks and what has been done about them"
+      ],
+      "finding": "A retry excludes items already graded, but C is allowed to read referee reports outside the first sample. A future sample can therefore contain previously seen report material. Before calling a retry blind, reconcile the full exposure record as well as the list of previously graded items, or explicitly qualify recognition."
+    }
+  ],
+  "tests_review": {
+    "executed_by_this_agent": false,
+    "root_owns_fresh_integration_execution": true,
+    "standalone_renderer_cases": 4,
+    "standalone_renderer_requires": [
+      "E_INPUT",
+      "E_PROMPT"
+    ],
+    "skip_limit": "Without both variables all four renderer controls skip; check_all.py records PASS with an explicit skipped-tests suffix. Report executed counts, not only the PASS summary.",
+    "unit_coverage_limit": "The renderer positive test checks a fixed receipt hash and content conditions but does not independently rehash each message or assert the user role. The integrated supervisor does both; this is a source observation, not a new test result."
+  },
+  "calibration_summary": {
+    "items": 10,
+    "negative_required": 5,
+    "positive_required": 3,
+    "reported_only": 2,
+    "averages_not_recomputed": true,
+    "blind_package_payload_not_read": true
+  },
+  "limits": [
+    "No producer script, unit test, fixture endpoint, renderer or model was executed by this agent; Git reads, digest comparisons and AST parsing were the only source checks.",
+    "No E candidate output, E grade, blind package payload or custody mapping was opened.",
+    "Historical execution, model-release/exposure assertions and mathematical calibration were not redone; the exact prior source and package bindings were compared.",
+    "No merge readiness or live authorization is inferred from a preserved hash or unchanged source. Root fresh-main-plus-PR results must supply execution evidence.",
+    "C mathematical key content was not regraded; its whole subtree identity and published seal/README were checked."
+  ]
+}

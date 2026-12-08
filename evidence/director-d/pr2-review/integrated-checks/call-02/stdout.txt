@@ -1,0 +1,1 @@
+PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports

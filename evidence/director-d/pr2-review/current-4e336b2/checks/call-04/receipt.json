@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "cases/unique-matching/comparison/audit_trace.py"
+  ],
+  "elapsed_seconds": 0.07193519700012985,
+  "exit": 0,
+  "index": 4,
+  "started_utc": "2026-12-08T23:02:38.762115+00:00",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "ce0da5c03dabbeaac98409926440ac87526e062210a3669c867ca6d4c84017f5",
+  "stream_representation": "text-mode parent capture re-encoded as UTF-8",
+  "timed_out": false
+}

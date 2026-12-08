@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "tests/test_comparison_accounting.py"
+  ],
+  "elapsed_seconds": 0.6758919120002247,
+  "exit": 0,
+  "index": 5,
+  "started_utc": "2026-12-08T22:57:05.309604+00:00",
+  "stderr_sha256": "77d75a3ccf96bfc3196c0d75d79e1678ecb29d2a587633e2ef3c4f6669ccb296",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stream_representation": "check_all text-mode capture re-encoded as UTF-8",
+  "timed_out": false
+}
