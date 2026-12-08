@@ -35,3 +35,10 @@ No past First Proof problem had a whole answer that a finite computation certifi
 ## Feasibility (B)
 
 The largest test submission is 77.5 KB of LaTeX, roughly 20,000 to 25,000 tokens. The largest development submission is 28 KB. Context and CPU time must be measured before freezing.
+
+## Development-split controls (Z1, 8 December 2026, Batch 2 only; test split not examined)
+
+- **Length.** The size of the LaTeX source alone separates valid (essentially flawless or minor revisions) from rejected submissions with AUC 0.70, or 0.66 for essentially flawless only. All six shortest submissions (3.2 to 6.0 KB) are rejects.
+- **System identity.** Rejects per system: Momus 9 of 10, Moonshot 4 of 10, ChatGPT 5.5 Pro 4 of 10, ProofCouncil 2 of 9.
+
+A reviewer's apparent discrimination must therefore be reported against these baselines. Separation alone is not evidence of mathematical judgement.
