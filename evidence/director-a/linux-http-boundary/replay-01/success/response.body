@@ -1,0 +1,18 @@
+{
+  "id": "synthetic-fixture",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "\r\n  SYNTHETIC answer — π ≠ 0.\r\nNo model inference or proof assessment occurred.\t\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 23,
+    "total_tokens": 40
+  }
+}

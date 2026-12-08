@@ -1,0 +1,18 @@
+{
+  "schema": "scarlett.linux-http-boundary.validation/1",
+  "stage": "before-transport-fix",
+  "base_commit": "9d21162d397db1f000112d85c574f3978d468f4f",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/linux_runner/test_runner.py"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 3.7384514919995127,
+  "source_sha256": {
+    "harness/linux_runner/runner.py": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+    "harness/linux_runner/test_runner.py": "875b347f7def1504e958d7c4ed5f83d832e8a7bccc07d2aa6726ea2f1b6c63e4",
+    "harness/linux_runner/README.md": "4d02f37e7770b39d8e0006f90281d0ff1b1bf6366a5b4ddee55dbb928fbc9fcd"
+  },
+  "scope": "Local synthetic HTTP controls; no model inference. This failing baseline is preserved."
+}
