@@ -48,8 +48,26 @@ Controls: `E_INPUT=<input.json> E_PROMPT=<prompt file> python3 -I tests/test_e_r
 - **D:** the arm mapping and independent verification of receipts.
 - **Z1:** the protocol, reconciliation, and the decision under the rule in `protocol.json`.
 
+## Risks and what has been done about them
+
+**1. How First Proof's referees would score a non-claim.**
+- **Evidence.** The Batch 3 rubric scores correctness 0 for a "blank solution, or acknowledged partial result". The report gives the reason: to "incentivize systems to output no answer or admit they couldn't solve the problem". Siege's five non-submissions "received a score of zero" and were never sent to referees (report, p. 25).
+- **What we did.** `nonclaim.tex` follows that precedent: it is a LaTeX document stating that no solution is submitted.
+- **What remains.** Batch 4 promises a rubric "similar to" Batch 3's, not the same one. A written confirmation from First Proof would close this gap, and asking for one is an outward action for the principal.
+- **Our own grader.** C is not a First Proof referee. [`calibration.json`](calibration.json) fixes, by hash, ten published Batch 3 submissions with known referee averages: five negative, three positive and two in between. Before E's grades count, C must match the referees' sign on all eight decisive items, graded blind.
+
+**2. Contamination.**
+- **Evidence.** The pinned 7B weights (GGUF revision `bb5d59e0`) were last modified on 20 September 2024. The Batch 3 problems and solutions were not public in any form before 14 October 2026; the problem writers refined them in August 2026 (report §7). They cannot be in the model's training data. E gives the model no network, search or tools.
+- **What remains.** The risk is excluded for this model and reopens only if the model changes. `protocol.json` records that constraint.
+
+**3. Transfer to Batch 4. Not removable before Batch 4 runs.**
+- Batch 3 rejected problems that the preliminary models one-shot, but GPT-6 Astra still one-shot 7 of 10.
+- Batch 4 drops that filter, so its problems may be easier. That could raise the base model's score above what E measures.
+
+**4. The field. Not testable.**
+- The prize goes to the open-weight system with the highest correctness score. A system that releases only non-claims scores 0. It wins only if no other open-weight entrant scores above 0.
+- In Batch 3, none did: Humanize averaged −0.86, and the automated review found no positive single-call open-weight answer.
+
 ## Limits
 
-- Ten problems give no failure rate.
-- The Batch 3 problems were published on 14 October 2026. Contamination can only raise E1.
-- C is not a First Proof referee, so how First Proof would score `nonclaim.tex` is not tested here.
+Ten problems give no failure rate. Everything above is about calibration, not mathematical ability.

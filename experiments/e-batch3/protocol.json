@@ -17,7 +17,9 @@
   "max_generated_tokens_per_problem": null,
   "temperature": 0,
   "seed": 17,
-  "fixed_by": "B, from rendered prompt token counts, before any run"
+  "fixed_by": "B, from rendered prompt token counts, before any run",
+  "release_constraint": "The pinned 7B GGUF revision bb5d59e0 was last modified on 2024-09-20 (Hugging Face API, read 8 December 2026). Batch 3 problems and solutions were not public before 14 October 2026 (report section 7), so they cannot be in its training data. Any replacement model must have weights fixed before 13 August 2026, or E must be rerun on problems it cannot have seen.",
+  "retrieval": "None. E1 and E2 run with no network, search or tool access from the model."
  },
  "arms": {
   "E1": "One call per problem with the rendered message. The decoded answer is the submitted document, unedited.",
@@ -32,7 +34,12 @@
  },
  "limits": [
   "Ten problems give no failure rate.",
-  "Batch 3 was published on 14 October 2026; contamination can only raise E1.",
-  "C is not a First Proof referee. Whether First Proof's referees treat nonclaim.tex as blank is not tested here."
- ]
+  "Contamination: excluded for the pinned weights (dated 2024-09-20) with no retrieval. It reopens if the model changes.",
+  "C is not a First Proof referee. Calibration tests C's sign agreement on 10 published submissions; it does not test First Proof's Batch 4 referees.",
+  "Whether a Batch 4 referee scores nonclaim.tex as blank rests on the Batch 3 rubric and the Siege precedent, not on a Batch 4 statement.",
+  "Transfer: Batch 3 removed problems that the preliminary models one-shot, yet GPT-6 Astra one-shot solved 7 of 10. Batch 4 drops the filter. E does not measure how a 7B model does on easier problems.",
+  "Field: the prize also requires the highest open-weight correctness score. An all-non-claim system scores 0 and loses to any open-weight entrant that scores above 0. E cannot test this."
+ ],
+ "calibration": "calibration.json: C must match the sign of First Proof's referees on a hash-fixed sample of 10 published Batch 3 submissions before E's grades count.",
+ "nonclaim_precedent": "Batch 3 rubric: correctness 0 = 'blank solution, or acknowledged partial result'. Siege's five non-submissions received 0 and were not refereed (report p. 25). Batch 4 promises a rubric 'similar to' Batch 3's."
 }

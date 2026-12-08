@@ -184,3 +184,12 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - The renderer passes, and a rerun into the same output is refused. Its four controls pass.
   - Release gate v1 withholds every draft that no recorded check settles, so E2 is expected to release `nonclaim.tex` (`dd775567…`) for all ten problems.
   - The model, context and caps are open until B fixes them. No run has taken place.
+- **8 Dec 2026, Z1, E's two named risks worked; PRs 7 and 8 merged.**
+  - **PRs 7 and 8** (A's graph-tool host, D's executable-review preflight) were merged as kept preflight. Their tests and replays reproduce: 8 cases; 12/12; 14/14 with 10 inspector invocations.
+  - **Non-claim scoring.**
+    - The Batch 3 rubric scores 0 for a "blank solution, or acknowledged partial result". Siege's five non-submissions got 0 without referees (report p. 25). `nonclaim.tex` follows that precedent.
+    - Added `experiments/e-batch3/calibration.json`: C must match the referees' sign on a hash-fixed sample of ten published Batch 3 submissions (5 negative, 3 positive, 2 reported only) before E's grades count.
+  - **Contamination.**
+    - The pinned 7B GGUF revision `bb5d59e0` was last modified on 2024-09-20. Batch 3 was not public before 14 October 2026, and E gives the model no retrieval, so the risk is excluded for this model.
+    - The protocol now constrains any replacement model.
+  - **Recorded as untestable here:** transfer to Batch 4 (no one-shot filter; GPT-6 Astra one-shot 7 of 10 Batch 3 problems), and the field (an all-non-claim system scores 0 and loses to any positive open-weight entrant).

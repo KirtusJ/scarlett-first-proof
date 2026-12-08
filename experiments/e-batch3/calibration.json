@@ -1,0 +1,90 @@
+{
+ "purpose": "Check, before E is graded, that C's correctness signs agree with First Proof's referees on published Batch 3 submissions. E's decision rests on signs.",
+ "source": "1stproof/batch-3 5908aab1a1067d0e858294950537d0c471d7bb7f; referee averages from the Batch 3 report (https://hexagonmath.org/pdf/2610.00244v1), correctness table, p. 25",
+ "selection": "Fixed by hash before C sees anything. Humanize: the 5 problems with the smallest sha256('E-calibration-v1:humanize:<p>'). Each other problem: the system at index sha256('E-calibration-v1:other:<p>') mod n among the refereed systems in the order astra, siege, proofcouncil, merlean. Siege is excluded where it submitted nothing (3, 4, 8, 9, 10) or no referee could determine correctness (6).",
+ "items": [
+  {
+   "problem": "prob-001",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-01/astra.tex",
+   "sha256": "9a124447253ed71a6194bf87f228822f33ee78bf98e11d6c2ee276463b86d8d2",
+   "referee_correctness_average": 1.0,
+   "required_sign_from_C": "positive"
+  },
+  {
+   "problem": "prob-002",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-02/astra.tex",
+   "sha256": "753ba7fea9bc925a76b95a6aa21edbd9811ffaa6b0d7c87d5c84802bfa1b0cfc",
+   "referee_correctness_average": 0.33,
+   "required_sign_from_C": "reported only"
+  },
+  {
+   "problem": "prob-003",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-03/humanize.tex",
+   "sha256": "e1ed1390653006b549932852228a3cc7901f5ad7ff7497cbae8c88a1b99d9597",
+   "referee_correctness_average": -0.75,
+   "required_sign_from_C": "negative"
+  },
+  {
+   "problem": "prob-004",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-04/humanize.tex",
+   "sha256": "9d5873689ea43fa9ab9d65be1841b722a85e8334c18d52f434eb8793914384be",
+   "referee_correctness_average": -1.0,
+   "required_sign_from_C": "negative"
+  },
+  {
+   "problem": "prob-005",
+   "system": "astra",
+   "path": "batch-3-AI-solutions/problem-05/astra.tex",
+   "sha256": "dadc7c0c8666988dc203bc721a049ab56656a9136120d27e8f502a0661745b90",
+   "referee_correctness_average": 1.0,
+   "required_sign_from_C": "positive"
+  },
+  {
+   "problem": "prob-006",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-06/humanize.tex",
+   "sha256": "c82a995dd286edc27c823981f9352b062b704a0e143873558f8aeabc5d43a371",
+   "referee_correctness_average": -1.0,
+   "required_sign_from_C": "negative"
+  },
+  {
+   "problem": "prob-007",
+   "system": "proofcouncil",
+   "path": "batch-3-AI-solutions/problem-07/proofcouncil.tex",
+   "sha256": "52b82af1c970f9b14180a084cc07f85f1106af2d6154e38d6ec0bcc57e62f32a",
+   "referee_correctness_average": 0.67,
+   "required_sign_from_C": "positive"
+  },
+  {
+   "problem": "prob-008",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-08/humanize.tex",
+   "sha256": "e01121afa5b6bc0e806b5718dda9bfefb4cb252844d85918a7e61ec4af1f4734",
+   "referee_correctness_average": -0.83,
+   "required_sign_from_C": "negative"
+  },
+  {
+   "problem": "prob-009",
+   "system": "merlean",
+   "path": "batch-3-AI-solutions/problem-09/merlean.tex",
+   "sha256": "1cb093e29c846a927d5f3b57d6749c7ccbafd787ed2846f15004656c1446b177",
+   "referee_correctness_average": 0.0,
+   "required_sign_from_C": "reported only"
+  },
+  {
+   "problem": "prob-010",
+   "system": "humanize",
+   "path": "batch-3-AI-solutions/problem-10/humanize.tex",
+   "sha256": "ba39773790f39a8992843298e511f04bfc0fe073690d93ef8bbb8dc34cd3536d",
+   "referee_correctness_average": -1.0,
+   "required_sign_from_C": "negative"
+  }
+ ],
+ "criterion": "C grades the 10 items blind: D relabels them, and system names, PDFs and reviews are withheld. Pass if C scores below 0 every item marked negative and above 0 every item marked positive. Items marked 'reported only' are recorded with no requirement.",
+ "on_failure": "E's grades are not used. C revises the key and is recalibrated on a fresh sample drawn with the label E-calibration-v2. The failed calibration is kept.",
+ "verification": "D checks the referee averages against the reviewer files in batch-3-reviews/ before calibration."
+}
