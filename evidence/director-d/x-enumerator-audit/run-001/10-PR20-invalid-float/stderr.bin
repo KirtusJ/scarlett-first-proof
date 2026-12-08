@@ -1,0 +1,2 @@
+usage: baseline.py [-h] [--word WORD]
+baseline.py: error: expected a reducible, quasi-reduced word of even length 2..10, signed IDs 1..5

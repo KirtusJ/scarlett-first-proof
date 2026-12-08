@@ -1,0 +1,77 @@
+{
+  "schema": "director-d-x-enumerator-source-pins/1",
+  "base_commit": "294d401a055e4ff9121d6bcc1d9b5c9098e329be",
+  "files": [
+    {
+      "commit": "b1d67ec0bfee3c40a71fd0096a974b8b5b63249f",
+      "path": "research/gptauditor1/p7-certificate/README.md",
+      "bytes": 10445,
+      "sha256": "874a4d9d674728f4e54ee96707d7cc7cd348997d3d99fe85027c8732a6ed861e",
+      "git_blob": "7679cc6ffcbf2c9d28d932cd363096acd5be4553"
+    },
+    {
+      "commit": "b1d67ec0bfee3c40a71fd0096a974b8b5b63249f",
+      "path": "research/gptauditor1/p7-certificate/baseline.py",
+      "bytes": 4283,
+      "sha256": "baf6e8ce8a43edec9283d1f2e467717e093be2768fe864b8052969c2b2608448",
+      "git_blob": "7b63d3c96bca29b08f57888ebf451db54d7a76f3"
+    },
+    {
+      "commit": "b1d67ec0bfee3c40a71fd0096a974b8b5b63249f",
+      "path": "research/gptauditor1/p7-certificate/verify.py",
+      "bytes": 5912,
+      "sha256": "83d8087055d31fbb3fb19b2412753f328b0c3bcbd79d64b824f956bd82f1534e",
+      "git_blob": "1ae8ff4432302d7b7b379cabd4890a6f72d3f46e"
+    },
+    {
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "path": "experiments/x-b2p7/README.md",
+      "bytes": 3463,
+      "sha256": "c0461469804b80c3da4dcd0b17aa63ece5642f79dbf3d2724b425b8a7cc10fec",
+      "git_blob": "cb143393127198d0eaf22c43a71cec1b187e74eb",
+      "later_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "later_sha256": "64dbf87e9b663ba0137830afaee88a959c4071524c8f4d9765d69b48a347062e",
+      "later_bytes_identical": false
+    },
+    {
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "path": "experiments/x-b2p7/cells.py",
+      "bytes": 1842,
+      "sha256": "879733e4ef3a2fde5129465e46c96c7127b1095af7c3a4acfc608716503b5822",
+      "git_blob": "0ba75540abc0417fd3906afdd83cb1870a7a6bdf",
+      "later_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "later_sha256": "879733e4ef3a2fde5129465e46c96c7127b1095af7c3a4acfc608716503b5822",
+      "later_bytes_identical": true
+    },
+    {
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "path": "experiments/x-b2p7/search.py",
+      "bytes": 1420,
+      "sha256": "99cabbfa6e12d61f83c5cd2c57eff8941b2f81bbf5c905e0ff6f94d66becdf80",
+      "git_blob": "27cc3cd71798c6be4e8a8ce42ffe09ed4a52053f",
+      "later_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "later_sha256": "99cabbfa6e12d61f83c5cd2c57eff8941b2f81bbf5c905e0ff6f94d66becdf80",
+      "later_bytes_identical": true
+    },
+    {
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "path": "experiments/x-b2p7/homology.py",
+      "bytes": 2349,
+      "sha256": "ff716db8a6541a26e2f902ff7e56258e6b3dbf7a1b209d7f220ab72cdb07b6f4",
+      "git_blob": "59cedcadd02001ae0f822458b9dc8966b5072600",
+      "later_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "later_sha256": "ff716db8a6541a26e2f902ff7e56258e6b3dbf7a1b209d7f220ab72cdb07b6f4",
+      "later_bytes_identical": true
+    },
+    {
+      "commit": "bb9dc1d223210caeedbf9f36b1c481708557ea3a",
+      "path": "experiments/x-b2p7/sweep.py",
+      "bytes": 1212,
+      "sha256": "142159e0cafbc904ef9c311bfcffe64921fdf6e81b635aee62a9000d98db506d",
+      "git_blob": "4561bf86fb0ff527b5ea2c9a00c0a9ec09ef77e5",
+      "later_commit": "4e336b280cba0fb07d3b00b131e9bcf8f3cc8a83",
+      "later_sha256": "142159e0cafbc904ef9c311bfcffe64921fdf6e81b635aee62a9000d98db506d",
+      "later_bytes_identical": true
+    }
+  ]
+}

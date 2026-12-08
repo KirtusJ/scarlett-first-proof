@@ -1,0 +1,40 @@
+{
+  "administrative_inspection_attempts": [
+    {
+      "cause": "Metadata inspection treated the files dictionary as a list for diagnostic printing.",
+      "effect": "Read aborted; no test or artifact mutation.",
+      "error": "KeyError: slice(None, 2, None)",
+      "exit": 1,
+      "tool_chunk": "3f5d5e"
+    },
+    {
+      "correction": "Inspect files.items(); no input or report changed.",
+      "exit": 0,
+      "tool_chunk": "395f17"
+    }
+  ],
+  "child_raw_stream_pairs_verified": 23,
+  "current_README_sha256": "aa5f4f1626f26f52616452c7a985bb234cdf1c79fe43b1b551801f86ea761227",
+  "expected_exit_counts": {
+    "0": 10,
+    "1": 1,
+    "2": 12
+  },
+  "main_report_sha256": "22101b5f7e0311c24adacbd1b4eb6e2cc8e8cd3f00a38cf3b6b09e6f0825fe16",
+  "new_model_calls": 0,
+  "original_README_sha256": "8e200ba2f9c11010d365e9ff191f70dbba64160af57fff97cfcac7b025f3fc5b",
+  "original_index_files_verified_before_doc_edit": 118,
+  "original_index_sha256": "cdb66b2c5011670debc85118ceefbf487619f5c8d98d864ed191c8c410e295b0",
+  "peer_review": {
+    "applied_to": "README.md only; no result changed",
+    "correction": "All 1069 admission/rejection decisions agree. Crossing counts and inverse-label sets are compared for 647 admitted pairings; 422 rejected cases compare rejection only.",
+    "method": "Same-assistant delegated read-only code and report review; no rerun"
+  },
+  "producer_code_and_execution_records_changed": false,
+  "schema": "director-d-X-root-readback/1",
+  "scope": "Readback only; no producer execution or new tests",
+  "source_snapshot_blobs_verified": 8,
+  "unchanged_original_files_reverified_after_doc_edit": 117,
+  "verification_tool_chunk": "82a978",
+  "verified_utc": "2026-12-08T23:12:37.612734+00:00"
+}

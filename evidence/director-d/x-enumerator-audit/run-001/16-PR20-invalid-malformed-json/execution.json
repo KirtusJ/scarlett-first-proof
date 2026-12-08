@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+    "--word",
+    "["
+  ],
+  "content_check": true,
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit",
+  "elapsed_seconds": 0.032563459000812145,
+  "exit": 2,
+  "expected_exit": 2,
+  "expected_exit_observed": true,
+  "expected_observation_met": true,
+  "index": 16,
+  "kind": "invalid",
+  "name": "PR20-invalid-malformed-json",
+  "started_utc": "2026-12-08T23:03:30.828254+00:00",
+  "stderr_bytes": 100,
+  "stderr_sha256": "e246792a68efc4bdb07ade345e17db4349981876ee564e5ed871da85d478f8a3",
+  "stdout_bytes": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false,
+  "timeout_seconds": 60
+}

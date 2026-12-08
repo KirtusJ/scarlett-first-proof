@@ -1,0 +1,51 @@
+{
+  "ahead_by": 1,
+  "baseline_and_verify_changed": false,
+  "collection_note": "Initial local git diff exited128 because later object was absent; then pinned GitHub compare was read. Added-file patches were reconstructed for source inspection and identity checks only.",
+  "comparison_status": "ahead",
+  "deposited_result_arithmetic": {
+    "additional_words": 699,
+    "all_words": 4563,
+    "different_syntax_equivalent": 3358,
+    "literal_source_cases": 341,
+    "literal_source_mismatches": 0,
+    "pairings": 11464,
+    "rank_at_most_3_words": 3864,
+    "structural_admitted": 4605,
+    "structural_mismatches": 0
+  },
+  "executed_head": "b1d67ec0bfee3c40a71fd0096a974b8b5b63249f",
+  "files": [
+    {
+      "bytes": 3621,
+      "git_blob": "f570a8b9df0ec4973f9edd81b0c3074ae77716bc",
+      "git_blob_matches": true,
+      "path": "research/gptauditor1/p7-certificate/RECONCILIATION.md",
+      "reconstructed_git_blob": "f570a8b9df0ec4973f9edd81b0c3074ae77716bc",
+      "sha256": "4d0ff4e857376c5ddd90d69f3f2051950f6f847b2485fe6b65eae5d6dd1e6c3d",
+      "status": "added"
+    },
+    {
+      "bytes": 6035,
+      "git_blob": "6dabf234c4902d71515effed35a55cdd98b47bf7",
+      "git_blob_matches": true,
+      "path": "research/gptauditor1/p7-certificate/reconcile_x.py",
+      "reconstructed_git_blob": "6dabf234c4902d71515effed35a55cdd98b47bf7",
+      "sha256": "14bb8a1613f684ce8e0a099af49f2a1dc2758f689cce37d0290ce7ef496b09a1",
+      "status": "added"
+    },
+    {
+      "bytes": 3813,
+      "git_blob": "d7eff98fe6074ec67d95af63b44ad6615c1ad08a",
+      "git_blob_matches": true,
+      "path": "research/gptauditor1/p7-certificate/reconcile_x_results.json",
+      "reconstructed_git_blob": "d7eff98fe6074ec67d95af63b44ad6615c1ad08a",
+      "sha256": "83bd603ef4bb86438a31b4da0deff3da353c2df084c5901371a589371bbef400",
+      "status": "added"
+    }
+  ],
+  "later_code_executed": false,
+  "later_head": "699e771da48b6014d0c390b3a18bf15844ce2dd3",
+  "schema": "director-d-X-later-PR20-read-only/1",
+  "source_url": "https://api.github.com/repos/KirtusJ/scarlett-first-proof/compare/b1d67ec0bfee3c40a71fd0096a974b8b5b63249f...699e771da48b6014d0c390b3a18bf15844ce2dd3"
+}

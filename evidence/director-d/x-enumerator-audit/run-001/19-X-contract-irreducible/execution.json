@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py",
+    "aa"
+  ],
+  "content_check": true,
+  "contract_refusal": "not present",
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit",
+  "elapsed_seconds": 0.022038301998691168,
+  "exit": 0,
+  "expected_exit": 0,
+  "expected_exit_observed": true,
+  "expected_observation_met": true,
+  "index": 19,
+  "kind": "X-contract",
+  "name": "X-contract-irreducible",
+  "started_utc": "2026-12-08T23:03:30.940715+00:00",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 8,
+  "stdout_sha256": "718ee46eaf951cb2f682682adccca50b9a38dc1bb12ee96214b5e37d42c85d13",
+  "timed_out": false,
+  "timeout_seconds": 60
+}

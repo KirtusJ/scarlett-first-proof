@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/verify.py"
+  ],
+  "content_check": true,
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit",
+  "elapsed_seconds": 3.606283684999653,
+  "exit": 0,
+  "expected_exit": 0,
+  "expected_exit_observed": true,
+  "expected_observation_met": true,
+  "index": 3,
+  "kind": "verify",
+  "matches_deposited_stdout_sha256": true,
+  "name": "PR20-verify",
+  "result": {
+    "disagreements": 0,
+    "invalid_input_controls": 8,
+    "pairing_checks": 1069,
+    "word_checks": 4563
+  },
+  "started_utc": "2026-12-08T23:03:26.762831+00:00",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_bytes": 2906,
+  "stdout_sha256": "bdbe8b57a87bb21d1d8eb9f44a6a27e86b2c37552d60f4bf96a91fc0b941e686",
+  "timed_out": false,
+  "timeout_seconds": 60
+}

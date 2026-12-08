@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/research/gptauditor1/p7-certificate/baseline.py",
+    "--word",
+    "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 [1,-1]"
+  ],
+  "content_check": true,
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit",
+  "elapsed_seconds": 0.057445721999101806,
+  "exit": 2,
+  "expected_exit": 2,
+  "expected_exit_observed": true,
+  "expected_observation_met": true,
+  "index": 17,
+  "kind": "invalid",
+  "name": "PR20-invalid-oversize-argument",
+  "started_utc": "2026-12-08T23:03:30.861182+00:00",
+  "stderr_bytes": 74,
+  "stderr_sha256": "a41000a0401ac12d00ee0a9e66276edbfacf11ebf1e75e2f6f1c22a166d7dfd7",
+  "stdout_bytes": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false,
+  "timeout_seconds": 60
+}

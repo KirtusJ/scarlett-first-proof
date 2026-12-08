@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-x-enumerator/evidence/director-d/x-enumerator-audit/source-snapshot/experiments/x-b2p7/cells.py", line 43, in <module>
+    w=sys.argv[1]
+      ~~~~~~~~^^^
+IndexError: list index out of range

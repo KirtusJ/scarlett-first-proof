@@ -1,0 +1,67 @@
+{
+  "first_nonunit_index": 31,
+  "rows": [
+    {
+      "euler_histogram": {
+        "1": 1
+      },
+      "length": 2,
+      "tested": 1
+    },
+    {
+      "euler_histogram": {
+        "1": 2
+      },
+      "length": 4,
+      "tested": 2
+    },
+    {
+      "euler_histogram": {
+        "1": 4
+      },
+      "length": 6,
+      "tested": 4
+    },
+    {
+      "euler_histogram": {
+        "1": 9
+      },
+      "length": 8,
+      "tested": 9
+    },
+    {
+      "euler_histogram": {
+        "1": 20,
+        "2": 1
+      },
+      "length": 10,
+      "tested": 21
+    }
+  ],
+  "scope": "rank-one words of lengths 2..10 modulo global inversion; no model calls",
+  "total_words_tested": 37,
+  "witnesses": [
+    {
+      "cells": [
+        7,
+        9,
+        4,
+        0,
+        0
+      ],
+      "euler": 2,
+      "word": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ]
+    }
+  ]
+}
