@@ -1,0 +1,41 @@
+{
+  "problem": {
+    "path": "../comparison/problem.tex",
+    "sha256": "88d0bbc182980cea2d528d48a52765317e1313aec79de8fa31fbaa9e99335eef"
+  },
+  "candidate_x": {
+    "path": "candidate-x.txt",
+    "sha256": "d8d0ca2d211313138128b8432711cfcca88124cf2afee173c8ed9c88679f1967"
+  },
+  "candidate_y": {
+    "path": "candidate-y.txt",
+    "sha256": "225e3d658a2e61efcb08e76954b8264e446724f3516f8fd1e897fb5f3cecc2b2"
+  },
+  "tool": {
+    "path": "graph_tool.py",
+    "sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd"
+  },
+  "order": [
+    [
+      "acr",
+      "x"
+    ],
+    [
+      "ordinary",
+      "y"
+    ],
+    [
+      "ordinary",
+      "x"
+    ],
+    [
+      "acr",
+      "y"
+    ]
+  ],
+  "generation_caps": {
+    "query": 300,
+    "interpretation": 400
+  },
+  "hash_basis": "SHA-256 of git blob contents (git show COMMIT:path); checkout line endings may differ."
+}
