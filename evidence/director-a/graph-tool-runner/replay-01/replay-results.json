@@ -1,0 +1,137 @@
+{
+  "cases": [
+    {
+      "case": "informative-single-edge",
+      "checks": {
+        "artifact_hashes": true,
+        "canonical_input_retains_edges": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "known_fixture_result": true,
+        "raw_query_unchanged": true,
+        "result_equals_actual_stdout": true,
+        "status": true
+      },
+      "observed_status": "EXECUTED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "non-discriminating-even-matching",
+      "checks": {
+        "artifact_hashes": true,
+        "canonical_input_retains_edges": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "known_fixture_result": true,
+        "raw_query_unchanged": true,
+        "result_equals_actual_stdout": true,
+        "status": true
+      },
+      "observed_status": "EXECUTED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "multiple-matchings",
+      "checks": {
+        "artifact_hashes": true,
+        "canonical_input_retains_edges": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "known_fixture_result": true,
+        "raw_query_unchanged": true,
+        "result_equals_actual_stdout": true,
+        "status": true
+      },
+      "observed_status": "EXECUTED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "no-matching",
+      "checks": {
+        "artifact_hashes": true,
+        "canonical_input_retains_edges": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "known_fixture_result": true,
+        "raw_query_unchanged": true,
+        "result_equals_actual_stdout": true,
+        "status": true
+      },
+      "observed_status": "EXECUTED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "tool-invalid-duplicate-edge",
+      "checks": {
+        "artifact_hashes": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true,
+        "raw_query_unchanged": true,
+        "status": true
+      },
+      "observed_status": "TOOL_REJECTED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "host-invalid-json-members",
+      "checks": {
+        "artifact_hashes": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "no_graph_result_released": true,
+        "no_tool_output_fabricated": true,
+        "no_validated_graph_fabricated": true,
+        "raw_query_unchanged": true,
+        "status": true
+      },
+      "observed_status": "HOST_REJECTED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "skipped",
+      "checks": {
+        "artifact_hashes": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "no_graph_result_released": true,
+        "no_tool_output_fabricated": true,
+        "no_validated_graph_fabricated": true,
+        "status": true
+      },
+      "observed_status": "SKIPPED",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    },
+    {
+      "case": "timeout",
+      "checks": {
+        "artifact_hashes": true,
+        "exit_code": true,
+        "invocation_state": true,
+        "no_graph_result_released": true,
+        "no_validated_graph_fabricated": true,
+        "raw_query_unchanged": true,
+        "status": true
+      },
+      "observed_status": "TIMEOUT",
+      "passed": true,
+      "selection": "Director A fixture; not a model-selected query"
+    }
+  ],
+  "passed": true,
+  "query_selection": "Director A",
+  "schema": "scarlett.graph-tool-host-replay/1",
+  "scope": "Executed host integration controls; no model inference, autonomous query selection, or independent graph oracle",
+  "source_sha256": {
+    "harness/graph_tool_runner/replay.py": "3c21555a984de73570465ec884ca3aabca1d6ecd3b54f781c76476409c9d42a6",
+    "harness/graph_tool_runner/run.py": "db896018422d32aeda4513f5cf844e17bee409bb6b81330754ba19a826ab7339"
+  }
+}

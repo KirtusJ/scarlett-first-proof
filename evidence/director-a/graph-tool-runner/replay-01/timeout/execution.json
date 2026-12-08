@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/graph_tool_runner/run.py",
+    "--out",
+    "evidence/director-a/graph-tool-runner/replay-01/timeout",
+    "--timeout-seconds",
+    "0.000000001",
+    "--query",
+    "evidence/director-a/graph-tool-runner/replay-01/inputs/timeout.json"
+  ],
+  "cwd": "repository root",
+  "exit_code": 124,
+  "stderr": "",
+  "stdout": "{\"status\": \"TIMEOUT\", \"receipt\": \"evidence/director-a/graph-tool-runner/replay-01/timeout/run.json\"}\n"
+}

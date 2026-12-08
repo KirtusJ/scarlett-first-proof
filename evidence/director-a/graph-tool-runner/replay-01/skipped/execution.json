@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/graph_tool_runner/run.py",
+    "--out",
+    "evidence/director-a/graph-tool-runner/replay-01/skipped",
+    "--timeout-seconds",
+    "2",
+    "--skip-reason",
+    "Director A fixture: the reviewer declined to submit a graph"
+  ],
+  "cwd": "repository root",
+  "exit_code": 3,
+  "stderr": "",
+  "stdout": "{\"status\": \"SKIPPED\", \"receipt\": \"evidence/director-a/graph-tool-runner/replay-01/skipped/run.json\"}\n"
+}

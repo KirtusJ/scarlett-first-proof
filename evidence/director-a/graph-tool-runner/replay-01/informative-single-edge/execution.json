@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/graph_tool_runner/run.py",
+    "--out",
+    "evidence/director-a/graph-tool-runner/replay-01/informative-single-edge",
+    "--timeout-seconds",
+    "2",
+    "--query",
+    "evidence/director-a/graph-tool-runner/replay-01/inputs/informative-single-edge.json"
+  ],
+  "cwd": "repository root",
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "{\"status\": \"EXECUTED\", \"receipt\": \"evidence/director-a/graph-tool-runner/replay-01/informative-single-edge/run.json\"}\n"
+}

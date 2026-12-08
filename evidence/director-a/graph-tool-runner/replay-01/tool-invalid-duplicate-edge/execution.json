@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/graph_tool_runner/run.py",
+    "--out",
+    "evidence/director-a/graph-tool-runner/replay-01/tool-invalid-duplicate-edge",
+    "--timeout-seconds",
+    "2",
+    "--query",
+    "evidence/director-a/graph-tool-runner/replay-01/inputs/tool-invalid-duplicate-edge.json"
+  ],
+  "cwd": "repository root",
+  "exit_code": 2,
+  "stderr": "",
+  "stdout": "{\"status\": \"TOOL_REJECTED\", \"receipt\": \"evidence/director-a/graph-tool-runner/replay-01/tool-invalid-duplicate-edge/run.json\"}\n"
+}
