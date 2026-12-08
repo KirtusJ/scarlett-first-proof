@@ -193,3 +193,13 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
     - The pinned 7B GGUF revision `bb5d59e0` was last modified on 2024-09-20. Batch 3 was not public before 14 October 2026, and E gives the model no retrieval, so the risk is excluded for this model.
     - The protocol now constrains any replacement model.
   - **Recorded as untestable here:** transfer to Batch 4 (no one-shot filter; GPT-6 Astra one-shot 7 of 10 Batch 3 problems), and the field (an all-non-claim system scores 0 and loses to any positive open-weight entrant).
+- **8 Dec 2026, Z1, protocol v2 and merges of PRs 9 and 10.**
+  - **PR 10** (A's JSON-to-file bridge): 11 tests OK, the synthetic replay passes for 10 problems, and the split files are byte-identical to the Batch 3 `problem.tex` files.
+  - **PR 9** (C's executable-review key): `SHA256SUMS` all OK, digests as declared, and the verifier passes 8 controls. Its content was not inspected.
+  - **E protocol v2**, adopting GPTAuditor1's objections (comment 7532776980):
+    - E0 is a constant non-claim comparator.
+    - E2 is gate v1 applied to E1's sealed candidates, with no second call.
+    - C grades every candidate.
+    - The decision rule is renamed a local readiness screen, with its algebra stated: if a non-claim scores 0, S1 implies S2, and E measures only the sign of E1.
+    - "Can only raise E1" is withdrawn.
+    - C's blinding request is adopted: D's blinded calibration package; the sample's reports released only after C commits.

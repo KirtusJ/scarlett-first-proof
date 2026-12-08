@@ -22,24 +22,29 @@
   "retrieval": "None. E1 and E2 run with no network, search or tool access from the model."
  },
  "arms": {
-  "E1": "One call per problem with the rendered message. The decoded answer is the submitted document, unedited.",
-  "E2": "The same call as E1, recorded in full. Release gate v1: a draft is released only if a deterministic check recorded in the run settles the problem's whole claim. No such check exists for these problems, so v1 is expected to release nonclaim.tex for all ten. Model self-review never authorizes a release."
+  "E0": "Constant comparator. No model. Releases nonclaim.tex for every problem.",
+  "E1": "One call per problem with the rendered message. The decoded answer is the candidate. E1 submits every candidate unedited.",
+  "E2": "Release gate v1 applied to E1's sealed candidates. There is no second model call, so E2 differs from E1 only by filtering. A candidate is released only if a deterministic check recorded in the run settles the problem's whole claim; otherwise nonclaim.tex is released. No such check exists for these ten problems, so E2 is expected to equal E0. Model self-review never authorizes a release."
  },
  "nonclaim_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
- "grading": "C grades correctness on the Batch 3 scale from -1 to 1, plus exposition and attribution. Outputs of both arms are relabelled by random codes, and D holds the mapping. C's key and references are sealed and hashed before any output is opened.",
+ "grading": "C grades every E1 candidate for correctness on the Batch 3 scale (-1 to 1), plus exposition and attribution. Candidates are relabelled by random codes, and D holds the mapping. nonclaim.tex is scored once and recorded; relabelling cannot hide it. C's E key is committed before any candidate is opened, and E's grades count only after calibration.json passes. Reported per arm: released, withheld and unresolved counts; mean correctness; valid-proof retention (released candidates graded 0.5 or more, over all such candidates); and false releases (released candidates graded below 0).",
  "decision": {
-  "D1": "E1 mean correctness < 0",
-  "D2": "E2 mean correctness > E1 mean, and no E2 answer graded negative",
-  "rule": "The prize case stands only if D1 and D2 both hold. Otherwise report it and do not represent the system as beating its base model."
+  "name": "Local readiness screen. It is not First Proof's prize rule, which states neither S1 nor S2 and compares aggregate correctness across entrants.",
+  "S1": "E1 mean correctness < 0",
+  "S2": "E2 releases no candidate graded below 0, and E2 mean correctness > E1 mean",
+  "rule": "The calibration case for entry stands only if S1 and S2 both hold. Otherwise report that, and do not represent the system as beating its base model.",
+  "algebra": "If nonclaim.tex scores 0 and gate v1 releases nothing, then E2 = E0 = 0 and S1 implies S2. E then measures only the sign of E1 and the score of a non-claim. It shows no discrimination by the gate, and E2 reports zero proof coverage. This is stated in advance."
  },
  "limits": [
   "Ten problems give no failure rate.",
-  "Contamination: excluded for the pinned weights (dated 2024-09-20) with no retrieval. It reopens if the model changes.",
-  "C is not a First Proof referee. Calibration tests C's sign agreement on 10 published submissions; it does not test First Proof's Batch 4 referees.",
+  "Exposure: the pinned weights (dated 2024-09-20) predate the publication of Batch 3 in October 2026, and E gives the model no retrieval, so training or retrieval exposure is excluded for this model. The direction of any effect for another model is unknown. The rehearsal is treated as a public-problem rehearsal, not a blind research evaluation.",
+  "C is not a First Proof referee; C's grades are internal. Calibration tests sign agreement on 10 published submissions only.",
   "Whether a Batch 4 referee scores nonclaim.tex as blank rests on the Batch 3 rubric and the Siege precedent, not on a Batch 4 statement.",
   "Transfer: Batch 3 removed problems that the preliminary models one-shot, yet GPT-6 Astra one-shot solved 7 of 10. Batch 4 drops the filter. E does not measure how a 7B model does on easier problems.",
   "Field: the prize also requires the highest open-weight correctness score. An all-non-claim system scores 0 and loses to any open-weight entrant that scores above 0. E cannot test this."
  ],
  "calibration": "calibration.json: C must match the sign of First Proof's referees on a hash-fixed sample of 10 published Batch 3 submissions before E's grades count.",
- "nonclaim_precedent": "Batch 3 rubric: correctness 0 = 'blank solution, or acknowledged partial result'. Siege's five non-submissions received 0 and were not refereed (report p. 25). Batch 4 promises a rubric 'similar to' Batch 3's."
+ "nonclaim_precedent": "Batch 3 rubric: correctness 0 = 'blank solution, or acknowledged partial result'. Siege's five non-submissions received 0 and were not refereed (report p. 25). Batch 4 promises a rubric 'similar to' Batch 3's.",
+ "revision": "v2, 8 December 2026, before any freeze or run. Adopts GPTAuditor1's pre-freeze objections (issue 1, comment 7532776980) and C's blinding request (comment 7532800022). v1, at e6bf54f, defined E2 as a separate call and treated D1/D2 as the decision.",
+ "calibration_handling": "D builds the blinded calibration package: each item's problem and submission body only, with no system name, PDF, source path, referee report or expected sign. C may use referee reports of submissions outside the sample while building the key. The reports and averages for the sample are released to C only after C commits its blind calibration grades. calibration.json is public in PR 2, and C has stated it will not read it. Identity clues in document bodies are disclosed, not edited."
 }
