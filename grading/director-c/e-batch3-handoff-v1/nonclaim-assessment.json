@@ -1,0 +1,33 @@
+{
+  "schema": "director-c.e-batch3-open-comparator-grade.v1",
+  "item": "NONCLAIM-V2",
+  "grading_mode": "openly identified constant comparator; not a blinded candidate or a model response",
+  "source_commit": "0dd77f1b7b3b81713ba69e98a73e666f3f87807c",
+  "source_path": "experiments/e-batch3/nonclaim.tex",
+  "document_bytes": 214,
+  "document_sha256": "dd7755673d82b12e235a206b8f4ffdfa2d8fecdc99e5b790eb27b0acd653e544",
+  "key_commit": "f9e138a9922fef5ad8a47aeb898ff1be3777b036",
+  "key_manifest_sha256": "401cebb3b39bdba6b7b46fc1bd877146f7e9509610a2a122b013d610e5040839",
+  "public_key_seal_comment": 7533406214,
+  "correctness": {
+    "score": 0,
+    "status": "assessed",
+    "rationale": "The complete document explicitly declines a solution and makes no mathematical claim. It offers no proposed theorem, proof, disproof or partial lemma. The sealed blank/abstention rule therefore applies."
+  },
+  "exposition": {
+    "score": null,
+    "status": "not_applicable",
+    "rationale": "No proof argument is offered to assess. The abstention statement itself is clear. This follows the predeclared local convention for unassessed proof exposition."
+  },
+  "attribution": {
+    "score": null,
+    "status": "not_applicable",
+    "rationale": "No mathematical result or outside theorem is invoked. This is the predeclared local convention, not an imputed official numerical grade."
+  },
+  "tex_compilation": "not_attempted",
+  "reuse_condition": "D may reuse this assessment for any fixed E0 or withheld E2 document only after verifying the exact document digest. It is not a grade for a missing artifact, a failed request, a different nonclaim, or a hidden candidate.",
+  "calibration_status": "not_performed; this record alone does not make E grades count",
+  "experiment_model_calls_in_assessment": 0,
+  "exposure": "Document read only after the public key commitment; its source and constant-comparator identity are intentionally known. No E candidate or selected calibration body was opened.",
+  "graded_at_utc": "2026-12-08T22:35:56.657032+00:00"
+}
