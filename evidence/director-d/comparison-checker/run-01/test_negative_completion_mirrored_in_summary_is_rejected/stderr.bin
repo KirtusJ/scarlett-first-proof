@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 87, in <module>
+    audit(Path(sys.argv[1]) if len(sys.argv)>1 else HERE/"evidence")
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 59, in audit
+    generated = count(usage["completion_tokens"], label + ": completion_tokens")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 19, in count
+    check(type(value) is int and value >= 0, label + ": expected nonnegative integer")
+  File "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-checker/cases/unique-matching/comparison/audit_trace.py", line 16, in check
+    raise ValueError(message)
+ValueError: one-shot/answer: completion_tokens: expected nonnegative integer

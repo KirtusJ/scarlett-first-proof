@@ -1,0 +1,5 @@
+one-shot prompt 133 generated 1200 HTTP seconds 71.09
+ordinary prompt 1238 generated 1156 HTTP seconds 92.36
+acr prompt 1263 generated 1078 HTTP seconds 108.07
+Revision arms received identical draft text: True
+PASS: three arms, seven calls, budgets, handoffs, and final proof bytes
