@@ -2,7 +2,7 @@
  "split": "development",
  "source": "Batch 2 report (arXiv 2606.18119), section 5, 'Editorial Decision' lines; reviews in 1stproof/batch-2 274625a",
  "published": "2026-06-10; reviewer weights must be fixed before this date",
- "label_rule": "Essentially Flawless -> valid; Minor Revisions -> valid_or_minor_gap (the report's split between citation-basis and math-basis revisions is graphical and lost in text; D to resolve from the reviews); Major Revisions -> middle; Reject -> invalid",
+ "label_rule": "Essentially Flawless -> valid; Minor Revisions -> valid_or_minor_gap (the report's split between citation-basis and math-basis revisions is graphical and lost in text; D to resolve from the reviews); Major Revisions -> middle; Reject -> invalid [Superseded for the Minor Revisions split on 8 December 2026 by strict_label_rule and referee_pills; this editorial label is kept unchanged.]",
  "items": [
   {
    "id": "b2-p01-A",

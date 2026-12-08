@@ -425,7 +425,13 @@
    ],
    "referee_average": 0.5,
    "label": "valid",
-   "note": "Reviewer files: NA, 0.5, 1. The report states a correctness average of 1/2, consistent with counting NA as 0; the mean of the numeric scores is 0.75. The label is valid under either reading."
+   "note": "Reviewer files: NA, 0.5, 1. The report states a correctness average of 1/2, consistent with counting NA as 0; the mean of the numeric scores is 0.75. The label is valid under either reading. Fields: referee_scores lists the numeric scores only; referee_scores_with_na keeps the NA as null; referee_average is the report's value (NA counted as 0), numeric_mean excludes NA (finding of a micro-review, 8 December 2026).",
+   "referee_scores_with_na": [
+    null,
+    0.5,
+    1.0
+   ],
+   "numeric_mean": 0.75
   },
   {
    "id": "b3-p08-merlean",

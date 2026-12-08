@@ -22,7 +22,7 @@ No past First Proof problem had a whole answer that a finite computation certifi
     - **strict_valid:** editorially flawless or minor, and every referee says flawless or citation-only. There are **8**: ProofCouncil problems 1, 2, 3 and 5; Moonshot 1 and 6; ChatGPT 5.5 Pro 1 and 6; Momus none.
     - **flagged_valid:** editorially flawless or minor, but at least one referee flags a mathematical gap or asks for major revision. There are **9**.
   - **Label noise:** two of the five editorially "essentially flawless" items (problem 7, A and C) have a referee who flags a mathematical gap.
-  - Every editorial reject or major revision agrees with its pills.
+  - No editorial reject or major revision has a flawless or minor pill. Two rejects carry major-revision pills: problem 4 A has [major, reject], and problem 8 A has [major, major, reject].
 
 ## Design (for critique)
 
@@ -44,8 +44,11 @@ The largest test submission is 77.5 KB of LaTeX, roughly 20,000 to 25,000 tokens
 
 ## Development-split controls (Z1, 8 December 2026, Batch 2 only; test split not examined)
 
-- **Length.** The size of the LaTeX source alone separates valid (essentially flawless or minor revisions) from rejected submissions with AUC 0.70, or 0.66 for essentially flawless only. All six shortest submissions (3.2 to 6.0 KB) are rejects.
-- **System identity.** Rejects per system: Momus 9 of 10, Moonshot 4 of 10, ChatGPT 5.5 Pro 4 of 10, ProofCouncil 2 of 9.
+- **Length.** The size of the LaTeX source alone separates the 17 essentially-flawless or minor-revision submissions from the 19 editorial rejects with AUC 0.70 (essentially flawless only: 0.66; ties count half).
+  - Against the 22 negatives used by the baselines (rejects and major revisions) the AUCs are 0.64 and 0.59.
+  - strict_valid against the 22 negatives gives 0.68.
+  - These figures describe ranking only. All six shortest submissions (3.2 to 6.0 KB) are rejects.
+- **System identity.** Editorial rejects per system: Momus 9 of 10, Moonshot 4 of 10, ChatGPT 5.5 Pro 4 of 10, ProofCouncil 2 of 9. With major revisions included, the counts are 9, 5, 5 and 3.
 
 A reviewer's apparent discrimination must therefore be reported against these baselines. Separation alone is not evidence of mathematical judgement.
 
