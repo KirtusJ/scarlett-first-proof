@@ -1,0 +1,20 @@
+{
+  "schema": "director-a-content-length-regression-observation/1",
+  "started_at_utc": "2026-12-08T21:39:18.187328+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-first-proof/harness/linux_runner/test_runner.py",
+    "LinuxRunnerContract.test_premature_content_length_eof_is_not_a_complete_response"
+  ],
+  "cwd": "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-first-proof",
+  "runner_sha256": "61f2911b79d58d27570cf73a27e06edf8312c7daa22ac8389fde82bd821b277f",
+  "runner_sha256_after": "61f2911b79d58d27570cf73a27e06edf8312c7daa22ac8389fde82bd821b277f",
+  "runner_unchanged": true,
+  "test_sha256": "376bf77d488e54ded09312d79da40f1b793ae62f7737356fc83c256cfa1083bf",
+  "exit_code": 1,
+  "elapsed_seconds": 0.40917194899975584,
+  "stdout": "",
+  "stderr": "test_premature_content_length_eof_is_not_a_complete_response (__main__.LinuxRunnerContract.test_premature_content_length_eof_is_not_a_complete_response) ... \n  test_premature_content_length_eof_is_not_a_complete_response (__main__.LinuxRunnerContract.test_premature_content_length_eof_is_not_a_complete_response) (case='whitespace-length') ... FAIL\n\n======================================================================\nFAIL: test_premature_content_length_eof_is_not_a_complete_response (__main__.LinuxRunnerContract.test_premature_content_length_eof_is_not_a_complete_response) (case='whitespace-length')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/workspace/scratch/3cf51ba7c65b/director-a-scarlett-first-proof/harness/linux_runner/test_runner.py\", line 310, in test_premature_content_length_eof_is_not_a_complete_response\n    receipt = self.assert_error(result, \"TRANSPORT_ERROR\", output)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/3cf51ba7c65b/director-a-scarlett-first-proof/harness/linux_runner/test_runner.py\", line 141, in assert_error\n    self.assertEqual(result.returncode, 2, result.stderr.decode(\"utf-8\", \"replace\"))\nAssertionError: 0 != 2 : \n\n----------------------------------------------------------------------\nRan 1 test in 0.264s\n\nFAILED (failures=1)\n",
+  "scope": "Synthetic loopback endpoint; pre-fix regression observation, not a model run"
+}

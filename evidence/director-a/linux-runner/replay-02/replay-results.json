@@ -1,0 +1,82 @@
+{
+  "schema": "scarlett.first-proof.synthetic-replay/1",
+  "evidence_kind": "synthetic",
+  "scope": "Local HTTP and artifact handling; no model inference, proof result, or model performance measurement",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "source_sha256": {
+    "harness/linux_runner/runner.py": "7f3d7a62ff3f41a4dac1af883f83afbd851aef6b12b2792214e376c23d436b2a",
+    "harness/linux_runner/replay.py": "5f48b8ecbd82027303906ddc630b00363051daa693c4dc2250e7e4d706580aa0"
+  },
+  "cases": [
+    {
+      "case": "success",
+      "observed_status": "COMPLETED",
+      "observed_exit_code": 0,
+      "checks": {
+        "status": true,
+        "exit_code": true,
+        "synthetic_label": true,
+        "single_request": true,
+        "wire_request": true,
+        "problem_bytes": true,
+        "raw_response": true,
+        "untouched_answer": true,
+        "reported_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true
+    },
+    {
+      "case": "incomplete",
+      "observed_status": "INCOMPLETE",
+      "observed_exit_code": 3,
+      "checks": {
+        "status": true,
+        "exit_code": true,
+        "synthetic_label": true,
+        "single_request": true,
+        "wire_request": true,
+        "problem_bytes": true,
+        "raw_response": true,
+        "untouched_answer": true,
+        "reported_usage": true,
+        "artifact_hashes": true
+      },
+      "passed": true
+    },
+    {
+      "case": "http-error",
+      "observed_status": "HTTP_ERROR",
+      "observed_exit_code": 2,
+      "checks": {
+        "status": true,
+        "exit_code": true,
+        "synthetic_label": true,
+        "single_request": true,
+        "wire_request": true,
+        "problem_bytes": true,
+        "raw_response": true,
+        "no_invented_answer": true,
+        "artifact_hashes": true
+      },
+      "passed": true
+    },
+    {
+      "case": "timeout",
+      "observed_status": "TIMEOUT",
+      "observed_exit_code": 2,
+      "checks": {
+        "status": true,
+        "exit_code": true,
+        "synthetic_label": true,
+        "single_request": true,
+        "wire_request": true,
+        "problem_bytes": true,
+        "no_invented_answer": true,
+        "artifact_hashes": true
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}
