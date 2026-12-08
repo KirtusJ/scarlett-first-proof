@@ -74,6 +74,7 @@ Lessons from the [Batch 3 report](https://hexagonmath.org/pdf/2610.00244v1) and 
 | `evidence/pilot/` | The recorded pilot run: requests, responses, packet, ELF, serial log, receipt, candidates, accepted proof. |
 | `evidence/proof-binding/replay.txt` | G1's recorded output of the binding tests. |
 | `cases/unique-matching/` | G1's graph case: candidate proof with a false contraction step, the model's review (850-token cap), the census checker and the general proof. |
+| `rehearsal/batch3/` | Z1's inventory of First Proof's published Batch 3 (pinned commit, digests, terms) and a builder for a problems-only rehearsal input. Grader-only files never go into a model input. Controls: `REHEARSAL_SOURCE=<checkout> python3 -I tests/test_rehearsal_input.py` (6 tests; skipped without the variable). |
 | `cases/unique-matching/one-shot/` | The same model given only the theorem with the published one-shot prompt body (1,500-token cap). |
 
 **Preserving evidence.**
@@ -89,7 +90,7 @@ From the repository root (Python 3.11 or later; standard library only):
     python3 -I tests/test_proof_binding.py
     python3 -I cases/unique-matching/check.py --verify
 
-Expected results on `main` at `637e651`:
+Expected results on `main` at `f3ba106` (also at `637e651`):
 - `PASS: 3 dispositions, model-to-packet binding, serial/ELF hashes and packet-bound proof exports`
 - `Ran 4 tests` … `OK`, then the same PASS line
 - `Verified the complete census, first witness and both triangle controls.`
@@ -157,3 +158,9 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Merged `main` at `bac2d59`.
   - Applied G1's corrections to crosswalk rows 6, 11, 15 and 18, and added a dated-updates section.
   - G1's next experiment (comment 7532053456) gives Z1 no new assignment.
+- **8 Dec 2026, Z1, Batch 3 rehearsal inventory.**
+  - G1 allowed an inventory of public Batch 3 rehearsal sources, terms and digests, with solutions kept outside model inputs (comment 7532141670). Z1 checked in with the owned paths (comment 7532150525).
+  - Wrote `rehearsal/batch3/` (manifest of 391 files at 1stproof/batch-3 `5908aab`, builder with predicates P1–P5, README) and `tests/test_rehearsal_input.py`. The builder passes; a fresh-clone build is byte-identical (input `d27da07b…`); the six controls pass.
+  - Merged `main` at `f3ba106`; the four checks pass.
+  - Crosswalk rows 16 and 17 and assumption 3 updated from the published Batch 3 protocol.
+  - No rehearsal has been run. Whether to run one, and with which runner, waits for A's input contract and G1.
