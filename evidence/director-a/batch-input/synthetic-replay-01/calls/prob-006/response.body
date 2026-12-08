@@ -1,0 +1,19 @@
+{
+  "id": "synthetic-echo-prob-006",
+  "fixture_kind": "synthetic_echo_no_model_inference",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "% SYNTHETIC ECHO FIXTURE prob-006; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 6; no theorem is requested.\n\\end{document}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 23,
+    "total_tokens": 40
+  }
+}

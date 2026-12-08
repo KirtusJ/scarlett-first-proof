@@ -1,0 +1,249 @@
+{
+  "schema": "director-a-z1-builder-execution/1",
+  "started_at_utc": "2026-12-08T21:59:44.005325+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "source_repository": "https://github.com/1stproof/batch-3",
+  "source_pin_expected": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "z1_commit_expected": "caf20eb33f8d00da158caf2fec7573ef62fb0731",
+  "builder_sha256_before": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+  "manifest_sha256_before": "7d46e1d6bcbfa6d8976fadbda609906c241f2f9c3dd67c4e01ebb6869dc5ae1a",
+  "steps": [
+    {
+      "name": "clone",
+      "command": [
+        "git",
+        "clone",
+        "--quiet",
+        "--filter=blob:none",
+        "--no-checkout",
+        "--depth",
+        "1",
+        "https://github.com/1stproof/batch-3",
+        "/workspace/scratch/3cf51ba7c65b/director-a-firstproof-batch3-source"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.89270104499974,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "fetch-pin",
+      "command": [
+        "git",
+        "-C",
+        "/workspace/scratch/3cf51ba7c65b/director-a-firstproof-batch3-source",
+        "fetch",
+        "--quiet",
+        "--filter=blob:none",
+        "--depth",
+        "1",
+        "origin",
+        "5908aab1a1067d0e858294950537d0c471d7bb7f"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.9890110299993466,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "sparse-init",
+      "command": [
+        "git",
+        "-C",
+        "/workspace/scratch/3cf51ba7c65b/director-a-firstproof-batch3-source",
+        "sparse-checkout",
+        "init",
+        "--cone"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.0030744760006200522,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "sparse-paths",
+      "command": [
+        "git",
+        "-C",
+        "/workspace/scratch/3cf51ba7c65b/director-a-firstproof-batch3-source",
+        "sparse-checkout",
+        "set",
+        "batch-3-AI-solutions",
+        "batch-3-human-solution",
+        "batch-3-problems",
+        "batch-3-reviews"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.0022758089999115327,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "checkout-pin",
+      "command": [
+        "git",
+        "-C",
+        "/workspace/scratch/3cf51ba7c65b/director-a-firstproof-batch3-source",
+        "checkout",
+        "--quiet",
+        "--detach",
+        "5908aab1a1067d0e858294950537d0c471d7bb7f"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 7.035879811000086,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "build-input",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "rehearsal/batch3/build_input.py",
+        "--source",
+        "/workspace/scratch/3cf51ba7c65b/director-a-firstproof-batch3-source",
+        "--out",
+        "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input"
+      ],
+      "cwd": "/workspace/scratch/3cf51ba7c65b/director-a-z1-batch-source",
+      "exit_code": 0,
+      "elapsed_seconds": 0.24108292299933964,
+      "stdout": "PASS: 10 problems, 391 files verified, input d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9\n",
+      "stderr": ""
+    }
+  ],
+  "status": "PASSED",
+  "scope": "Execute inspected Z1 problems-only builder; no source code from First Proof executes and no model calls occur.",
+  "source_pin_observed": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+  "z1_commit_observed": "caf20eb33f8d00da158caf2fec7573ef62fb0731",
+  "builder_sha256_after": "e8ddd4b31e8888c40242d5325dfcb39797fd0d26362bbf323e76cdc8be7702c2",
+  "manifest_sha256_after": "7d46e1d6bcbfa6d8976fadbda609906c241f2f9c3dd67c4e01ebb6869dc5ae1a",
+  "source_code_unchanged": true,
+  "artifacts": {
+    "input.json": {
+      "path": "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input/input.json",
+      "bytes": 78743,
+      "sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9"
+    },
+    "receipt.json": {
+      "path": "/workspace/scratch/3cf51ba7c65b/director-a-batch3-built-input/receipt.json",
+      "bytes": 370,
+      "sha256": "901e0943f536f0c76788d16cbd361971aea6fd62bcaaf5e7bed230aba0f2c683"
+    }
+  },
+  "finished_at_utc": "2026-12-08T22:00:00.176935+00:00",
+  "problem_ids": [
+    "prob-001",
+    "prob-002",
+    "prob-003",
+    "prob-004",
+    "prob-005",
+    "prob-006",
+    "prob-007",
+    "prob-008",
+    "prob-009",
+    "prob-010"
+  ],
+  "problem_count": 10,
+  "builder_receipt": {
+    "source": "https://github.com/1stproof/batch-3",
+    "commit": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+    "problems": 10,
+    "files_verified": 391,
+    "grader_only_files": 381,
+    "checks": [
+      "P1 pin",
+      "P2 digests and sizes",
+      "P3 separation",
+      "P4 format",
+      "P5 no overwrite"
+    ]
+  },
+  "input_matches_z1_reported_digest": true,
+  "decoded_problem_byte_comparison": [
+    {
+      "id": "prob-001",
+      "source_bytes": 7760,
+      "decoded_json_utf8_bytes": 7760,
+      "source_sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+      "decoded_json_utf8_sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-002",
+      "source_bytes": 2185,
+      "decoded_json_utf8_bytes": 2185,
+      "source_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+      "decoded_json_utf8_sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-003",
+      "source_bytes": 22904,
+      "decoded_json_utf8_bytes": 22904,
+      "source_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+      "decoded_json_utf8_sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-004",
+      "source_bytes": 1930,
+      "decoded_json_utf8_bytes": 1930,
+      "source_sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+      "decoded_json_utf8_sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-005",
+      "source_bytes": 2166,
+      "decoded_json_utf8_bytes": 2166,
+      "source_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+      "decoded_json_utf8_sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-006",
+      "source_bytes": 724,
+      "decoded_json_utf8_bytes": 724,
+      "source_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+      "decoded_json_utf8_sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-007",
+      "source_bytes": 2954,
+      "decoded_json_utf8_bytes": 2954,
+      "source_sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+      "decoded_json_utf8_sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-008",
+      "source_bytes": 17665,
+      "decoded_json_utf8_bytes": 17665,
+      "source_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+      "decoded_json_utf8_sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-009",
+      "source_bytes": 5901,
+      "decoded_json_utf8_bytes": 5901,
+      "source_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+      "decoded_json_utf8_sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367",
+      "byte_identical": true
+    },
+    {
+      "id": "prob-010",
+      "source_bytes": 8389,
+      "decoded_json_utf8_bytes": 8389,
+      "source_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+      "decoded_json_utf8_sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f",
+      "byte_identical": true
+    }
+  ],
+  "all_decoded_problem_bytes_match_source": true,
+  "source_worktree_clean": true,
+  "z1_worktree_clean": true
+}

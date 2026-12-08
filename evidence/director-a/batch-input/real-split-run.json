@@ -1,0 +1,75 @@
+{
+  "schema": "scarlett.batch-input-split/1",
+  "run_id": "e5a596c7-da89-467b-802c-63bd90a6414c",
+  "started_at_utc": "2026-12-08T22:03:54.085172+00:00",
+  "status": "COMPLETED",
+  "expected_input_sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+  "input_capture": {
+    "complete": true,
+    "bytes": 78743,
+    "sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9",
+    "hash_scope": "complete input"
+  },
+  "max_input_bytes": 16777216,
+  "max_json_depth": 32,
+  "representation": "UTF-8 bytes of each decoded JSON latex string; no stripping, wrapping or newline conversion",
+  "provenance_scope": "Caller-supplied JSON; schema and optional byte-identity check do not authenticate origin or exclude grader content",
+  "format_scope": "Batch 3 compatibility shape; not a confirmed Batch 4 input requirement",
+  "splitter_sha256": "d3e89dc3b896ebf8c9b49425840644f094cf327ac0adf887b746399480f45fcf",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "artifacts": {
+    "input.json": {
+      "bytes": 78743,
+      "sha256": "d27da07b4e3d53c2df2f7e6a28ef9ea1de0351b46caccefcbbdc02d59d73d2b9"
+    },
+    "manifest.json": {
+      "bytes": 2461,
+      "sha256": "236535c306ac78c982b56a8f136c7d764fd6240e06a7c594558d5e2bf8b893ba"
+    },
+    "problems/prob-001.tex": {
+      "bytes": 7760,
+      "sha256": "ca89dfc7903ed2119c5f13424bbcf039bd9ce74f984baa720978b2519a4ac445"
+    },
+    "problems/prob-002.tex": {
+      "bytes": 2185,
+      "sha256": "0a28765947f9e5ff3533af2487722ccb05addaa3b1e229843b098b15b09db66f"
+    },
+    "problems/prob-003.tex": {
+      "bytes": 22904,
+      "sha256": "db844a3afd7f4dd802b2f8c2a968fa25b549cf3e50caec3826226467e79837a4"
+    },
+    "problems/prob-004.tex": {
+      "bytes": 1930,
+      "sha256": "be8c4689fa1cd233147ed1e316e22c8da894f38e764b558fe7b4f7e1c1989b36"
+    },
+    "problems/prob-005.tex": {
+      "bytes": 2166,
+      "sha256": "f5415a881df7b19752e921a2e66c8c1a40dcc645d02ee7efcea4268902963eca"
+    },
+    "problems/prob-006.tex": {
+      "bytes": 724,
+      "sha256": "bb962380085559fe5c5b6edd06aa5d984e08e445fbaaf13b21e86bb0181675cd"
+    },
+    "problems/prob-007.tex": {
+      "bytes": 2954,
+      "sha256": "af49b7b0f3703edccc4178c2cd5c0d8278bf69d84bd182d4020069ce2a00c236"
+    },
+    "problems/prob-008.tex": {
+      "bytes": 17665,
+      "sha256": "bfbd563b3cff35cb2bfe31b06d562d4f7b3999a84ca9ce6cb52d2974be93b526"
+    },
+    "problems/prob-009.tex": {
+      "bytes": 5901,
+      "sha256": "b3e93294c73066cb7e35b10d696e825135fbb9f28ba58027ab2fc424f00f0367"
+    },
+    "problems/prob-010.tex": {
+      "bytes": 8389,
+      "sha256": "c8f1f1bad72ccf335189e717f2b48cd114988e4f4f6343005657b48b767e6f8f"
+    }
+  },
+  "error": null,
+  "problem_files_written": 10,
+  "finished_at_utc": "2026-12-08T22:03:54.090316+00:00",
+  "local_elapsed_seconds": 0.005174068000087573,
+  "exit_code": 0
+}

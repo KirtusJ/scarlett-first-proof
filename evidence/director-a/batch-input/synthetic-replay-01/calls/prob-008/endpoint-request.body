@@ -1,0 +1,1 @@
+{"model":"synthetic-echo-fixture","messages":[{"role":"user","content":"\r\n% SYNTHETIC ECHO FIXTURE prob-008; no benchmark or model inference.\n% Unicode transport: café, α, π, →.\n\\documentclass{article}\n\\begin{document}\nRecord the bytes of synthetic fixture 8; no theorem is requested.\n\\end{document} \t"}],"stream":false,"n":1,"max_tokens":512,"temperature":0.0}
