@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/tmp/director-d-pinned-host-x5_2xibk/harness/graph_tool_runner/run.py",
+    "--out",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-tools/evidence/director-d/executable-review/host-preflight/duplicate-json-key",
+    "--inspector",
+    "/tmp/director-d-pinned-host-x5_2xibk/cases/unique-matching/executable-review/graph_tool.py",
+    "--timeout-seconds",
+    "2",
+    "--query",
+    "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-tools/evidence/director-d/executable-review/preflight/duplicate-json-key/stdin.bin"
+  ],
+  "started_utc": "2026-12-08T21:56:55.887854+00:00",
+  "elapsed_seconds": 0.05185925000023417,
+  "exit": 2,
+  "wrapper_sha256": "db896018422d32aeda4513f5cf844e17bee409bb6b81330754ba19a826ab7339",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "stdout_sha256": "d45076f212408f6fbb2ba56df3773cffc6e1704eb9a1d2078c5e5f116eafe597",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "query_origin": "Director-selected preflight; no model query"
+}

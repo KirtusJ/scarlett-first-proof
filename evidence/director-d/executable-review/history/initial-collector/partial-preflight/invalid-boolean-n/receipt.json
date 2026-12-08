@@ -1,0 +1,45 @@
+{
+  "run_id": "f5afc534-c6da-4ee9-bb58-e53d70b0ae3d",
+  "invocation_id": "f119527d-bad2-486c-a761-f8fcabcbe1ca",
+  "case": "invalid-boolean-n",
+  "query_origin": "D-selected semantic invalid-input control",
+  "model_selected_query": false,
+  "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/tmp/director-d-graph-source-6r3wpb7f/graph_tool.py"
+  ],
+  "started_utc": "2026-12-08T21:52:24.476351+00:00",
+  "elapsed_seconds": 0.024049057000411267,
+  "stdin_bytes": 27,
+  "stdin_sha256": "0a986868aaa44703b6d3d4490cce95987b8b9c283f9247acbbe7b53aa6a2f963",
+  "stdout_bytes": 54,
+  "stdout_sha256": "ce92235557eecdd2df6af0968382f7caafcd2a204e7814d0f5ab453641c3de61",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "actual_process_invoked": true,
+  "exit": 2,
+  "timed_out": false,
+  "strict_reference_input": {
+    "edges": [
+      [
+        0,
+        0
+      ]
+    ],
+    "n": true
+  },
+  "reference_error": "ValueError: Invalid size/list",
+  "independently_computed_result": null,
+  "observed_result": {
+    "error": "Each part must have 1 through 6 vertices"
+  },
+  "expected_exit": 2,
+  "expectation_met": true,
+  "scope": "New local tool observation; not a historical or model-selected tool execution."
+}

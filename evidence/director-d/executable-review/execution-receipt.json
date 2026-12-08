@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "evidence/director-d/executable-review/replay_graph.py",
+    "--repo",
+    ".",
+    "--commit",
+    "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+    "--output",
+    "evidence/director-d/executable-review/preflight"
+  ],
+  "cwd": "/workspace/scratch/6615dc653393/scarlett-first-proof-director-d-tools",
+  "started_utc": "2026-12-08T21:55:58.788433+00:00",
+  "elapsed_seconds": 1.0276954929995554,
+  "exit": 0,
+  "script_sha256": "032ce5d7ac2664f90a1f0ae21b74c0be6eacf0e3c32c93fe50e659501f06d6e7",
+  "stdout_sha256": "284a73b84a0a8fc039f0ea3cd4838145530399a0c346e3cdb4ca727fc4001e61",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "new_model_inference_calls": 0
+}

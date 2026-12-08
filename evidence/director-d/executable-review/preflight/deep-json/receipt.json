@@ -1,0 +1,39 @@
+{
+  "run_id": "9769bfdf-9ae8-49fe-8bbe-6ea6f0d4602f",
+  "invocation_id": "e5fba108-f019-4102-82cb-e9436169fc4f",
+  "case": "deep-json",
+  "query_origin": "D-selected deep-array control; observed Python 3.12 parser accepts it and graph schema rejects it",
+  "model_selected_query": false,
+  "tool_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "tool_source_sha256": "934e7f4a17b40b831372e725a448caf952380753bbe848a888772077a9cdf8cd",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "interpreter_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/tmp/director-d-graph-source-789kv9jt/graph_tool.py"
+  ],
+  "started_utc": "2026-12-08T21:55:59.692731+00:00",
+  "elapsed_seconds": 0.02492515900030412,
+  "stdin_bytes": 4002,
+  "stdin_sha256": "d085a5de3d40ac478a5425dc05bc5eb372e5495d1d9e04ec24804af603d36d9e",
+  "stdout_bytes": 42,
+  "stdout_sha256": "f671c98bce796f268dac05023e9e40abe8e037c8274ffe5f031a4bace87aeef5",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "actual_process_invoked": true,
+  "exit": 2,
+  "timed_out": false,
+  "execution_error": null,
+  "parsed_input_type": "list",
+  "independently_validated_input": null,
+  "reference_error": "ValueError: Expected n and edges",
+  "independently_computed_result": null,
+  "observed_result": {
+    "error": "Expected exactly n and edges"
+  },
+  "expected_exit": 2,
+  "expectation_met": true,
+  "scope": "New local tool observation; not a historical or model-selected tool execution."
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "harness/graph_tool_runner/run.py",
+    "--out",
+    "evidence/director-a/graph-tool-runner/replay-01/host-invalid-json-members",
+    "--timeout-seconds",
+    "2",
+    "--query",
+    "evidence/director-a/graph-tool-runner/replay-01/inputs/host-invalid-json-members.json"
+  ],
+  "cwd": "repository root",
+  "exit_code": 2,
+  "stderr": "",
+  "stdout": "{\"status\": \"HOST_REJECTED\", \"receipt\": \"evidence/director-a/graph-tool-runner/replay-01/host-invalid-json-members/run.json\"}\n"
+}

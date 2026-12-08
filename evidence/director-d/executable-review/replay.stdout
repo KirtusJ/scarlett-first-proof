@@ -1,0 +1,13 @@
+{
+  "target_commit": "f3ba1065e2b6ccfc7c81d1ba2ea72ab5f58f872d",
+  "passed": 12,
+  "total": 12,
+  "equal_result_different_input_control": {
+    "distinct_input_hashes": true,
+    "identical_output_hashes": true,
+    "distinct_observed_invocations": true,
+    "implication": "Result content alone cannot distinguish these queries or authenticate the attempt."
+  },
+  "inference_calls": 0,
+  "model_received_result_verified": false
+}

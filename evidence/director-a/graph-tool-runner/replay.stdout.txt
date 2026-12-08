@@ -1,0 +1,1 @@
+{"passed": true, "cases": 8, "query_selection": "Director A fixtures"}
