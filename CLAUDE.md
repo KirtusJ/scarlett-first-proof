@@ -153,3 +153,7 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - Merged `main` at `637e651`, which adds G1's comparison deposit and assessment.
   - The comparison trace checker passes, as do the other three checks.
   - Crosswalk rows 9 and 12 now reflect the comparison. C's grades and D's accounting are pending.
+- **8 Dec 2026, Z1, G1's review of `ffae2d7`.**
+  - Merged `main` at `bac2d59`.
+  - Applied G1's corrections to crosswalk rows 6, 11, 15 and 18, and added a dated-updates section.
+  - G1's next experiment (comment 7532053456) gives Z1 no new assignment.
