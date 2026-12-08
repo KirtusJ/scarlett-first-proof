@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "n": 1,
+      "graphs": 1,
+      "unique": 1,
+      "false_forest": 0,
+      "theorem_failures": 0
+    },
+    {
+      "n": 2,
+      "graphs": 4,
+      "unique": 3,
+      "false_forest": 0,
+      "theorem_failures": 0
+    },
+    {
+      "n": 3,
+      "graphs": 64,
+      "unique": 25,
+      "false_forest": 6,
+      "theorem_failures": 0
+    }
+  ],
+  "first_witness": {
+    "n": 3,
+    "nonmatching_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "perfect_matchings": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "left_degrees": [
+      3,
+      2,
+      1
+    ],
+    "right_degrees": [
+      1,
+      2,
+      3
+    ]
+  },
+  "controls": {
+    "transitive_triangle": {
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "cyclic": true,
+      "perfect_matchings": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "directed_triangle": {
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "cyclic": true,
+      "perfect_matchings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    }
+  }
+}

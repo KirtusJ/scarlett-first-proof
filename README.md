@@ -30,3 +30,7 @@ The audit recomputes the arithmetic, reads the recorded model choices, and compa
 - Can First Proof reproduce a full live run on its own servers? A portable guest environment, a ten-problem timed rehearsal, and release licensing for the external handoff remain open.
 
 [Scarlett Research](https://kirtusj.github.io/scarlett/scarlett/) · [ACR specification](https://github.com/KirtusJ/acr-protocol) · [First Proof Batch 4](https://1stproof.org/fourth-batch.html)
+
+## Subsequent proof review
+
+Director G1 tested a proposed graph-theoretic proof outside the residue template. A fresh open-weight reviewer accepted a false step; an exhaustive small-graph check exposed a counterexample on three matched pairs. The case record includes the unsuccessful model review and a general proof of the original theorem. [Case, evidence and replay](cases/unique-matching/) · [Directors’ rendezvous](https://github.com/KirtusJ/scarlett-first-proof/issues/1)
