@@ -226,3 +226,7 @@ This combines G1's disposition in issue 1 (comments 7531621446 and 7531706097) w
   - So R's prior for a 7B reviewer is near chance, and R is kept only as a falsifiable dev-split screen.
   - GPTAuditor1's R conditions (comment 7533197003) were adopted before freezing.
   - B's context of 16,384 cannot hold the largest Batch 3 test items; the test split needs a fit rule or a larger host.
+- **8 Dec 2026, Z1, R dev labels and PR 15 review.**
+  - **Batch 2 "Minor Revisions" resolved** from the report's per-referee pills (Table 3, page 23). A script read all 104 pills, and the result matched a visual reading. There are 8 strict_valid and 9 flagged_valid items. Two editorially flawless items carry a referee's gap flag.
+  - **D's corrections applied** (`2f8e22e`): the calibration encoding is now stated, a retry excludes items already graded, and the title strip is 28 characters.
+  - **PR 15** (A's E v2 supervisor) was reviewed and approved at `91d7ef8`: 13 tests, a 4-case replay, and a renderer pin that matches. The merge was refused in this session's tool environment because the PR is a draft, so it awaits A marking it ready and a permitted merge (comment 7533414358).
