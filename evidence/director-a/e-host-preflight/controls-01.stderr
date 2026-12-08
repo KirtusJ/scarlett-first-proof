@@ -1,0 +1,12 @@
+test_ambiguous_json_and_noninteger_byte_counts_are_rejected (__main__.HostPreflightContract.test_ambiguous_json_and_noninteger_byte_counts_are_rejected) ... ok
+test_changed_raw_manifest_bytes_reject_unchanged_expected_pins (__main__.HostPreflightContract.test_changed_raw_manifest_bytes_reject_unchanged_expected_pins) ... ok
+test_changed_same_size_grown_and_missing_files_are_rejected (__main__.HostPreflightContract.test_changed_same_size_grown_and_missing_files_are_rejected) ... ok
+test_existing_output_is_refused_unchanged (__main__.HostPreflightContract.test_existing_output_is_refused_unchanged) ... ok
+test_streamed_files_manifest_bindings_and_in_directory_runtime_alias (__main__.HostPreflightContract.test_streamed_files_manifest_bindings_and_in_directory_runtime_alias) ... ok
+test_traversal_absolute_names_and_duplicate_weight_entries_are_rejected (__main__.HostPreflightContract.test_traversal_absolute_names_and_duplicate_weight_entries_are_rejected) ... ok
+test_weight_symlink_runtime_escape_and_retargeted_alias_are_rejected (__main__.HostPreflightContract.test_weight_symlink_runtime_escape_and_retargeted_alias_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.789s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 2.370028072999048,
+  "source_sha256_before": {
+    "check.py": "208d5137027ee84bb81d357633c9be0cf60f1a29cf01ea96f031e5e61a2689c0",
+    "test_check.py": "a5664743a1907d5a4ec5c958e3b3a64c5ff84841d334126051be6ebde274658a"
+  },
+  "source_sha256_after": {
+    "check.py": "208d5137027ee84bb81d357633c9be0cf60f1a29cf01ea96f031e5e61a2689c0",
+    "test_check.py": "a5664743a1907d5a4ec5c958e3b3a64c5ff84841d334126051be6ebde274658a"
+  },
+  "sources_unchanged": true,
+  "stdout_path": "/tmp/director-a-e-host-controls-2.stdout",
+  "stderr_path": "/tmp/director-a-e-host-controls-2.stderr"
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "scarlett.artifact-inventory/1",
+  "scope": "This evidence directory excluding this inventory itself",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5399,
+      "sha256": "afaf8c1e7db8b4ff61d8af5eb5bbce1170c890faa1c57ae72a40f52215612736"
+    },
+    {
+      "path": "controls-01.json",
+      "bytes": 410,
+      "sha256": "87afb5044ae9366324e9e4f6662c9b2ce2c547acd9340b5f8f1fe8e637c263a6"
+    },
+    {
+      "path": "controls-01.stderr",
+      "bytes": 1248,
+      "sha256": "52e6e7bec8373f912bce661c975ceaec1990c3f53f55c3b9f35f68950ad4faa3"
+    },
+    {
+      "path": "controls-01.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "controls-02.json",
+      "bytes": 621,
+      "sha256": "f46d0c7de6e0b83037b3954dd7fe78e944930dd5bfc75c0dd68788bcfbc2ed6d"
+    },
+    {
+      "path": "controls-02.stderr",
+      "bytes": 1608,
+      "sha256": "b887ef38a6d760b9b3194edde23faf8d692cabcbefbbdde18f9fe6215f9bc237"
+    },
+    {
+      "path": "controls-02.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "host-observation-01/execution.json",
+      "bytes": 1871,
+      "sha256": "fb496bdfdf4aace0d2eef818df230a0f7f992403c3531fcb506a918fde040e39"
+    },
+    {
+      "path": "host-observation-01/execution.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "host-observation-01/execution.stdout.txt",
+      "bytes": 212,
+      "sha256": "fd3e69d17911fb997a8baf1946c842cc2a99e3d70a1c947553829087b5a70e8b"
+    },
+    {
+      "path": "host-observation-01/run.json",
+      "bytes": 74938,
+      "sha256": "baa29d27aca0aa26765dc8ad7fbd447123b9c57f9dcf8ee6607fba79f778cf86"
+    },
+    {
+      "path": "host-observation-01/runtime-manifest.json",
+      "bytes": 8937,
+      "sha256": "5f9b7213c54aa048a4de492764220abccf669aeaebf7311eb416e081e5cd90ab"
+    },
+    {
+      "path": "host-observation-01/weights-manifest.json",
+      "bytes": 1176,
+      "sha256": "0639bcf4931a390b4338f22033da2271d92fe26a4231f9f73ff94188161fbdbb"
+    },
+    {
+      "path": "launch-plan.json",
+      "bytes": 5750,
+      "sha256": "d0f717a26c3fbbdbafa10ba949432d337b59c981b115fcbf19faea1d13210992"
+    },
+    {
+      "path": "render-preparation.json",
+      "bytes": 3312,
+      "sha256": "0fd7d368ca3b1cda282d8f22c8e86a5eb7d8f59fdd5edd4381e669136e021db8"
+    },
+    {
+      "path": "render-preparation.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "render-preparation.stdout.txt",
+      "bytes": 106,
+      "sha256": "1238a324df2e0ab6e1ada8155150bb6aaa543c552678b2a586b61e1a1dafcdbe"
+    },
+    {
+      "path": "renders.json",
+      "bytes": 1105,
+      "sha256": "6625e48e89260da8c11e498743a2d538c62d6f2b4505997f8f4b7bcf543ed885"
+    },
+    {
+      "path": "source-review.json",
+      "bytes": 1620,
+      "sha256": "4db6601c56137f1409de0f80d7ae6362568f8da731e7e5c025dad91b293a2ab8"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 1275,
+      "sha256": "998230233d152b580c64bd4e804fa65ed4c5cd23d2cc2b4400eb7e114c6180a8"
+    }
+  ]
+}

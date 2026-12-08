@@ -1,0 +1,1 @@
+{"status": "VERIFIED", "run_id": "2f1f5aa4-300b-4585-9975-267b63badae5", "receipt": "/workspace/scratch/3cf51ba7c65b/director-a-scarlett-e-host/evidence/director-a/e-host-preflight/host-observation-01/run.json"}

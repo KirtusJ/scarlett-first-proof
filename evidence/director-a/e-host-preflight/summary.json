@@ -1,0 +1,34 @@
+{
+  "schema": "scarlett.e-host-preparation-summary/1",
+  "status": "LOCAL_BYTES_VERIFIED_LAUNCH_PENDING",
+  "recorded_at_utc": "2026-12-08T22:48:48.627987+00:00",
+  "run_id": "2f1f5aa4-300b-4585-9975-267b63badae5",
+  "actual_receipt": {
+    "path": "host-observation-01/run.json",
+    "sha256": "baa29d27aca0aa26765dc8ad7fbd447123b9c57f9dcf8ee6607fba79f778cf86"
+  },
+  "execution": {
+    "path": "host-observation-01/execution.json",
+    "sha256": "fb496bdfdf4aace0d2eef818df230a0f7f992403c3531fcb506a918fde040e39",
+    "returncode": 0,
+    "elapsed_seconds": 11.387371418999464
+  },
+  "source_sha256": {
+    "check.py": "208d5137027ee84bb81d357633c9be0cf60f1a29cf01ea96f031e5e61a2689c0",
+    "test_check.py": "a5664743a1907d5a4ec5c958e3b3a64c5ff84841d334126051be6ebde274658a",
+    "README.md": "091e6ecabd8c3adcafc0f9a14dfe417232950b1621a5b1ff6320aee309a3327b"
+  },
+  "verified_counts": {
+    "weights": 2,
+    "runtime": 39
+  },
+  "weights_bytes_read": 4683073632,
+  "runtime_declared_entries_read": 39,
+  "llama_server_sha256": "a85d99958bf726020582f671d6d469ad8398b0886e0ef480a6ed16c3ca7de98c",
+  "model_calls": 0,
+  "e_outputs": 0,
+  "runtime_process_launched": false,
+  "downloads": 0,
+  "calibration_grade_claim": false,
+  "launch_authorized_by_this_receipt": false
+}
