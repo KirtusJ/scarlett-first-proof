@@ -1,0 +1,14 @@
+PASS  pilot audit
+PASS  proof binding
+PASS  matching census
+PASS  comparison trace
+PASS  comparison accounting
+PASS  linux runner
+PASS  graph tool runner
+PASS  batch input split
+PASS  model feasibility audit
+PASS  comparison audit (D)
+PASS  executable-review key (C)
+PASS  rehearsal builder controls
+PASS  E renderer controls
+0 failed
