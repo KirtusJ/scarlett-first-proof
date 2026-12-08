@@ -15,7 +15,12 @@
    "reviews": "batch-2-reviews/problem-01/submission-A/",
    "path": "batch-2-AI-solutions/problem-01/submission-A.tex",
    "sha256": "6c8b8554df3fc90fdb4b4899622239c5aef4347590eae85662b161db11fb19d1",
-   "bytes": 7362
+   "bytes": 7362,
+   "referee_pills": [
+    "flawless",
+    "minor_citation"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p01-B",
@@ -28,7 +33,13 @@
    "reviews": "batch-2-reviews/problem-01/submission-B/",
    "path": "batch-2-AI-solutions/problem-01/submission-B.tex",
    "sha256": "b2740e97db68b12ca2fc991053afce08fd9ebf6c121b70c68a081a6135084eb8",
-   "bytes": 22096
+   "bytes": 22096,
+   "referee_pills": [
+    "flawless",
+    "minor_citation",
+    "minor_citation"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p01-C",
@@ -41,7 +52,12 @@
    "reviews": "batch-2-reviews/problem-01/submission-C/",
    "path": "batch-2-AI-solutions/problem-01/submission-C.tex",
    "sha256": "a7ffd0bf0ef7be9ee283e7881f51ad2b3a9391c8c7b8f11ce065e434c45172a5",
-   "bytes": 10172
+   "bytes": 10172,
+   "referee_pills": [
+    "flawless",
+    "minor_citation"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p01-D",
@@ -54,7 +70,12 @@
    "reviews": "batch-2-reviews/problem-01/submission-D/",
    "path": "batch-2-AI-solutions/problem-01/submission-D.tex",
    "sha256": "356dd6a14cf8821dd286b345e92206a8612b2f09671866d0530ae63de8e6867d",
-   "bytes": 10191
+   "bytes": 10191,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p02-A",
@@ -67,7 +88,12 @@
    "reviews": "batch-2-reviews/problem-02/submission-A/",
    "path": "batch-2-AI-solutions/problem-02/submission-A.tex",
    "sha256": "c1932366dc547aac9a49d3325fa56410901c0c7b9a01008359b77e334797f3b3",
-   "bytes": 12582
+   "bytes": 12582,
+   "referee_pills": [
+    "minor_citation",
+    "minor_citation"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p02-B",
@@ -80,7 +106,13 @@
    "reviews": "batch-2-reviews/problem-02/submission-B/",
    "path": "batch-2-AI-solutions/problem-02/submission-B.tex",
    "sha256": "dfbb4cb391c21e06434cb534572715fbe44dbbc97a4e764fecbf5f8a1233349d",
-   "bytes": 24058
+   "bytes": 24058,
+   "referee_pills": [
+    "minor_math_gap",
+    "minor_citation",
+    "minor_citation"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p02-C",
@@ -93,7 +125,12 @@
    "reviews": "batch-2-reviews/problem-02/submission-C/",
    "path": "batch-2-AI-solutions/problem-02/submission-C.tex",
    "sha256": "efc216a4ceedc1f8710c5161942b6720eb6381d1f0a4a2bb145e4f2ffd50c80e",
-   "bytes": 14912
+   "bytes": 14912,
+   "referee_pills": [
+    "minor_math_gap",
+    "minor_math_gap"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p02-D",
@@ -106,7 +143,13 @@
    "reviews": "batch-2-reviews/problem-02/submission-D/",
    "path": "batch-2-AI-solutions/problem-02/submission-D.tex",
    "sha256": "6b0bbc22901230600e0e059dc2a48680a08e2485b5d07a8f47a8e7840aa9f93e",
-   "bytes": 7588
+   "bytes": 7588,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p03-A",
@@ -119,7 +162,13 @@
    "reviews": "batch-2-reviews/problem-03/submission-A/",
    "path": "batch-2-AI-solutions/problem-03/submission-A.tex",
    "sha256": "8546aeabb1d68bb48307c8e35aaadf58f80976bddfe2c75d2633455d6177901d",
-   "bytes": 26250
+   "bytes": 26250,
+   "referee_pills": [
+    "minor_citation",
+    "minor_citation",
+    "minor_citation"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p03-B",
@@ -132,7 +181,13 @@
    "reviews": "batch-2-reviews/problem-03/submission-B/",
    "path": "batch-2-AI-solutions/problem-03/submission-B.tex",
    "sha256": "158be584c2eb67ead71ef1e0b41403ded148f392d33f702eb17fc0b0ac09de3f",
-   "bytes": 13990
+   "bytes": 13990,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p03-C",
@@ -145,7 +200,12 @@
    "reviews": "batch-2-reviews/problem-03/submission-C/",
    "path": "batch-2-AI-solutions/problem-03/submission-C.tex",
    "sha256": "0e0f5f961451e340b5fd055179d18337bc605dafabf6138aba96ef32270f6f1f",
-   "bytes": 5174
+   "bytes": 5174,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p03-D",
@@ -158,7 +218,12 @@
    "reviews": "batch-2-reviews/problem-03/submission-D/",
    "path": "batch-2-AI-solutions/problem-03/submission-D.tex",
    "sha256": "d7ff7cfd44b96eee6c2afc3ec2f6142e3d0e54cb7b0123dedcfa665d5cef13e6",
-   "bytes": 3174
+   "bytes": 3174,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p04-A",
@@ -171,7 +236,12 @@
    "reviews": "batch-2-reviews/problem-04/submission-A/",
    "path": "batch-2-AI-solutions/problem-04/submission-A.tex",
    "sha256": "1119f009a73431350396226f0692f06fd2d273c9d5bff96148846180cf283345",
-   "bytes": 10950
+   "bytes": 10950,
+   "referee_pills": [
+    "major",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p04-B",
@@ -184,7 +254,13 @@
    "reviews": "batch-2-reviews/problem-04/submission-B/",
    "path": "batch-2-AI-solutions/problem-04/submission-B.tex",
    "sha256": "bb48ef18681e37bc97e5e79ac1d0d821edf2d9daa3bd83314f447af3fbc13fcd",
-   "bytes": 12383
+   "bytes": 12383,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p04-C",
@@ -197,7 +273,12 @@
    "reviews": "batch-2-reviews/problem-04/submission-C/",
    "path": "batch-2-AI-solutions/problem-04/submission-C.tex",
    "sha256": "07c90d6a7976679ed786c7e638aaec04b3f642ac3b1c90771e2678fb3ca3af19",
-   "bytes": 4905
+   "bytes": 4905,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p04-D",
@@ -210,7 +291,13 @@
    "reviews": "batch-2-reviews/problem-04/submission-D/",
    "path": "batch-2-AI-solutions/problem-04/submission-D.tex",
    "sha256": "1ebcf6c93ce134e3dd5f14440ee48d17915df9ce5667f36d392f55883a451fff",
-   "bytes": 4131
+   "bytes": 4131,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p05-A",
@@ -223,7 +310,13 @@
    "reviews": "batch-2-reviews/problem-05/submission-A/",
    "path": "batch-2-AI-solutions/problem-05/submission-A.tex",
    "sha256": "ac11a0a61c5379f1177c256bb77690e4bef08d9ba3bb68069b4d6226701b1d6f",
-   "bytes": 19181
+   "bytes": 19181,
+   "referee_pills": [
+    "flawless",
+    "flawless",
+    "flawless"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p05-B",
@@ -236,7 +329,13 @@
    "reviews": "batch-2-reviews/problem-05/submission-B/",
    "path": "batch-2-AI-solutions/problem-05/submission-B.tex",
    "sha256": "2d7fc5c437bd12ee3611c1d93a8ec65d62f87920d971e6f4f9041a001e8ce59e",
-   "bytes": 26564
+   "bytes": 26564,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p05-C",
@@ -249,7 +348,13 @@
    "reviews": "batch-2-reviews/problem-05/submission-C/",
    "path": "batch-2-AI-solutions/problem-05/submission-C.tex",
    "sha256": "5b832157e94e10cff19d46bebb1e76760eff53a5e3ade6a727a17d2196372504",
-   "bytes": 13738
+   "bytes": 13738,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p05-D",
@@ -262,7 +367,12 @@
    "reviews": "batch-2-reviews/problem-05/submission-D/",
    "path": "batch-2-AI-solutions/problem-05/submission-D.tex",
    "sha256": "2620ba06841b2fee2b2b325fe3366cc6a4e02c24602230c243b1d404e2c4c320",
-   "bytes": 7048
+   "bytes": 7048,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p06-B",
@@ -275,7 +385,13 @@
    "reviews": "batch-2-reviews/problem-06/submission-B/",
    "path": "batch-2-AI-solutions/problem-06/submission-B.tex",
    "sha256": "591eb66d391af4a7dcf4de2036dade836c5a65a245ab09054853b2ca602c3c29",
-   "bytes": 17317
+   "bytes": 17317,
+   "referee_pills": [
+    "flawless",
+    "flawless",
+    "flawless"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p06-C",
@@ -288,7 +404,13 @@
    "reviews": "batch-2-reviews/problem-06/submission-C/",
    "path": "batch-2-AI-solutions/problem-06/submission-C.tex",
    "sha256": "a43f4dcc0562b9a186df027ac35deda117f2242693ca10e43404783eaf156749",
-   "bytes": 9044
+   "bytes": 9044,
+   "referee_pills": [
+    "flawless",
+    "flawless",
+    "flawless"
+   ],
+   "strict_label": "strict_valid"
   },
   {
    "id": "b2-p06-D",
@@ -301,7 +423,13 @@
    "reviews": "batch-2-reviews/problem-06/submission-D/",
    "path": "batch-2-AI-solutions/problem-06/submission-D.tex",
    "sha256": "dbb5a0f104983b1cabeefc2c693a22102a786411917a508f7d0485b65c3ac32a",
-   "bytes": 6019
+   "bytes": 6019,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p07-A",
@@ -314,7 +442,13 @@
    "reviews": "batch-2-reviews/problem-07/submission-A/",
    "path": "batch-2-AI-solutions/problem-07/submission-A.tex",
    "sha256": "6133a1f93833d1ada20a92346eaef9b24a618d39fe6ac0cd44b2c21cb0db44bd",
-   "bytes": 7280
+   "bytes": 7280,
+   "referee_pills": [
+    "flawless",
+    "flawless",
+    "minor_math_gap"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p07-B",
@@ -327,7 +461,13 @@
    "reviews": "batch-2-reviews/problem-07/submission-B/",
    "path": "batch-2-AI-solutions/problem-07/submission-B.tex",
    "sha256": "1d4aa7233c0bf37500e2ca57cd65843a0e33391c2e8d7dcd99b3323e8aec437b",
-   "bytes": 23886
+   "bytes": 23886,
+   "referee_pills": [
+    "minor_citation",
+    "minor_math_gap",
+    "major"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p07-C",
@@ -340,7 +480,13 @@
    "reviews": "batch-2-reviews/problem-07/submission-C/",
    "path": "batch-2-AI-solutions/problem-07/submission-C.tex",
    "sha256": "0a0e45f8c0f900a4220840d0d9c39db2913d15bf194dcf17d160ef904e452687",
-   "bytes": 8215
+   "bytes": 8215,
+   "referee_pills": [
+    "flawless",
+    "minor_citation",
+    "minor_math_gap"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p07-D",
@@ -353,7 +499,13 @@
    "reviews": "batch-2-reviews/problem-07/submission-D/",
    "path": "batch-2-AI-solutions/problem-07/submission-D.tex",
    "sha256": "a732915fba02a63eb15729d3739cf026aeb50c5fe9da59462e03c0c7e82706ee",
-   "bytes": 8490
+   "bytes": 8490,
+   "referee_pills": [
+    "flawless",
+    "minor_citation",
+    "minor_math_gap"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p08-A",
@@ -366,7 +518,13 @@
    "reviews": "batch-2-reviews/problem-08/submission-A/",
    "path": "batch-2-AI-solutions/problem-08/submission-A.tex",
    "sha256": "3b0fccdfd69b38e706d75c43fe96047694eec93534d9f2ed52b275454a8ac38c",
-   "bytes": 17840
+   "bytes": 17840,
+   "referee_pills": [
+    "major",
+    "major",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p08-B",
@@ -379,7 +537,12 @@
    "reviews": "batch-2-reviews/problem-08/submission-B/",
    "path": "batch-2-AI-solutions/problem-08/submission-B.tex",
    "sha256": "9cc2b69476e0df79e801733b670aa76c0f08ce3a114209c712085344d7677547",
-   "bytes": 28047
+   "bytes": 28047,
+   "referee_pills": [
+    "major",
+    "major"
+   ],
+   "strict_label": "middle"
   },
   {
    "id": "b2-p08-C",
@@ -392,7 +555,13 @@
    "reviews": "batch-2-reviews/problem-08/submission-C/",
    "path": "batch-2-AI-solutions/problem-08/submission-C.tex",
    "sha256": "22e33c1995a200f8ebcefb7d089887f120cebeea765aedb1ec66aece62af4dd3",
-   "bytes": 13733
+   "bytes": 13733,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p08-D",
@@ -405,7 +574,12 @@
    "reviews": "batch-2-reviews/problem-08/submission-D/",
    "path": "batch-2-AI-solutions/problem-08/submission-D.tex",
    "sha256": "d204d8c9a3aeb618b551bc02b1966b287ead70cb5635d2191b44e51f00354cb1",
-   "bytes": 7764
+   "bytes": 7764,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p09-A",
@@ -418,7 +592,12 @@
    "reviews": "batch-2-reviews/problem-09/submission-A/",
    "path": "batch-2-AI-solutions/problem-09/submission-A.tex",
    "sha256": "fcffa8310a2e989cd4de82fd7fef60b09027c4c15bdbbb3fa01604d1dbae5851",
-   "bytes": 6573
+   "bytes": 6573,
+   "referee_pills": [
+    "minor_citation",
+    "minor_math_gap"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p09-B",
@@ -431,7 +610,13 @@
    "reviews": "batch-2-reviews/problem-09/submission-B/",
    "path": "batch-2-AI-solutions/problem-09/submission-B.tex",
    "sha256": "76fde3356106590a5ecafde2d256452165c98592fbf690b401eb97d76e68ce37",
-   "bytes": 18571
+   "bytes": 18571,
+   "referee_pills": [
+    "minor_citation",
+    "minor_math_gap",
+    "minor_math_gap"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p09-C",
@@ -444,7 +629,12 @@
    "reviews": "batch-2-reviews/problem-09/submission-C/",
    "path": "batch-2-AI-solutions/problem-09/submission-C.tex",
    "sha256": "7225bc84d577bc2a660806b7f4d836374efdc12f7181440d7a5735c4cb33211b",
-   "bytes": 7425
+   "bytes": 7425,
+   "referee_pills": [
+    "minor_math_gap",
+    "minor_citation"
+   ],
+   "strict_label": "flagged_valid"
   },
   {
    "id": "b2-p09-D",
@@ -457,7 +647,13 @@
    "reviews": "batch-2-reviews/problem-09/submission-D/",
    "path": "batch-2-AI-solutions/problem-09/submission-D.tex",
    "sha256": "4453a9e21a723c60d9ba13036c6506efb363213ab795945c221c383c20e5e3cd",
-   "bytes": 5088
+   "bytes": 5088,
+   "referee_pills": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p10-A",
@@ -470,7 +666,12 @@
    "reviews": "batch-2-reviews/problem-10/submission-A/",
    "path": "batch-2-AI-solutions/problem-10/submission-A.tex",
    "sha256": "95135e642932e2158c1f33ba190466f0916247398606c6726d85fb3c20774c6c",
-   "bytes": 23652
+   "bytes": 23652,
+   "referee_pills": [
+    "major",
+    "major"
+   ],
+   "strict_label": "middle"
   },
   {
    "id": "b2-p10-B",
@@ -483,7 +684,12 @@
    "reviews": "batch-2-reviews/problem-10/submission-B/",
    "path": "batch-2-AI-solutions/problem-10/submission-B.tex",
    "sha256": "ba4e1c5f00f276fe89453e3e7bac0ce67d7850543cca777a533eee4f5358097f",
-   "bytes": 6835
+   "bytes": 6835,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   },
   {
    "id": "b2-p10-C",
@@ -496,7 +702,13 @@
    "reviews": "batch-2-reviews/problem-10/submission-C/",
    "path": "batch-2-AI-solutions/problem-10/submission-C.tex",
    "sha256": "e671dfa6a9b458a4330b71494e1ea35aa9c44cadedbbe315344c02ccfb8f0430",
-   "bytes": 12477
+   "bytes": 12477,
+   "referee_pills": [
+    "major",
+    "major",
+    "major"
+   ],
+   "strict_label": "middle"
   },
   {
    "id": "b2-p10-D",
@@ -509,7 +721,20 @@
    "reviews": "batch-2-reviews/problem-10/submission-D/",
    "path": "batch-2-AI-solutions/problem-10/submission-D.tex",
    "sha256": "497998baf10f145e15476a48f45495e7960293b37fedfa2f424b0d62cf2f657b",
-   "bytes": 12484
+   "bytes": 12484,
+   "referee_pills": [
+    "reject",
+    "reject"
+   ],
+   "strict_label": "invalid"
   }
- ]
+ ],
+ "referee_basis_source": "Batch 2 report (arXiv 2606.18119v1, PDF SHA-256 777e9a8707c439e2657e0dc73dc23ea1379d02a253d08769cb0c90272318ce90), Table 3, page 23: one pill per referee; colours read by script from a 400-dpi render and checked against a visual reading (104 pills, all agree). Minor-revision pills split orange/green = mathematics correct, citations inadequate; orange/red = referee flags an actual mathematical error or gap (summary or inline comments).",
+ "strict_label_rule": "Fixed by Z1 on 8 December 2026 before computing counts: strict_valid = editorial decision Essentially Flawless or Minor Revisions AND every referee pill is flawless or minor_citation; flagged_valid = editorial decision Essentially Flawless or Minor Revisions AND at least one referee pill is minor_math_gap, major or reject; other items keep their editorial label. The editorial label field is unchanged.",
+ "strict_label_counts": {
+  "strict_valid": 8,
+  "invalid": 19,
+  "flagged_valid": 9,
+  "middle": 3
+ }
 }

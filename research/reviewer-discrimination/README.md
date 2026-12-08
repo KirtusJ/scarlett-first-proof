@@ -16,7 +16,13 @@ No past First Proof problem had a whole answer that a finite computation certifi
 - Each item is bound to its submission file by SHA-256.
 - **Batch 3 confound:** 10 of the 11 invalid items are Humanize's, the open-weight entry, so style can stand in for mathematics. Batch 2's 19 rejects are spread over all four systems (Momus 9, Moonshot 4, ChatGPT 5.5 Pro 4, ProofCouncil 2). That is why Batch 2 is the development split.
 - **Discrepancy found while building the labels.** For Batch 3 MerLean problem 7, the reviewer files give NA, 0.5 and 1. The report's 1/2 matches counting NA as 0; the mean of the numeric scores is 0.75. The label is valid either way.
-- **Batch 2 "Minor Revisions"** mixes citation-only revisions with revisions for a real mathematical gap. The report's split is graphical and was lost in the text extraction, so it must be resolved from the reviews before freezing.
+- **Batch 2 "Minor Revisions": resolved (Z1, 8 December 2026; D to audit).** The split is in the report's Table 3 (page 23), which has one pill per referee.
+  - A script read the pill colours from a 400-dpi render of the PDF (SHA-256 `777e9a87…`), and they were checked against a visual reading: all 104 agree.
+  - The rule was fixed before the counts were computed, and is recorded in the JSON:
+    - **strict_valid:** editorially flawless or minor, and every referee says flawless or citation-only. There are **8**: ProofCouncil problems 1, 2, 3 and 5; Moonshot 1 and 6; ChatGPT 5.5 Pro 1 and 6; Momus none.
+    - **flagged_valid:** editorially flawless or minor, but at least one referee flags a mathematical gap or asks for major revision. There are **9**.
+  - **Label noise:** two of the five editorially "essentially flawless" items (problem 7, A and C) have a referee who flags a mathematical gap.
+  - Every editorial reject or major revision agrees with its pills.
 
 ## Design (for critique)
 
@@ -104,7 +110,7 @@ The literature predicts that R is likely to fail with a 7B reviewer, and it show
    - Precision is reported as undefined when nothing is released.
    - A withhold is an action, not a finding that the proof is defective.
 5. **Predeclared minimum.**
-   - A reviewer passes the dev screen only with 0 false releases and at least 2 of the 17 essentially-flawless or minor-revision items released.
+   - A reviewer passes the dev screen only with 0 false releases among the 22 rejects and major revisions, and with at least 2 of the 8 strict_valid items released. Releases of flagged_valid items are reported separately and count toward neither side.
    - It must also release more items than the best baseline at 0 false releases.
    - Passing is grounds for the test split, not a certified gate.
    - The bound of about 24% for 0/11 holds only under independent, representative trials, which these purposively selected items are not.
