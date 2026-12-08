@@ -61,7 +61,9 @@ The literature predicts that R is likely to fail with a 7B reviewer, and it show
     - "Correct final answer" is not "valid proof".
 - **Small open-weight graders barely track human proof grades.** [Ospanov et al., arXiv 2610.36767](https://arxiv.org/html/2610.36767v1), on 48 human-graded USAMO 2025 solutions:
   - **Appendix J.1, read verbatim:** Qwen3-8B reaches Pearson 0.18–0.20 and QWK 0.08–0.18 against humans. The inter-expert values are QWK 0.76 and Pearson 0.89.
-  - **Appendix D / Table 15, from a summary only and NOT verified:** the only 7B model listed (Prometheus-V2-7B) has a negative correlation.
+  - **Table 15 (Appendix D.1), Full setting on Trojan-Bench(H), read verbatim in a second fetch:**
+    - Pearson / QWK: Qwen3-8B 0.15 / 0.07; Prometheus-V2-7B −0.09 / −0.07; Qwen3.5-9B 0.30 / 0.20.
+    - D.1 says the smaller open-weight graders "collapse to near-zero or negative correlation with the human reference, with MAE close to or exceeding 3.0", which is the level of a constant full-marks baseline.
   - No accept/reject precision is reported.
 - **Other context, not read in full:**
   - [LemmaBench, arXiv 2602.24173](https://arxiv.org/html/2602.24173): experts were only 67–83% confident in LLM-judge "correct" verdicts.
